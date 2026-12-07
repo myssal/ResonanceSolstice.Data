@@ -12,16 +12,13 @@ local Luabehaviour = {
   end,
   deserialize = function(initParams)
     local uiData = Json.decode(initParams)
+    DataModel.InitData(uiData)
     DataModel.isBattleReturn = uiData.isBattleReturn
+    DataModel.awaitingBossInfo = uiData.refresh
+    View.Btn_Reward.Img_Red:SetActive(false)
     if uiData.refresh then
-      Net:SendProto("activity.get_boss_info", function(json)
-        PlayerData.ServerData.all_activities.ing[tostring(uiData.activityId)] = json.activity
-        PlayerData.ServerData.all_activities.ing[tostring(uiData.activityId)].world_bosses = json.world_bosses
-        DataModel.InitData(uiData)
-        Controller.ShowPanel()
-      end, uiData.activityId)
+      Controller.RefreshPanel()
     else
-      DataModel.InitData(uiData)
       Controller.ShowPanel()
     end
     tempTime = 0

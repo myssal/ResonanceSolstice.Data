@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "AC0335448DB5FD15EB1F844AD71AA6CE249545570E6F1159C39AE001524B60D2",
+  "hash": "36D3E391EAA206B7D7519329284229FD249545570E6F1159C39AE001524B60D2",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448020136920,
+    "date": 134408538270504602,
     "etc": "factory=RankFactory"
   },
   "count": 70,
@@ -2244,7 +2244,7 @@
       "peopleNum": 100,
       "rankNumMax": 9999,
       "rankType": "singularity",
-      "timeType": "daily",
+      "timeType": "forever",
       "sectionType": "onebased",
       "gradeSectionList": [
         {

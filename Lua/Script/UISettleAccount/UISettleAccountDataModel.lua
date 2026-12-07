@@ -77,6 +77,13 @@ function DataModel.RefreshOnShow()
   local win = DataModel.win == 1
   View.Group_Win:SetActive(win)
   View.Group_Lose:SetActive(not win)
+  if WitchData.GetTimes() == 2 then
+    local group = win and View.Group_Win or View.Group_Lose
+    local logoPath = GetResPath(win and 88300370 or 88300371)
+    if logoPath ~= "" then
+      group.Img_logo:SetSprite(logoPath)
+    end
+  end
   if win then
     local showCtrList = {}
     local witchesData = WitchData.GetWitchesData()

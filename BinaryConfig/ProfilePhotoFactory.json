@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "83E4BD6A9125CF841D21AC3891FD082FAB4C0AAE0FE0FBBF2CBC12D2A35EBAAD",
+  "hash": "6FB682A1E08AD5EE4E1FAF25024BE62992A7420948668293B111B9885A7B5579",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448003099415,
+    "date": 134408538244024127,
     "etc": "factory=ProfilePhotoFactory"
   },
-  "count": 1621,
+  "count": 1648,
   "records": [
     {
       "id": 82600001,
@@ -32506,7 +32506,7 @@
       "idCN": "转盘/偶得一憩",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "锐锋匠心",
+      "name": "偶得一憩",
       "quality": "White",
       "imagePath": "Item/RoleProfile/oudeyiqi",
       "tipsPath": "",
@@ -32520,6 +32520,7 @@
       "sort": 498,
       "isRole": false,
       "isActivity": true,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -32528,7 +32529,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601198,
@@ -40841,7 +40843,7 @@
       "idCN": "活动/2026.9魔女二期/晨曦的色彩",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "沉静的司书",
+      "name": "晨曦的色彩",
       "quality": "White",
       "imagePath": "Item/RoleProfile/More1/feiniya3",
       "tipsPath": "Item/RoleProfile/More1/feiniya3",
@@ -42945,7 +42947,7 @@
       "tipsPath": "",
       "des": "登记在无垠号乘员档案中的照片，统一裁切为标准尺寸。",
       "convertItem": [],
-      "sort": 2963,
+      "sort": 3363,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -42967,7 +42969,7 @@
       "isInformalData": false,
       "name": "爱丽丝",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Alice_Sticker1",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker1",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -42976,9 +42978,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3362,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -42987,7 +42990,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601550,
@@ -42996,7 +43000,7 @@
       "isInformalData": false,
       "name": "爱丽丝",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Alice_Sticker2",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker2",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -43005,9 +43009,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3362,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -43016,7 +43021,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601551,
@@ -43025,7 +43031,7 @@
       "isInformalData": false,
       "name": "爱丽丝",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Alice_Sticker3",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker3",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -43034,9 +43040,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3362,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -43045,7 +43052,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601552,
@@ -43054,7 +43062,7 @@
       "isInformalData": false,
       "name": "爱丽丝",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Alice_Sticker4",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker4",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -43063,9 +43071,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3362,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -43074,7 +43083,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601553,
@@ -44557,7 +44567,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "更新补偿",
+          "DisplayName": "邮件",
           "UIName": "",
           "Way3": ""
         }
@@ -44867,7 +44877,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "记忆留影组合",
+          "DisplayName": "开启箱庭签到",
           "UIName": "",
           "Way3": ""
         }
@@ -45022,7 +45032,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "更新补偿",
+          "DisplayName": "邮件",
           "UIName": "",
           "Way3": ""
         }
@@ -45451,7 +45461,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "记忆留影组合",
+          "DisplayName": "腹击排行榜",
           "UIName": "",
           "Way3": ""
         }
@@ -45483,6 +45493,828 @@
       "Getway": [
         {
           "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601634,
+      "idCN": "特殊/爱丽丝履历",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝·闪耀",
+      "quality": "White",
+      "imagePath": "RolePlus/Alice/State2_Face",
+      "tipsPath": "",
+      "des": "登记在无垠号乘员档案中的照片，采用特殊工艺印刷，作为已获得该乘员特殊履历的证明。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 200,
+      "isRole": false,
+      "isActivity": false,
+      "isSpecial": true,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色履历礼包",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": "CommonEffect/Particle/Materials/M_shanka"
+    },
+    {
+      "id": 82601635,
+      "idCN": "活动/2026.11黑魂/援手",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "援手",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-1",
+      "tipsPath": "",
+      "des": "“……请不要在结局之前放弃啊。如果是那样的话，读这个故事的人……也会很伤心吧？”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "开启箱庭签到",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601641,
+      "idCN": "通行证头像/童话的讲述者",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "童话的讲述者",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/BattlePass/GiftAlice",
+      "tipsPath": "",
+      "des": "讲述了一个又一个童话故事之人。再讲下去，再讲下去！",
+      "convertItem": [
+        {
+          "id": 11400005,
+          "num": 120
+        }
+      ],
+      "sort": 496,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "通行证、环球留影胶片礼包",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601642,
+      "idCN": "角色/05五星/帝国/伊卡菈/滴嘟伊卡菈",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "滴嘟伊卡菈",
+      "quality": "White",
+      "imagePath": "RolePlus/Ikara/Yellow/Face",
+      "tipsPath": "",
+      "des": "“我是伊卡菈！我才是伊卡菈！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2791,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色默认",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601640,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest50",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "RolePlus\\Chenshuxian\\Face",
+      "tipsPath": "",
+      "des": "登记在无垠号乘员档案中的照片，统一裁切为标准尺寸。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2603,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色默认",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601639,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest54",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Chenshuxian_Sticker4",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2602,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601638,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest53",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Chenshuxian_Sticker3",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2602,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601637,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest52",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Chenshuxian_Sticker2",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2602,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601636,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest51",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Chenshuxian_Sticker1",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2602,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601621,
+      "idCN": "角色/05五星/帝国/伊卡菈/IkaraQ9",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "伊卡菈",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Q/IkaraQ_Sticker9",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2790,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601643,
+      "idCN": "角色/05五星/帝国/伊卡菈/IkaraQ10",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "伊卡菈",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Q/IkaraQ_Sticker10",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2790,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601644,
+      "idCN": "角色/05五星/帝国/伊卡菈/IkaraQ11",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "伊卡菈",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Q/IkaraQ_Sticker11",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2790,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601645,
+      "idCN": "角色/05五星/帝国/伊卡菈/IkaraQ12",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "伊卡菈",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Q/IkaraQ_Sticker12",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2790,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601646,
+      "idCN": "活动/2026.11黑魂/幕布外的小红帽",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "幕布外的小红帽",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1127-1",
+      "tipsPath": "",
+      "des": "“要抽下去吗？”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601647,
+      "idCN": "活动/2026.11黑魂/幕布外的玛丽·安",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "幕布外的玛丽·安",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1127-2",
+      "tipsPath": "",
+      "des": "“不、不要啦~~！快把人家松开嘛，松开、好吗？！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601653,
+      "idCN": "活动/2026.11黑魂/红衣的猎者",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "红衣的猎者",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1126-2",
+      "tipsPath": "",
+      "des": "身着红色衣装、等待狩猎时机之人。她发誓不会失手。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601654,
+      "idCN": "活动/2026.11黑魂/打翻的墨水",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "打翻的墨水",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1126-3",
+      "tipsPath": "",
+      "des": "童话书上被染污了的一页。被遮住脸的女孩的面容，无论如何也回忆不起。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601655,
+      "idCN": "活动/2026.11黑魂/迷途调酒师？",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "迷途调酒师？",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-6",
+      "tipsPath": "",
+      "des": "“银色的枝条♪我所点缀的浪漫泡泡♪”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601656,
+      "idCN": "活动/2026.11黑魂/神秘顾客",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "神秘顾客",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-5",
+      "tipsPath": "",
+      "des": "“总之呢总之呢！我是来帮助你们的哦，是毫无疑问的友军！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601657,
+      "idCN": "活动/2026.11黑魂/现身",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "现身",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-4",
+      "tipsPath": "",
+      "des": "“也就是说，人家对目前的这个情况——很、不、满、意、呢！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601658,
+      "idCN": "活动/2026.11黑魂/受袭",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "受袭",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-3",
+      "tipsPath": "",
+      "des": "“……唔……！哈啊……！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601659,
+      "idCN": "活动/2026.11黑魂/镜中身影",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "镜中身影",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-2",
+      "tipsPath": "",
+      "des": "“……不，果然是只有外貌相同吗……你不是格林。”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601652,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel4",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker4",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 3362,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601651,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel3",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker3",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 3362,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601650,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker2",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 3362,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601649,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker1",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 3362,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601648,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel0",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "梅贝尔",
+      "quality": "White",
+      "imagePath": "RolePlus/Mabel/Face",
+      "tipsPath": "",
+      "des": "登记在无垠号乘员档案中的照片，统一裁切为标准尺寸。",
+      "convertItem": [],
+      "sort": 3363,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色默认",
           "UIName": "",
           "Way3": ""
         }

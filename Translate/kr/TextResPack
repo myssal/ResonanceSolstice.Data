@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-11-20 15:28:19
+#this file was auto generated in 2026-12-04 18:28:42
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -542,6 +542,20 @@ item/collectioncard/witch/big/rendezvous_with_fate
 item/collectioncard/witch/big/storyteller
 item/collectioncard/witch/big/translatekritemcollectioncardwitchbigatlas
 item/collectioncard/witch/big/what_lures_the_stray
+item/collectioncard/witch2/big/1
+item/collectioncard/witch2/big/2
+item/collectioncard/witch2/big/3
+item/collectioncard/witch2/big/4
+item/collectioncard/witch2/big/5
+item/collectioncard/witch2/big/6
+item/collectioncard/witch2/big/7
+item/collectioncard/witch2/big/translatekritemcollectioncardwitch2big1atlas
+item/collectioncard/witch2/big/translatekritemcollectioncardwitch2big2atlas
+item/collectioncard/witch2/big/translatekritemcollectioncardwitch2big3atlas
+item/collectioncard/witch2/big/translatekritemcollectioncardwitch2big4atlas
+item/collectioncard/witch2/big/translatekritemcollectioncardwitch2big5atlas
+item/collectioncard/witch2/big/translatekritemcollectioncardwitch2big6atlas
+item/collectioncard/witch2/big/translatekritemcollectioncardwitch2big7atlas
 item/collectioncard/wulin/big/1
 item/collectioncard/wulin/big/2
 item/collectioncard/wulin/big/3
@@ -635,6 +649,8 @@ story/2024summer/ev3-6
 story/2024summer/ev3-7
 story/2024summer/ev3-8
 story/2024summer/ev3-9
+story/ce10/ce10-1
+story/ce10/ce10-2
 story/ce7/ce7-1
 story/ce7/ce7-10
 story/ce7/ce7-11
@@ -1388,6 +1404,8 @@ ui/activity/activityrecharge/04/title
 ui/activity/activityrecharge/04/translatekruiactivityactivityrecharge04atlas
 ui/activity/activityrecharge/05/title
 ui/activity/activityrecharge/05/translatekruiactivityactivityrecharge05atlas
+ui/activity/activityrecharge/06/title
+ui/activity/activityrecharge/06/translatekruiactivityactivityrecharge06atlas
 ui/activity/activityrecharge/mist/title
 ui/activity/activityrecharge/mist/translatekruiactivityactivityrechargemistatlas
 ui/activity/activitysignbattle/images_anethum/activitysignbattlelevel_logo
@@ -1407,6 +1425,8 @@ ui/activity/activitysignbattle/images_eliade/activitysignbattlelevel_bg
 ui/activity/activitysignbattle/images_eliade/translatekruiactivityactivitysignbattleimages_eliadeactivitysignbattlelevel_bgatlas
 ui/activity/activitysignbattle/images_emilie/activitysignbattlelevel_logo
 ui/activity/activitysignbattle/images_emilie/translatekruiactivityactivitysignbattleimages_emilieatlas
+ui/activity/activitysignbattle/images_feniadream/activitysignbattlelevel_logo
+ui/activity/activitysignbattle/images_feniadream/translatekruiactivityactivitysignbattleimages_feniadreamatlas
 ui/activity/activitysignbattle/images_helena/activitysignbattlelevel_logo
 ui/activity/activitysignbattle/images_helena/translatekruiactivityactivitysignbattleimages_helenaatlas
 ui/activity/activitysignbattle/images_ikara/activitysignbattlelevel_btn_start
@@ -1748,6 +1768,8 @@ ui/collectioncard/images/whispers/translatekruicollectioncardimageswhispersatlas
 ui/collectioncard/images/witch/cover
 ui/collectioncard/images/witch/decoration
 ui/collectioncard/images/witch/translatekruicollectioncardimageswitchatlas
+ui/collectioncard/images/witch2/decoration
+ui/collectioncard/images/witch2/translatekruicollectioncardimageswitch2atlas
 ui/collectioncard/images/wulin/banner
 ui/collectioncard/images/wulin/cardback
 ui/collectioncard/images/wulin/cardpack
@@ -1941,6 +1963,7 @@ ui/gacha/bg/2026/ruby_title
 ui/gacha/bg/2026/teresa_tltle
 ui/gacha/bg/2026/translatekruigachabg2026atlas
 ui/gacha/bg/2026001/emilie_logo
+ui/gacha/bg/2026001/ftdg_title
 ui/gacha/bg/2026001/ilonatwilight_title
 ui/gacha/bg/2026001/simon_title
 ui/gacha/bg/2026001/translatekruigachabg2026001atlas
@@ -1958,6 +1981,15 @@ ui/home/homecapsle_witches/show3
 ui/home/homecapsle_witches/show4
 ui/home/homecapsle_witches/translatekruihomehomecapsle_witchesatlas
 ui/home/homecapsle_witches/treasure
+ui/home/homecapsle_witches2/common
+ui/home/homecapsle_witches2/precious
+ui/home/homecapsle_witches2/rare
+ui/home/homecapsle_witches2/show1
+ui/home/homecapsle_witches2/show2
+ui/home/homecapsle_witches2/show3
+ui/home/homecapsle_witches2/show4
+ui/home/homecapsle_witches2/translatekruihomehomecapsle_witches2atlas
+ui/home/homecapsle_witches2/treasure
 ui/home/homeelectricui/100
 ui/home/homeelectricui/translatekruihomehomeelectricuiatlas
 ui/homekeepfastfood/bgmilktea1
@@ -2186,6 +2218,17 @@ ui/witches/guka/handbook/type/seal
 ui/witches/guka/handbook/type/translatekruiwitchesgukahandbooktypeatlas
 ui/witches/mission/title
 ui/witches/mission/translatekruiwitchesmissionatlas
+ui/witches/witches2/activitymain/logo
+ui/witches/witches2/activitymain/translatekruiwitcheswitches2activitymainatlas
+ui/witches/witches2/event/shop/logo
+ui/witches/witches2/event/shop/translatekruiwitcheswitches2eventshopatlas
+ui/witches/witches2/guka/gukaui/inuse
+ui/witches/witches2/guka/gukaui/translatekruiwitcheswitches2gukagukauiatlas
+ui/witches/witches2/main/settleaccount/logo_lose
+ui/witches/witches2/main/settleaccount/logo_win
+ui/witches/witches2/main/settleaccount/translatekruiwitcheswitches2mainsettleaccountatlas
+ui/witches/witches2/mission/title
+ui/witches/witches2/mission/translatekruiwitcheswitches2missionatlas
 v2/video/battle/mom/mom-01
 v2/video/cv_japanese/battle/01-10/01-10a
 v2/video/cv_japanese/battle/01-10/01-10b

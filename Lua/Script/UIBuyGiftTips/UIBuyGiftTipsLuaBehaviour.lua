@@ -3,6 +3,18 @@ local View = require("UIBuyGiftTips/UIBuyGiftTipsView")
 local DataModel = require("UIBuyGiftTips/UIBuyGiftTipsDataModel")
 local ViewFunction = require("UIBuyGiftTips/UIBuyGiftTipsViewFunction")
 
+local function updateGiftWindow(row)
+  local store = require("UIStore/UIStoreDataModel")
+  local window = row.saleWindow
+  local active = store.IsGiftWindowActive(window)
+  View.Btn_Sale:SetActive(active)
+  View.Group_Time:SetActive(active and window.endAt > 0)
+  if active and window.endAt > 0 then
+    local remaining = TimeUtil:SecondToTable(window.endAt - TimeUtil:GetServerTimeStamp())
+    View.Group_Time.Txt_Time:SetText(string.format(GetText(80601059), remaining.day, remaining.hour))
+  end
+end
+
 local function Init()
   DataModel.isEnough = true
   local commoditData = DataModel.Data.commoditData
@@ -54,7 +66,7 @@ local function Init()
       View.Group_LimitNum.Txt_LimitNum:SetText(string.format(GetText(typeTxtId), maxNum - row.num, maxNum))
     end
   end
-  if commoditData.isTime == true then
+  if not row.saleWindow and commoditData.isTime == true then
     local lastTime = TimeUtil:LastTime(commoditData.endTime)
     if 0 < lastTime then
       local time = TimeUtil:SecondToTable(lastTime)
@@ -118,12 +130,26 @@ local Luabehaviour = {
     DataModel.Data = Json.decode(initParams)
     DataModel.Data.commoditData = PlayerData:GetFactoryData(DataModel.Data.id)
     Init()
+    local row = DataModel.Data
+    if row.saleWindow then
+      updateGiftWindow(row)
+    else
+      View.Btn_Sale:SetActive(true)
+    end
   end,
   awake = function()
   end,
   start = function()
   end,
   update = function()
+    local row = DataModel.Data
+    if row and row.saleWindow then
+      local now = TimeUtil:GetServerTimeStamp()
+      if now ~= DataModel.lastGiftTick then
+        DataModel.lastGiftTick = now
+        updateGiftWindow(row)
+      end
+    end
   end,
   ondestroy = function()
   end,

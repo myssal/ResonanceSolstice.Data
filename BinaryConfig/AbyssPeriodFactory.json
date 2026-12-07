@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "405D6104F38295D694FFBE3DE223C465A1FD1FBCD15CF8CB2CFE173C01FF5CD6",
+  "hash": "849ADB8F0324BCE1E728931B1347CD0AD5B9F6CB678BFFAB9CE861330E536B4C",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448064066080,
+    "date": 134408538323946098,
     "etc": "factory=AbyssPeriodFactory"
   },
-  "count": 60,
+  "count": 61,
   "records": [
     {
       "id": 87700001,
@@ -2447,6 +2447,47 @@
         },
         {
           "id": 87600261
+        }
+      ],
+      "starReward": [
+        {
+          "id": 80303604,
+          "star": 3
+        },
+        {
+          "id": 80303605,
+          "star": 6
+        },
+        {
+          "id": 80303606,
+          "star": 9
+        },
+        {
+          "id": 80302602,
+          "star": 12
+        }
+      ]
+    },
+    {
+      "id": 87700268,
+      "idCN": "第61期",
+      "mod": "默认",
+      "isInformalData": false,
+      "openLv": 35,
+      "startTime": "2026-12-07 12:00:00",
+      "endTime": "2026-12-21 12:00:00",
+      "abyssList": [
+        {
+          "id": 87600262
+        },
+        {
+          "id": 87600263
+        },
+        {
+          "id": 87600264
+        },
+        {
+          "id": 87600265
         }
       ],
       "starReward": [

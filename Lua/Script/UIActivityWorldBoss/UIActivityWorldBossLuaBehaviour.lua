@@ -8,13 +8,20 @@ local Luabehaviour = {
     return Json.encode(uiData)
   end,
   deserialize = function(initParams)
-    uiData = Json.decode(initParams)
+    local data = Json.decode(initParams)
+    uiData = data
+    DataModel.awaitingBossInfo = true
+    View.Group_Main.Btn_Reward.Img_Red:SetActive(false)
     Net:SendProto("activity.get_boss_info", function(json)
-      PlayerData.ServerData.all_activities.ing[tostring(uiData.activityId)] = json.activity
-      PlayerData.ServerData.all_activities.ing[tostring(uiData.activityId)].world_bosses = json.world_bosses
-      DataModel.InitData(uiData)
+      if not (uiData == data and json.activity) or not UIManager:IsPanelOpened("UI/Activity/ActivityWorldBoss/ActivityWorldBoss") then
+        return
+      end
+      json.activity.world_bosses = json.world_bosses
+      PlayerData.ServerData.all_activities.ing[tostring(data.activityId)] = json.activity
+      DataModel.InitData(data)
+      DataModel.awaitingBossInfo = false
       Controller.ShowPanel()
-    end, uiData.activityId)
+    end, data.activityId)
     View.Group_Bg.SoftMask_Role.self:MaskAllManaged()
   end,
   awake = function()

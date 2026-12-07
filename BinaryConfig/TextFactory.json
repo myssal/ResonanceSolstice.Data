@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "8C0CE36DBB00450D24978070C4A2BB358FE4C9693F2BF6F99C7EC4F5997F884A",
+  "hash": "22CE4F0ECF36B23734FF0F3BB41B5407AF7FDBCCED168E2F1F3749B9F0B5D02D",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447942728027,
+    "date": 134408538170966388,
     "etc": "factory=TextFactory"
   },
-  "count": 13203,
+  "count": 13216,
   "records": [
     {
       "id": 80600001,
@@ -120873,6 +120873,34 @@
       "text": ""
     },
     {
+      "id": 80612960,
+      "idCN": "活动/奇点演算/未开放提示",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "当前奇点演算未开放"
+    },
+    {
+      "id": 80613007,
+      "idCN": "活动/奇点演算/导入编队模板冲突",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "模板角色或队长与当前队伍不同，请先返回奇点演算调整编队"
+    },
+    {
+      "id": 80613008,
+      "idCN": "活动/奇点演算/无法编队提示",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "该关卡已结算，无法调整编队，请重置挑战后再试"
+    },
+    {
+      "id": 80613009,
+      "idCN": "活动/奇点演算/前往奇点演算",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "前往奇点演算"
+    },
+    {
       "id": 80613005,
       "idCN": "2预制体/Login/Login/文案35",
       "mod": "UI文本",
@@ -120885,6 +120913,69 @@
       "mod": "UI文本",
       "isInformalData": false,
       "text": "巡礼完毕"
+    },
+    {
+      "id": 80613016,
+      "idCN": "活动总览/页签名/开启箱庭签到",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "开启箱庭签到"
+    },
+    {
+      "id": 80613010,
+      "idCN": "签到挑战/编织进度",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "编 织 进 度"
+    },
+    {
+      "id": 80613011,
+      "idCN": "签到挑战/等待编织",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "等待编织"
+    },
+    {
+      "id": 80613012,
+      "idCN": "签到挑战/编织花环",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "编织花环"
+    },
+    {
+      "id": 80613013,
+      "idCN": "签到挑战/重新编织",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "重新编织"
+    },
+    {
+      "id": 80613014,
+      "idCN": "签到挑战/编织完成",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "编织完成"
+    },
+    {
+      "id": 80613015,
+      "idCN": "签到挑战/开始编织",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "开始编织"
+    },
+    {
+      "id": 80613017,
+      "idCN": "活动/奇点演算/本轮分数",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "本轮分数：%d分"
+    },
+    {
+      "id": 80613018,
+      "idCN": "活动/世界BOSS/我的排名",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "我的排名"
     }
   ]
 }

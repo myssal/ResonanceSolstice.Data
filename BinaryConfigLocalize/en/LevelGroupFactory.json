@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "E95CB0C1F222F21C7B2F21E82863E330E9E285DDA9234643FD015D52C9788AD0",
+  "hash": "51D89C6A117C3DC65D909A1CC6F2B50CE9E285DDA9234643FD015D52C9788AD0",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448075444656,
+    "date": 134408538335372029,
     "etc": "factory=LevelGroupFactory"
   },
   "count": 54,
@@ -1751,7 +1751,7 @@
       "idCN": "世界BOSS/02期-捕人达鱼/终极",
       "mod": "世界BOSS",
       "isInformalData": false,
-      "name": "Catch people and reach fish",
+      "name": "Man-Hunting Fish",
       "nameE": "World Boss Leaderboard",
       "iconPath": "",
       "bossViewId": 11000642,
@@ -1833,7 +1833,7 @@
           "ratio": 0.0
         }
       ],
-      "rankName": "Arrest Fish Leaderboard",
+      "rankName": "Man-Hunting Fish Leaderboard",
       "rankId": 84300043,
       "rankRewardList": [
         {
@@ -2671,7 +2671,7 @@
       "idCN": "世界BOSS/04期-赫卡蒂/终极",
       "mod": "世界BOSS",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "nameE": "World Boss Leaderboard",
       "iconPath": "",
       "bossViewId": 11000662,

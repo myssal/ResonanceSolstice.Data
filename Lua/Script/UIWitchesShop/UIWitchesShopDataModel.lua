@@ -17,6 +17,12 @@ end
 function DataModel.RefreshOnShow()
   local eventId = DataModel.eventId
   local eventCA = PlayerData:GetFactoryData(eventId, "MonopolyEventFactory")
+  if WitchData.GetTimes() == 2 then
+    local titlePath = GetResPath(88300372)
+    if titlePath ~= "" then
+      View.Img_Title:SetSprite(titlePath)
+    end
+  end
   View.Group_Stamina.Txt_Num:SetText(WitchData.GetStamina() .. "/" .. WitchData.GetStaminaMax())
   View.Group_Coin.Txt_Num:SetText(WitchData.GetCoin())
   local showNpc = eventCA.eventNPC > 0

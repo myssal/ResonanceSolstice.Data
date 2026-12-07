@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "2674727E715617911252FDED20C7C7C7DC4614811064A1D3F13A3527C4DCBCD7",
+  "hash": "47BCF2AF81A198DD9FC7BEF4E37FB32A4CEF084DEFA907172267FFB5B740DF4A",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448064591509,
+    "date": 134408538324513300,
     "etc": "factory=PathFactory"
   },
-  "count": 350,
+  "count": 353,
   "records": [
     {
       "id": 88300001,
@@ -2428,7 +2428,7 @@
       "idCN": "活动/箱庭内外/7",
       "mod": "图片",
       "isInformalData": false,
-      "filePath": "UI/Activity/BS/Activity/lockedlevel"
+      "filePath": "UI/Activity/BS/Activity/Alicelevel"
     },
     {
       "id": 88300366,
@@ -2457,6 +2457,27 @@
       "mod": "图片",
       "isInformalData": false,
       "filePath": "UI/Activity/BS/Activity/jiandna"
+    },
+    {
+      "id": 88300370,
+      "idCN": "活动/魔女/二期/结算/胜利标题",
+      "mod": "图片",
+      "isInformalData": false,
+      "filePath": "UI/Witches/Witches2/Main/SettleAccount/logo_win"
+    },
+    {
+      "id": 88300371,
+      "idCN": "活动/魔女/二期/结算/失败标题",
+      "mod": "图片",
+      "isInformalData": false,
+      "filePath": "UI/Witches/Witches2/Main/SettleAccount/logo_lose"
+    },
+    {
+      "id": 88300372,
+      "idCN": "活动/魔女/二期/商店/标题",
+      "mod": "图片",
+      "isInformalData": false,
+      "filePath": "UI/Witches/Witches2/Event/Shop/logo"
     }
   ]
 }

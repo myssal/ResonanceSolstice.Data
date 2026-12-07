@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "911AC30A8FAAC61FDA98717C8B386313C9AA6E222050A805209B2B3F4788893F",
+  "hash": "63A242F8E541EA1BE525FB0AB5EB16ADFF9ADD24E584EF72B1BE55F5C32BED1F",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447653078299,
+    "date": 134408537859129651,
     "etc": "factory=BuffTypeFactory"
   },
-  "count": 133,
+  "count": 136,
   "records": [
     {
       "id": 13000001,
@@ -1100,6 +1100,30 @@
       "idCN": "特殊/帝国装备/漆黑之刃增伤覆盖",
       "mod": "覆盖",
       "overlayTimeType": "Reset",
+      "overlayType": "UseNew",
+      "isAddValue": false
+    },
+    {
+      "id": 13000134,
+      "idCN": "活动/魔女二期/咕卡/黄字的研究/动态属性覆盖",
+      "mod": "覆盖",
+      "overlayTimeType": "NotChange",
+      "overlayType": "UseNew",
+      "isAddValue": false
+    },
+    {
+      "id": 13000135,
+      "idCN": "活动/魔女二期/咕卡/尼比鲁之仆/动态属性覆盖",
+      "mod": "覆盖",
+      "overlayTimeType": "NotChange",
+      "overlayType": "UseNew",
+      "isAddValue": false
+    },
+    {
+      "id": 13000136,
+      "idCN": "活动/魔女二期/咕卡/拉结尔之书/动态属性覆盖",
+      "mod": "覆盖",
+      "overlayTimeType": "NotChange",
       "overlayType": "UseNew",
       "isAddValue": false
     }

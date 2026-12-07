@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "0A1BCCCF7A484ECDA539C660410EBCDB7943412EA74ACBE3C7BB5F9266E50B4C",
+  "hash": "8F2DEE241E30099E6CD723ED0DDBCD1593710F4ACB62FFF345ECE557C1867685",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447924866641,
+    "date": 134408538154215938,
     "etc": "factory=HomeCoachFactory"
   },
   "count": 32,
@@ -252,6 +252,11 @@
           "id": 70500458,
           "num": 2,
           "skinshow": "UI/TrainSkinFriend/xiaohongmao"
+        },
+        {
+          "id": 70500464,
+          "num": 2,
+          "skinshow": "UI/TrainSkinFriend/ailisi"
         },
         {
           "id": 70500298,
@@ -662,6 +667,11 @@
         },
         {
           "id": 70500461,
+          "num": 2,
+          "skinshow": ""
+        },
+        {
+          "id": 70500467,
           "num": 2,
           "skinshow": ""
         },
@@ -1084,6 +1094,11 @@
           "skinshow": ""
         },
         {
+          "id": 70500465,
+          "num": 2,
+          "skinshow": ""
+        },
+        {
           "id": 70500107,
           "num": 3,
           "skinshow": ""
@@ -1483,6 +1498,11 @@
         },
         {
           "id": 70500459,
+          "num": 2,
+          "skinshow": ""
+        },
+        {
+          "id": 70500465,
           "num": 2,
           "skinshow": ""
         },
@@ -1899,6 +1919,11 @@
           "skinshow": ""
         },
         {
+          "id": 70500466,
+          "num": 2,
+          "skinshow": ""
+        },
+        {
           "id": 70500108,
           "num": 3,
           "skinshow": ""
@@ -2297,6 +2322,11 @@
         },
         {
           "id": 70500460,
+          "num": 2,
+          "skinshow": ""
+        },
+        {
+          "id": 70500466,
           "num": 2,
           "skinshow": ""
         },
@@ -2799,6 +2829,11 @@
           "skinshow": ""
         },
         {
+          "id": 70500468,
+          "num": 2,
+          "skinshow": ""
+        },
+        {
           "id": 70500207,
           "num": 2,
           "skinshow": ""
@@ -3122,6 +3157,11 @@
         },
         {
           "id": 70500461,
+          "num": 2,
+          "skinshow": ""
+        },
+        {
+          "id": 70500467,
           "num": 2,
           "skinshow": ""
         },
@@ -3529,6 +3569,11 @@
         },
         {
           "id": 70500461,
+          "num": 2,
+          "skinshow": ""
+        },
+        {
+          "id": 70500467,
           "num": 2,
           "skinshow": ""
         },

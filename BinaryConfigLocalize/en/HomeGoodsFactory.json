@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "600D9E408E15A31BF7F1FA2A97F37A4EB368B81486A6089F46C39ADB65DE6E4E",
+  "hash": "C576C46F0FEC82F2944EC260FCB06811B368B81486A6089F46C39ADB65DE6E4E",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448007326676,
+    "date": 134408538252262075,
     "etc": "factory=HomeGoodsFactory"
   },
   "count": 351,
@@ -11452,7 +11452,7 @@
       "mod": "基础货物",
       "isInformalData": false,
       "name": "Black Walnut Clock",
-      "des": "Traditional and rustic Black Walnut Clock, requires meticulous packaging to ensure it arrives undamaged during shipping. It is a cherished childhood memory for many.",
+      "des": "A traditional, rustic mantel clock made of black walnut. It needs careful packaging to protect it from bumps during transport. It brings back childhood memories for many.",
       "goodsType": 12601857,
       "imagePath": "Item/Goods/Small/heihutaozhong180",
       "tipsPath": "Item/Goods/Big/heihutaozhong500",
@@ -11487,8 +11487,8 @@
       "idCN": "货物/维蒂林场/货物/优质松木",
       "mod": "基础货物",
       "isInformalData": false,
-      "name": "HQ Pine Wood",
-      "des": "This wood boasts excellent elasticity and breathability, with a beautiful luster and pleasant aroma. Although prone to cracking, when properly treated, it is exceptionally well-suited for high-end traditional-style furniture.",
+      "name": "Premium Pine",
+      "des": "Wood with excellent elasticity and breathability. Though soft and prone to cracking, it is ideal for high-end traditional furniture when properly treated.",
       "goodsType": 12601817,
       "imagePath": "Item/Goods/Small/youzhisongmu180",
       "tipsPath": "Item/Goods/Big/youzhisongmu500",
@@ -11507,7 +11507,7 @@
       ],
       "Getway": [
         {
-          "DisplayName": "Viti Plantation",
+          "DisplayName": "Viti Trading Center",
           "FromLevel": -1,
           "UIName": "UI/HomeTrade/HomeTrade",
           "Way3": "83000005",
@@ -11524,7 +11524,7 @@
       "mod": "基础货物",
       "isInformalData": false,
       "name": "Ash Wood",
-      "des": "This wood is native to cold, humid regions, demonstrating strong cold resistance and a wide distribution. It is also one of the common materials used in furniture manufacturing.",
+      "des": "Wood native to cold, humid regions. It is highly cold-resistant and widely distributed, making it a common choice for furniture.",
       "goodsType": 12601817,
       "imagePath": "Item/Goods/Small/bailamu180",
       "tipsPath": "Item/Goods/Big/bailamu500",
@@ -11543,7 +11543,7 @@
       ],
       "Getway": [
         {
-          "DisplayName": "Viti Plantation",
+          "DisplayName": "Viti Trading Center",
           "FromLevel": -1,
           "UIName": "UI/HomeTrade/HomeTrade",
           "Way3": "83000005",
@@ -11559,8 +11559,8 @@
       "idCN": "货物/维蒂林场/货物/胡桃木",
       "mod": "基础货物",
       "isInformalData": false,
-      "name": "Walnut Wood",
-      "des": "This wood is sourced from cool, dry regions, known for its hard texture and status as one of the commonly used furniture woods. It is characterized by excellent formability, rich luster, and vibrant color saturation.",
+      "name": "Walnut",
+      "des": "Hard and durable, it is commonly used in furniture making and is prized for its workability, rich sheen, and vibrant color.",
       "goodsType": 12601817,
       "imagePath": "Item/Goods/Small/hutaomu180",
       "tipsPath": "Item/Goods/Big/hutaomu500",
@@ -11579,7 +11579,7 @@
       ],
       "Getway": [
         {
-          "DisplayName": "Viti Plantation <color=#808080>Investment</color>",
+          "DisplayName": "Viti Trading Center\\n<color=#808080>Invest to Unlock</color>",
           "FromLevel": -1,
           "UIName": "UI/HomeTrade/HomeTrade",
           "Way3": "83000005",
@@ -11595,8 +11595,8 @@
       "idCN": "货物/维蒂林场/货物/精密木构件",
       "mod": "基础货物",
       "isInformalData": false,
-      "name": "Precision Wooden Component",
-      "des": "Custom-designed wooden components, whose materials vary according to client requirements, essential for the traditional mortise-and-tenon furniture of Fortress City. However, there are fewer and fewer artisans who still master this craft in modern times.",
+      "name": "Precision Wood Components",
+      "des": "Custom-made wooden components crafted to precise specifications, with materials varying according to the client's needs. Fewer people today still possess the skills to make them.",
       "goodsType": 12601817,
       "imagePath": "Item/Goods/Small/jingmimugoujian180",
       "tipsPath": "Item/Goods/Big/jingmimugoujian500",
@@ -11615,7 +11615,7 @@
       ],
       "Getway": [
         {
-          "DisplayName": "Viti Plantation",
+          "DisplayName": "Viti Trading Center",
           "FromLevel": -1,
           "UIName": "UI/HomeTrade/HomeTrade",
           "Way3": "83000005",
@@ -11631,8 +11631,8 @@
       "idCN": "货物/维蒂林场/货物/树脂复合木板",
       "mod": "基础货物",
       "isInformalData": false,
-      "name": "Resin Composite Board",
-      "des": "Board made by compressing wood with resin, a new process that has become popular in recent years, has turned this once unimaginable material into reality. It is widely used in modern-style interior decoration within Bonfire Cities.",
+      "name": "Resin Wood Panel",
+      "des": "Panels made by compression-molding wood and resin together. Thanks to a process that has become widespread in recent years, these once-unimaginable panels are now a reality.",
       "goodsType": 12601817,
       "imagePath": "Item/Goods/Small/shuzhifuhemuban180",
       "tipsPath": "Item/Goods/Big/shuzhifuhemuban500",
@@ -11651,7 +11651,7 @@
       ],
       "Getway": [
         {
-          "DisplayName": "Viti Plantation",
+          "DisplayName": "Viti Trading Center",
           "FromLevel": -1,
           "UIName": "UI/HomeTrade/HomeTrade",
           "Way3": "83000005",
@@ -11668,7 +11668,7 @@
       "mod": "基础货物",
       "isInformalData": false,
       "name": "Fine Steel Axe",
-      "des": "Sharp and heavy felling axe, a reliable tool for lumberjacks both in the past and present. However, when it appears outside the forest, it always manages to send a shiver down one's spine...",
+      "des": "A sharp, heavy logging axe that has long been an indispensable tool for lumberjacks. But when one turns up somewhere outside a logging camp, it has a way of making everyone's hair stand on end...",
       "goodsType": 12601846,
       "imagePath": "Item/Goods/Small/famufu180",
       "tipsPath": "Item/Goods/Big/famufu500",
@@ -11704,7 +11704,7 @@
       "mod": "基础货物",
       "isInformalData": false,
       "name": "Alpine Spruce",
-      "des": "This wood is native to cool and cold temperate regions, with a light and soft texture. Due to its strong adaptability, excellent material properties, and rapid growth, it is a common afforestation species.",
+      "des": "Wood native to cool and cold regions, with a light, soft texture. Its adaptability, excellent timber quality, and rapid growth make it a common tree for afforestation.",
       "goodsType": 12601817,
       "imagePath": "Item/Goods/Small/gaoshanyunshan180",
       "tipsPath": "Item/Goods/Big/gaoshanyunshan500",
@@ -11739,8 +11739,8 @@
       "idCN": "货物/维蒂林场/货物/烟熏橡木",
       "mod": "基础货物",
       "isInformalData": false,
-      "name": "Smoky Oak",
-      "des": "A specially smoked oak wood, with its deep color, well-suited for fine woodworking. It is commonly used in many handcrafted musical instruments.",
+      "name": "Smoked Oak",
+      "des": "Oak treated with a special smoking process, giving it a darker color. Ideal for fine woodworking, it is also used in many handmade musical instruments.",
       "goodsType": 12601817,
       "imagePath": "Item/Goods/Small/sucaiyanxunxiangmu180",
       "tipsPath": "Item/Goods/Big/sucaiyanxunxiangmu500",
@@ -11759,7 +11759,7 @@
       ],
       "Getway": [
         {
-          "DisplayName": "Viti Plantation",
+          "DisplayName": "Viti Trading Center",
           "FromLevel": -1,
           "UIName": "UI/HomeTrade/HomeTrade",
           "Way3": "83000005",
@@ -11776,7 +11776,7 @@
       "mod": "基础货物",
       "isInformalData": false,
       "name": "Rosin",
-      "des": "Pine resin extracted from pine trees, categorized into different types depending on the extraction method, with Rosin being the most common variety. It has diverse applications, being used in various light and heavy industries as well as daily life products.",
+      "des": "A resin extracted from pine trees. It comes in different varieties depending on the extraction method, with gum rosin being the most common. It has a wide range of uses in light and heavy industries, as well as everyday life.",
       "goodsType": 12601817,
       "imagePath": "Item/Goods/Small/songxiang180",
       "tipsPath": "Item/Goods/Big/songxiang500",
@@ -11795,7 +11795,7 @@
       ],
       "Getway": [
         {
-          "DisplayName": "Viti Plantation",
+          "DisplayName": "Viti Trading Center",
           "FromLevel": -1,
           "UIName": "UI/HomeTrade/HomeTrade",
           "Way3": "83000005",

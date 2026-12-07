@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "1B6CA32051E7445CC029915ABF01918F7C7A91337D371EBC0E470F1887114DFE",
+  "hash": "00D6D133748A277744F6ADDE7C91E7B3F4AC2CC8E523B7CC2741D946067A6501",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447876616444,
+    "date": 134408538107359931,
     "etc": "factory=SourceMaterialFactory"
   },
-  "count": 320,
+  "count": 322,
   "records": [
     {
       "id": 11700001,
@@ -9191,7 +9191,7 @@
       "name": "Nether Shard",
       "viewId": -1,
       "quality": "Golden",
-      "des": "A shard ropped by Nether Envoy. Report states, \"This shard is inedible, and despite various attempts, we couldn't soften it. However, one guy licked it and found it surprisingly tasty.\"",
+      "des": "A shard dropped by Nether Envoy. Report states, \"This shard is inedible, and despite various attempts, we couldn't soften it. However, one guy licked it and found it surprisingly tasty.\"",
       "iconPath": "Item/item/Small/huanggu02",
       "tipsPath": "Item/item/Big/huanggu02",
       "sort": 0,
@@ -12443,7 +12443,7 @@
       "idCN": "00觉醒材料/05五星/阿妮塔/陈书闲",
       "mod": "突破材料",
       "isInformalData": false,
-      "name": "陈书闲的履历补充",
+      "name": "Chen Shuxian's Career Detail",
       "viewId": -1,
       "quality": "Golden",
       "des": "Further details on the target's background provided by Night Chains. Mastering this information can better exploit their potential.",
@@ -13229,10 +13229,10 @@
       "idCN": "02怪物素材/海怪系列-扭曲织物",
       "mod": "基础素材",
       "isInformalData": false,
-      "name": "扭曲织物",
+      "name": "Distorted Fabric",
       "viewId": -1,
       "quality": "Golden",
-      "des": "在贡露城海滨的战斗中取得的衣物纤维碎片，用特殊技术强化过，拉伸和防腐蚀性能极佳。上面残留了一些未知的组织液。",
+      "des": "Clothing fiber fragments recovered from the battle along the coast of Gronru City. Reinforced with special techniques, they boast exceptional tensile strength and corrosion resistance. Traces of unknown bodily fluids remain on them.",
       "iconPath": "Item/item/2026/nqzb180",
       "tipsPath": "Item/item/2026/nqzb500",
       "sort": 0,
@@ -13262,10 +13262,10 @@
       "idCN": "02怪物素材/海怪系列-扭曲样本",
       "mod": "基础素材",
       "isInformalData": false,
-      "name": "扭曲样本",
+      "name": "Distorted Sample",
       "viewId": -1,
       "quality": "Golden",
-      "des": "在贡露城海滨的战斗结束后取得的样本，原体信息已经过高度保密，被划定为不能被轻易用于研究的材料，使用需经过重重申请。“她”的末路。",
+      "des": "Samples recovered after the battle along the coast of Gronru City. The original subject's identity is classified, and the materials are designated as restricted research specimens, requiring extensive approval before use. The final fate of \"her.\"",
       "iconPath": "Item/item/2026/nqyb180",
       "tipsPath": "Item/item/2026/nqyb500",
       "sort": 0,
@@ -13295,10 +13295,10 @@
       "idCN": "02怪物素材/海怪系列-克拉肯的腕足",
       "mod": "基础素材",
       "isInformalData": false,
-      "name": "克拉肯的腕足",
+      "name": "Kraken's Tentacles",
       "viewId": -1,
       "quality": "Golden",
-      "des": "从克拉肯身上取得的腕足，只需一根这样的腕足就能轻易击沉船只、扫平人群。但在它已失活的现在，大家好像都只关心这能不能吃、好不好吃了。",
+      "des": "A tentacle obtained from the Kraken. Just one is enough to sink a ship or sweep away a crowd with ease. Yet now it's lifeless, anyone seems to care moire about whether it's edible—and how it tastes.",
       "iconPath": "Item/item/2026/klk180",
       "tipsPath": "Item/item/2026/klk500",
       "sort": 0,
@@ -13517,6 +13517,78 @@
       "breakPath": "RolePlus/Alice/Face",
       "isBreakChange": false,
       "CorrespondingRole": 10001534,
+      "breakItemList": [
+        {
+          "id": 11400017,
+          "num": 10
+        }
+      ],
+      "sort": 0,
+      "isNotDisplayInBag": true,
+      "endTime": "",
+      "saletype": "NotSale",
+      "rewardList": [],
+      "Getway": [
+        {
+          "DisplayName": "Recruit",
+          "FromLevel": -1,
+          "UIName": "UI/Gacha/GachaNew",
+          "Way3": ""
+        }
+      ],
+      "isDisplayInMaterialWare": false,
+      "isDisplayInFinishedlWare": false
+    },
+    {
+      "id": 11700325,
+      "idCN": "00觉醒材料/05五星/神秘联动/联动5号",
+      "mod": "突破材料",
+      "isInformalData": false,
+      "name": "联动5号的履历补充",
+      "viewId": -1,
+      "quality": "Golden",
+      "des": "Further details on the target's background provided by Night Chains. Mastering this information can better exploit their potential.",
+      "iconPath": "Item\\item\\Small\\bt_ssr",
+      "tipsPath": "Item\\item\\Big\\bt_ssr",
+      "breakPath": "RolePlus/Chenshuxian/Face",
+      "isBreakChange": false,
+      "CorrespondingRole": 10001592,
+      "breakItemList": [
+        {
+          "id": 11400017,
+          "num": 10
+        }
+      ],
+      "sort": 0,
+      "isNotDisplayInBag": true,
+      "endTime": "",
+      "saletype": "NotSale",
+      "rewardList": [],
+      "Getway": [
+        {
+          "DisplayName": "Recruit",
+          "FromLevel": -1,
+          "UIName": "UI/Gacha/GachaNew",
+          "Way3": ""
+        }
+      ],
+      "isDisplayInMaterialWare": false,
+      "isDisplayInFinishedlWare": false
+    },
+    {
+      "id": 11700326,
+      "idCN": "00觉醒材料/05五星/联动BS/梅贝尔",
+      "mod": "突破材料",
+      "isInformalData": false,
+      "name": "梅贝尔的履历补充",
+      "viewId": -1,
+      "quality": "Golden",
+      "des": "Further details on the target's background provided by Night Chains. Mastering this information can better exploit their potential.",
+      "iconPath": "Item\\item\\Small\\bt_ssr",
+      "tipsPath": "Item\\item\\Big\\bt_ssr",
+      "breakPath": "RolePlus/Mabel/Face",
+      "isBreakChange": false,
+      "CorrespondingRole": 10001593,
       "breakItemList": [
         {
           "id": 11400017,

@@ -526,19 +526,60 @@ function Controller.PlaySpecialItemAnim(cubeData, cb)
   end, true)
 end
 
+local pendingTrigger
+
 function Controller.TryTriggerEvent(opid, call)
-  local function cb()
-    opid = opid or DataModel.BattleEndTriggerOptionId
-    
-    DataModel.BattleEndTriggerOptionId = nil
-    DataModel.playerCube.netData = nil
-    DataModel.playerCube.realId = nil
-    DataModel.playerCube.item = nil
-    Controller.RefreshMissionInfo()
-    DataModel.rubikCube:ShowIcon(DataModel.roleCtrl.face, DataModel.roleCtrl.x, DataModel.roleCtrl.y)
-    DataModel.ShowPlayerOutline()
-    Controller.NeedTriggerAfterReward = nil
+  local cube = DataModel.playerCube
+  local eventId = cube and tonumber(cube.realId)
+  if pendingTrigger or not eventId then
+    return
+  end
+  local eCA = GetCA(eventId, "RogueEventFactory")
+  if not eCA then
+    logError("Trigger\230\151\182, \230\156\170\232\142\183\229\143\150\229\136\176\229\189\147\229\137\141\230\160\188\229\173\144\231\154\132\228\186\139\228\187\182\230\149\176\230\141\174: " .. tostring(eventId))
+    return
+  end
+  local request = {}
+  pendingTrigger = request
+  local coord = cube.row .. ":" .. cube.col .. ":" .. cube.face
+  opid = opid or DataModel.BattleEndTriggerOptionId
+  
+  local function onFailure()
+    if pendingTrigger == request then
+      pendingTrigger = nil
+    end
+  end
+  
+  local function sendTrigger()
+    if pendingTrigger ~= request or request.sent then
+      return
+    end
+    if DataModel.playerCube ~= cube or tonumber(cube.realId) ~= eventId then
+      onFailure()
+      return
+    end
+    request.sent = true
     Net:SendProto("cube.trigger", function(json)
+      if pendingTrigger ~= request then
+        return
+      end
+      pendingTrigger = nil
+      if DataModel.playerCube ~= cube or tonumber(cube.realId) ~= eventId then
+        return
+      end
+      DataModel.BattleEndTriggerOptionId = nil
+      Controller.NeedTriggerAfterReward = nil
+      cube.netData = nil
+      cube.realId = nil
+      cube.item = nil
+      if eCA.typeId == 12601542 or eCA.typeId == 12601540 then
+        local faceEvents = PlayerData.TempCache.CubeRogueData.face_events
+        local key = tostring(eventId)
+        faceEvents[key] = (faceEvents[key] or 0) + 1
+      end
+      Controller.RefreshMissionInfo()
+      DataModel.rubikCube:ShowIcon(DataModel.roleCtrl.face, DataModel.roleCtrl.x, DataModel.roleCtrl.y)
+      DataModel.ShowPlayerOutline()
       if json.move_boss_pos == "" then
         DataModel.newBossPos = nil
       else
@@ -553,23 +594,15 @@ function Controller.TryTriggerEvent(opid, call)
       if call then
         call(json)
       end
-    end, opid)
+    end, opid, eventId, coord, onFailure)
   end
   
-  local eCA = PlayerData:GetFactoryData(DataModel.playerCube.realId)
-  if eCA and eCA.firstPlotId and eCA.firstPlotId ~= "" and eCA.firstPlotId ~= -1 and PlayerData.plot_paragraph[tostring(eCA.firstPlotId)] == nil then
+  if eCA.firstPlotId and eCA.firstPlotId ~= "" and eCA.firstPlotId ~= -1 and PlayerData.plot_paragraph[tostring(eCA.firstPlotId)] == nil then
     UIManager:Open("UI/Dialog/Dialog", Json.encode({
       id = eCA.firstPlotId
-    }), cb, cb)
+    }), sendTrigger, sendTrigger)
   else
-    if eCA == nil then
-      logError("Trigger\230\151\182, \230\156\170\232\142\183\229\143\150\229\136\176\229\189\147\229\137\141\230\160\188\229\173\144\231\154\132\228\186\139\228\187\182\230\149\176\230\141\174: " .. tostring(DataModel.playerCube.realId))
-    end
-    cb()
-  end
-  if eCA.typeId == 12601542 or eCA.typeId == 12601540 then
-    PlayerData.TempCache.CubeRogueData.face_events[tostring(eCA.id)] = PlayerData.TempCache.CubeRogueData.face_events[tostring(eCA.id)] or 0
-    PlayerData.TempCache.CubeRogueData.face_events[tostring(eCA.id)] = PlayerData.TempCache.CubeRogueData.face_events[tostring(eCA.id)] + 1
+    sendTrigger()
   end
 end
 
@@ -2525,6 +2558,7 @@ function Controller:GetDescentBossBattleSkill()
 end
 
 function Controller.ClearData()
+  pendingTrigger = nil
   Controller.StopAllTimer()
   if Controller.isDoText then
     Controller.isDoText = nil

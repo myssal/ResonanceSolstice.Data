@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "8C0CE36DBB00450D24978070C4A2BB358FE4C9693F2BF6F99C7EC4F5997F884A",
+  "hash": "22CE4F0ECF36B23734FF0F3BB41B5407AF7FDBCCED168E2F1F3749B9F0B5D02D",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447942728027,
+    "date": 134408538170966388,
     "etc": "factory=TextFactory"
   },
-  "count": 13203,
+  "count": 13216,
   "records": [
     {
       "id": 80600001,
@@ -92071,7 +92071,7 @@
       "idCN": "监狱/黑月订单站/钻石刷订单确认",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Spend{%s} %d to refresh orders? (Owned{%s} %d)"
+      "text": "Spend{%s} %d to refresh orders? (Owned: {%s}%d)"
     },
     {
       "id": 80609999,
@@ -92197,7 +92197,7 @@
       "idCN": "签到挑战/明日登录解锁",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Unlock Tomorrow"
+      "text": "Unlock Tmr"
     },
     {
       "id": 80610017,
@@ -105964,28 +105964,28 @@
       "idCN": "签到挑战/等待漫步",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Waiting to Stroll"
+      "text": "Wait"
     },
     {
       "id": 80611599,
       "idCN": "签到挑战/漫步完成",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Stroll complete"
+      "text": "Complete"
     },
     {
       "id": 80611600,
       "idCN": "签到挑战/开始漫步",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Start strolling"
+      "text": "Stroll"
     },
     {
       "id": 80611601,
       "idCN": "签到挑战/漫步进度",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Stroll progress"
+      "text": "Progress"
     },
     {
       "id": 80611589,
@@ -106048,21 +106048,21 @@
       "idCN": "签到挑战/开始链接",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Start link"
+      "text": "Link"
     },
     {
       "id": 80611607,
       "idCN": "签到挑战/完成链接领取",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Link complete to gain"
+      "text": "Link Reward"
     },
     {
       "id": 80611608,
       "idCN": "签到挑战/完成漫步领取",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Stroll Complete can obtain"
+      "text": "Stroll Reward"
     },
     {
       "id": 80611602,
@@ -106104,7 +106104,7 @@
       "idCN": "签到挑战/等待链接",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Waiting for connection"
+      "text": "Wait"
     },
     {
       "id": 80611622,
@@ -106118,7 +106118,7 @@
       "idCN": "签到挑战/链接完成",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Link complete"
+      "text": "Complete"
     },
     {
       "id": 80611609,
@@ -107347,7 +107347,7 @@
       "idCN": "00NPC对话/交易所/交易所学徒/交谈/站点限定情报/维蒂林场1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "“归雾节”是林场一带的传统，好像从许多年前就一直举办，直到现在。",
+      "text": "The Samhain Festival is a local tradition in the plantation area. It seems to have been held every year for as long as anyone can remember.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107365,7 +107365,7 @@
       "idCN": "00NPC对话/交易所/交易所学徒/交谈/站点限定情报/维蒂林场2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "“归雾节”是林场一带的传统，好像从许多年前就一直举办，直到现在。",
+      "text": "The Samhain Festival is a local tradition in the plantation area. It seems to have been held every year for as long as anyone can remember.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -108013,7 +108013,7 @@
       "idCN": "活动总览/页签名/赫卡蒂试用挑战",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "静述群星"
+      "text": "Silent Recital of Stars"
     },
     {
       "id": 80611805,
@@ -108048,28 +108048,28 @@
       "idCN": "乘客揽客/传单地点/维蒂林场/4林场酒馆",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "伐木工和农场主下班后喜欢来喝一杯的地方。"
+      "text": "A place where lumberjacks and farmers like to stop for a drink after work."
     },
     {
       "id": 80611740,
       "idCN": "乘客揽客/传单地点/维蒂林场/3旧瞭望塔",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "建于数十年前的瞭望塔，曾用于观察林间野火和盗猎。现已成为新的旅游景点。"
+      "text": "Built several decades ago, this watchtower was once used to spot wildfires and poachers in the woods. It has since become a new tourist attraction."
     },
     {
       "id": 80611741,
       "idCN": "乘客揽客/传单地点/维蒂林场/2维蒂杂货店",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "维蒂林场本地的百货超市，规模比“杂货店”略大一些，商品供应本地居民已经足够。"
+      "text": "The local department store in Viti Plantation. A little larger than a typical \"general store,\" it carries enough goods to supply the local residents."
     },
     {
       "id": 80611742,
       "idCN": "乘客揽客/传单地点/维蒂林场/1装卸区域",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "维蒂林场的货物集中装卸区域，既供给货物， 也将林场出产的物资运往外界。"
+      "text": "The central loading and unloading area for goods in Viti Plantation. It handles incoming supplies and ships the plantation's produce out to the wider world."
     },
     {
       "id": 80611730,
@@ -108552,14 +108552,14 @@
       "idCN": "活动总览/页签名/陈书闲试用挑战",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "求索万物之中"
+      "text": "Seek Within Everything That Happens"
     },
     {
       "id": 80611855,
       "idCN": "00NPC对话/活动/陈书闲/打开兑换界面/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "你好你好，资料放在……哎呀，是你呀！我还以为是阿妮塔的同事呢，快来快来，我正好准备做点吃的呢！",
+      "text": "Hey, hey! The files are kept at..., it's you! I thought you were one of Anita's colleagues. Come on in, come on in! I was just about to whip up something tasty!",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -108577,7 +108577,7 @@
       "idCN": "00NPC对话/活动/陈书闲/成功兑换/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "先吃点吧，知道你还在工作时间，但饭总归不能落下的嘛。品尝美食就要慢慢品、慢慢尝，来，拿个凳子自己坐！",
+      "text": "Have a quick bite first! I know you're still working, but you can't skip a meal, for the sake of health.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -120873,6 +120873,34 @@
       "text": ""
     },
     {
+      "id": 80612960,
+      "idCN": "活动/奇点演算/未开放提示",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "当前奇点演算未开放"
+    },
+    {
+      "id": 80613007,
+      "idCN": "活动/奇点演算/导入编队模板冲突",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "模板角色或队长与当前队伍不同，请先返回奇点演算调整编队"
+    },
+    {
+      "id": 80613008,
+      "idCN": "活动/奇点演算/无法编队提示",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "该关卡已结算，无法调整编队，请重置挑战后再试"
+    },
+    {
+      "id": 80613009,
+      "idCN": "活动/奇点演算/前往奇点演算",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "前往奇点演算"
+    },
+    {
       "id": 80613005,
       "idCN": "2预制体/Login/Login/文案35",
       "mod": "UI文本",
@@ -120885,6 +120913,69 @@
       "mod": "UI文本",
       "isInformalData": false,
       "text": "巡礼完毕"
+    },
+    {
+      "id": 80613016,
+      "idCN": "活动总览/页签名/开启箱庭签到",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "开启箱庭签到"
+    },
+    {
+      "id": 80613010,
+      "idCN": "签到挑战/编织进度",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "编 织 进 度"
+    },
+    {
+      "id": 80613011,
+      "idCN": "签到挑战/等待编织",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "等待编织"
+    },
+    {
+      "id": 80613012,
+      "idCN": "签到挑战/编织花环",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "编织花环"
+    },
+    {
+      "id": 80613013,
+      "idCN": "签到挑战/重新编织",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "重新编织"
+    },
+    {
+      "id": 80613014,
+      "idCN": "签到挑战/编织完成",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "编织完成"
+    },
+    {
+      "id": 80613015,
+      "idCN": "签到挑战/开始编织",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "开始编织"
+    },
+    {
+      "id": 80613017,
+      "idCN": "活动/奇点演算/本轮分数",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "本轮分数：%d分"
+    },
+    {
+      "id": 80613018,
+      "idCN": "活动/世界BOSS/我的排名",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "我的排名"
     }
   ]
 }

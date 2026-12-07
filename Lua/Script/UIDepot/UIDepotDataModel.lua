@@ -44,108 +44,36 @@ local function CompareEquipmentUid(a, b)
   return (tonumber(a.id) or 0) < (tonumber(b.id) or 0)
 end
 
-local function WrapEquipmentSort(compare)
+local function MakeEquipmentSort(primary, descending, secondary, tertiary)
   return function(a, b)
-    local aShowFace = IsShowEquipmentFace(a)
-    local bShowFace = IsShowEquipmentFace(b)
-    if aShowFace ~= bShowFace then
-      return aShowFace
+    local result = CompareOrderValue(primary(a), primary(b), descending)
+    if result ~= nil then
+      return result
     end
-    return compare(a, b)
+    local aEquipped = IsShowEquipmentFace(a)
+    local bEquipped = IsShowEquipmentFace(b)
+    if aEquipped ~= bEquipped then
+      return aEquipped
+    end
+    result = CompareOrderValue(secondary(a), secondary(b), true)
+    if result ~= nil then
+      return result
+    end
+    result = CompareOrderValue(tertiary(a), tertiary(b), true)
+    if result ~= nil then
+      return result
+    end
+    return CompareEquipmentUid(a, b)
   end
 end
 
 DataModel.SortEquipment = {
-  [EnumDefine.QualitySort.QualityDesc] = WrapEquipmentSort(function(a, b)
-    local result = CompareOrderValue(GetEquipmentQuality(a), GetEquipmentQuality(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentLevel(a), GetEquipmentLevel(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentObtainTime(a), GetEquipmentObtainTime(b), true)
-    if result ~= nil then
-      return result
-    end
-    return CompareEquipmentUid(a, b)
-  end),
-  [EnumDefine.QualitySort.QualityAsc] = WrapEquipmentSort(function(a, b)
-    local result = CompareOrderValue(GetEquipmentQuality(a), GetEquipmentQuality(b), false)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentLevel(a), GetEquipmentLevel(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentObtainTime(a), GetEquipmentObtainTime(b), true)
-    if result ~= nil then
-      return result
-    end
-    return CompareEquipmentUid(a, b)
-  end),
-  [EnumDefine.TimeSort.TimeDesc] = WrapEquipmentSort(function(a, b)
-    local result = CompareOrderValue(GetEquipmentObtainTime(a), GetEquipmentObtainTime(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentQuality(a), GetEquipmentQuality(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentLevel(a), GetEquipmentLevel(b), true)
-    if result ~= nil then
-      return result
-    end
-    return CompareEquipmentUid(a, b)
-  end),
-  [EnumDefine.TimeSort.TimeAsc] = WrapEquipmentSort(function(a, b)
-    local result = CompareOrderValue(GetEquipmentObtainTime(a), GetEquipmentObtainTime(b), false)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentQuality(a), GetEquipmentQuality(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentLevel(a), GetEquipmentLevel(b), true)
-    if result ~= nil then
-      return result
-    end
-    return CompareEquipmentUid(a, b)
-  end),
-  [EnumDefine.LevelSort.LevelDesc] = WrapEquipmentSort(function(a, b)
-    local result = CompareOrderValue(GetEquipmentLevel(a), GetEquipmentLevel(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentQuality(a), GetEquipmentQuality(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentObtainTime(a), GetEquipmentObtainTime(b), true)
-    if result ~= nil then
-      return result
-    end
-    return CompareEquipmentUid(a, b)
-  end),
-  [EnumDefine.LevelSort.LevelAsc] = WrapEquipmentSort(function(a, b)
-    local result = CompareOrderValue(GetEquipmentLevel(a), GetEquipmentLevel(b), false)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentQuality(a), GetEquipmentQuality(b), true)
-    if result ~= nil then
-      return result
-    end
-    result = CompareOrderValue(GetEquipmentObtainTime(a), GetEquipmentObtainTime(b), true)
-    if result ~= nil then
-      return result
-    end
-    return CompareEquipmentUid(a, b)
-  end)
+  [EnumDefine.QualitySort.QualityDesc] = MakeEquipmentSort(GetEquipmentQuality, true, GetEquipmentLevel, GetEquipmentObtainTime),
+  [EnumDefine.QualitySort.QualityAsc] = MakeEquipmentSort(GetEquipmentQuality, false, GetEquipmentLevel, GetEquipmentObtainTime),
+  [EnumDefine.TimeSort.TimeDesc] = MakeEquipmentSort(GetEquipmentObtainTime, true, GetEquipmentQuality, GetEquipmentLevel),
+  [EnumDefine.TimeSort.TimeAsc] = MakeEquipmentSort(GetEquipmentObtainTime, false, GetEquipmentQuality, GetEquipmentLevel),
+  [EnumDefine.LevelSort.LevelDesc] = MakeEquipmentSort(GetEquipmentLevel, true, GetEquipmentQuality, GetEquipmentObtainTime),
+  [EnumDefine.LevelSort.LevelAsc] = MakeEquipmentSort(GetEquipmentLevel, false, GetEquipmentQuality, GetEquipmentObtainTime)
 }
 
 function DataModel:HaveOwnerEquip()
@@ -177,6 +105,22 @@ local function SetItemData(id, source, type)
   end
 end
 
+local function IsInItemTab(itemCA, isKey)
+  if isKey then
+    return itemCA.isDisplayInKeyWare
+  end
+  return not itemCA.isNotDisplayInBag and itemCA.mod ~= "\228\191\161\231\137\169" and not itemCA.isDisplayInKeyWare
+end
+
+local function GetSortDeadline(row)
+  if row.deadline then
+    return row.deadline
+  end
+  local endTime = row.data.endTime
+  local fixedDeadline = endTime and endTime ~= "" and TimeUtil:TimeStamp(endTime) or 0
+  return math.max(fixedDeadline, row.limitedData and row.limitedData.dead_line or 0)
+end
+
 function DataModel:NewData(type)
   if type == EnumDefine.Depot.Equipment then
     for i, v in pairs(PlayerData:GetEquips()) do
@@ -191,75 +135,75 @@ function DataModel:NewData(type)
         })
       end
     end
-  elseif type == EnumDefine.Depot.Item then
-    for i, v in pairs(PlayerData:GetItems()) do
-      local CA = PlayerData:GetFactoryData(i, "ItemFactory")
-      if CA then
-        local mod = CA.mod
-        if v.num ~= 0 and not CA.isNotDisplayInBag and mod ~= "\228\191\161\231\137\169" and not CA.isDisplayInKeyWare then
-          if not string.nilorempty(CA.endTime) then
-            local remainTime = TimeUtil:LastTime(CA.endTime)
-            if 0 < remainTime then
-              table.insert(DataModel.Data[type], {
-                server = v,
-                id = tonumber(i),
-                data = CA,
-                remainTime = remainTime
-              })
-            end
-          else
-            table.insert(DataModel.Data[type], {
-              server = v,
-              id = tonumber(i),
-              data = CA
-            })
-          end
-        end
-      end
-    end
-    local limitedCache = {}
+  elseif type == EnumDefine.Depot.Item or type == EnumDefine.Depot.Key then
+    local isKey = type == EnumDefine.Depot.Key
     local curTime = TimeUtil:GetServerTimeStamp()
-    for k, v in pairs(PlayerData:GetLimitedItems()) do
-      local CA = PlayerData:GetFactoryData(v.id, "ItemFactory")
-      if CA and not CA.isNotDisplayInBag and CA.limitedTime and 0 < CA.limitedTime and curTime < v.dead_line then
-        local remainDay = math.ceil((v.dead_line - curTime) / 86400)
-        if limitedCache[v.id] == nil then
-          limitedCache[v.id] = {}
+    for id, stack in pairs(PlayerData:GetItems()) do
+      local itemCA = PlayerData:GetFactoryData(id, "ItemFactory")
+      if itemCA and stack.num ~= 0 and IsInItemTab(itemCA, isKey) then
+        local endTime = PlayerData:GetItemStackDeadline(id, itemCA)
+        local deadline = endTime ~= "" and TimeUtil:TimeStamp(endTime) or 0
+        if deadline == 0 or curTime < deadline then
+          table.insert(self.Data[type], {
+            server = stack,
+            id = tonumber(id),
+            data = itemCA,
+            deadline = deadline,
+            remainTime = 0 < deadline and deadline - curTime or nil
+          })
         end
-        if limitedCache[v.id][remainDay] == nil then
-          limitedCache[v.id][remainDay] = {}
-        end
-        local t
-        t = limitedCache[v.id][remainDay]
-        t.id = v.id
-        t.remainDay = remainDay
-        if t.uid == nil then
-          t.uid = {}
-        end
-        table.insert(t.uid, k)
-        t.caData = CA
       end
     end
-    local limitedInfo = PlayerData:GetLimitedItems()
-    for k, v in pairs(limitedCache) do
-      for k1, v1 in pairs(v) do
-        table.sort(v1.uid, function(a, b)
-          return limitedInfo[a].dead_line < limitedInfo[b].dead_line
+    local groups = {}
+    local instances = PlayerData:GetLimitedItems()
+    for uid, item in pairs(instances) do
+      local itemCA = PlayerData:GetFactoryData(item.id, "ItemFactory")
+      if itemCA and curTime < item.dead_line then
+        local isBasic = itemCA.mod == "\229\159\186\231\161\128\233\129\147\229\133\183"
+        local visible = isBasic and IsInItemTab(itemCA, isKey) or not isBasic and not isKey and not itemCA.isNotDisplayInBag and 0 < (itemCA.limitedTime or 0)
+        if visible then
+          local id = tostring(item.id)
+          local remainDay = math.ceil((item.dead_line - curTime) / 86400)
+          groups[id] = groups[id] or {}
+          local group = groups[id][remainDay]
+          if not group then
+            group = {
+              id = id,
+              remainDay = remainDay,
+              uid = {},
+              caData = itemCA
+            }
+            groups[id][remainDay] = group
+          end
+          table.insert(group.uid, uid)
+        end
+      end
+    end
+    for _, byDay in pairs(groups) do
+      for _, group in pairs(byDay) do
+        table.sort(group.uid, function(a, b)
+          local aDeadline, bDeadline = instances[a].dead_line, instances[b].dead_line
+          if aDeadline == bDeadline then
+            return a < b
+          end
+          return aDeadline < bDeadline
         end)
-        local count = #v1.uid
-        v1.dead_line = limitedInfo[v1.uid[1]].dead_line or 0
-        v1.num = count
-        table.insert(DataModel.Data[type], {
-          num = count,
-          limitedData = v1,
-          id = tonumber(v1.id),
-          data = v1.caData
+        group.dead_line = instances[group.uid[1]].dead_line
+        group.num = #group.uid
+        table.insert(self.Data[type], {
+          num = group.num,
+          limitedData = group,
+          id = tonumber(group.id),
+          data = group.caData,
+          deadline = group.caData.mod == "\229\159\186\231\161\128\233\129\147\229\133\183" and group.dead_line or nil
         })
       end
     end
-    SetItemData(11400001, PlayerData:GetUserInfo().gold, type)
-    SetItemData(11400005, PlayerData:GetUserInfo().bm_rock, type)
-    SetItemData(11400017, PlayerData:GetUserInfo().medal, type)
+    if not isKey then
+      SetItemData(11400001, PlayerData:GetUserInfo().gold, type)
+      SetItemData(11400005, PlayerData:GetUserInfo().bm_rock, type)
+      SetItemData(11400017, PlayerData:GetUserInfo().medal, type)
+    end
   elseif type == EnumDefine.Depot.Material then
     for i, v in pairs(PlayerData:GetMaterials()) do
       local CA = PlayerData:GetFactoryData(i, "SourceMaterialFactory")
@@ -327,17 +271,6 @@ function DataModel:NewData(type)
         data = CA
       })
     end
-  elseif type == EnumDefine.Depot.Key then
-    for i, v in pairs(PlayerData:GetItems()) do
-      local CA = PlayerData:GetFactoryData(i, "ItemFactory")
-      if CA and v.num ~= 0 and CA.isDisplayInKeyWare then
-        table.insert(DataModel.Data[type], {
-          server = v,
-          id = tonumber(i),
-          data = CA
-        })
-      end
-    end
   end
 end
 
@@ -346,6 +279,9 @@ function DataModel:GetDataByType(type, sort, refresh)
   if refresh or self.Data[type] == nil or #self.Data[type] == 0 then
     self.Data[type] = {}
     self:NewData(type)
+    if type == EnumDefine.Depot.Item or type == EnumDefine.Depot.Key then
+      self:RefreshNextRefreshLimitedItemTime()
+    end
     if type == EnumDefine.Depot.Equipment then
       self.Sort = sort or EnumDefine.Sort.Quality
       if self.Sort == EnumDefine.Sort.Quality then
@@ -382,22 +318,8 @@ function DataModel:GetDataByType(type, sort, refresh)
       end)
     else
       table.sort(self.Data[type], function(a, b)
-        local aTimeCompare = 0
-        local bTimeCompare = 0
-        local aLimitedTime = a.limitedData and a.limitedData.dead_line or 0
-        local bLimitedTime = b.limitedData and b.limitedData.dead_line or 0
-        if a.data.endTime ~= "" then
-          aTimeCompare = TimeUtil:TimeStamp(a.data.endTime)
-        end
-        if b.data.endTime ~= "" then
-          bTimeCompare = TimeUtil:TimeStamp(b.data.endTime)
-        end
-        if aLimitedTime > aTimeCompare then
-          aTimeCompare = aLimitedTime
-        end
-        if bLimitedTime > bTimeCompare then
-          bTimeCompare = bLimitedTime
-        end
+        local aTimeCompare = GetSortDeadline(a)
+        local bTimeCompare = GetSortDeadline(b)
         if aTimeCompare > bTimeCompare then
           return true
         elseif aTimeCompare < bTimeCompare then
@@ -421,13 +343,14 @@ function DataModel:Reset()
   self.Data = {}
   self:HaveOwnerEquip()
   self.EquipType = {}
-  self.FilterType = {
+  local savedFilter = PlayerData.DepotFilter or {}
+  self.FilterType = savedFilter[1] or {
     [0] = true
   }
-  self.FilterState = {
+  self.FilterRarity = savedFilter[2] or {
     [0] = true
   }
-  self.FilterRarity = {
+  self.FilterState = savedFilter[3] or {
     [0] = true
   }
   local ConfigFactory = PlayerData:GetFactoryData(99900017, "ConfigFactory")
@@ -468,7 +391,23 @@ function DataModel:RefreshNextRefreshLimitedItemTime()
   local m = tonumber(string.sub(defaultConfig.dailyRefreshTime, 4, 5))
   local s = tonumber(string.sub(defaultConfig.dailyRefreshTime, 7, 8))
   local targetTime = TimeUtil:GetNextSpecialTimeStamp(h, m, s)
-  DataModel.NextRefreshLimitedItemTime = targetTime
+  local now = TimeUtil:GetServerTimeStamp()
+  if self.Data then
+    for _, tab in ipairs({
+      EnumDefine.Depot.Item,
+      EnumDefine.Depot.Key
+    }) do
+      for _, row in ipairs(self.Data[tab] or {}) do
+        local deadline = row.limitedData and row.limitedData.dead_line or row.deadline
+        if deadline and now < deadline then
+          local remainingDays = math.ceil((deadline - now) / 86400)
+          local nextChange = deadline - (remainingDays - 1) * 86400
+          targetTime = math.min(targetTime, nextChange)
+        end
+      end
+    end
+  end
+  self.NextRefreshLimitedItemTime = targetTime
 end
 
 function DataModel.WeaponIsEquipByUid(uid)

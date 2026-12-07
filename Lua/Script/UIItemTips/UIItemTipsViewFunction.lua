@@ -4,20 +4,11 @@ local Controller = require("UIItemTips/UIItemTipsController")
 
 local function CommonUse(num)
   if DataModel.Data.isBattlePassItem == true then
-    local passKind = tonumber(DataModel.Data.battlePass) or 1
-    if PlayerData:GetNowPassData(passKind) == false then
-      CommonTips.OpenTips(80602313)
-      return
-    end
-    local passData = PlayerData:GetBattlePass(passKind)
-    if passData == nil then
-      CommonTips.OpenTips(80602313)
-      return
-    end
-    if passData.pass_type ~= 0 then
-      CommonTips.OpenTips(80602307)
-      return
-    end
+    UIManager:Open("UI/BP_Quest/ChoseBP", Json.encode({
+      itemId = DataModel.Id,
+      BattlePassType = DataModel.Data.BattlePassType
+    }))
+    return
   end
   if DataModel.Id == 11400269 then
     local volleyballConfig = PlayerData:GetFactoryData(99900067)
@@ -110,21 +101,6 @@ local function CommonUse(num)
             finishLogOut = true
           }), nil, nil, false, true)
           return
-        end
-        if DataModel.Data.isBattlePassItem == true then
-          local passKind = tonumber(DataModel.Data.battlePass) or 1
-          local passData = PlayerData:GetBattlePass(passKind)
-          if DataModel.Data.battlePassLevel and DataModel.Data.battlePassLevel > 0 then
-            if passData then
-              passData.pass_type = DataModel.Data.battlePassLevel
-            end
-          elseif DataModel.Data.BattlePassType == "Low" then
-            if passData then
-              passData.pass_type = 1
-            end
-          elseif passData then
-            passData.pass_type = 2
-          end
         end
         if itemType then
           PlayerData:GetLimitedItems()[firstParam] = nil

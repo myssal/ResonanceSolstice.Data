@@ -1,5 +1,11 @@
 local View = require("UIStore/UIStoreView")
 local RecommendController = require("UIStore/UIStoreController_Recommend")
+local catalogOwner, giftShops, giftWindows, nextGiftChange, latestGiftRequest
+
+local function isGiftShop(config)
+  return config and (config.showUI == "Group_GiftStore" or config.showUI == "Group_SkinPreStore")
+end
+
 local DataModel = {
   TopIndex = nil,
   GiftTopIndex = nil,
@@ -24,7 +30,6 @@ DataModel.SkinPreStore = {}
 DataModel.SkinPreStoreLabel = {}
 DataModel.ResetStroeList = {}
 DataModel.ResetBatchCount = 0
-DataModel.TriggerTimeList = {}
 DataModel.TagPanel = {}
 DataModel.DefaultConfig = {}
 DataModel.NextRefreshTime = 0
@@ -49,13 +54,8 @@ function DataModel.InitAllMainStoreList()
   local mainStoreList = {}
   DataModel.TagPanel = {}
   local signGiftValId = DataModel.GetSignGiftValuableId()
-  if signGiftValId and PlayerData.ServerData.sign_award then
-    for id, v in pairs(PlayerData.ServerData.sign_award) do
-      if id == tostring(signGiftValId) then
-        DataModel.SignGiftProto = v
-      end
-    end
-  end
+  local signAwards = PlayerData.ServerData.sign_award or {}
+  DataModel.SignGiftProto = signGiftValId and signAwards[tostring(signGiftValId)]
   DataModel.DefaultConfig = PlayerData:GetFactoryData(99900001)
   if DataModel.DefaultConfig and DataModel.DefaultConfig.mainStoreList then
     local ca_mainStoreList = DataModel.DefaultConfig.mainStoreList
@@ -78,215 +78,69 @@ function DataModel.InitAllMainStoreList()
   return mainStoreList
 end
 
+local function buildGiftList(shop, decorateRow)
+  local result = shop.isTab and {} or {
+    shopList = {}
+  }
+  local catalog = DataModel.GetGiftShop(shop.id)
+  if not catalog then
+    return result
+  end
+  local recharge = (PlayerData.RechargeGoods or {})[tostring(shop.id)] or {}
+  local now = TimeUtil:GetServerTimeStamp()
+  for _, group in ipairs(catalog.groups) do
+    local list = shop.isTab and {} or result.shopList
+    local redCount = 0
+    for index, window in ipairs(group.items) do
+      if DataModel.IsGiftWindowActive(window) then
+        local id = tonumber(window.itemId)
+        local config = DataModel:GetLocalValuableConfig(id)
+        local count = recharge[window.itemId]
+        local row = {
+          id = id,
+          index = index,
+          commoditData = config,
+          num = count and count.num or 0,
+          saleWindow = window,
+          begin = window.startAt,
+          deadline = window.endAt,
+          endTime = 0 < window.endAt and window.endAt - now or 0
+        }
+        row.isMax = config.purchase == true and DataModel.PurchaseTypeList(config.limitBuyType) ~= nil and row.num >= DataModel:GetPurchaseNum(config)
+        row.isMax_index = row.isMax and 2 or 1
+        row.isRedState = not row.isMax and config.isRedPoint and PlayerData:GetPlayerPrefs("int", "StoreRed" .. id) == 0
+        if row.isRedState then
+          redCount = redCount + 1
+        end
+        if decorateRow then
+          decorateRow(row, config)
+        end
+        list[#list + 1] = row
+      end
+    end
+    if shop.isTab and 0 < #list then
+      result[#result + 1] = {
+        groupId = group.groupId,
+        name = group.config.classifyName,
+        icon = group.config.classifyIcon,
+        redCount = redCount,
+        shopList = list
+      }
+    end
+  end
+  return result
+end
+
 function DataModel:GetAllGiftList()
-  DataModel.GiftStoreList = {}
-  DataModel.GiftStoreListLabel = {}
-  DataModel.TriggerTimeList = {}
-  DataModel.isTabGiftSequence = DataModel.Now_ShopList.isTab
-  if DataModel.isTabGiftSequence then
-    for k, v in pairs(DataModel.Now_ShopList.shopList) do
-      local storeCA = PlayerData:GetFactoryData(v.id)
-      local row = {}
-      row.icon = storeCA.classifyIcon
-      row.name = storeCA.classifyName
-      row.redCount = 0
-      row.shopList = {}
-      for c, d in pairs(storeCA.commodityList) do
-        if d.id > -1 then
-          local commoditData = DataModel:GetLocalValuableConfig(d.id)
-          if commoditData then
-            local isAdd = not commoditData.isTime and not commoditData.isActGift and not commoditData.isTriggerTime
-            local row_c = {}
-            local continueTime = commoditData.continueTime or 0
-            local endTimeStore = ""
-            local startTimeStore = ""
-            local recharge = PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)]
-            row_c.num = 0
-            row_c.id = d.id
-            row_c.last_auto_refresh = -1
-            if recharge and recharge[tostring(d.id)] then
-              local server = recharge[tostring(d.id)]
-              row_c.num = server.num
-              row_c.last_auto_refresh = server.last_auto_refresh
-            end
-            local isMax_index = 1
-            local index = c
-            local maxNum = DataModel:GetPurchaseNum(commoditData)
-            if commoditData.purchase == true and DataModel.PurchaseTypeList(commoditData.limitBuyType) ~= nil and maxNum <= row_c.num then
-              isMax_index = 2
-            end
-            row_c.index = index
-            row_c.isMax_index = isMax_index
-            row_c.isMax = isMax_index == 2
-            row_c.commoditData = commoditData
-            row_c.isRedState = false
-            row_c.endTime = 0
-            row_c.begin = ""
-            row_c.deadline = ""
-            if commoditData.isActGift and row_c.last_auto_refresh ~= -1 and row_c.last_auto_refresh < TimeUtil:GetServerTimeStamp() and row_c.last_auto_refresh + continueTime * 3600 > TimeUtil:GetServerTimeStamp() then
-              local endTime = row_c.last_auto_refresh + continueTime * 3600
-              endTimeStore = endTime
-              row_c.endTime = endTimeStore - TimeUtil:GetServerTimeStamp()
-              startTimeStore = row_c.last_auto_refresh
-            end
-            if commoditData.isTime == false then
-              if commoditData.isTriggerTime then
-                local endTime = DataModel.GetStoreFirstLoginTime() + continueTime * 3600
-                endTimeStore = endTime
-                row_c.endTime = endTimeStore - TimeUtil:GetServerTimeStamp()
-                startTimeStore = DataModel.GetStoreFirstLoginTime()
-              end
-            else
-              if endTimeStore ~= "" then
-                endTimeStore = math.max(endTimeStore, TimeUtil:TimeStamp(commoditData.endTime))
-              else
-                endTimeStore = TimeUtil:TimeStamp(commoditData.endTime)
-              end
-              row_c.endTime = endTimeStore - TimeUtil:GetServerTimeStamp()
-              if startTimeStore ~= "" then
-                startTimeStore = math.max(startTimeStore, TimeUtil:TimeStamp(commoditData.startTime))
-              else
-                startTimeStore = TimeUtil:TimeStamp(commoditData.startTime)
-              end
-              row_c.begin = startTimeStore
-              row_c.deadline = endTimeStore
-            end
-            if endTimeStore ~= "" and startTimeStore ~= "" and startTimeStore < TimeUtil:GetServerTimeStamp() and endTimeStore > TimeUtil:GetServerTimeStamp() then
-              isAdd = true
-            end
-            if PlayerData:GetPlayerPrefs("int", "StoreRed" .. d.id) == 5 and isAdd then
-              PlayerData:SetPlayerPrefs("int", "StoreRed" .. d.id, 0)
-              DataModel:AddStoreRedState(DataModel.Shop_Id, d.id)
-            end
-            if commoditData.isRedPoint and PlayerData:GetPlayerPrefs("int", "StoreRed" .. d.id) == 0 then
-              row_c.isRedState = true
-              row.redCount = row.redCount + 1
-            end
-            if isAdd then
-              table.insert(row.shopList, row_c)
-              if DataModel.TriggerTimeList[row_c.id] == nil and endTimeStore ~= "" then
-                DataModel.TriggerTimeList[row_c.id] = {
-                  time = row_c.endTime
-                }
-              end
-            end
-            if row_c.isMax or 0 > row_c.endTime then
-              if row_c.isRedState == true then
-                row_c.isRedState = false
-                row.redCount = row.redCount - 1
-              end
-              if PlayerData:GetPlayerPrefs("int", "StoreRed" .. d.id) == 0 then
-                PlayerData:SetPlayerPrefs("int", "StoreRed" .. d.id, 1)
-              end
-            end
-          end
-        end
-      end
-      table.insert(DataModel.GiftStoreListLabel, row)
-    end
-  else
-    for k, v in pairs(DataModel.Now_ShopList.shopList) do
-      local commoditData = DataModel:GetLocalValuableConfig(v.id)
-      if commoditData then
-        local isAdd = not commoditData.isTime and not commoditData.isActGift and not commoditData.isTriggerTime
-        local row_c = {}
-        local recharge = PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)]
-        local continueTime = commoditData.continueTime or 0
-        local endTimeStore = ""
-        local startTimeStore = ""
-        row_c.num = 0
-        row_c.id = v.id
-        row_c.last_auto_refresh = -1
-        if recharge and recharge[tostring(v.id)] then
-          local server = recharge[tostring(v.id)]
-          row_c.num = server.num
-          row_c.last_auto_refresh = server.last_auto_refresh
-        end
-        local isMax_index = 1
-        local index = k
-        local maxNum = DataModel:GetPurchaseNum(commoditData)
-        if commoditData.purchase == true and DataModel.PurchaseTypeList(commoditData.limitBuyType) ~= nil and maxNum <= row_c.num then
-          isMax_index = 2
-        end
-        row_c.index = index
-        row_c.isMax_index = isMax_index
-        row_c.isMax = isMax_index == 2
-        row_c.commoditData = commoditData
-        row_c.endTime = 0
-        row_c.begin = ""
-        row_c.deadline = ""
-        row_c.isRedState = false
-        if commoditData.isActGift and row_c.last_auto_refresh ~= -1 and row_c.last_auto_refresh < TimeUtil:GetServerTimeStamp() and row_c.last_auto_refresh + continueTime * 3600 > TimeUtil:GetServerTimeStamp() then
-          local endTime = row_c.last_auto_refresh + continueTime * 3600
-          endTimeStore = endTime
-          row_c.endTime = endTimeStore - TimeUtil:GetServerTimeStamp()
-          startTimeStore = row_c.last_auto_refresh
-        end
-        if commoditData.isTime == false then
-          if commoditData.isTriggerTime then
-            local endTime = DataModel.GetStoreFirstLoginTime() + continueTime * 3600
-            endTimeStore = endTime
-            row_c.endTime = endTimeStore - TimeUtil:GetServerTimeStamp()
-            startTimeStore = DataModel.GetStoreFirstLoginTime()
-          end
-        else
-          if endTimeStore ~= "" then
-            endTimeStore = math.max(endTimeStore, TimeUtil:TimeStamp(commoditData.endTime))
-          else
-            endTimeStore = TimeUtil:TimeStamp(commoditData.endTime)
-          end
-          row_c.endTime = endTimeStore - TimeUtil:GetServerTimeStamp()
-          if startTimeStore ~= "" then
-            startTimeStore = math.max(startTimeStore, TimeUtil:TimeStamp(commoditData.startTime))
-          else
-            startTimeStore = TimeUtil:TimeStamp(commoditData.startTime)
-          end
-          row_c.begin = startTimeStore
-          row_c.deadline = endTimeStore
-        end
-        if endTimeStore ~= "" and startTimeStore ~= "" and startTimeStore < TimeUtil:GetServerTimeStamp() and endTimeStore > TimeUtil:GetServerTimeStamp() then
-          isAdd = true
-        end
-        if PlayerData:GetPlayerPrefs("int", "StoreRed" .. v.id) == 5 and isAdd then
-          PlayerData:SetPlayerPrefs("int", "StoreRed" .. v.id, 0)
-          DataModel:AddStoreRedState(DataModel.Shop_Id, v.id)
-        end
-        if commoditData.isRedPoint and PlayerData:GetPlayerPrefs("int", "StoreRed" .. v.id) == 0 then
-          row_c.isRedState = true
-        end
-        if isAdd then
-          if table.count(DataModel.GiftStoreListLabel) == 0 then
-            DataModel.GiftStoreListLabel.shopList = {}
-          end
-          table.insert(DataModel.GiftStoreListLabel.shopList, row_c)
-          if DataModel.TriggerTimeList[row_c.id] == nil and commoditData.endTime ~= "" and commoditData.isTime then
-            DataModel.TriggerTimeList[row_c.id] = {
-              time = row_c.endTime
-            }
-          end
-        end
-        if row_c.isMax or 0 > row_c.endTime then
-          row_c.isRedState = false
-          if PlayerData:GetPlayerPrefs("int", "StoreRed" .. v.id) == 0 then
-            PlayerData:SetPlayerPrefs("int", "StoreRed" .. v.id, 1)
-          end
-        end
-      end
-    end
-  end
-  if DataModel.isTabGiftSequence then
-    for k, v in pairs(DataModel.GiftStoreListLabel) do
-      if table.count(v.shopList) == 0 then
-        table.remove(DataModel.GiftStoreListLabel, k)
-      end
-    end
-  end
+  self.GiftStoreList = {}
+  self.isTabGiftSequence = self.Now_ShopList.isTab
+  self.GiftStoreListLabel = buildGiftList(self.Now_ShopList)
 end
 
 function DataModel:GetGiftLabelList(index)
   local row = DataModel.GiftStoreListLabel[index]
   DataModel.GiftStoreList = {}
-  for k, v in pairs(row.shopList) do
+  for k, v in ipairs(row and row.shopList or {}) do
     table.insert(DataModel.GiftStoreList, v)
   end
   table.sort(DataModel.GiftStoreList, function(a, b)
@@ -298,7 +152,7 @@ function DataModel:GetGiftLabelList(index)
 end
 
 function DataModel:GetGiftList()
-  local row = DataModel.GiftStoreListLabel.shopList
+  local row = DataModel.GiftStoreListLabel.shopList or {}
   DataModel.GiftStoreList = row
   table.sort(DataModel.GiftStoreList, function(a, b)
     if a.isMax_index == b.isMax_index then
@@ -341,140 +195,15 @@ local function SetSkinHomeSkillInfo(row, commoditData)
 end
 
 function DataModel:GetAllSkinPreList()
-  DataModel.SkinPreStore = {}
-  DataModel.SkinPreStoreLabel = {}
-  DataModel.TriggerTimeList = {}
-  DataModel.isTabSkinSequence = DataModel.Now_ShopList.isTab
-  if DataModel.isTabSkinSequence then
-    for k, v in pairs(DataModel.Now_ShopList.shopList) do
-      local storeCA = PlayerData:GetFactoryData(v.id)
-      local row = {}
-      row.icon = storeCA.classifyIcon
-      row.name = storeCA.classifyName
-      row.redCount = 0
-      row.shopList = {}
-      table.insert(DataModel.SkinPreStoreLabel, row)
-      for c, d in pairs(storeCA.commodityList) do
-        if d.id > -1 then
-          local commoditData = DataModel:GetLocalValuableConfig(d.id)
-          if commoditData then
-            local recharge = PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)]
-            local row_c = {}
-            SetSkinHomeSkillInfo(row_c, commoditData)
-            row_c.num = 0
-            if recharge and recharge[tostring(d.id)] then
-              local num = recharge[tostring(d.id)].num
-              row_c.num = num
-            end
-            local isMax_index = 1
-            local index = k
-            local maxNum = DataModel:GetPurchaseNum(commoditData)
-            if commoditData.purchase == true and DataModel.PurchaseTypeList(commoditData.limitBuyType) ~= nil and maxNum <= row_c.num then
-              isMax_index = 2
-            end
-            row_c.id = d.id
-            row_c.index = index
-            row_c.isMax_index = isMax_index
-            row_c.isMax = isMax_index == 2
-            row_c.isRedState = false
-            row_c.commoditData = commoditData
-            if commoditData.isRedPoint and PlayerData:GetPlayerPrefs("int", "StoreRed" .. row_c.id) == 0 then
-              row_c.isRedState = true
-              row.redCount = row.redCount + 1
-            end
-            row_c.endTime = 0
-            if commoditData.isTriggerTime then
-              local continueTime = commoditData.continueTime
-              local endTime = DataModel.GetStoreFirstLoginTime() + continueTime * 3600 - TimeUtil:GetServerTimeStamp()
-              row_c.endTime = endTime
-              if 0 < endTime and DataModel.TriggerTimeList[row_c.id] == nil then
-                DataModel.TriggerTimeList[row_c.id] = {time = endTime}
-              end
-            end
-            if row_c.isMax or 0 > row_c.endTime then
-              if row_c.isRedState == true then
-                row_c.isRedState = false
-                row.redCount = row.redCount - 1
-              end
-              if PlayerData:GetPlayerPrefs("int", "StoreRed" .. row_c.id) == 0 then
-                PlayerData:SetPlayerPrefs("int", "StoreRed" .. row_c.id, 1)
-              end
-            end
-            if commoditData.isTime == false or commoditData.isTime and TimeUtil:TimeIsActive(commoditData.startTime, commoditData.endTime) then
-              table.insert(row.shopList, row_c)
-              if 0 > row_c.endTime then
-                table.remove(row.shopList, table.count(row.shopList))
-              end
-            end
-          end
-        end
-      end
-    end
-  else
-    for k, v in pairs(DataModel.Now_ShopList.shopList) do
-      local recharge = PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)]
-      local row = {}
-      row.num = 0
-      if recharge and recharge[tostring(v.id)] then
-        local num = recharge[tostring(v.id)].num
-        row.num = num
-      end
-      local isMax_index = 1
-      local index = k
-      local commoditData = DataModel:GetLocalValuableConfig(v.id)
-      local maxNum = DataModel:GetPurchaseNum(commoditData)
-      if commoditData.purchase == true and DataModel.PurchaseTypeList(commoditData.limitBuyType) ~= nil and maxNum <= row.num then
-        isMax_index = 2
-      end
-      SetSkinHomeSkillInfo(row, commoditData)
-      row.id = v.id
-      row.index = index
-      row.isMax_index = isMax_index
-      row.isMax = isMax_index == 2
-      row.isRedState = false
-      row.commoditData = commoditData
-      if commoditData.isRedPoint and PlayerData:GetPlayerPrefs("int", "StoreRed" .. v.id) == 0 then
-        row.isRedState = true
-      end
-      row.endTime = 0
-      if commoditData.isTriggerTime then
-        local continueTime = commoditData.continueTime
-        local endTime = DataModel.GetStoreFirstLoginTime() + continueTime * 3600 - TimeUtil:GetServerTimeStamp()
-        row.endTime = endTime
-        if 0 < endTime and DataModel.TriggerTimeList[row.id] == nil then
-          DataModel.TriggerTimeList[row.id] = {time = endTime}
-        end
-      end
-      if row.isMax or 0 > row.endTime then
-        row.isRedState = false
-        if PlayerData:GetPlayerPrefs("int", "StoreRed" .. v.id) == 0 then
-          PlayerData:SetPlayerPrefs("int", "StoreRed" .. v.id, 1)
-        end
-      end
-      if table.count(DataModel.SkinPreStoreLabel) == 0 then
-        DataModel.SkinPreStoreLabel.shopList = {}
-      end
-      if commoditData.isTime == false or commoditData.isTime and TimeUtil:TimeIsActive(commoditData.startTime, commoditData.endTime) then
-        table.insert(DataModel.SkinPreStoreLabel.shopList, row)
-        if 0 > row.endTime then
-          table.remove(DataModel.SkinPreStoreLabel.shopList, table.count(DataModel.GiftStoreListLabel.shopList))
-        end
-      end
-    end
-  end
-  if DataModel.isTabSkinSequence then
-    for k, v in pairs(DataModel.SkinPreStoreLabel) do
-      if table.count(v.shopList) == 0 then
-        table.remove(DataModel.SkinPreStoreLabel, k)
-      end
-    end
-  end
+  self.SkinPreStore = {}
+  self.isTabSkinSequence = self.Now_ShopList.isTab
+  self.SkinPreStoreLabel = buildGiftList(self.Now_ShopList, SetSkinHomeSkillInfo)
 end
 
 function DataModel:GetSkinPreLabelList(index)
   local row = DataModel.SkinPreStoreLabel[index]
   DataModel.SkinPreStore = {}
-  for k, v in pairs(row.shopList) do
+  for k, v in ipairs(row and row.shopList or {}) do
     table.insert(DataModel.SkinPreStore, v)
   end
   table.sort(DataModel.SkinPreStore, function(a, b)
@@ -486,7 +215,7 @@ function DataModel:GetSkinPreLabelList(index)
 end
 
 function DataModel:GetSkinPreList()
-  local row = DataModel.SkinPreStoreLabel.shopList
+  local row = DataModel.SkinPreStoreLabel.shopList or {}
   DataModel.SkinPreStore = row
   table.sort(DataModel.SkinPreStore, function(a, b)
     if a.isMax_index == b.isMax_index then
@@ -910,9 +639,9 @@ function DataModel.GetStoreFirstLoginTime()
   return PlayerData:GetUserInfo().add_time
 end
 
-function DataModel.SetStoreRedState()
+function DataModel.SetStoreRedState(mainStoreList)
   DataModel.TypeList = {}
-  local mainStoreList = DataModel.InitAllMainStoreList()
+  mainStoreList = mainStoreList or DataModel.InitAllMainStoreList()
   for k, v in pairs(mainStoreList) do
     if v.isRedPoint then
       local ca = PlayerData:GetFactoryData(v.id)
@@ -926,7 +655,26 @@ function DataModel.SetStoreRedState()
   end
   for k, v in pairs(DataModel.TypeList) do
     local ca = PlayerData:GetFactoryData(k)
-    if ca.isTab then
+    if isGiftShop(ca) then
+      local catalog = DataModel.GetGiftShop(k)
+      local recharge = (PlayerData.RechargeGoods or {})[tostring(k)] or {}
+      for _, group in ipairs(catalog and catalog.groups or {}) do
+        for _, window in ipairs(group.items) do
+          local config = DataModel:GetLocalValuableConfig(window.itemId)
+          local record = recharge[window.itemId]
+          local soldOut = config.purchase and record and record.num >= DataModel:GetPurchaseNum(config)
+          if DataModel.IsGiftWindowActive(window) and config.isRedPoint and not soldOut then
+            local key = "StoreRed" .. window.itemId
+            local state = PlayerData:GetPlayerPrefs("int", key)
+            if state == 0 or state == 5 then
+              PlayerData:SetPlayerPrefs("int", key, 0)
+              v.count = v.count + 1
+              v.list[#v.list + 1] = tonumber(window.itemId)
+            end
+          end
+        end
+      end
+    elseif ca.isTab then
       DataModel:SearchTwoAloneRedData(ca, v)
     else
       DataModel:SearchAloneRedData(ca, v)
@@ -941,7 +689,7 @@ function DataModel:GetRestStore()
   for k, v in pairs(DataModel.Now_ShopList.shopList) do
     local isAdd = false
     local row_c = {}
-    local recharge = PlayerData.ServerData.shops[tostring(DataModel.Shop_Id)]
+    local recharge = (PlayerData.ServerData.shops or {})[tostring(DataModel.Shop_Id)]
     row_c.num = 0
     row_c.id = v.id
     local commoditData = PlayerData:GetFactoryData(v.id)
@@ -1065,8 +813,8 @@ end
 function DataModel:GetExchangeData()
   DataModel.ExchangeStoreList = {}
   local serverItems = {}
-  if PlayerData.ServerData.shops[tostring(DataModel.Shop_Id)] ~= nil then
-    serverItems = PlayerData.ServerData.shops[tostring(DataModel.Shop_Id)].items or {}
+  if (PlayerData.ServerData.shops or {})[tostring(DataModel.Shop_Id)] ~= nil then
+    serverItems = (PlayerData.ServerData.shops or {})[tostring(DataModel.Shop_Id)].items or {}
   end
   local itemBuyCount = {}
   for k, v in pairs(serverItems) do
@@ -1077,15 +825,12 @@ function DataModel:GetExchangeData()
   local itemList = {}
   for i = 1, #shopList do
     local itemCA = PlayerData:GetFactoryData(shopList[i].id, "CommondityFactory")
-    if itemCA.isTime then
-      if TimeUtil:IsActive(itemCA.startTime, itemCA.endTime) then
-        itemList[#itemList + 1] = shopList[i]
-      end
-    else
-      itemList[#itemList + 1] = shopList[i]
+    if itemCA.isTime ~= true or TimeUtil:IsActive(itemCA.startTime, itemCA.endTime) then
+      local row = Clone(shopList[i])
+      row.idx = #itemList + 1
+      row.commodityIndex = i
+      itemList[#itemList + 1] = row
     end
-    itemList[#itemList].idx = #itemList
-    itemList[#itemList].commodityIndex = i
   end
   table.sort(itemList, function(e1, e2)
     local w1 = DataModel:GetItemWeight(e1.id)
@@ -1201,10 +946,203 @@ function DataModel:GetLocalValuableConfig(id)
   return ExtractFactoryData[tonumber(id)]
 end
 
+local function normalizeId(value)
+  if type(value) == "number" and 0 < value and value < math.huge and value % 1 == 0 then
+    return tostring(math.floor(value))
+  end
+  if type(value) == "string" and value:match("^[1-9]%d*$") then
+    return value
+  end
+end
+
+local function isUnixSecond(value)
+  return type(value) == "number" and 0 <= value and value < math.huge and value % 1 == 0
+end
+
+local function parseGiftDate(value)
+  if value == "" then
+    return 0
+  end
+  if type(value) ~= "string" or not value:match("^%d%d%d%d%-%d%d%-%d%d %d%d:%d%d:%d%d$") then
+    return nil
+  end
+  local ok, timestamp = pcall(TimeUtil.TimeStamp, TimeUtil, value)
+  if ok and isUnixSecond(timestamp) and 0 < timestamp then
+    return timestamp
+  end
+end
+
+local function readGiftWindow(item)
+  if isUnixSecond(item.startAt) and isUnixSecond(item.endAt) then
+    return item.startAt, item.endAt
+  end
+  if item.startAt == nil and item.endAt == nil then
+    local startAt = parseGiftDate(item.startTime)
+    local endAt = parseGiftDate(item.endTime)
+    if startAt and endAt then
+      return startAt, 0 < endAt and endAt + 1 or 0
+    end
+  end
+end
+
+local function trackGiftChange(window, now)
+  local changeAt = now < window.startAt and window.startAt or window.endAt
+  if now < changeAt then
+    nextGiftChange = math.min(nextGiftChange or changeAt, changeAt)
+  end
+end
+
+local function getFactoryConfig(id, factoryName)
+  local ok, config = pcall(PlayerData.GetFactoryData, PlayerData, tonumber(id), factoryName)
+  return ok and config or nil
+end
+
+function DataModel.IsCatalogGiftShop(shopId)
+  return isGiftShop(getFactoryConfig(shopId, "StoreFactory"))
+end
+
+function DataModel.GetGiftShop(shopId)
+  if catalogOwner == PlayerData.ServerData and giftShops then
+    return giftShops[tostring(shopId)]
+  end
+end
+
+function DataModel.GetGiftWindow(itemId)
+  if catalogOwner == PlayerData.ServerData and giftWindows then
+    return giftWindows[tostring(itemId)]
+  end
+end
+
+local function loadGiftGroups(row, shopId, config, now)
+  local groups, seenGroups = {}, {}
+  for _, group in ipairs(row.groups) do
+    local groupId = type(group) == "table" and group.groupId
+    if groupId ~= "" then
+      groupId = normalizeId(groupId)
+    end
+    local groupConfig
+    if config.isTab and groupId and groupId ~= "" then
+      groupConfig = getFactoryConfig(groupId, "ListFactory")
+    end
+    if type(group) == "table" and type(group.items) == "table" and (groupConfig or not config.isTab and groupId == "") and not seenGroups[groupId] then
+      seenGroups[groupId] = true
+      local localGroup = {
+        groupId = groupId,
+        config = groupConfig,
+        items = {}
+      }
+      for _, item in ipairs(group.items) do
+        local itemId = type(item) == "table" and normalizeId(item.itemId)
+        if itemId and not giftWindows[itemId] then
+          local itemConfig = DataModel:GetLocalValuableConfig(itemId)
+          local startAt, endAt = readGiftWindow(item)
+          if itemConfig and tostring(itemConfig.correspondStore) == shopId and startAt and endAt and (endAt == 0 or startAt < endAt) then
+            local window = {
+              shopId = shopId,
+              itemId = itemId,
+              startAt = startAt,
+              endAt = endAt
+            }
+            giftWindows[itemId] = window
+            localGroup.items[#localGroup.items + 1] = window
+            trackGiftChange(window, now)
+          end
+        end
+      end
+      groups[#groups + 1] = localGroup
+    end
+  end
+  return groups
+end
+
+function DataModel.SetGiftShops(rows)
+  catalogOwner, giftShops, giftWindows, nextGiftChange = PlayerData.ServerData, {}, {}
+  if type(rows) ~= "table" then
+    return
+  end
+  local now = TimeUtil:GetServerTimeStamp()
+  for _, row in ipairs(rows) do
+    local shopId = type(row) == "table" and normalizeId(row.shopId)
+    if shopId and type(row.groups) == "table" and not giftShops[shopId] then
+      local config = getFactoryConfig(shopId, "StoreFactory")
+      if isGiftShop(config) then
+        giftShops[shopId] = {
+          groups = loadGiftGroups(row, shopId, config, now)
+        }
+      end
+    end
+  end
+end
+
+function DataModel.RequestMainStoreInfo(callback, shopIds)
+  local owner = PlayerData.ServerData
+  local request = {}
+  latestGiftRequest = request
+  
+  local function finish(json)
+    if owner ~= PlayerData.ServerData then
+      return
+    end
+    if latestGiftRequest == request then
+      latestGiftRequest = nil
+      DataModel.SetGiftShops(json and json.gift_shops)
+    end
+    if callback then
+      callback()
+    end
+  end
+  
+  Net:SendProto("shop.info", finish, shopIds, "1", function()
+    finish()
+  end)
+end
+
+function DataModel.IsGiftWindowActive(window)
+  if not window then
+    return false
+  end
+  local current = DataModel.GetGiftWindow(window.itemId)
+  if not current or current.shopId ~= window.shopId or current.startAt ~= window.startAt or current.endAt ~= window.endAt then
+    return false
+  end
+  local now = TimeUtil:GetServerTimeStamp()
+  return now >= current.startAt and (current.endAt == 0 or now < current.endAt)
+end
+
+function DataModel.ConsumeGiftWindowChange()
+  local now = TimeUtil:GetServerTimeStamp()
+  if not (catalogOwner == PlayerData.ServerData and nextGiftChange) or now < nextGiftChange then
+    return false
+  end
+  nextGiftChange = nil
+  for _, window in pairs(giftWindows) do
+    trackGiftChange(window, now)
+  end
+  return true
+end
+
+function DataModel.GetGiftTabId(shopId)
+  for _, tab in ipairs(DataModel.mainStoreList or {}) do
+    local config = tab.ca or getFactoryConfig(tab.id, "ListFactory")
+    for _, shop in ipairs(config and config.mainStoreList or {}) do
+      if tostring(shop.id) == tostring(shopId) then
+        return tab.id
+      end
+    end
+  end
+end
+
 function DataModel:ShopIsActive(id, shopId, isMainAd)
   shopId = shopId or DataModel.Shop_Id
+  if DataModel.IsCatalogGiftShop(shopId) then
+    local window = DataModel.GetGiftWindow(id)
+    return window and window.shopId == tostring(shopId) and DataModel.IsGiftWindowActive(window) or false
+  end
   local commoditData = PlayerData:GetFactoryData(id)
-  local recharge = PlayerData.RechargeGoods[tostring(shopId)]
+  if not commoditData then
+    return false
+  end
+  local recharge = (PlayerData.RechargeGoods or {})[tostring(shopId)]
   local last_auto_refresh = -1
   local continueTime = commoditData.continueTime or 0
   local endTimeStore = ""
@@ -1237,7 +1175,7 @@ function DataModel:ShopIsActive(id, shopId, isMainAd)
       startTimeStore = TimeUtil:TimeStamp(commoditData.startTime)
     end
   end
-  if isMainAd and 0 < commoditData.showMainTime and startTimeStore ~= "" then
+  if isMainAd and 0 < (commoditData.showMainTime or 0) and startTimeStore ~= "" then
     endTimeStore = startTimeStore + commoditData.showMainTime * 86400
   end
   if endTimeStore ~= "" and startTimeStore ~= "" and startTimeStore < TimeUtil:GetServerTimeStamp() and endTimeStore > TimeUtil:GetServerTimeStamp() then

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "8D737E0B2F37C222FFCD03B28457B1FB6842BD6120656BEE0EFF67200538401A",
+  "hash": "C47DAD6F870F8DFE592732D06CF39FE07A34DDF83FB5610D5DBDF73E3D92A886",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447659458417,
+    "date": 134408537865491902,
     "etc": "factory=LeaderCardConditionFactory"
   },
-  "count": 139,
+  "count": 140,
   "records": [
     {
       "id": 10800006,
@@ -2128,6 +2128,13 @@
       "mod": "等待秒数",
       "isInformalData": false,
       "progressMax": 36
+    },
+    {
+      "id": 10800140,
+      "idCN": "05五星/联动BS/梅贝尔/35秒",
+      "mod": "等待秒数",
+      "isInformalData": false,
+      "progressMax": 35
     }
   ]
 }

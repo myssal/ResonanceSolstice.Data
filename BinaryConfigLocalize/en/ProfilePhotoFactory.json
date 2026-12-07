@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "83E4BD6A9125CF841D21AC3891FD082FAB4C0AAE0FE0FBBF2CBC12D2A35EBAAD",
+  "hash": "6FB682A1E08AD5EE4E1FAF25024BE62992A7420948668293B111B9885A7B5579",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448003099415,
+    "date": 134408538244024127,
     "etc": "factory=ProfilePhotoFactory"
   },
-  "count": 1621,
+  "count": 1648,
   "records": [
     {
       "id": 82600001,
@@ -26397,7 +26397,7 @@
       "idCN": "活动/朵拉/吃掉某人的少女",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Eat someone's girl",
+      "name": "Maiden Ghoul",
       "quality": "White",
       "imagePath": "Item/RoleProfile/dlccz",
       "tipsPath": "Item/RoleProfile/dlccz",
@@ -27168,7 +27168,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecate0",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "RolePlus/Hecate/Face",
       "tipsPath": "",
@@ -27365,7 +27365,7 @@
       "idCN": "NPC/贝尔法斯特",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Belfast",
       "quality": "White",
       "imagePath": "NPC/Story/Belfast",
       "tipsPath": "",
@@ -27441,7 +27441,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecate1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Hecate_Sticker1",
       "tipsPath": "",
@@ -27470,7 +27470,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecate2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Hecate_Sticker2",
       "tipsPath": "",
@@ -27499,7 +27499,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecate3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Hecate_Sticker3",
       "tipsPath": "",
@@ -27528,7 +27528,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecate4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Hecate_Sticker4",
       "tipsPath": "",
@@ -27557,7 +27557,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecateootd1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Hecateootd_Sticker1",
       "tipsPath": "",
@@ -27586,7 +27586,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecateootd2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Hecateootd_Sticker2",
       "tipsPath": "",
@@ -27615,7 +27615,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecateootd3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Hecateootd_Sticker3",
       "tipsPath": "",
@@ -27644,7 +27644,7 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/Hecateootd4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Hecateootd_Sticker4",
       "tipsPath": "",
@@ -28152,7 +28152,7 @@
       "idCN": "NPC/夏尔妈妈",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Rosy",
       "quality": "White",
       "imagePath": "NPC/WDLC/ShireMom",
       "tipsPath": "",
@@ -28518,7 +28518,7 @@
       "idCN": "NPC/黑影镇长",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Town Mayor",
       "quality": "White",
       "imagePath": "NPC/Silhouette/Man_B",
       "tipsPath": "",
@@ -28652,11 +28652,11 @@
       "idCN": "活动/陈书闲/出发吧！·红发女性",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "出发吧！·红发女性",
+      "name": "Go! Ginger Dawn",
       "quality": "White",
       "imagePath": "Item/RoleProfile/117",
       "tipsPath": "",
-      "des": "当然可以煲汤啦！",
+      "des": "Of course, I can make you some soup!",
       "convertItem": [
         {
           "id": 11400100,
@@ -29028,11 +29028,11 @@
       "idCN": "活动/陈书闲/闲话浮生",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "闲话浮生",
+      "name": "Leisurely Chatter",
       "quality": "White",
       "imagePath": "RolePlus/Chenshuxian/State2_Face",
       "tipsPath": "RolePlus/Chenshuxian/State2_Face",
-      "des": "与君细话当年事，为伊留心莫等闲。",
+      "des": "Speak with me of days long past; let every thought of you be held close to heart.",
       "convertItem": [
         {
           "id": 11400100,
@@ -29046,7 +29046,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "求索万物之中",
+          "DisplayName": "Seek Within Everything That Happens",
           "UIName": "",
           "Way3": ""
         }
@@ -29173,11 +29173,11 @@
       "idCN": "活动/陈书闲/摩天轮的顶端",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "摩天轮的顶端",
+      "name": "Top of Ferris Wheel",
       "quality": "White",
       "imagePath": "Item/RoleProfile/csx1",
       "tipsPath": "",
-      "des": "“我长这么大，只去过一次游乐园。”",
+      "des": "\"I've only been to amusement park once my entire life.\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -29200,7 +29200,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/csx2",
       "tipsPath": "",
-      "des": "“不过她人呢？刚才还在呢，怎么我出门接个人的功夫……”",
+      "des": "\"Where is she? She was here a moment ago. How'd she disappear while I was out picking someone up...\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -29225,11 +29225,11 @@
       "idCN": "活动/陈书闲/摩天轮的底端",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "摩天轮的底端",
+      "name": "Bottom of Ferris Wheel",
       "quality": "White",
       "imagePath": "Item/RoleProfile/csx3",
       "tipsPath": "",
-      "des": "“要不要去摩天轮，慢慢看一圈？”",
+      "des": "\"Want to take a ride on the ferris wheel and enjoy the view?\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -29248,11 +29248,11 @@
       "idCN": "活动/陈书闲/错看",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "错看",
+      "name": "Drop Dead",
       "quality": "White",
       "imagePath": "Item/RoleProfile/csx4",
       "tipsPath": "Item/RoleProfile/csx4",
-      "des": "“我穿成这样怎么了吗？不合适？”",
+      "des": "\"What's wrong with the way I'm dressed? Is it inappropriate?\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -29266,7 +29266,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "求索万物之中",
+          "DisplayName": "Seek Within Everything That Happens",
           "UIName": "",
           "Way3": ""
         }
@@ -30511,7 +30511,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/FightGift_Chenshuxian",
       "tipsPath": "",
-      "des": "陈书闲在《无垠乱斗》中的自制角色形象。要不要尝尝新煲的汤啊？",
+      "des": "Chen Shuxian's custom image in The Eternal Scuffle. Wanna try my freshly simmered soup?",
       "convertItem": [
         {
           "id": 11400100,
@@ -32267,7 +32267,7 @@
       "quality": "White",
       "imagePath": "RolePlus\\Chenshuxian\\Old\\Face",
       "tipsPath": "",
-      "des": "“工作的时候就该穿工作装，这才合理，这才专业呀！”",
+      "des": "\"Workwear for work. Proper and professional!\"",
       "convertItem": [],
       "sort": 2965,
       "isRole": true,
@@ -32291,7 +32291,7 @@
       "quality": "White",
       "imagePath": "RolePlus\\Chenshuxian\\prot\\Face",
       "tipsPath": "",
-      "des": "“好了，现在就是生死关头！——让我尝尝！”",
+      "des": "\"All right, the moment of to die or not to die! Let me have a taste!\"",
       "convertItem": [],
       "sort": 498,
       "isRole": false,
@@ -32506,7 +32506,7 @@
       "idCN": "转盘/偶得一憩",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "锐锋匠心",
+      "name": "偶得一憩",
       "quality": "White",
       "imagePath": "Item/RoleProfile/oudeyiqi",
       "tipsPath": "",
@@ -32520,6 +32520,7 @@
       "sort": 498,
       "isRole": false,
       "isActivity": true,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -32528,7 +32529,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601198,
@@ -40841,7 +40843,7 @@
       "idCN": "活动/2026.9魔女二期/晨曦的色彩",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "沉静的司书",
+      "name": "晨曦的色彩",
       "quality": "White",
       "imagePath": "Item/RoleProfile/More1/feiniya3",
       "tipsPath": "Item/RoleProfile/More1/feiniya3",
@@ -42945,7 +42947,7 @@
       "tipsPath": "",
       "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
       "convertItem": [],
-      "sort": 2963,
+      "sort": 3363,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -42967,7 +42969,7 @@
       "isInformalData": false,
       "name": "爱丽丝",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Alice_Sticker1",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker1",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -42976,9 +42978,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3362,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -42987,7 +42990,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601550,
@@ -42996,7 +43000,7 @@
       "isInformalData": false,
       "name": "爱丽丝",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Alice_Sticker2",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker2",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -43005,9 +43009,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3362,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -43016,7 +43021,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601551,
@@ -43025,7 +43031,7 @@
       "isInformalData": false,
       "name": "爱丽丝",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Alice_Sticker3",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker3",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -43034,9 +43040,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3362,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -43045,7 +43052,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601552,
@@ -43054,7 +43062,7 @@
       "isInformalData": false,
       "name": "爱丽丝",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Alice_Sticker4",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker4",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -43063,9 +43071,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3362,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -43074,7 +43083,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601553,
@@ -44557,7 +44567,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "更新补偿",
+          "DisplayName": "邮件",
           "UIName": "",
           "Way3": ""
         }
@@ -44867,7 +44877,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "Shop",
+          "DisplayName": "开启箱庭签到",
           "UIName": "",
           "Way3": ""
         }
@@ -45022,7 +45032,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "更新补偿",
+          "DisplayName": "邮件",
           "UIName": "",
           "Way3": ""
         }
@@ -45451,7 +45461,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "Shop",
+          "DisplayName": "腹击排行榜",
           "UIName": "",
           "Way3": ""
         }
@@ -45483,6 +45493,828 @@
       "Getway": [
         {
           "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601634,
+      "idCN": "特殊/爱丽丝履历",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝·闪耀",
+      "quality": "White",
+      "imagePath": "RolePlus/Alice/State2_Face",
+      "tipsPath": "",
+      "des": "Photo submitted to the Eternal's crew archives, printed using special technology.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 200,
+      "isRole": false,
+      "isActivity": false,
+      "isSpecial": true,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Career Pack",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": "CommonEffect/Particle/Materials/M_shanka"
+    },
+    {
+      "id": 82601635,
+      "idCN": "活动/2026.11黑魂/援手",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "援手",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-1",
+      "tipsPath": "",
+      "des": "“……请不要在结局之前放弃啊。如果是那样的话，读这个故事的人……也会很伤心吧？”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "开启箱庭签到",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601641,
+      "idCN": "通行证头像/童话的讲述者",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "童话的讲述者",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/BattlePass/GiftAlice",
+      "tipsPath": "",
+      "des": "讲述了一个又一个童话故事之人。再讲下去，再讲下去！",
+      "convertItem": [
+        {
+          "id": 11400005,
+          "num": 120
+        }
+      ],
+      "sort": 496,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Brochure, Eternal Film Pack",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601642,
+      "idCN": "角色/05五星/帝国/伊卡菈/滴嘟伊卡菈",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "滴嘟伊卡菈",
+      "quality": "White",
+      "imagePath": "RolePlus/Ikara/Yellow/Face",
+      "tipsPath": "",
+      "des": "“我是伊卡菈！我才是伊卡菈！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2791,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601640,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest50",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "RolePlus\\Chenshuxian\\Face",
+      "tipsPath": "",
+      "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2603,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601639,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest54",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Chenshuxian_Sticker4",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2602,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601638,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest53",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Chenshuxian_Sticker3",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2602,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601637,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest52",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Chenshuxian_Sticker2",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2602,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601636,
+      "idCN": "角色/05五星/神秘联动/联动5号/LDTest51",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "联动5号",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Chenshuxian_Sticker1",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2602,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601621,
+      "idCN": "角色/05五星/帝国/伊卡菈/IkaraQ9",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "Ikara",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Q/IkaraQ_Sticker9",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2790,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601643,
+      "idCN": "角色/05五星/帝国/伊卡菈/IkaraQ10",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "Ikara",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Q/IkaraQ_Sticker10",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2790,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601644,
+      "idCN": "角色/05五星/帝国/伊卡菈/IkaraQ11",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "Ikara",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Q/IkaraQ_Sticker11",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2790,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601645,
+      "idCN": "角色/05五星/帝国/伊卡菈/IkaraQ12",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "Ikara",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Q/IkaraQ_Sticker12",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2790,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601646,
+      "idCN": "活动/2026.11黑魂/幕布外的小红帽",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "幕布外的小红帽",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1127-1",
+      "tipsPath": "",
+      "des": "“要抽下去吗？”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601647,
+      "idCN": "活动/2026.11黑魂/幕布外的玛丽·安",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "幕布外的玛丽·安",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1127-2",
+      "tipsPath": "",
+      "des": "“不、不要啦~~！快把人家松开嘛，松开、好吗？！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601653,
+      "idCN": "活动/2026.11黑魂/红衣的猎者",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "红衣的猎者",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1126-2",
+      "tipsPath": "",
+      "des": "身着红色衣装、等待狩猎时机之人。她发誓不会失手。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601654,
+      "idCN": "活动/2026.11黑魂/打翻的墨水",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "打翻的墨水",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1126-3",
+      "tipsPath": "",
+      "des": "童话书上被染污了的一页。被遮住脸的女孩的面容，无论如何也回忆不起。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601655,
+      "idCN": "活动/2026.11黑魂/迷途调酒师？",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "迷途调酒师？",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-6",
+      "tipsPath": "",
+      "des": "“银色的枝条♪我所点缀的浪漫泡泡♪”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601656,
+      "idCN": "活动/2026.11黑魂/神秘顾客",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "神秘顾客",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-5",
+      "tipsPath": "",
+      "des": "“总之呢总之呢！我是来帮助你们的哦，是毫无疑问的友军！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601657,
+      "idCN": "活动/2026.11黑魂/现身",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "现身",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-4",
+      "tipsPath": "",
+      "des": "“也就是说，人家对目前的这个情况——很、不、满、意、呢！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601658,
+      "idCN": "活动/2026.11黑魂/受袭",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "受袭",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-3",
+      "tipsPath": "",
+      "des": "“……唔……！哈啊……！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601659,
+      "idCN": "活动/2026.11黑魂/镜中身影",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "镜中身影",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202611/1123-2",
+      "tipsPath": "",
+      "des": "“……不，果然是只有外貌相同吗……你不是格林。”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "邮件",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601652,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel4",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker4",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 3362,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601651,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel3",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker3",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 3362,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601650,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker2",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 3362,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601649,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "爱丽丝",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Alice_Sticker1",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 3362,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601648,
+      "idCN": "角色/05五星/联动BS/梅贝尔/Mabel0",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "梅贝尔",
+      "quality": "White",
+      "imagePath": "RolePlus/Mabel/Face",
+      "tipsPath": "",
+      "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
+      "convertItem": [],
+      "sort": 3363,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
           "UIName": "",
           "Way3": ""
         }

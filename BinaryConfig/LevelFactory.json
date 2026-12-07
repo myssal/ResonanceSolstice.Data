@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "E3B00A04062F722A05D93FDDE32A2673193C3101FD7ED1AA0E9B14E26EB11152",
+  "hash": "FEAEAB38F7EBD2A1D997065748DDCE8077EB8FE05EEBF925B7141082BE381B41",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447659973908,
+    "date": 134408537866026864,
     "etc": "factory=LevelFactory"
   },
-  "count": 3656,
+  "count": 3673,
   "records": [
     {
       "id": 20100005,
@@ -122903,6 +122903,7 @@
       "canChangeCaptain": true,
       "isUploadRankCount": false,
       "rankType": "signBattleBuff",
+      "isCanHelp": false,
       "isSkipWin": false,
       "activityId": -1,
       "endParagraphId": -1,
@@ -122964,7 +122965,8 @@
       "levelIcon": "",
       "iconName": "",
       "isPlotLimited": false,
-      "isForbidStopTimeLua": false
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
     },
     {
       "id": 20100880,
@@ -599289,7 +599291,7 @@
       "expelNum": 0,
       "enemyWaveList": [
         {
-          "enemyWaveId": 21104725
+          "enemyWaveId": 21104726
         }
       ],
       "isExtraFightCenter": false,
@@ -625633,6 +625635,2734 @@
       "difficulty": "Normal",
       "rating": 1,
       "abyssId": 87600261,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Hua",
+      "levelStar": "OneStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": true,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103024,
+      "idCN": "10活动关卡/40-爱丽丝/01试用/关卡04",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000148
+        }
+      ],
+      "weatherRateSN": 5000,
+      "weatherList": [
+        {
+          "weatherId": 50000003
+        },
+        {
+          "weatherId": 50000009
+        },
+        {
+          "weatherId": 50000019
+        },
+        {
+          "weatherId": 50000020
+        },
+        {
+          "weatherId": 50000002
+        },
+        {
+          "weatherId": 50000017
+        }
+      ],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 28,
+      "adaptLvSN": 3,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 34,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21104923
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": -1,
+      "description": "“难道您是带着什么特殊的桦树生物素材吗？还是说，和上次一样，是屏蔽仪忘记关了……？”",
+      "levelName": "异常记录4",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [
+        {
+          "id": 20800569
+        }
+      ],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": true,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuffTwo",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 200,
+      "playerExp": 20,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "SignBattle",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "ThreeStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": 86000436,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103025,
+      "idCN": "10活动关卡/40-爱丽丝/01试用/关卡06",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000150
+        }
+      ],
+      "weatherRateSN": 5000,
+      "weatherList": [
+        {
+          "weatherId": 50000003
+        },
+        {
+          "weatherId": 50000009
+        },
+        {
+          "weatherId": 50000019
+        },
+        {
+          "weatherId": 50000020
+        },
+        {
+          "weatherId": 50000002
+        },
+        {
+          "weatherId": 50000017
+        }
+      ],
+      "weatherId": -1,
+      "bgmId": 30005186,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 28,
+      "adaptLvSN": 3,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 36,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21104924
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001231,
+      "description": "“只要您平安无事，那也就证明没有什么大问题了。我会委托波克士再检查一遍安保系统的！”",
+      "levelName": "异常记录6",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [
+        {
+          "itemId": 11401334,
+          "num": 1
+        }
+      ],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuffTwo",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 200,
+      "playerExp": 20,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "SignBattle",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "ThreeStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": 86000436,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103026,
+      "idCN": "10活动关卡/40-爱丽丝/01试用/关卡03",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000148
+        }
+      ],
+      "weatherRateSN": 5000,
+      "weatherList": [
+        {
+          "weatherId": 50000003
+        },
+        {
+          "weatherId": 50000009
+        },
+        {
+          "weatherId": 50000019
+        },
+        {
+          "weatherId": 50000020
+        },
+        {
+          "weatherId": 50000002
+        },
+        {
+          "weatherId": 50000017
+        }
+      ],
+      "weatherId": -1,
+      "bgmId": 30000076,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 28,
+      "adaptLvSN": 3,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 33,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21104926
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10000244,
+      "description": "“然后，紧接着，车厢连接处的监控摄像头也不运作了。那正是您走过那边的时候。”",
+      "levelName": "异常记录3",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [
+        {
+          "itemId": 11401334,
+          "num": 1
+        }
+      ],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [
+        {
+          "id": 20800569
+        }
+      ],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": true,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuffTwo",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 200,
+      "playerExp": 20,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "SignBattle",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "ThreeStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": 86000436,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103027,
+      "idCN": "10活动关卡/40-爱丽丝/01试用/关卡08",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": 350000,
+      "bgIdList": [
+        {
+          "id": 20000144
+        }
+      ],
+      "weatherRateSN": 5000,
+      "weatherList": [
+        {
+          "weatherId": 50000003
+        },
+        {
+          "weatherId": 50000009
+        },
+        {
+          "weatherId": 50000019
+        },
+        {
+          "weatherId": 50000020
+        },
+        {
+          "weatherId": 50000002
+        },
+        {
+          "weatherId": 50000017
+        }
+      ],
+      "weatherId": -1,
+      "bgmId": 30000863,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 28,
+      "adaptLvSN": 3,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 40,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21104925
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10000678,
+      "description": "“不，我不会问更多了，列车长。您继续读那个故事吧。”",
+      "levelName": "异常记录8",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "CoreCount",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": false,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuffTwentyOne",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 200,
+      "playerExp": 20,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "SignBattle",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "ThreeStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103028,
+      "idCN": "10活动关卡/40-爱丽丝/01试用/关卡01",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000147
+        }
+      ],
+      "weatherRateSN": 5000,
+      "weatherList": [
+        {
+          "weatherId": 50000003
+        },
+        {
+          "weatherId": 50000009
+        },
+        {
+          "weatherId": 50000019
+        },
+        {
+          "weatherId": 50000020
+        },
+        {
+          "weatherId": 50000002
+        },
+        {
+          "weatherId": 50000017
+        }
+      ],
+      "weatherId": -1,
+      "bgmId": 30001272,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 28,
+      "adaptLvSN": 3,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 31,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21104927
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": -1,
+      "description": "“列车长，我发现了一段异常情况，您可能需要注意一下……”",
+      "levelName": "异常记录1",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [
+        {
+          "itemId": 11400067,
+          "num": 1
+        }
+      ],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [
+        {
+          "id": 20800569
+        }
+      ],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": true,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuffTwo",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 200,
+      "playerExp": 20,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "SignBattle",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "ThreeStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": 86000436,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103029,
+      "idCN": "10活动关卡/40-爱丽丝/01试用/关卡07",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": 350000,
+      "bgIdList": [
+        {
+          "id": 20000143
+        }
+      ],
+      "weatherRateSN": 5000,
+      "weatherList": [
+        {
+          "weatherId": 50000003
+        },
+        {
+          "weatherId": 50000009
+        },
+        {
+          "weatherId": 50000019
+        },
+        {
+          "weatherId": 50000020
+        },
+        {
+          "weatherId": 50000002
+        },
+        {
+          "weatherId": 50000017
+        }
+      ],
+      "weatherId": -1,
+      "bgmId": 30005876,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 28,
+      "adaptLvSN": 3,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 38,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21104928
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": -1,
+      "description": "“……可是……录音机恢复工作的时候，录到了您说话的声音。那个时候您是一个人……您应该是一个人在车厢里，对吧？”",
+      "levelName": "异常记录7",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [
+        {
+          "itemId": 82601596,
+          "num": 1
+        }
+      ],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "CoreCount",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuffTwo",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 200,
+      "playerExp": 20,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "SignBattle",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "ThreeStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": 86000436,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103030,
+      "idCN": "10活动关卡/40-爱丽丝/01试用/关卡02",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000147
+        }
+      ],
+      "weatherRateSN": 5000,
+      "weatherList": [
+        {
+          "weatherId": 50000003
+        },
+        {
+          "weatherId": 50000009
+        },
+        {
+          "weatherId": 50000019
+        },
+        {
+          "weatherId": 50000020
+        },
+        {
+          "weatherId": 50000002
+        },
+        {
+          "weatherId": 50000017
+        }
+      ],
+      "weatherId": -1,
+      "bgmId": 30002567,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 28,
+      "adaptLvSN": 3,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 32,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21104929
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": -1,
+      "description": "“昨天，车长室里的录音机文件里出现了一段空白。可能是系统故障，不过……”",
+      "levelName": "异常记录2",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [
+        {
+          "itemId": 82601592,
+          "num": 1
+        }
+      ],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [
+        {
+          "id": 20800569
+        }
+      ],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": true,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuffTwo",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 200,
+      "playerExp": 20,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "SignBattle",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "ThreeStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": 86000436,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103031,
+      "idCN": "10活动关卡/40-爱丽丝/01试用/关卡05",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000149
+        }
+      ],
+      "weatherRateSN": 5000,
+      "weatherList": [
+        {
+          "weatherId": 50000003
+        },
+        {
+          "weatherId": 50000009
+        },
+        {
+          "weatherId": 50000019
+        },
+        {
+          "weatherId": 50000020
+        },
+        {
+          "weatherId": 50000002
+        },
+        {
+          "weatherId": 50000017
+        }
+      ],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 28,
+      "adaptLvSN": 3,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 35,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21104930
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": -1,
+      "description": "“全都没有的话，那就很奇怪了……不过请您别担心！”",
+      "levelName": "异常记录5",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [
+        {
+          "itemId": 11401334,
+          "num": 1
+        }
+      ],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [
+        {
+          "id": 20800569
+        }
+      ],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": true,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuffTwo",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 200,
+      "playerExp": 20,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "SignBattle",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "ThreeStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": 86000436,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103032,
+      "idCN": "11卡池角色试用/伪限定卡池/爱丽丝",
+      "mod": "基础关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000046
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": 50000002,
+      "bgmId": 30002601,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 0,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21101969
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": -1,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 0,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [
+        {
+          "id": 20800568
+        },
+        {
+          "id": 20800460
+        },
+        {
+          "id": 20800179
+        },
+        {
+          "id": 20800440
+        },
+        {
+          "id": 20800098
+        }
+      ],
+      "roleNumOffSet": 5,
+      "isUseScript": true,
+      "isUseLevelRole": true,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 360,
+      "difficulty": "Normal",
+      "rating": 1,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Normal",
+      "levelStar": "OneStar",
+      "reputation": 1,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": false,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103846,
+      "idCN": "12深渊关卡/61期/关卡01上",
+      "mod": "深渊关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000146
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 35,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21105618
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001602,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "abyssId": 87600262,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Hua",
+      "levelStar": "OneStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": true,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [
+        {
+          "id": 11400266,
+          "num": 1
+        }
+      ],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103847,
+      "idCN": "12深渊关卡/61期/关卡01下",
+      "mod": "深渊关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000064
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 35,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21105619
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001603,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "abyssId": 87600262,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Hua",
+      "levelStar": "OneStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": true,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103848,
+      "idCN": "12深渊关卡/61期/关卡02上",
+      "mod": "深渊关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000146
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 45,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21105620
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001604,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "abyssId": 87600263,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Hua",
+      "levelStar": "OneStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": true,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [
+        {
+          "id": 11400266,
+          "num": 1
+        }
+      ],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103849,
+      "idCN": "12深渊关卡/61期/关卡02下",
+      "mod": "深渊关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000064
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 45,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21105621
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001605,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "abyssId": 87600263,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Hua",
+      "levelStar": "OneStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": true,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103850,
+      "idCN": "12深渊关卡/61期/关卡03上",
+      "mod": "深渊关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000146
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 60,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21105622
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001606,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "abyssId": 87600264,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Hua",
+      "levelStar": "OneStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": true,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [
+        {
+          "id": 11400266,
+          "num": 1
+        }
+      ],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103851,
+      "idCN": "12深渊关卡/61期/关卡03下",
+      "mod": "深渊关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000064
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 60,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21105623
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001607,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "abyssId": 87600264,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Hua",
+      "levelStar": "OneStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": true,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103852,
+      "idCN": "12深渊关卡/61期/关卡04上",
+      "mod": "深渊关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000146
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 75,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21105624
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001608,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "abyssId": 87600265,
+      "mainBgPath": "",
+      "pictureList": [],
+      "musicList": [],
+      "videoList": [],
+      "enemyBookList": [],
+      "mailList": [],
+      "changeCityStateList": [],
+      "unlockQuestList": [],
+      "questList": [],
+      "isShowEnemySkill": true,
+      "saleLevelType": "Default",
+      "levelCoreId": -1,
+      "levelBgType": "Hua",
+      "levelStar": "OneStar",
+      "reputation": 0,
+      "constructLimit": 0,
+      "cityId": -1,
+      "buildingId": -1,
+      "itemDemand": [],
+      "levelDemand": [],
+      "CorrespondingList": -1,
+      "sort": 99,
+      "loadingPng": "",
+      "loadingTips": "",
+      "rewardCoefficientMax": 0.7,
+      "rewardCoefficientMin": 0.3,
+      "caseTimeLimit": 7,
+      "isBanAutoBattle": false,
+      "isDisplayLeaderBoard": true,
+      "leaderBoardSortType": "time",
+      "maxRecordNum": 5,
+      "isCatchPrison": true,
+      "isWitchesBoss": false,
+      "correspondingActivity": -1,
+      "limitBattleType": "Forever",
+      "limitNum": -1,
+      "itemCost": [
+        {
+          "id": 11400266,
+          "num": 1
+        }
+      ],
+      "firstPassAwardS": [],
+      "timeReward": [],
+      "addStability": 0,
+      "playgroundId": -1,
+      "homeChrId": -1,
+      "levelIcon": "",
+      "iconName": "",
+      "isPlotLimited": false,
+      "isForbidStopTimeLua": false,
+      "islandBossProtect": 0.0
+    },
+    {
+      "id": 20103853,
+      "idCN": "12深渊关卡/61期/关卡04下",
+      "mod": "深渊关卡",
+      "isInformalData": false,
+      "isMainChapter": false,
+      "chapterId": -1,
+      "skipBattleRestricted": false,
+      "energyStart": 0,
+      "energyEnd": 0,
+      "extraEnergy": 0,
+      "levelFOV": -10000,
+      "bgIdList": [
+        {
+          "id": 20000064
+        }
+      ],
+      "weatherRateSN": 0,
+      "weatherList": [],
+      "weatherId": -1,
+      "bgmId": 30000858,
+      "guildanceListZero": [],
+      "isEnemyLvEquilsPlayer": false,
+      "enemyLvOffset": 0,
+      "adaptLvSN": 1,
+      "isCustomDifficulty": false,
+      "extraLevelOffset": 0,
+      "recomGrade": 75,
+      "expelNum": 0,
+      "enemyWaveList": [
+        {
+          "enemyWaveId": 21105625
+        }
+      ],
+      "isExtraFightCenter": false,
+      "FightAreaCenterList": [],
+      "bgResUrl": "",
+      "insZoneBGMId": -1,
+      "bossId": 10001609,
+      "description": "",
+      "levelName": "",
+      "levelChapter": "",
+      "playerLevel": 1,
+      "playerLevelMax": 9999,
+      "specifiedLevelLogical": false,
+      "specifiedLevelList": [],
+      "enemyBookId": -1,
+      "firstPassAward": [],
+      "perfectAward": [],
+      "dropListNew": [],
+      "dropTableList": [],
+      "shareList": [],
+      "stageList": [],
+      "equalList": [],
+      "maxScore": 500,
+      "maxScoreList": [
+        {
+          "gradeLine": 400
+        },
+        {
+          "gradeLine": 300
+        },
+        {
+          "gradeLine": 200
+        },
+        {
+          "gradeLine": 100
+        },
+        {
+          "gradeLine": 0
+        }
+      ],
+      "levelRoleList": [],
+      "roleNumOffSet": 0,
+      "isUseScript": false,
+      "isUseLevelRole": false,
+      "isAlwaysWin": false,
+      "timeLimit": 0,
+      "paragraphId": -1,
+      "levelBuffList": [],
+      "mvpType": "TotalDamage",
+      "bossName": "",
+      "defaultAutoCode": -1,
+      "canChangeCaptain": true,
+      "isUploadRankCount": false,
+      "rankType": "signBattleBuff",
+      "isCanHelp": false,
+      "isSkipWin": false,
+      "activityId": -1,
+      "endParagraphId": -1,
+      "isAutoDifficulty": false,
+      "autoDifficultyMax": 10,
+      "minRoleNum": 5,
+      "characterExp": 0,
+      "playerExp": 0,
+      "time": 0,
+      "difficulty": "Normal",
+      "rating": 1,
+      "abyssId": 87600265,
       "mainBgPath": "",
       "pictureList": [],
       "musicList": [],

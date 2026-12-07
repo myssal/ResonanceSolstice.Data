@@ -45,18 +45,18 @@ local ViewFunction = {
       [7] = 80305469
     }
     if UIpath == "UI/Store/Store" then
-      Net:SendProto("shop.info", function(json)
-        json.shopId = index2StoreIdList[2]
-        if jumpParams ~= "" then
-          json.jumpParams = jumpParams
-          local params = string.split(jumpParams, "|")
-          json.shopId = index2StoreIdList[tonumber(params[1])]
-        end
-        if DataModel.isTrainWeapon then
-          UIManager:GoBack(false)
-        end
-        UIManager:Open("UI/Store/Store", Json.encode(json))
-      end)
+      local params = {
+        shopId = index2StoreIdList[2],
+        jumpParams = jumpParams
+      }
+      if type(jumpParams) == "string" and jumpParams ~= "" then
+        local values = string.split(jumpParams, "|")
+        params.shopId = index2StoreIdList[tonumber(values[1])]
+      end
+      if DataModel.isTrainWeapon then
+        UIManager:GoBack(false)
+      end
+      UIManager:Open("UI/Store/Store", Json.encode(params))
       return
     end
     if UIpath == "UI/Prison/PrisonShop/PrisonShop" then

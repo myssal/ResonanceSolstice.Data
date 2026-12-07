@@ -276,9 +276,7 @@ function Controller.InitScrollAd()
         CommonTips.OpenTips(80611439)
         return
       end
-      Net:SendProto("shop.info", function(json)
-        Controller:ExitTo("UI/Store/Store", data.Way3)
-      end)
+      Controller:ExitTo("UI/Store/Store", data.Way3)
     elseif data.UIType == "Activity" then
       local nowTime = TimeUtil:GetServerTimeStamp()
       local activityCfg = PlayerData:GetFactoryData(data.id, "ActivityFactory")
@@ -1004,20 +1002,16 @@ local function GetCurrentPosterGirlViewCA(viewId, index)
   return viewCA
 end
 
-local function GetPosterGirlIdleList(receptionistData)
-  local listId = receptionistData and receptionistData.SpineIdleListId
+local function GetPosterGirlListConfig(listId)
+  listId = tonumber(listId)
   if listId and 0 < listId then
-    local config = PlayerData:GetFactoryData(listId, "ListFactory")
-    if config then
-      return config.posterGirlIdleList or {}
-    end
+    return PlayerData:GetFactoryData(listId, "ListFactory")
   end
-  return {}
 end
 
-local function GetPosterGirlDefaultIdleName(receptionistData)
-  local idleList = GetPosterGirlIdleList(receptionistData)
-  local idleName = idleList[1] and idleList[1].idleName or "idle"
+local function GetPosterGirlDefaultIdleName(listConfig)
+  local idleList = listConfig and listConfig.posterGirlIdleList
+  local idleName = idleList and idleList[1] and idleList[1].idleName
   if idleName == nil or idleName == "" then
     return "idle"
   end
@@ -1033,28 +1027,47 @@ function Controller.RefreshPosterGirlClickState(index)
   viewGroup.Viewport.Content.Group_PosterGirl.Btn_ChangeAnimation:SetActive(show)
 end
 
-function Controller:SetupPosterGirlIdleState(index, receptionistData, idleName)
-  local btnList = {}
-  for _, idleInfo in ipairs(GetPosterGirlIdleList(receptionistData)) do
-    if idleInfo.idleName == idleName then
-      if idleInfo.btnListId and idleInfo.btnListId > 0 then
-        local config = PlayerData:GetFactoryData(idleInfo.btnListId, "ListFactory")
-        btnList = config and config.posterGirlBtnList or {}
-      end
+local posterGirlClickButtonNames = {
+  "click",
+  "click2",
+  "click3"
+}
+
+function Controller:SetupPosterGirlIdleState(index, state)
+  local listConfig = state.listConfig
+  local idleList = listConfig and listConfig.posterGirlIdleList or {}
+  local btnList
+  for _, idleInfo in ipairs(idleList) do
+    if idleInfo.idleName == state.idleName then
+      local config = GetPosterGirlListConfig(idleInfo.btnListId)
+      btnList = config and config.posterGirlBtnList
       break
     end
+  end
+  if state.isSpine2 and #idleList == 0 then
+    btnList = listConfig.posterGirlBtnList
   end
   local viewGroup = View.Group_Common["ScrollView_PosterGirl" .. index]
   local buttons = viewGroup.Viewport.Content.Group_PosterGirl.Btn_ChangeAnimation
   local activeBtnList = {}
   DataModel.activeBtnList[index] = activeBtnList
-  for _, btnInfo in ipairs(btnList) do
-    if btnInfo.clickAct and btnInfo.clickAct ~= "" and btnInfo.clickAct ~= "self" and buttons[btnInfo.clickAct] then
-      activeBtnList[btnInfo.clickAct] = btnInfo
+  local nextButton = 1
+  for _, btnInfo in ipairs(btnList or {}) do
+    local clickName = btnInfo.clickAct
+    if clickName and clickName ~= "" and clickName ~= "self" then
+      local buttonName = clickName
+      if state.isSpine2 then
+        buttonName = posterGirlClickButtonNames[nextButton]
+        nextButton = nextButton + 1
+      end
+      if buttonName and buttons[buttonName] then
+        activeBtnList[buttonName] = btnInfo
+      end
     end
   end
-  for name, button in pairs(buttons) do
-    if name ~= "self" then
+  for _, name in ipairs(posterGirlClickButtonNames) do
+    local button = buttons[name]
+    if button then
       local btnInfo = activeBtnList[name]
       button:SetActive(btnInfo ~= nil)
       if btnInfo then
@@ -1072,16 +1085,27 @@ local function PlayPosterGirlClick(index, clickName, idleName)
     return false
   end
   local viewGroup = View.Group_Common["ScrollView_PosterGirl" .. index]
-  local spine = viewGroup.Viewport.Content.Group_PosterGirl.SpineAnimation_Character
-  return spine:SetClickAction(clickName, function()
+  local group = viewGroup.Viewport.Content.Group_PosterGirl
+  local spine = state.isSpine2 and group.SpineSecondMode_Character or group.SpineAnimation_Character
+  if not (spine and clickName) or clickName == "" then
+    return false
+  end
+  
+  local function onClickComplete()
     if DataModel.PosterGirlAnimState[index] ~= state then
       return
     end
     state.idleName = idleName
     state.clickAnim = nil
     spine:SetAction(idleName, true, true)
-    Controller:SetupPosterGirlIdleState(index, state.receptionistData, idleName)
-  end)
+    Controller:SetupPosterGirlIdleState(index, state)
+  end
+  
+  if state.isSpine2 then
+    spine:SetAction(clickName, false, true, onClickComplete)
+    return true
+  end
+  return spine:SetClickAction(clickName, onClickComplete)
 end
 
 function Controller:PosterGirlBtnClick(index, btn)
@@ -1118,6 +1142,8 @@ function Controller:RefreshReceptionistData(index, roleId, viewId, isSpine2, sho
   end
   local showLive1 = not isVideo and not canShowSpine2 and live2D and viewCA.spineUrl ~= ""
   local showLive2 = not isVideo and canShowSpine2 and live2D and viewCA.spine2Url ~= ""
+  local spine2ListConfig = showLive2 and GetPosterGirlListConfig(viewCA.Spine2IdleListId)
+  local useSpine2IdleList = spine2ListConfig and (0 < #(spine2ListConfig.posterGirlIdleList or {}) or 0 < #(spine2ListConfig.posterGirlBtnList or {}))
   DataModel.showSpine2[index] = showLive2
   local showMoveBoolenWithoutSpine = viewCA.moveBoolen and viewCA.spineUrl == ""
   local show2D = not live2D and not showLive1 and not showLive2 and not isVideo or showMoveBoolenWithoutSpine
@@ -1125,12 +1151,13 @@ function Controller:RefreshReceptionistData(index, roleId, viewId, isSpine2, sho
   viewGroup.Viewport.Content.Group_PosterGirl.Btn_ChangeAnimation.click:SetActive(false)
   viewGroup.Viewport.Content.Group_PosterGirl.Btn_ChangeAnimation.click2:SetActive(false)
   viewGroup.Viewport.Content.Group_PosterGirl.Btn_ChangeAnimation.click3:SetActive(false)
-  viewGroup.Viewport.Content.Group_PosterGirl.Btn_ChangeAnimation2:SetActive(not isVideo and isSpine2 == 1)
+  viewGroup.Viewport.Content.Group_PosterGirl.Btn_ChangeAnimation2:SetActive(not isVideo and isSpine2 == 1 and not useSpine2IdleList)
   viewGroup.Viewport.Content.Group_PosterGirl.SpineAnimation_Character:SetActive(showLive1)
   viewGroup.Viewport.Content.Group_PosterGirl.Group_SpineAnimationAlpha:SetActive(showLive1)
   if showLive1 then
     local receptionistData = GetCurrentPosterGirlViewCA(viewId, index)
-    local idleName = GetPosterGirlDefaultIdleName(receptionistData)
+    local listConfig = GetPosterGirlListConfig(receptionistData.SpineIdleListId)
+    local idleName = GetPosterGirlDefaultIdleName(listConfig)
     local spineX = receptionistData.spineX
     local spineY = receptionistData.spineY
     local spineScale = receptionistData.spineScale
@@ -1138,12 +1165,17 @@ function Controller:RefreshReceptionistData(index, roleId, viewId, isSpine2, sho
     if receptionistData.spineFemale ~= "" and (PlayerData:GetUserInfo().gender or 1) == 0 then
       spineUrl = receptionistData.spineFemale
     end
-    DataModel.PosterGirlAnimState[index] = {receptionistData = receptionistData, idleName = idleName}
+    local state = {
+      receptionistData = receptionistData,
+      idleName = idleName,
+      listConfig = listConfig
+    }
+    DataModel.PosterGirlAnimState[index] = state
     viewGroup.Viewport.Content.Group_PosterGirl.SpineAnimation_Character:SetData(spineUrl, idleName)
     viewGroup.Viewport.Content.Group_PosterGirl.SpineAnimation_Character:SetLocalScale(Vector3(100 * spineScale, 100 * spineScale, 1))
     viewGroup.Viewport.Content.Group_PosterGirl.SpineSecondMode_Character:SetPrefab("")
     viewGroup.Viewport.Content.Group_PosterGirl.SpineAnimation_Character.transform.localPosition = Vector3(-370 + spineX, -1200 + spineY, 0)
-    self:SetupPosterGirlIdleState(index, receptionistData, idleName)
+    self:SetupPosterGirlIdleState(index, state)
     viewGroup.Viewport.Content.Group_PosterGirl.SpineAnimation_Character:SetAction(idleName, true, true)
     Controller.RefreshPosterGirlClickState(index)
   else
@@ -1154,13 +1186,25 @@ function Controller:RefreshReceptionistData(index, roleId, viewId, isSpine2, sho
   end
   viewGroup.Viewport.Content.Group_PosterGirl.SpineSecondMode_Character:SetActive(showLive2)
   if showLive2 then
-    viewGroup.Viewport.Content.Group_PosterGirl.SpineSecondMode_Character:SetPrefab(viewCA.spine2Url)
+    local spine2 = viewGroup.Viewport.Content.Group_PosterGirl.SpineSecondMode_Character
+    spine2:SetPrefab(viewCA.spine2Url)
     if viewCA.state2Overturn then
-      viewGroup.Viewport.Content.Group_PosterGirl.SpineSecondMode_Character:SetLocalScale(Vector3(-1, 1, 1))
+      spine2:SetLocalScale(Vector3(-1, 1, 1))
     else
-      viewGroup.Viewport.Content.Group_PosterGirl.SpineSecondMode_Character:SetLocalScale(Vector3(1, 1, 1))
+      spine2:SetLocalScale(Vector3(1, 1, 1))
     end
     viewGroup.Viewport.Content.Group_PosterGirl.SpineAnimation_Character:SetData("")
+    if useSpine2IdleList then
+      local state = {
+        idleName = GetPosterGirlDefaultIdleName(spine2ListConfig),
+        listConfig = spine2ListConfig,
+        isSpine2 = true
+      }
+      DataModel.PosterGirlAnimState[index] = state
+      spine2:SetAction(state.idleName, true, true)
+      self:SetupPosterGirlIdleState(index, state)
+      Controller.RefreshPosterGirlClickState(index)
+    end
   else
     viewGroup.Viewport.Content.Group_PosterGirl.SpineSecondMode_Character:SetPrefab("")
   end
@@ -2266,7 +2310,7 @@ local function PlayRoleSound(index, soundId, soundContent, cb)
   DataModel:GetNextSoundTime()
   View.timer:ReTimer(DataModel.nextDelay)
   View.Group_Common.Img_DialogBox:SetActive(true)
-  local content = soundContent
+  local content = FormatCrewLine(soundContent)
   View.Group_Common.Img_DialogBox.Txt_Dialog:SetText(content)
   local txtHeight = View.Group_Common.Img_DialogBox.Txt_Dialog:GetHeight()
   View.Group_Common.Img_DialogBox:SetHeight(txtHeight + 80)
@@ -4016,12 +4060,13 @@ function Controller.PosterGirlClickChangeAnimation(index)
   if not state or DataModel.PosterGirlChangeSpine then
     return
   end
-  if not state.clickAnim then
-    state.clickAnim = Controller.RandomClickAnim(index)
-  end
-  local isClick = PlayPosterGirlClick(index, state.clickAnim, state.idleName)
-  if isClick == true then
-    Controller:RefreshEffect(index, state.receptionistData)
+  if not state.isSpine2 then
+    if not state.clickAnim then
+      state.clickAnim = Controller.RandomClickAnim(index)
+    end
+    if PlayPosterGirlClick(index, state.clickAnim, state.idleName) then
+      Controller:RefreshEffect(index, state.receptionistData)
+    end
   end
   if PlayerData:GetHomeInfo().station_info.is_arrived == 2 or PlayerData:GetHomeInfo().station_info.is_arrived == 0 then
     Controller:RandomPlayRoleSound(index, false)

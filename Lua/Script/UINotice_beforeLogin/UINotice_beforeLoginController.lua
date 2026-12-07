@@ -102,10 +102,8 @@ function Controller:ImgPageJump(url, webUrl, jumpUrlId)
       CommonTips.OpenTips(b[1].txt)
       return
     end
-    Net:SendProto("shop.info", function(json)
-      UIManager:CloseSpecialUI("UI/Notice/Notice_beforeLogin")
-      UIManager:Open(url, Json.encode(json))
-    end)
+    UIManager:CloseSpecialUI("UI/Notice/Notice_beforeLogin")
+    UIManager:Open(url)
     return
   end
   if url == "UI/Mail/Mail" then

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "E7C909C89D932F28AC067BBB10EE299B1ED7D4395ABD2CF2D1B3F03E77C1F708",
+  "hash": "A8903DD566F1C4E7590176B9C4447D55BECC039523DCA0E86A3BCEFBE8E63E67",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134398061276789653,
+    "date": 134408538167433990,
     "etc": "factory=ExtractFactory"
   },
-  "count": 94,
+  "count": 95,
   "records": [
     {
       "id": 80500010,
@@ -2482,8 +2482,8 @@
       "mod": "抽角色配置",
       "isInformalData": false,
       "commodityId": 40200012,
-      "startTime": "2026-09-18 12:00:00",
-      "endTime": "2026-10-02 12:00:00",
+      "startTime": "2026-11-27 12:00:00",
+      "endTime": "2026-12-11 12:00:00",
       "type": "Pay",
       "isNewbie": false,
       "isActBanner": false,
@@ -5244,8 +5244,8 @@
       "mod": "抽角色配置",
       "isInformalData": false,
       "commodityId": 40200012,
-      "startTime": "2026-09-21 12:00:00",
-      "endTime": "2026-10-05 12:00:00",
+      "startTime": "2026-11-30 12:00:00",
+      "endTime": "2026-12-07 12:00:00",
       "type": "Pay",
       "isNewbie": false,
       "isActBanner": false,
@@ -9063,8 +9063,8 @@
       "mod": "抽角色配置",
       "isInformalData": false,
       "commodityId": 40200012,
-      "startTime": "2026-09-21 12:00:00",
-      "endTime": "2026-10-05 12:00:00",
+      "startTime": "2026-11-27 12:00:00",
+      "endTime": "2026-12-11 12:00:00",
       "type": "Pay",
       "isNewbie": false,
       "isActBanner": false,
@@ -13542,8 +13542,8 @@
       "mod": "抽角色配置",
       "isInformalData": false,
       "commodityId": 40200012,
-      "startTime": "2026-09-28 12:00:00",
-      "endTime": "2026-10-05 12:00:00",
+      "startTime": "2026-12-02 12:00:00",
+      "endTime": "2026-12-16 12:00:00",
       "type": "Pay",
       "isNewbie": false,
       "isActBanner": false,
@@ -17534,7 +17534,7 @@
           "id": 10001157
         }
       ],
-      "name": "placeholder",
+      "name": "Silent Recital of Stars - Hecate",
       "isRedPoint": true,
       "isActivaty": true,
       "group": "Activity",
@@ -17583,7 +17583,7 @@
           "y": -136.0
         }
       ],
-      "details": "<size=30><b>详情说明：</b></size>\\n\r<color=#FFB800>【静述群星-赫卡蒂】</color>属于<color=#FFB800>【异界招募】</color>。\\n\r本次<color=#FFB800>【静述群星-赫卡蒂】</color>结束后，角色<color=#FFB800>【赫卡蒂】</color>不会加入<color=#FFB800>【常驻招募】</color>。\\n\r<size=30><b>保底说明：</b></size>\\n\r在任意<color=#FFB800>【异界招募】</color>中，未获得<color=#FFE266>SSR</color>角色的累计招募次数会一直累计于当期<color=#FFB800>【异界招募】</color>中，同期<color=#FFB800>【异界招募】</color>的招募次数累计不互通，且与任意其他的招募累计次数相互独立，互不影响。当期<color=#FFB800>【异界招募】</color>结束后，未获得<color=#FFE266>SSR</color>角色的累计招募次数将不会继承至下期<color=#FFB800>【异界招募】</color>中。\\n\r在<color=#FFB800>【异界招募】</color>中，如果连续<color=#FFB800>50</color>次没有获得<color=#FFE266>SSR</color>角色，则之后每次招募获得<color=#FFE266>SSR</color>角色的概率将提升<color=#FFB800>3%</color>，直至获得<color=#FFE266>SSR</color>角色，之后获得<color=#FFE266>SSR</color>角色的概率将恢复到<color=#FFB800>2%</color>。最多<color=#FFB800>83</color>次招募必定能通过保底获得<color=#FFE266>SSR</color>角色。\\n\r在<color=#FFB800>【异界招募】</color>中，如果连续<color=#FFB800>9</color>次获得<color=#71CEFD>R</color>角色，则第<color=#FFB800>10</color>次必定获得<color=#E4B7FF>SR</color>角色或<color=#FFE266>SSR</color>角色。当前招募连续获得<color=#71CEFD>R</color>角色的招募次数不会继承至其他招募。\\n\\n\r<size=30><b>UP说明：</b></size>\\n\r当招募获得<color=#FFE266>SSR</color>角色时，有<color=#FFB800>50%</color>的概率为本期<color=#FFE266>SSR</color>概率提升角色<color=#FFB800>【赫卡蒂】</color>。若本次招募获得的<color=#FFE266>SSR</color>角色非本期<color=#FFE266>SSR</color>概率提升角色，则下次招募获得的<color=#FFE266>SSR</color>角色必定为本期<color=#FFE266>SSR</color>概率提升角色。\\n\\n\r<size=30><b>特殊说明：</b></size>\\n\r列车长每次招募时，将获得<color=#FFB800>1</color>个【履历情报】。\\n\r列车长在招募中获得已有角色时，每次将转化为<color=#FFB800>1</color>个该角色的【履历补充】，角色的【履历补充】可用于角色觉醒。列车长获得任一角色的【履历补充】累计达到<color=#FFB800>5</color>个后，之后获得的该角色的【履历补充】将按以下比例自动回收为【履历情报】：\\n\r<color=#FFB800>1</color>个<color=#71CEFD>R</color>角色的【履历补充】将被回收为<color=#FFB800>1</color>个【履历情报】\\n\r<color=#FFB800>1</color>个<color=#E4B7FF>SR</color>角色的【履历补充】将被回收为<color=#FFB800>3</color>个【履历情报】\\n\r<color=#FFB800>1</color>个<color=#FFE266>SSR</color>角色的【履历补充】将被回收为<color=#FFB800>10</color>个【履历情报】\\n\r列车长可使用【履历情报】在每个城市休息区中的黑月商店兑换道具。",
+      "details": "<size=30><b>Details:</b></size>\\n<color=#FFB800>[Silent Recital of Stars - Hecate]</color> belongs to <color=#FFB800>[Fissure Recruitment]</color>.\\nAfter the <color=#FFB800>[Silent Recital of Stars - Hecate]</color> event ends, the character <color=#FFB800>[Hecate]</color> will not be added to <color=#FFB800>[Regular Recruitment]</color>.\\n<size=30><b>Pity System:</b></size>\\nIn any <color=#FFB800>[Fissure Recruitment]</color>, if <color=#FFE266>SSR</color> character does not drop in current <color=#FFB800>[Fissure Recruitment]</color>. the pulls can’t be inherited to the other <color=#FFB800>[Fissure Recruitment]</color>. When the current <color=#FFB800>[Fissure Recruitment]</color> ends, the remaining pulls will not carry over to the next <color=#FFB800>[Fissure Recruitment]</color>.\\nIn <color=#FFB800>[Fissure Recruitment]</color>, if an <color=#FFE266>SSR</color> character does not drop within <color=#FFB800>50</color> consecutive pulls, the chance of obtaining an <color=#FFE266>SSR</color> increases by <color=#FFB800>3%</color> with each subsequent pull. Once obtaining SSR, the rate resets to <color=#FFB800>2%</color>. An <color=#FFE266>SSR</color> character is guaranteed within <color=#FFB800>83</color> pulls through the pity system.\\n\\nIn <color=#FFB800>[Fissure Recruitment]</color>, if you obtain <color=#71CEFD>R</color> characters for <color=#FFB800>9</color> consecutive pulls, the <color=#FFB800>10th</color> pull is guaranteed to drop an <color=#E4B7FF>SR</color> or <color=#FFE266>SSR</color> character. The pulls of <color=#71CEFD>R</color> characters will not carry over to other recruitment banners.\\n\\n<size=30><b>Rate-Up Details:</b></size>\\nWhen you obtain an <color=#FFE266>SSR</color> character, there is <color=#FFB800>50%</color> chance of being the rate-up <color=#FFE266>SSR</color>: <color=#FFB800>[Hecate]</color>. If the <color=#FFE266>SSR</color> character obtained is not the rate-up character of current banner, the next <color=#FFE266>SSR</color> is guaranteed to be the rate-up character.\\n\\n<size=30><b>Special Notes:</b></size>\\nConductors will receive <color=#FFB800>1</color> [Career Info] for each pull.\\nWhen Conductors obtain a character they already own, it will be converted into <color=#FFB800>1</color> [Career Detail] of that character, which can be used for Character Awakening. If the number of [Career Detail] has reached <color=#FFB800>5</color>. any additional [Career Detail] of that character will automatically be converted into [Career Info] at the following rates:\\n<color=#FFB800>1</color> [Career Detail] of <color=#71CEFD>R</color> character will be converted into <color=#FFB800>1</color> [Career Info].\\n<color=#FFB800>1</color> [Career Detail] of <color=#E4B7FF>SR</color> character will be converted into <color=#FFB800>3</color> [Career Info].\\n<color=#FFB800>1</color> [Career Detail] of <color=#FFE266>SSR</color> character will be converted into <color=#FFB800>10</color> [Career Info].\\nConductors can exchange [Career Info] for items at the Night Chains Shop in the rest area of each city.",
       "tryList": [
         {
           "levelId": 20102622,
@@ -17837,8 +17837,8 @@
       "mod": "抽角色配置",
       "isInformalData": false,
       "commodityId": 40200012,
-      "startTime": "2026-09-28 12:00:00",
-      "endTime": "2026-10-05 12:00:00",
+      "startTime": "2026-11-25 12:00:00",
+      "endTime": "2026-12-09 12:00:00",
       "type": "Pay",
       "isNewbie": false,
       "isActBanner": false,
@@ -18053,7 +18053,7 @@
           "y": 0.0
         }
       ],
-      "details": "<size=30><b>保底说明：</b></size>\\n\r\r在任意<color=#FFB800>【常驻招募】</color>、<color=#FFB800>【专列招募】</color>、<color=#FFB800>【主线招募】</color>、<color=#FFB800>【活动招募】</color>与<color=#FFB800>【定向招募】</color>中，未获得<color=#FFE266>SSR</color>角色的累计招募次数会一直累计于<color=#FFB800>【常驻招募】</color>、<color=#FFB800>【专列招募】</color>、<color=#FFB800>【主线招募】</color>、<color=#FFB800>【活动招募】</color>与<color=#FFB800>【定向招募】</color>中，招募次数保底互通。\\n\r\r在<color=#FFB800>【常驻招募】</color>、<color=#FFB800>【专列招募】</color>、<color=#FFB800>【主线招募】</color>、<color=#FFB800>【活动招募】</color>与<color=#FFB800>【定向招募】</color>中，如果连续<color=#FFB800>50</color>次没有获得<color=#FFE266>SSR</color>角色，则之后每次招募获得<color=#FFE266>SSR</color>角色的概率将提升<color=#FFB800>3%</color>，直至获得<color=#FFE266>SSR</color>角色，之后获得<color=#FFE266>SSR</color>角色的概率将恢复到<color=#FFB800>2%</color>。最多<color=#FFB800>83</color>次招募必定能通过保底获得<color=#FFE266>SSR</color>角色。\\n\r\r在<color=#FFB800>【常驻招募】</color>、<color=#FFB800>【专列招募】</color>、<color=#FFB800>【主线招募】</color>、<color=#FFB800>【活动招募】</color>与<color=#FFB800>【定向招募】</color>中，如果连续<color=#FFB800>9</color>次获得<color=#71CEFD>R</color>角色，则第<color=#FFB800>10</color>次必定获得<color=#E4B7FF>SR</color>角色或<color=#FFE266>SSR</color>角色。当前招募连续获得<color=#71CEFD>R</color>角色的招募次数不会继承至其他招募。\\n\\n\r\r<size=30><b>UP说明：</b></size>\\n\r\r当招募获得<color=#FFE266>SSR</color>角色时，有<color=#FFB800>50%</color>的概率为本期<color=#FFE266>SSR</color>概率提升角色<color=#FFB800>【陈书闲】</color>。若本次招募获得的<color=#FFE266>SSR</color>角色非本期<color=#FFE266>SSR</color>概率提升角色，则下次招募获得的<color=#FFE266>SSR</color>角色必定为本期<color=#FFE266>SSR</color>概率提升角色。\\n\\n\r\r<size=30><b>特殊说明：</b></size>\\n\r\r列车长每次招募时，将获得<color=#FFB800>1</color>个【履历情报】。\\n\r\r列车长在招募中获得已有角色时，每次将转化为<color=#FFB800>1</color>个该角色的【履历补充】，角色的【履历补充】可用于角色觉醒。列车长获得任一角色的【履历补充】累计达到<color=#FFB800>5</color>个后，之后获得的该角色的【履历补充】将按以下比例自动回收为【履历情报】：\\n\r\r<color=#FFB800>1</color>个<color=#71CEFD>R</color>角色的【履历补充】将被回收为<color=#FFB800>1</color>个【履历情报】\\n\r\r<color=#FFB800>1</color>个<color=#E4B7FF>SR</color>角色的【履历补充】将被回收为<color=#FFB800>3</color>个【履历情报】\\n\r\r<color=#FFB800>1</color>个<color=#FFE266>SSR</color>角色的【履历补充】将被回收为<color=#FFB800>10</color>个【履历情报】\\n\r\r列车长可使用【履历情报】在每个城市休息区中的黑月商店兑换道具。",
+      "details": "<size=30><b>Guarantee Rules:</b></size>\\nIn the <color=#FFB800>[Regular Recruit]</color>, <color=#FFB800>[Exclusive Recruit]</color>, <color=#FFB800>[Story Recruit]</color>, <color=#FFB800>[Event Recruit]</color>, and <color=#FFB800>[Targeted Recruit]</color>, the cumulative number of draws that you fail to obtain an <color=#FFE266>SSR</color> character will always be accumulated in the <color=#FFB800>[Regular Recruit]</color>, <color=#FFB800>[Exclusive Recruit]</color>, <color=#FFB800>[Story Recruit]</color>, <color=#FFB800>[Event Recruit]</color>, and <color=#FFB800>[Targeted Recruit]</color>, and the number of draws to trigger the Guarantee mechanism is shared.\\nIn the <color=#FFB800>[Regular Recruit]</color>, <color=#FFB800>[Exclusive Recruit]</color>, <color=#FFB800>[Story Recruit]</color>, <color=#FFB800>[Event Recruit]</color> and <color=#FFB800>[Targeted Recruit]</color>, if you fail to obtain an <color=#FFE266>SSR</color> character for <color=#FFB800>70</color> consecutive draws, the drop rate of obtaining an <color=#FFE266>SSR</color> character will increase by <color=#FFB800>10%</color> for each subsequent draw until you obtain an <color=#FFE266>SSR</color> character. After that, the drop rate of <color=#FFE266>SSR</color> characters will be reset to <color=#FFB800>2%</color>. In other words, you will always obtain an <color=#FFE266>SSR</color> character after a maximum of <color=#FFB800>80</color> draws.\\nIn the <color=#FFB800>[Regular Recruit]</color>, <color=#FFB800>[Exclusive Recruit]</color>, <color=#FFB800>[Story Recruit]</color>, <color=#FFB800>[Event Recruit]</color> and <color=#FFB800>[Targeted Recruit]</color>, if you obtain <color=#71CEFD>tier-R</color> characters <color=#FFB800>9</color> times in a row, your <color=#FFB800>10th</color> attempt will always grant you an <color=#E4B7FF>SR</color> or <color=#FFE266>SSR</color> character. The number of consecutive <color=#71CEFD>tier-R</color> characters obtained in each recruitment mode is not shared by other recruitment modes.\\n\\n<size=30><b>Featured Character:</b></size>\\nWhen you obtain an <color=#FFE266>SSR</color> character, there is a <color=#FFB800>50%</color> chance that the <color=#FFE266>SSR</color> character obtained is the featured character <color=#FFB800>[Chen Shuxian]</color>. If you obtain an <color=#FFE266>SSR</color> character other than the featured <color=#FFE266>SSR</color> character, your next <color=#FFE266>SSR</color> character obtained will always be the featured <color=#FFE266>SSR</color> character.\\n\\n<size=30><b>Special Notes:</b></size>\\nEach recruitment grants you <color=#FFB800>1</color> [Career Info].\\nWhenever you recruit a character that you already own, that character will be converted into <color=#FFB800>1</color> [Career Detail] for that character. A character's [Career Detail] can be used for character awakening. Once you have obtained a total of <color=#FFB800>5</color> [Career Detail] for any character, any subsequent [Career Detail] obtained for that character will be automatically converted into [Career Info] at the following ratio:\\nEvery <color=#FFB800>1</color> [Career Detail] of <color=#71CEFD>tier-R</color> characters will be converted into <color=#FFB800>1</color> [Career Info].\\nEvery <color=#FFB800>1</color> [Career Detail] of <color=#E4B7FF>tier-SR</color> characters will be converted into <color=#FFB800>3</color> [Career Info].\\nEvery <color=#FFB800>1</color> [Career Detail] of <color=#FFE266>tier-SSR</color> characters will be converted into <color=#FFB800>10</color> [Career Info].\\nYou can use [Career Info] to exchange for various items at the Night Chains Shop in the rest area in each city.",
       "tryList": [
         {
           "levelId": 20102385,
@@ -18072,8 +18072,8 @@
       "mod": "抽角色配置",
       "isInformalData": false,
       "commodityId": 40200012,
-      "startTime": "2026-09-11 12:00:00",
-      "endTime": "2026-09-18 12:00:00",
+      "startTime": "2026-11-30 12:00:00",
+      "endTime": "2026-12-07 12:00:00",
       "type": "Pay",
       "isNewbie": false,
       "isActBanner": false,
@@ -18241,8 +18241,8 @@
       ],
       "name": "placeholder",
       "isRedPoint": true,
-      "isActivaty": true,
-      "group": "Activity",
+      "isActivaty": false,
+      "group": "Permanent",
       "questId": 81000711,
       "imageBg": "UI/Dialog/Back/traffic_light",
       "spineBg": "RoleU3D/LH_Vostok_sp/LH_Vostok_sp",
@@ -20890,8 +20890,8 @@
       "mod": "抽角色配置",
       "isInformalData": false,
       "commodityId": 40200012,
-      "startTime": "2026-08-28 12:00:00",
-      "endTime": "2026-09-18 12:00:00",
+      "startTime": "2026-12-04 12:00:00",
+      "endTime": "2026-12-25 12:00:00",
       "type": "Pay",
       "isNewbie": false,
       "isActBanner": false,
@@ -21130,7 +21130,7 @@
       "startTime": "2022-07-31 00:00:00",
       "endTime": "",
       "type": "limitCapsule",
-      "replicateNum": 1,
+      "replicateNum": 2,
       "isLimitCapsuleNum": false,
       "dailyCapsuleNum": 0,
       "capsuleNumCeiling": 0,
@@ -21805,7 +21805,7 @@
       "buyNoY": -271.0,
       "buyNoIconPath": "UI/Home/HomeCapsle_Witches/full",
       "buyNoTxtColor": "#ECE1E0",
-      "oldCoinStoreId": 40300083,
+      "oldCoinStoreId": 40300170,
       "oldCoinStoreBtnPath": "UI/Home/HomeCapsle_Witches2/Btn_Open",
       "oldCoinStoreBtnX": -700.0,
       "oldCoinStoreBtnY": -328.0,
@@ -22069,8 +22069,8 @@
       "mod": "抽角色配置",
       "isInformalData": false,
       "commodityId": 40200012,
-      "startTime": "2026-09-18 12:00:00",
-      "endTime": "2026-10-16 12:00:00",
+      "startTime": "2026-11-26 12:00:00",
+      "endTime": "2027-01-06 12:00:00",
       "type": "Pay",
       "isNewbie": false,
       "isActBanner": false,
@@ -22229,7 +22229,7 @@
         }
       ],
       "tenSSRMax": 10,
-      "protectTag": 12602202,
+      "protectTag": 12602268,
       "protectCount": 50,
       "upList": [
         {
@@ -23240,6 +23240,241 @@
         }
       ],
       "adPath": "Environment/MapModel/003_Background/2D/Scroll_Ad/AD/2026/UpRedHood",
+      "adSerial": 10,
+      "anecdoteQuestId": -1,
+      "sort": 6
+    },
+    {
+      "id": 80500445,
+      "idCN": "卡池/07异界招募/联动-爱丽丝",
+      "mod": "抽角色配置",
+      "isInformalData": false,
+      "commodityId": 40200012,
+      "startTime": "2026-11-23 12:00:00",
+      "endTime": "2027-01-07 12:00:00",
+      "type": "Pay",
+      "isNewbie": false,
+      "isActBanner": false,
+      "duration": 0,
+      "costList": [
+        {
+          "count": 1,
+          "id": 11401334,
+          "num": 1
+        },
+        {
+          "count": 1,
+          "id": 11401333,
+          "num": 1
+        },
+        {
+          "count": 1,
+          "id": 11400007,
+          "num": 1
+        }
+      ],
+      "costTenList": [
+        {
+          "count": 10,
+          "id": 11401334,
+          "num": 10
+        },
+        {
+          "count": 10,
+          "id": 11401333,
+          "num": 10
+        },
+        {
+          "count": 10,
+          "id": 11400007,
+          "num": 10
+        }
+      ],
+      "freeCD": 0,
+      "closeNum": -1,
+      "firstReward": [],
+      "secondReward": [],
+      "newNormalList": [
+        {
+          "id": 80300016,
+          "weight": 88000,
+          "weightVAR": -2694
+        },
+        {
+          "id": 80300017,
+          "weight": 10000,
+          "weightVAR": -306
+        },
+        {
+          "id": 80306124,
+          "weight": 2000,
+          "weightVAR": 3000
+        }
+      ],
+      "tenList": [
+        {
+          "id": 10000055,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000068,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000335,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000063,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000071,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000153,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000389,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000300,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000064,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000047,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000052,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000110,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000387,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000112,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000053,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000101,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000124,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000270,
+          "num": 1,
+          "weight": 1
+        }
+      ],
+      "extraRewardsList": [
+        {
+          "id": 11400017,
+          "num": 1
+        }
+      ],
+      "tenSSRMax": 10,
+      "protectTag": 12602267,
+      "protectCount": 50,
+      "upList": [
+        {
+          "id": 10001534
+        }
+      ],
+      "name": "致爱丽丝-爱丽丝",
+      "isRedPoint": true,
+      "isActivaty": true,
+      "group": "Activity",
+      "questId": 81000711,
+      "imageBg": "",
+      "spineBg": "RoleU3D/LH_Alice_sp/LH_Alice_sp",
+      "spineX": -135.0,
+      "spineY": 65.0,
+      "tabName": "Fissure Recruit",
+      "tabPath": "UI/Gacha/BG/2026001/Alice_tab",
+      "animName": "anim5",
+      "imageList": [
+        {
+          "image": "UI/Gacha/BG/Paladi_mask1",
+          "scale": 1.0,
+          "x": 1030.0,
+          "y": 0.0
+        },
+        {
+          "image": "RolePlus/Alice/Full",
+          "scale": 0.9,
+          "x": 680.0,
+          "y": -210.0
+        },
+        {
+          "image": "UI/Gacha/BG/2026001/Alice_title",
+          "scale": 1.0,
+          "x": 50.0,
+          "y": -125.0
+        },
+        {
+          "image": "UI/Gacha/BG/com_mask01",
+          "scale": 1.0,
+          "x": 0.0,
+          "y": -354.0
+        }
+      ],
+      "titlePath": "UI/Gacha/BG/Slokai_up",
+      "titleX": -200.0,
+      "titleY": -330.0,
+      "titleName": "",
+      "btnList": [
+        {
+          "id": 10001534,
+          "x": 720.0,
+          "y": -200.0
+        }
+      ],
+      "details": "<size=30><b>详情说明：</b></size>\\n\r<color=#FFB800>【致爱丽丝-爱丽丝】</color>属于<color=#FFB800>【异界招募】</color>。\\n\r本次<color=#FFB800>【致爱丽丝-爱丽丝】</color>结束后，角色<color=#FFB800>【爱丽丝】</color>不会加入<color=#FFB800>【常驻招募】</color>。\\n\r<size=30><b>保底说明：</b></size>\\n\r在任意<color=#FFB800>【异界招募】</color>中，未获得<color=#FFE266>SSR</color>角色的累计招募次数会一直累计于当期<color=#FFB800>【异界招募】</color>中，同期<color=#FFB800>【异界招募】</color>的招募次数累计不互通，且与任意其他的招募累计次数相互独立，互不影响。当期<color=#FFB800>【异界招募】</color>结束后，未获得<color=#FFE266>SSR</color>角色的累计招募次数将不会继承至下期<color=#FFB800>【异界招募】</color>中。\\n\r在<color=#FFB800>【异界招募】</color>中，如果连续<color=#FFB800>50</color>次没有获得<color=#FFE266>SSR</color>角色，则之后每次招募获得<color=#FFE266>SSR</color>角色的概率将提升<color=#FFB800>3%</color>，直至获得<color=#FFE266>SSR</color>角色，之后获得<color=#FFE266>SSR</color>角色的概率将恢复到<color=#FFB800>2%</color>。最多<color=#FFB800>83</color>次招募必定能通过保底获得<color=#FFE266>SSR</color>角色。\\n\r在<color=#FFB800>【异界招募】</color>中，如果连续<color=#FFB800>9</color>次获得<color=#71CEFD>R</color>角色，则第<color=#FFB800>10</color>次必定获得<color=#E4B7FF>SR</color>角色或<color=#FFE266>SSR</color>角色。当前招募连续获得<color=#71CEFD>R</color>角色的招募次数不会继承至其他招募。\\n\\n\r<size=30><b>UP说明：</b></size>\\n\r当招募获得<color=#FFE266>SSR</color>角色时，有<color=#FFB800>50%</color>的概率为本期<color=#FFE266>SSR</color>概率提升角色<color=#FFB800>【爱丽丝】</color>。若本次招募获得的<color=#FFE266>SSR</color>角色非本期<color=#FFE266>SSR</color>概率提升角色，则下次招募获得的<color=#FFE266>SSR</color>角色必定为本期<color=#FFE266>SSR</color>概率提升角色。\\n\\n\r<size=30><b>特殊说明：</b></size>\\n\r列车长每次招募时，将获得<color=#FFB800>1</color>个【履历情报】。\\n\r列车长在招募中获得已有角色时，每次将转化为<color=#FFB800>1</color>个该角色的【履历补充】，角色的【履历补充】可用于角色觉醒。列车长获得任一角色的【履历补充】累计达到<color=#FFB800>5</color>个后，之后获得的该角色的【履历补充】将按以下比例自动回收为【履历情报】：\\n\r<color=#FFB800>1</color>个<color=#71CEFD>R</color>角色的【履历补充】将被回收为<color=#FFB800>1</color>个【履历情报】\\n\r<color=#FFB800>1</color>个<color=#E4B7FF>SR</color>角色的【履历补充】将被回收为<color=#FFB800>3</color>个【履历情报】\\n\r<color=#FFB800>1</color>个<color=#FFE266>SSR</color>角色的【履历补充】将被回收为<color=#FFB800>10</color>个【履历情报】\\n\r列车长可使用【履历情报】在每个城市休息区中的黑月商店兑换道具。",
+      "tryList": [
+        {
+          "levelId": 20103032,
+          "x": -280.0,
+          "y": -444.5
+        }
+      ],
+      "adPath": "Environment/MapModel/003_Background/2D/Scroll_Ad/AD/2026/UpAlice",
       "adSerial": 10,
       "anecdoteQuestId": -1,
       "sort": 6

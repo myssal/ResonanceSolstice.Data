@@ -51,6 +51,7 @@ local WitchesShop = {
       }
     }
   },
+  Img_Title = nil,
   Txt_ = nil
 }
 return WitchesShop

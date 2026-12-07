@@ -358,6 +358,9 @@ function DataModel.GetLeftListRedState(id)
     data = activeList[index]
   end
   local activityCfg = PlayerData:GetFactoryData(data.id, "ActivityFactory")
+  if activityCfg.mod == "\228\184\150\231\149\140BOSS" then
+    return DataModel.GetTagTimeIsActive(index) and PlayerData.HasClaimableWorldBossReward(id)
+  end
   if activityCfg.countDownMax > 0 then
     local closeRedState = DataModel.GetActivityCloseDownState(data.id, index)
     if closeRedState then
@@ -454,9 +457,6 @@ function DataModel.GetLeftListRedState(id)
   end
   if id == 86000096 then
     return FastBattleDataModel.GetMainActivityRedDotState()
-  end
-  if id == 86000117 then
-    return PlayerData.GetWorldBossRedDotState(id)
   end
   if id == 86000067 then
     return require("UIIronSagaActivity/UIIronSagaActivityController").PanelRedDotStatus(id)

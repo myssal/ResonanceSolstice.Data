@@ -20,24 +20,7 @@ function Controller.RefreshBossItem(onlyRefreshHp)
 end
 
 function Controller.RefreshRedDot()
-  local data = PlayerData.ServerData.all_activities.ing[tostring(DataModel.activityId)]
-  local hasReward = false
-  for k, v in pairs(data.world_bosses) do
-    local bossCfg = PlayerData:GetFactoryData(k)
-    local maxRewardCount = #bossCfg.bossRewardList
-    local canRecvCount = 0
-    local curBossHpPercent = v.hp / bossCfg.bossHp
-    for i = maxRewardCount, 1, -1 do
-      if curBossHpPercent <= bossCfg.bossRewardList[i].ratio then
-        canRecvCount = i
-        break
-      end
-    end
-    if canRecvCount > #data.boss[k].received then
-      hasReward = true
-      break
-    end
-  end
+  local hasReward = not DataModel.awaitingBossInfo and PlayerData.HasClaimableWorldBossReward(DataModel.activityId)
   View.Btn_Reward.Img_Red:SetActive(hasReward)
 end
 
@@ -291,12 +274,28 @@ function Controller.TryStartBattle(id)
   UIManager:Open("UI/Squads/Squads", Json.encode(status))
 end
 
-function Controller.RefreshPanel()
+function Controller.RefreshPanel(onRefreshed)
+  local activityId = DataModel.activityId
   Net:SendProto("activity.get_boss_info", function(json)
-    PlayerData.ServerData.all_activities.ing[tostring(DataModel.activityId)] = json.activity
-    PlayerData.ServerData.all_activities.ing[tostring(DataModel.activityId)].world_bosses = json.world_bosses
-    Controller.RefreshBossItem(true)
-  end, DataModel.activityId)
+    if DataModel.activityId ~= activityId or not UIManager:IsPanelOpened("UI/Activity/ActivityWorldBoss/WorldBoss") then
+      return
+    end
+    if not json.activity or not next(json.world_bosses or {}) then
+      View.Btn_Reward.Img_Red:SetActive(false)
+      return
+    end
+    json.activity.world_bosses = json.world_bosses
+    PlayerData.ServerData.all_activities.ing[tostring(activityId)] = json.activity
+    if DataModel.awaitingBossInfo then
+      DataModel.awaitingBossInfo = false
+      Controller.ShowPanel()
+    else
+      Controller.RefreshBossItem(true)
+    end
+    if onRefreshed then
+      onRefreshed(activityId)
+    end
+  end, activityId)
 end
 
 return Controller

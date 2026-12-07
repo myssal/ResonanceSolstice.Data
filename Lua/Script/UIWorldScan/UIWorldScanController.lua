@@ -342,17 +342,7 @@ function Controller:StartScan()
   for k, v in pairs(polluteConfig.scanCostList) do
     if PlayerData:GetGoodsById(v.id).num < (v.num or 0) then
       local function callback()
-        local json = {}
-        
-        json.shops = PlayerData.ServerData.shops
-        json.shopId = 80305469
-        if PlayerData.RechargeGoods == nil then
-          Net:SendProto("shop.info", function(json)
-            UIManager:Open("UI/Store/Store", Json.encode(json))
-          end)
-        else
-          UIManager:Open("UI/Store/Store", Json.encode(json))
-        end
+        UIManager:Open("UI/Store/Store", Json.encode({shopId = 80305469}))
       end
       
       CommonTips.OnPrompt(80612104, nil, nil, callback)

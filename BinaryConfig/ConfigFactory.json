@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "9BC562763BB1BE5F61A6F60B4B329D0B58A0ACA0DCCD7932EBF86D7ACD4014E5",
+  "hash": "20B37C19F47EFA9681B0BEB6899A357BADE1F030A78E05F4AF61D7044556E230",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447757801811,
+    "date": 134408537964520161,
     "etc": "factory=ConfigFactory"
   },
   "count": 106,
@@ -2338,6 +2338,11 @@
           "kind": 1
         },
         {
+          "count": 2,
+          "id": 82500160,
+          "kind": 1
+        },
+        {
           "count": 1,
           "id": 82500158,
           "kind": 2
@@ -2735,6 +2740,11 @@
           "replicateNum": 1
         },
         {
+          "id": 12602268,
+          "num": 50,
+          "replicateNum": 1
+        },
+        {
           "id": 12602222,
           "num": 50,
           "replicateNum": 1
@@ -2746,6 +2756,11 @@
         },
         {
           "id": 12602256,
+          "num": 50,
+          "replicateNum": 1
+        },
+        {
+          "id": 12602267,
           "num": 50,
           "replicateNum": 1
         }
@@ -23282,6 +23297,9 @@
           "id": 11401328
         },
         {
+          "id": 11401338
+        },
+        {
           "id": 11400354
         },
         {
@@ -26356,6 +26374,48 @@
       "activityTimeList": [
         {
           "countDownMax": 3,
+          "endTime": "2026-12-31 12:00:00",
+          "id": 86000440,
+          "isCompleteBottom": false,
+          "isCountDown": false,
+          "isShow": true,
+          "name": 80612988,
+          "png": "UI/Activity/BS/tab",
+          "showUI": "UI/Activity/BS/BSActivity",
+          "sort": 0,
+          "startTime": "2026-11-16 12:00:00",
+          "tag": 12602258
+        },
+        {
+          "countDownMax": 3,
+          "endTime": "2026-12-31 04:59:00",
+          "id": 86000453,
+          "isCompleteBottom": false,
+          "isCountDown": false,
+          "isShow": true,
+          "name": 80613016,
+          "png": "UI/Activity/ActivitySignIn/BS/tab",
+          "showUI": "",
+          "sort": 0,
+          "startTime": "2026-11-24 05:00:00",
+          "tag": 12601103
+        },
+        {
+          "countDownMax": 3,
+          "endTime": "2026-12-31 12:00:00",
+          "id": 86000431,
+          "isCompleteBottom": false,
+          "isCountDown": false,
+          "isShow": true,
+          "name": 80611358,
+          "png": "UI/Activity/Tab/tab_worldbossmla",
+          "showUI": "UI/Activity/ActivityWorldBoss/ActivityWorldBoss",
+          "sort": 0,
+          "startTime": "2026-11-16 12:00:00",
+          "tag": 12601815
+        },
+        {
+          "countDownMax": 3,
           "endTime": "2030-01-01 00:00:00",
           "id": 86000003,
           "isCompleteBottom": true,
@@ -26412,31 +26472,17 @@
         },
         {
           "countDownMax": 3,
-          "endTime": "2026-12-31 12:00:00",
-          "id": 86000440,
+          "endTime": "2027-01-09 04:59:00",
+          "id": 86000384,
           "isCompleteBottom": false,
           "isCountDown": false,
           "isShow": true,
-          "name": 80612988,
-          "png": "UI/Activity/BS/tab",
-          "showUI": "UI/Activity/BS/BSActivity",
+          "name": 80612783,
+          "png": "UI/Activity/Tab/tab_witches2",
+          "showUI": "UI/Witches/Witches2/ActivityMain/WitchsActivityMain",
           "sort": 0,
-          "startTime": "2026-11-16 12:00:00",
-          "tag": 12602258
-        },
-        {
-          "countDownMax": 3,
-          "endTime": "2026-12-31 12:00:00",
-          "id": 86000431,
-          "isCompleteBottom": false,
-          "isCountDown": false,
-          "isShow": true,
-          "name": 80611358,
-          "png": "UI/Activity/Tab/tab_worldbossmla",
-          "showUI": "UI/Activity/ActivityWorldBoss/ActivityWorldBoss",
-          "sort": 0,
-          "startTime": "2026-11-16 12:00:00",
-          "tag": 12601815
+          "startTime": "2026-11-26 05:00:00",
+          "tag": 12601669
         },
         {
           "countDownMax": 3,
@@ -26465,6 +26511,20 @@
           "sort": 0,
           "startTime": "2026-10-12 12:00:01",
           "tag": 12601876
+        },
+        {
+          "countDownMax": 3,
+          "endTime": "2027-01-09 12:00:00",
+          "id": 86000401,
+          "isCompleteBottom": false,
+          "isCountDown": false,
+          "isShow": true,
+          "name": 80612864,
+          "png": "UI/Activity/Tab/Tab_Turntable08",
+          "showUI": "UI/Activity/ActivityTurntable/ActivityTurntable",
+          "sort": 0,
+          "startTime": "2026-11-30 12:00:00",
+          "tag": 12601942
         },
         {
           "countDownMax": 3,
@@ -26526,6 +26586,20 @@
           "countDownMax": 3,
           "endTime": "2026-12-31 12:00:00",
           "id": 86000436,
+          "isCompleteBottom": false,
+          "isCountDown": false,
+          "isShow": false,
+          "name": -1,
+          "png": "",
+          "showUI": "",
+          "sort": 0,
+          "startTime": "2026-11-16 12:00:00",
+          "tag": 12601908
+        },
+        {
+          "countDownMax": 3,
+          "endTime": "2026-12-31 12:00:00",
+          "id": 86000438,
           "isCompleteBottom": false,
           "isCountDown": false,
           "isShow": false,
@@ -30133,7 +30207,13 @@
       "nameEN": "BannerConfig",
       "bannerList": [
         {
+          "id": 80500445
+        },
+        {
           "id": 80500438
+        },
+        {
+          "id": 80500420
         },
         {
           "id": 80500209
@@ -30149,9 +30229,6 @@
         },
         {
           "id": 80500426
-        },
-        {
-          "id": 80500420
         },
         {
           "id": 80500402

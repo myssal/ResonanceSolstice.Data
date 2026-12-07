@@ -36,6 +36,7 @@ local MiniGameBSRank = {
         self = nil,
         Img_Oneself = nil,
         Img_AvatarFrame = nil,
+        Img_Avatar = nil,
         Img_Divider = nil,
         Txt_Order = nil,
         Txt_Name = nil,
@@ -43,6 +44,12 @@ local MiniGameBSRank = {
       }
     },
     Txt_Empty = nil,
+    Group_MyRank = {
+      self = nil,
+      Img_BG = nil,
+      Txt_Label = nil,
+      Txt_Value = nil
+    },
     Txt_Message = nil
   }
 }

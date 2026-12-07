@@ -135,7 +135,7 @@ local ViewFunction = {
           for k, v in pairs(DataModel.RightChooseConsumeEquip) do
             if v.eid ~= "" then
               if PlayerData:GetFactoryData(v.eid) then
-                PlayerData:GetGoodsById(v.eid).num = PlayerData:GetGoodsById(v.eid).num - 1
+                PlayerData:ConsumeGoods(v.eid, 1)
                 if PlayerData:GetGoodsById(v.eid).num == 0 then
                   PlayerData:GetItems()[v.eid] = nil
                 end

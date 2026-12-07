@@ -643,14 +643,8 @@ function Controller:TrySetProductPlant()
     for k, v in pairs(costList) do
       local totalCost = v.num * count * table.count(DataModel.SelectPosIndex)
       if not TradeDataModel.InTravel and TradeDataModel.EndCity == 83000017 then
-        local trainNum = PlayerData:GetGoodsById(v.id).num
-        if 0 < trainNum and totalCost <= trainNum then
-          totalCost = 0
-          PlayerData:GetGoodsById(v.id).num = trainNum - v.num * count * table.count(DataModel.SelectPosIndex) > 0 and trainNum - v.num * count * table.count(DataModel.SelectPosIndex) or 0
-        else
-          totalCost = totalCost - trainNum
-          PlayerData:GetGoodsById(v.id).num = 0
-        end
+        local trainNum = math.max(0, PlayerData:GetGoodsById(v.id).num)
+        totalCost = totalCost - PlayerData:ConsumeGoods(v.id, math.min(trainNum, totalCost))
       end
       if 0 < totalCost then
         local rawMaterialData = PlayerData.ServerData.user_prison_info.raw_material[tostring(v.id)]

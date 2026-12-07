@@ -104,16 +104,9 @@ local ViewFunction = {
   WorldBoss_Group_CommonTopLeft_Btn_Help_Click = function(btn, str)
   end,
   WorldBoss_Btn_Reward_Click = function(btn, str)
-    Net:SendProto("activity.get_boss_info", function(json)
-      if json.world_bosses == nil or table.count(json.world_bosses) <= 0 then
-        return
-      end
-      PlayerData.ServerData.all_activities.ing[tostring(DataModel.activityId)] = json.activity
-      PlayerData.ServerData.all_activities.ing[tostring(DataModel.activityId)].world_bosses = json.world_bosses
-      UIManager:Open("UI/Activity/ActivityWorldBoss/WorldBossReward", Json.encode({
-        activityId = DataModel.activityId
-      }))
-    end, DataModel.activityId)
+    Controller.RefreshPanel(function(activityId)
+      UIManager:Open("UI/Activity/ActivityWorldBoss/WorldBossReward", Json.encode({activityId = activityId}))
+    end)
   end,
   WorldBoss_Group_DetailNormal_Btn_Return_Click = function(btn, str)
     View.Group_DetailNormal:SetActive(false)

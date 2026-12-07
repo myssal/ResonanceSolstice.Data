@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-11-20 15:28:17
+#this file was auto generated in 2026-12-04 18:28:40
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -1546,6 +1546,8 @@ ui/activity/activitysignin/1.5anniversary/title
 ui/activity/activitysignin/1.5anniversary/translatejpuiactivityactivitysignin1.5anniversaryatlas
 ui/activity/activitysignin/allsaintsday/title
 ui/activity/activitysignin/allsaintsday/translatejpuiactivityactivitysigninallsaintsdayatlas
+ui/activity/activitysignin/bs/title-ch
+ui/activity/activitysignin/bs/translatejpuiactivityactivitysigninbsatlas
 ui/activity/activitysignin/fire2nd/title-ch
 ui/activity/activitysignin/fire2nd/translatejpuiactivityactivitysigninfire2ndatlas
 ui/activity/activitysignin/goldweek/title-ch
@@ -1580,6 +1582,8 @@ ui/activity/activitysignin/witchespark/translatejpuiactivityactivitysigninwitche
 ui/activity/activityworldboss/images/activityworldboss_logo
 ui/activity/activityworldboss/images/translatejpuiactivityactivityworldbossimagesatlas
 ui/activity/activityworldboss/images/worldbossreward_bg_logo
+ui/activity/activityworldboss/images_new/translatejpuiactivityactivityworldbossimages_newatlas
+ui/activity/activityworldboss/images_new/worldboss_level_reward_btn2
 ui/activity/anecdote/title
 ui/activity/anecdote/translatejpuiactivityanecdoteatlas
 ui/activity/anniversary/main/logo
@@ -1592,6 +1596,7 @@ ui/activity/blacktea/main/translatejpuiactivityblackteamainatlas
 ui/activity/blacktea/stage/icon_all
 ui/activity/blacktea/stage/icon_individual
 ui/activity/blacktea/stage/translatejpuiactivityblackteastageatlas
+ui/activity/bs/activity/alicelevel
 ui/activity/bs/activity/cardpack
 ui/activity/bs/activity/gaonan
 ui/activity/bs/activity/jiandna
@@ -1828,6 +1833,9 @@ ui/bp_quest/season31/translatejpuibp_questseason31atlas
 ui/bp_quest/season32/store_big_battlepass
 ui/bp_quest/season32/tittle
 ui/bp_quest/season32/translatejpuibp_questseason32atlas
+ui/bp_quest/season33/battlepass
+ui/bp_quest/season33/tittle
+ui/bp_quest/season33/translatejpuibp_questseason33atlas
 ui/bp_quest/season4/tittle
 ui/bp_quest/season4/translatejpuibp_questseason4atlas
 ui/bp_quest/season6/tittle
@@ -2089,6 +2097,7 @@ ui/gacha/bg/2026/ruby_title
 ui/gacha/bg/2026/teresa_tltle
 ui/gacha/bg/2026/translatejpuigachabg2026atlas
 ui/gacha/bg/2026001/akatsuki_title
+ui/gacha/bg/2026001/alice_title
 ui/gacha/bg/2026001/atfa_title
 ui/gacha/bg/2026001/emilie_logo
 ui/gacha/bg/2026001/ftdg_title

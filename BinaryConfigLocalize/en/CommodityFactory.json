@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "8A8334C6B88F02EFE62EE639277A3D29E4F07E5539876179F856EE6AE76866D3",
+  "hash": "036785D4994C573CCC9754BF4B6617DDC1685D5E740ACD07756D0750CFC36C25",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447898807045,
+    "date": 134408538129427874,
     "etc": "factory=CommodityFactory"
   },
-  "count": 2071,
+  "count": 2073,
   "records": [
     {
       "id": 40200012,
@@ -84238,7 +84238,7 @@
       "idCN": "09活动/林间呓语/代币-限定抽卡券",
       "mod": "商品",
       "isInformalData": false,
-      "commodityName": "placeholder",
+      "commodityName": "Hecate Recruit Protocol",
       "commodityView": "Item\\item\\Small\\onepull6",
       "quality": "Golden",
       "commodityItemList": [
@@ -85558,7 +85558,7 @@
       "idCN": "12乱斗竞技/头像-赫卡蒂",
       "mod": "商品",
       "isInformalData": false,
-      "commodityName": "Stay Tuned",
+      "commodityName": "乱斗化身·赫卡蒂",
       "commodityView": "Item/RoleProfile/FightGift_Hecate",
       "quality": "Golden",
       "commodityItemList": [
@@ -101878,7 +101878,7 @@
     },
     {
       "id": 40202069,
-      "idCN": "09活动/箱庭内外/代币-限定抽卡券",
+      "idCN": "09活动/箱庭内外/代币-限定抽卡券1",
       "mod": "商品",
       "isInformalData": false,
       "commodityName": "“森林之外”特别招募协议",
@@ -102574,6 +102574,118 @@
       "discountVariable": 0,
       "purchase": true,
       "purchaseNum": 1,
+      "firstGifts": false,
+      "firstGiftsNum": 0,
+      "commodityFunction": "",
+      "isPurchaseLv": false,
+      "purchaseLvInit": 1,
+      "purchaseLvMax": 30,
+      "purchaseLvSpace": 2,
+      "purchaseLvNum": 2,
+      "isChange": false,
+      "oneTimeMax": 50,
+      "iconPath": "",
+      "isTime": false,
+      "startTime": "",
+      "endTime": "",
+      "isRefresh": false,
+      "initTime": "",
+      "refreshDay": 10,
+      "limitBuyType": "Forever",
+      "isSpecial": false,
+      "isBuyCondition": false,
+      "stationCondition": -1,
+      "repGradeCondition": 0,
+      "gradeCondition": 0,
+      "furnitureCondition": -1,
+      "gradeRefresh": 0,
+      "isTriggerTime": false,
+      "continueTime": 0,
+      "extraGiveList": [],
+      "prisonGradeCondition": 0
+    },
+    {
+      "id": 40202082,
+      "idCN": "15扭蛋币兑换/魔女2扭蛋币",
+      "mod": "商品",
+      "isInformalData": false,
+      "commodityName": "BCRL Coin",
+      "commodityView": "Item/item/Small/gold",
+      "quality": "Golden",
+      "commodityItemList": [
+        {
+          "id": 11400001,
+          "num": 100000
+        }
+      ],
+      "commodityNum": 1,
+      "moneyList": [
+        {
+          "correspondPrice": -1,
+          "moneyID": 11401337,
+          "moneyNum": 1
+        }
+      ],
+      "monetaryView": "Item/item/monopolyMedal",
+      "discountVariable": 0,
+      "purchase": false,
+      "purchaseNum": 5,
+      "firstGifts": false,
+      "firstGiftsNum": 0,
+      "commodityFunction": "",
+      "isPurchaseLv": false,
+      "purchaseLvInit": 1,
+      "purchaseLvMax": 30,
+      "purchaseLvSpace": 2,
+      "purchaseLvNum": 2,
+      "isChange": false,
+      "oneTimeMax": 10,
+      "iconPath": "",
+      "isTime": false,
+      "startTime": "",
+      "endTime": "",
+      "isRefresh": false,
+      "initTime": "",
+      "refreshDay": 10,
+      "limitBuyType": "Forever",
+      "isSpecial": false,
+      "isBuyCondition": false,
+      "stationCondition": -1,
+      "repGradeCondition": 0,
+      "gradeCondition": 0,
+      "furnitureCondition": -1,
+      "gradeRefresh": 0,
+      "isTriggerTime": false,
+      "continueTime": 0,
+      "extraGiveList": [],
+      "prisonGradeCondition": 0
+    },
+    {
+      "id": 40202083,
+      "idCN": "09活动/箱庭内外/代币-限定抽卡券2",
+      "mod": "商品",
+      "isInformalData": false,
+      "commodityName": "“夜空的神秘”特别招募协议",
+      "commodityView": "Item\\item\\Small\\onepull5",
+      "quality": "Golden",
+      "commodityItemList": [
+        {
+          "id": 11401324,
+          "num": 1
+        }
+      ],
+      "commodityNum": 1,
+      "moneyList": [
+        {
+          "correspondPrice": -1,
+          "moneyID": 11401339,
+          "moneyNum": 200
+        }
+      ],
+      "monetaryView": "Item/item/2026/jyz180",
+      "discountVariable": 0,
+      "purchase": true,
+      "purchaseNum": 10,
       "firstGifts": false,
       "firstGiftsNum": 0,
       "commodityFunction": "",

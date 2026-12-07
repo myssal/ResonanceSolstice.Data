@@ -14,7 +14,9 @@ local function label(key)
 end
 
 local function message(key)
-  View.Group_Panel.Txt_Message:SetText(key and label(key) or "")
+  local panel = View.Group_Panel
+  panel.Txt_Message:SetText(key and label(key) or "")
+  panel.Group_MyRank.self:SetActive(key == nil)
 end
 
 function Controller.Init(params)
@@ -24,10 +26,13 @@ function Controller.Init(params)
   D.rows, D.cache, D.loading = {}, {}, false
   D.rankId, D.config = Network.GetRank(D.params.bossId)
   local p = View.Group_Panel
+  message(nil)
+  p.Group_MyRank.Txt_Value:SetText(GetText(80601253))
   p.Group_Stats.Group_Total.Txt_Value:SetText("--")
   p.Group_Stats.Group_Personal.Txt_Value:SetText("--")
   p.Txt_Empty:SetActive(false)
-  p.ScrollGrid_List.grid.self:SetDataCount(C.rank.minimumRows)
+  p.ScrollGrid_List.grid.self:SetDataCount(0)
+  p.ScrollGrid_List.grid.self:RefreshAllElement()
   if D.config then
     Controller.Request(true)
   else
@@ -81,14 +86,18 @@ function Controller.Request(first)
       p.Group_Stats.Group_Total.Txt_Value:SetText(integerText(json.total_hit_count))
     end
     if first or json.my_rank then
-      p.Group_Stats.Group_Personal.Txt_Value:SetText(integerText(json.my_rank and json.my_rank.val or 0))
+      local personal = json.my_rank or {}
+      personal = personal["miniGameBSCount:forever"] or personal
+      local rank = tonumber(personal.rank) or 0
+      p.Group_MyRank.Txt_Value:SetText(0 < rank and integerText(rank) or GetText(80601253))
+      p.Group_Stats.Group_Personal.Txt_Value:SetText(integerText(personal.val))
     end
     if GameData.state and GameData.rankId == D.rankId then
       GameData.ApplyRank(json)
     end
     p.Txt_Empty:SetActive(false)
     message(nil)
-    local count = math.max(C.rank.minimumRows, #D.rows + (D.cache.has_more and 1 or 0))
+    local count = #D.rows + (D.cache.has_more and 1 or 0)
     p.ScrollGrid_List.grid.self:SetDataCount(count)
     p.ScrollGrid_List.grid.self:RefreshAllElement()
     if first then
@@ -99,6 +108,13 @@ end
 
 function Controller.SetRow(element, index)
   local row = D.rows[index]
+  local avatarId = row and tonumber(row.avatar)
+  local photo = avatarId and 0 < avatarId and PlayerData:GetFactoryData(avatarId, "ProfilePhotoFactory")
+  local path = photo and photo.imagePath
+  element.Img_Avatar:SetActive(path and path ~= "")
+  if path and path ~= "" then
+    element.Img_Avatar:SetSprite(path)
+  end
   element.Img_Oneself:SetActive(row ~= nil and row.uid == PlayerData:GetUserInfo().uid)
   element.Txt_Order:SetText(integerText(row and row.rank or index))
   element.Txt_Name:SetText(row and (row.role_name or "") or "")

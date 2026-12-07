@@ -41,13 +41,14 @@ local ViewFunction = {
       return
     end
     local pondCfg = PlayerData:GetFactoryData(str, "PondFactory")
-    for i, v in pairs(pondCfg.adItem) do
-      if PlayerData:GetGoodsById(v.id).num < v.num then
+    local costs = {}
+    for _, item in pairs(pondCfg.adItem) do
+      local required = (costs[item.id] or 0) + item.num
+      if required > PlayerData:GetGoodsById(item.id).num then
         CommonTips.OpenTips(80600488)
         return
-      else
-        PlayerData.ServerData.items[tostring(v.id)].num = PlayerData.ServerData.items[tostring(v.id)].num - v.num
       end
+      costs[item.id] = required
     end
     local homeConfig = PlayerData:GetFactoryData(99900014, "ConfigFactory")
     if PosClickHandler.GetCoachDirtyPercent() < homeConfig.cleantwo then
@@ -58,6 +59,7 @@ local ViewFunction = {
       return
     end
     Net:SendProto("station.attract_psg", function(json)
+      PlayerData:RefreshUseItems(costs)
       PlayerData.SolicitData.magazineSendNum = PlayerData.SolicitData.magazineSendNum - 1
       CommonTips.OpenFlierSendSuccess(json.passenger, json.furniture, 1)
     end, "magazine", DataModel.selectSendStationId, nil, nil, str)

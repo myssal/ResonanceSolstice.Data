@@ -34,6 +34,11 @@ local ViewFunction = {
     end
   end,
   BuyGiftTips_Btn_Sale_Click = function(btn, str)
+    local window = DataModel.Data.saleWindow
+    if window and not require("UIStore/UIStoreDataModel").IsGiftWindowActive(window) then
+      CommonTips.OpenTips(80601523)
+      return
+    end
     View.self:CloseUI()
     if DataModel.isEnough == false then
       CommonTips.OpenTips(80601070)

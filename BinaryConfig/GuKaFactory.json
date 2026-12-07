@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "615B7184419F17366AE6903C1385F90B91FE792B7E28486ED10355271150197E",
+  "hash": "228B79CC560F8B5FD72CFF4E828E27E291FE792B7E28486ED10355271150197E",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448071288256,
+    "date": 134408538331172024,
     "etc": "factory=GuKaFactory"
   },
   "count": 76,
@@ -3059,7 +3059,7 @@
       "HoleList": [],
       "skillList": [
         {
-          "skillId": 12305113
+          "skillId": 12305316
         }
       ],
       "upgradeCostList": [
@@ -4009,7 +4009,7 @@
       "HoleList": [],
       "skillList": [
         {
-          "skillId": 12305115
+          "skillId": 12305318
         }
       ],
       "upgradeCostList": [
@@ -4068,7 +4068,7 @@
       "HoleList": [],
       "skillList": [
         {
-          "skillId": 12305114
+          "skillId": 12305317
         }
       ],
       "upgradeCostList": [
@@ -4127,7 +4127,7 @@
       "HoleList": [],
       "skillList": [
         {
-          "skillId": 12305116
+          "skillId": 12305319
         }
       ],
       "upgradeCostList": [
@@ -4186,7 +4186,7 @@
       "HoleList": [],
       "skillList": [
         {
-          "skillId": 12305117
+          "skillId": 12305320
         }
       ],
       "upgradeCostList": [

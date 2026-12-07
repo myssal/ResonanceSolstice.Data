@@ -2,126 +2,48 @@ local View = require("UIDepot/UIDepotView")
 local DataModel = require("UIDepot/UIDepotDataModel")
 local CommonItem = require("Common/BtnItem")
 local Controller = require("UIDepot/UIDepotController")
-
-local function SetDepotFilter(index, value)
-  if PlayerData.DepotFilter == nil then
-    PlayerData.DepotFilter = {}
-  end
-  PlayerData.DepotFilter[index] = value
-end
-
-local StateEnum = {
+local pendingFilters
+local stateButtons = {
   [0] = "Btn_All",
   "Btn_S01",
   "Btn_S02"
 }
 
-local function switchType(index)
-  local Group_Type = View.Group_Filter.Group_Type
-  if index ~= 0 or not DataModel.FilterType[index] then
-    DataModel.FilterType[index] = not DataModel.FilterType[index]
+local function refreshFilterSelection()
+  local panel = View.Group_Filter
+  local types, rarities, states = pendingFilters[1], pendingFilters[2], pendingFilters[3]
+  panel.Group_Type.Btn_All.Img_Select:SetActive(types[0])
+  for i = 1, #types do
+    panel.Group_Type.StaticGrid_Type.grid[i].Btn_Type.Img_Select:SetActive(types[i])
   end
-  local len = #DataModel.FilterType
-  if DataModel.FilterType[0] then
-    for i = 1, len do
-      DataModel.FilterType[i] = false
-    end
-  else
-    local isAll = true
-    local isAntiAll = true
-    for i = 1, len do
-      isAll = isAll and DataModel.FilterType[i]
-      isAntiAll = isAntiAll and not DataModel.FilterType[i]
-    end
-    if isAll or isAntiAll then
-      DataModel.FilterType[0] = true
-      for i = 1, len do
-        DataModel.FilterType[i] = false
-      end
-    else
-      DataModel.FilterType[0] = false
-    end
+  panel.Group_Rarity.Btn_All.Img_Select:SetActive(rarities[0])
+  for i = 1, #rarities do
+    panel.Group_Rarity.StaticGrid_Rarity.grid[i].Btn_Rarity.Img_Select:SetActive(rarities[i])
   end
-  for i = 0, len do
-    if i == 0 then
-      Group_Type.Btn_All.Img_Select:SetActive(DataModel.FilterType[i])
-    else
-      Group_Type.StaticGrid_Type.grid[i].Btn_Type.Img_Select:SetActive(DataModel.FilterType[i])
-    end
+  for i = 0, #states do
+    panel.Group_State[stateButtons[i]].Img_Select:SetActive(states[i])
   end
-  SetDepotFilter(1, DataModel.FilterType)
 end
 
-local function switchRarity(index)
-  local Group_Rarity = View.Group_Filter.Group_Rarity
-  if index ~= 0 or not DataModel.FilterRarity[index] then
-    DataModel.FilterRarity[index] = not DataModel.FilterRarity[index]
-  end
-  local len = #DataModel.FilterRarity
-  if DataModel.FilterRarity[0] then
-    for i = 1, len do
-      DataModel.FilterRarity[i] = false
-    end
-  else
-    local isAll = true
-    local isAntiAll = true
-    for i = 1, len do
-      isAll = isAll and DataModel.FilterRarity[i]
-      isAntiAll = isAntiAll and not DataModel.FilterRarity[i]
-    end
-    if isAll or isAntiAll then
-      DataModel.FilterRarity[0] = true
-      for i = 1, len do
-        DataModel.FilterRarity[i] = false
+local function toggleFilter(options, index)
+  if 0 < index then
+    options[index] = not options[index]
+    local selected = 0
+    for i = 1, #options do
+      if options[i] then
+        selected = selected + 1
       end
-    else
-      DataModel.FilterRarity[0] = false
     end
-  end
-  for i = 0, len do
-    if i == 0 then
-      Group_Rarity.Btn_All.Img_Select:SetActive(DataModel.FilterRarity[i])
-    else
-      Group_Rarity.StaticGrid_Rarity.grid[i].Btn_Rarity.Img_Select:SetActive(DataModel.FilterRarity[i])
-    end
-  end
-  SetDepotFilter(2, DataModel.FilterRarity)
-end
-
-local function switchState(index)
-  local Group_State = View.Group_Filter.Group_State
-  if index ~= 0 or not DataModel.FilterState[index] then
-    DataModel.FilterState[index] = not DataModel.FilterState[index]
-  end
-  local len = #DataModel.FilterState
-  if DataModel.FilterState[0] then
-    for i = 1, len do
-      DataModel.FilterState[i] = false
-    end
+    options[0] = selected == 0 or selected == #options
   else
-    local isAll = true
-    local isAntiAll = true
-    for i = 1, len do
-      isAll = isAll and DataModel.FilterState[i]
-      isAntiAll = isAntiAll and not DataModel.FilterState[i]
-    end
-    if isAll or isAntiAll then
-      DataModel.FilterState[0] = true
-      for i = 1, len do
-        DataModel.FilterState[i] = false
-      end
-    else
-      DataModel.FilterState[0] = false
+    options[0] = true
+  end
+  if options[0] then
+    for i = 1, #options do
+      options[i] = false
     end
   end
-  for i = 0, len do
-    if i == 0 then
-      Group_State.Btn_All.Img_Select:SetActive(DataModel.FilterState[i])
-    else
-      Group_State[StateEnum[i]].Img_Select:SetActive(DataModel.FilterState[i])
-    end
-  end
-  SetDepotFilter(3, DataModel.FilterState)
+  refreshFilterSelection()
 end
 
 local ViewFunction = {
@@ -151,7 +73,20 @@ local ViewFunction = {
   end,
   Depot_Group_TopRight_Btn_Screen_Click = function(btn, str)
     UIManager:LoadSplitPrefab(View, "UI/Depot/Depot", "Group_Filter")
-    View.Group_Filter.self:SetActive(true)
+    local panel = View.Group_Filter
+    pendingFilters = Clone({
+      DataModel.FilterType,
+      DataModel.FilterRarity,
+      DataModel.FilterState
+    })
+    local typeGrid = panel.Group_Type.StaticGrid_Type.grid.self
+    typeGrid:SetDataCount(#DataModel.EquipType)
+    typeGrid:RefreshAllElement()
+    local rarityGrid = panel.Group_Rarity.StaticGrid_Rarity.grid.self
+    rarityGrid:SetDataCount(#DataModel.FilterRarity)
+    rarityGrid:RefreshAllElement()
+    refreshFilterSelection()
+    panel.self:SetActive(true)
   end,
   Depot_Group_TopRight_Btn_Time_Click = function(btn, str)
     Controller:FilterRefresh(EnumDefine.Sort.Time)
@@ -176,7 +111,7 @@ local ViewFunction = {
     View.Group_Filter.self:SetActive(false)
   end,
   Depot_Group_Filter_Group_Type_Btn_All_Click = function(btn, str)
-    switchType(0)
+    toggleFilter(pendingFilters[1], 0)
   end,
   Depot_Group_Filter_Group_Type_StaticGrid_Type_SetGrid = function(element, elementIndex)
     local index = tonumber(elementIndex)
@@ -185,11 +120,10 @@ local ViewFunction = {
     element.Btn_Type.Txt_Name:SetText(data.name)
   end,
   Depot_Group_Filter_Group_Type_StaticGrid_Type_Group_BtnType_Btn_Type_Click = function(btn, str)
-    DataModel.FilterType[0] = false
-    switchType(tonumber(str))
+    toggleFilter(pendingFilters[1], tonumber(str))
   end,
   Depot_Group_Filter_Group_Rarity_Btn_All_Click = function(btn, str)
-    switchRarity(0)
+    toggleFilter(pendingFilters[2], 0)
   end,
   Depot_Group_Filter_Group_Rarity_StaticGrid_Rarity_SetGrid = function(element, elementIndex)
     local index = tonumber(elementIndex)
@@ -199,21 +133,20 @@ local ViewFunction = {
     Btn_Rarity.Img_Name:SetActive(true)
   end,
   Depot_Group_Filter_Group_Rarity_StaticGrid_Rarity_Group_BtnRarity_Btn_Rarity_Click = function(btn, str)
-    DataModel.FilterRarity[0] = false
-    switchRarity(tonumber(str))
+    toggleFilter(pendingFilters[2], tonumber(str))
   end,
   Depot_Group_Filter_Group_State_Btn_All_Click = function(btn, str)
-    switchState(0)
+    toggleFilter(pendingFilters[3], 0)
   end,
   Depot_Group_Filter_Group_State_Btn_S01_Click = function(btn, str)
-    DataModel.FilterState[0] = false
-    switchState(1)
+    toggleFilter(pendingFilters[3], 1)
   end,
   Depot_Group_Filter_Group_State_Btn_S02_Click = function(btn, str)
-    DataModel.FilterState[0] = false
-    switchState(2)
+    toggleFilter(pendingFilters[3], 2)
   end,
   Depot_Group_Filter_Btn_OK_Click = function(btn, str)
+    DataModel.FilterType, DataModel.FilterRarity, DataModel.FilterState = pendingFilters[1], pendingFilters[2], pendingFilters[3]
+    PlayerData.DepotFilter = pendingFilters
     View.Group_Filter.self:SetActive(false)
     Controller:Refresh(true)
     Controller:FilterButtonType()
@@ -454,16 +387,25 @@ local ViewFunction = {
     local info = DataModel.Now_List[elementIndex]
     CommonItem:SetItem(element, {
       id = info.id,
-      num = info.server.num
+      num = info.num or info.server.num
     })
-    element.Btn_Item:SetClickParam(info.id)
+    local remainDay = (not info.limitedData or not info.limitedData.remainDay) and info.remainTime and math.ceil(info.remainTime / 86400)
+    element.Img_TimeLeft:SetActive(remainDay ~= nil)
+    if remainDay then
+      element.Img_TimeLeft.Txt_:SetText(string.format(GetText(80601882), remainDay))
+    end
+    element.Btn_Item:SetClickParam(tostring(elementIndex))
   end,
   Depot_Group_Key_ScrollGrid_Item_Group_Item_Btn_Item_Click = function(btn, str)
-    local params = {
-      itemId = tonumber(str),
-      type = EnumDefine.OpenTip.Depot
-    }
-    CommonTips.OpenItem(params)
+    local info = DataModel.Now_List[tonumber(str)]
+    if info then
+      CommonTips.OpenItem({
+        itemId = info.id,
+        type = EnumDefine.OpenTip.Depot,
+        limitedTimeData = info.limitedData,
+        saleData = PlayerData:GetSaleItem(info.id, EnumDefine.Depot.Item)
+      })
+    end
   end,
   Depot_Group_Equipment_ScrollGrid_Equipment_SetGrid = function(element, elementIndex)
     element.Group_Equipment.Btn_Item:SetClickParam(elementIndex)

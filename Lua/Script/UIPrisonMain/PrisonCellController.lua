@@ -5,6 +5,9 @@ function Controller.InitScene()
   PrisonData.curCellRoomPlaceId = 81500009
   local stationPlace = PlayerData:GetFactoryData(81500009, "HomeStationPlaceFactory")
   HomeStationStoreManager:Create(stationPlace.resId, stationPlace.id)
+  local camera = HomeManager.cam.homeCamera
+  local effectLayer = CS.UnityEngine.LayerMask.NameToLayer("Effect")
+  camera.cullingMask = camera.cullingMask & ~(1 << effectLayer)
   local coachCA = PlayerData:GetFactoryData(stationPlace.resId, "HomeCoachFactory")
   HomeStationStoreManager:Load(coachCA.defaultTemplate)
   for i, v in pairs(stationPlace.npcList) do

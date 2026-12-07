@@ -633,6 +633,9 @@ local ViewFunction = {
   end,
   Store_Group_RecommendStore_Btn_Recommend_Click = function(btn, str)
     local row = DataModel.RecommendList[DataModel.RecommedIndex]
+    if not row then
+      return
+    end
     local urlPath
     if GameSetting.platform == "Android" then
       urlPath = row.andPath
@@ -678,6 +681,42 @@ local ViewFunction = {
       return
     end
     if row.type == "Buy" then
+      if row.giftShopId then
+        if not DataModel:ShopIsActive(row.id, row.giftShopId) then
+          CommonTips.OpenTips(80601523)
+          return
+        end
+        local tabId = DataModel.GetGiftTabId(row.giftShopId)
+        if not tabId then
+          return
+        end
+        DataModel.RefreshState = 1
+        Controller.ChooseTopList(DataModel.GetStoreIndexByShopId(tabId))
+        local items, labelIndex = DataModel:JunmpStorePageData(tabId, tonumber(row.id))
+        local shop = DataModel.Now_ShopList
+        if not shop or tostring(shop.id) ~= tostring(row.giftShopId) then
+          return
+        end
+        local isSkinStore = shop.showUI == "Group_SkinPreStore"
+        if labelIndex then
+          if isSkinStore then
+            Controller:ClickGroupSkinLabelElement(labelIndex, true)
+          else
+            Controller:ClickGroupGiftGroupLabelElement(labelIndex, true)
+          end
+        end
+        for index, item in ipairs(items) do
+          if item.id == tonumber(row.id) then
+            if isSkinStore then
+              Controller:ClickSkinPreStoreGroupNewGiftElement(nil, index)
+            else
+              Controller:ClickGiftStoreGroupGiftElement(nil, index)
+            end
+            return
+          end
+        end
+        return
+      end
       DataModel.RefreshState = 1
       if row.isLock then
         CommonTips.OpenTips(80601023)

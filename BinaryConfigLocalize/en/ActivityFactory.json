@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "2793DEA1E9335793F816133635DBA1A4C3978C24EFDCDFDB7DC9735409914BB7",
+  "hash": "5E4FD82C3CF95144553A578FDBAE08C1339B1D30BD6FB4EEFD4F3CA47E6EDDED",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448052207883,
+    "date": 134408538311338408,
     "etc": "factory=ActivityFactory"
   },
-  "count": 129,
+  "count": 131,
   "records": [
     {
       "id": 86000001,
@@ -13111,6 +13111,9 @@
       "showResidueUI": "",
       "openTipsType": "normal",
       "showOpenTipsUI": "",
+      "GroupName": "",
+      "videoPath": "",
+      "poolId": -1,
       "isJoin": false,
       "isOnly": -1,
       "questId": -1,
@@ -13133,6 +13136,9 @@
       "isClearPersonalQuest": false,
       "allScheduleRefreshTime": 60,
       "rewardPreviewList": [],
+      "URDColor": "FFFFFF",
+      "RColor": "FFFFFF",
+      "RDColor": "FFFFFF",
       "activityStoreList": [],
       "bannerList": [],
       "bannerCapsuleList": [],
@@ -14612,10 +14618,10 @@
       "countDownMax": -1,
       "adShowTime": 7,
       "isTime": true,
-      "startTime": "2026-09-20 12:00:01",
-      "endTime": "2026-10-16 04:59:00",
-      "rewardEndTime": "2026-10-21 04:59:00",
-      "replicateNum": 1,
+      "startTime": "2026-11-26 12:00:00",
+      "endTime": "2027-01-06 04:59:00",
+      "rewardEndTime": "2027-01-09 04:59:00",
+      "replicateNum": 2,
       "isClearCurrency": false,
       "clearCurrencyList": [],
       "isClearAllQuest": false,
@@ -14832,12 +14838,18 @@
       ],
       "rankingReward": [
         {
-          "id": 80309821,
+          "id": 80306958,
           "rank": 500
         }
       ],
       "rankingMail": 80801121,
-      "itemConvert": []
+      "itemConvert": [
+        {
+          "newItemId": 11401337,
+          "oldItemId": 11401272,
+          "ratio": 1.0
+        }
+      ]
     },
     {
       "id": 86000385,
@@ -15829,10 +15841,10 @@
       "countDownMax": -1,
       "adShowTime": 7,
       "isTime": false,
-      "startTime": "2026-09-18 12:00:00",
-      "endTime": "2026-10-16 12:00:00",
+      "startTime": "2026-11-30 12:00:00",
+      "endTime": "2027-01-09 12:00:00",
       "rewardEndTime": "",
-      "replicateNum": 1,
+      "replicateNum": 2,
       "isClearCurrency": false,
       "clearCurrencyList": [],
       "isClearAllQuest": false,
@@ -17130,7 +17142,9 @@
       "isGoldLevel": false,
       "joinGetItem": [],
       "signChallengeActivityId": 86000436,
-      "signBattleActivityId": -1
+      "signBattleActivityId": 86000438,
+      "signBattle2ActivityId": -1,
+      "signBattle3ActivityId": -1
     },
     {
       "id": 86000436,
@@ -17237,6 +17251,235 @@
       ],
       "signBattleTimeExtra": 5,
       "signBattleExtract": 80500438,
+      "videoHttp": "",
+      "joinGetItem": [],
+      "rankingReward": [
+        {
+          "id": 80304118,
+          "rank": 2000
+        }
+      ],
+      "rankingMail": 80801209,
+      "signChallengeActivityId": -1,
+      "signBattleActivityId": -1
+    },
+    {
+      "id": 86000453,
+      "idCN": "活动签到/开启箱庭签到",
+      "mod": "活动签到",
+      "isInformalData": false,
+      "name": "开启箱庭签到",
+      "showUI": "Group_ActivitySignIn",
+      "bgPath": "UI/Activity/ActivitySignIn/BS/bg",
+      "bgColor": "FFFFFF",
+      "npcId": -1,
+      "helpId": -1,
+      "voiceActivity": -1,
+      "correspondingCity": [],
+      "correspondingBuild": [],
+      "openLv": 1,
+      "openTradeLv": 0,
+      "showResidueUI": "",
+      "openTipsType": "normal",
+      "showOpenTipsUI": "",
+      "GroupName": "",
+      "videoPath": "",
+      "poolId": -1,
+      "isJoin": false,
+      "isOnly": -1,
+      "questId": -1,
+      "taskIndex": 0,
+      "unlockTips": -1,
+      "isTriggerTime": false,
+      "putTime": -1,
+      "continueTime": -1,
+      "closeTime": -1,
+      "countDownMax": -1,
+      "adShowTime": 7,
+      "isTime": true,
+      "startTime": "2026-11-24 05:00:00",
+      "endTime": "2026-12-31 04:59:00",
+      "rewardEndTime": "2026-12-31 04:59:00",
+      "replicateNum": 1,
+      "isClearCurrency": false,
+      "clearCurrencyList": [],
+      "isClearAllQuest": false,
+      "isClearPersonalQuest": false,
+      "allScheduleRefreshTime": 60,
+      "rewardPreviewList": [],
+      "URDColor": "FFFFFF",
+      "RColor": "FFFFFF",
+      "RDColor": "FFFFFF",
+      "activityStoreList": [],
+      "bannerList": [],
+      "bannerCapsuleList": [],
+      "giftList": [],
+      "joinPlotId": -1,
+      "joinQuestId": -1,
+      "city": -1,
+      "activityCardPack": -1,
+      "signIcon": "",
+      "timeLineColor": "FFECAF",
+      "titleColor": "FFFFFF",
+      "daySignedColor": "903023",
+      "daySignColor": "EFCA7B",
+      "dayAligningType": "4",
+      "dayTxtY": 295,
+      "dayTxtSize": 100,
+      "signedBG": "UI/Activity/ActivitySignIn/BS/SignedBG",
+      "signBG": "UI/Activity/ActivitySignIn/BS/UnSignBG",
+      "claimedIcon": "UI/Activity/ActivitySignIn/Icon-Lucency",
+      "unClaimedIcon": "UI/Activity/ActivitySignIn/Icon-Lucency",
+      "notTimeBtn": "",
+      "signBtn": "",
+      "signedBtn": "",
+      "notTimeBottom": "UI/Activity/ActivitySignIn/Icon-Lucency",
+      "signBottom": "UI/Activity/ActivitySignIn/Icon-Lucency",
+      "signedBottom": "UI/Activity/ActivitySignIn/Icon-Lucency",
+      "signMask": "UI/Activity/ActivitySignIn/BS/Mask",
+      "rewardBG": "UI/Activity/ActivitySignIn/BS/SignItem",
+      "rewardSBG": "UI/Activity/ActivitySignIn/BS/SignItem",
+      "rewardNotBG": "UI/Activity/ActivitySignIn/BS/SignItem",
+      "isNew": true,
+      "setType": "1",
+      "unSignInColor": "554331",
+      "signColor": "ffffff",
+      "signedColor": "b3b3b3",
+      "signTitleAboveC": -1,
+      "signTitleBottomC": -1,
+      "signTitleAboveE": -1,
+      "signTitleBottomE": -1,
+      "signTitleImg": "UI/Activity/ActivitySignIn/BS/title-ch",
+      "ImgX": -100,
+      "ImgY": 0,
+      "timeImgX": -160,
+      "timeImgY": -260,
+      "signBgImg": "UI/Activity/ActivitySignIn/BS/SignBG",
+      "signIconImg": "UI/Activity/ActivitySignIn/Icon-Lucency",
+      "isIconOpen": false,
+      "isBtnContentOpen": true,
+      "timeLineBG": "UI/Activity/ActivitySignIn/BS/Time",
+      "isBtnIcon": false,
+      "btnBottomY": -260,
+      "btnBottomTxtSize": 28,
+      "timeColor": "ffffff",
+      "joinLimit": 0,
+      "isSkip": true,
+      "btnList": [
+        {
+          "id": 80500445,
+          "x": -550.0,
+          "y": 302.5
+        }
+      ],
+      "joinGetItem": [],
+      "signinId": 40100052
+    },
+    {
+      "id": 86000438,
+      "idCN": "签到挑战/爱丽丝试用活动",
+      "mod": "登录解锁挑战",
+      "isInformalData": false,
+      "name": "",
+      "showUI": "",
+      "bgPath": "",
+      "bgColor": "FFFFFF",
+      "npcId": -1,
+      "helpId": -1,
+      "voiceActivity": 30000859,
+      "correspondingCity": [],
+      "correspondingBuild": [],
+      "openLv": 1,
+      "openTradeLv": 0,
+      "showResidueUI": "",
+      "openTipsType": "normal",
+      "showOpenTipsUI": "",
+      "GroupName": "",
+      "videoPath": "",
+      "poolId": -1,
+      "isJoin": false,
+      "isOnly": -1,
+      "questId": -1,
+      "taskIndex": 0,
+      "unlockTips": -1,
+      "isTriggerTime": false,
+      "putTime": -1,
+      "continueTime": -1,
+      "closeTime": -1,
+      "countDownMax": -1,
+      "adShowTime": 7,
+      "isTime": false,
+      "startTime": "2026-11-16 12:00:00",
+      "endTime": "2026-12-31 12:00:00",
+      "rewardEndTime": "2026-12-31 12:00:00",
+      "replicateNum": 1,
+      "isClearCurrency": false,
+      "clearCurrencyList": [],
+      "isClearAllQuest": false,
+      "isClearPersonalQuest": false,
+      "allScheduleRefreshTime": 60,
+      "rewardPreviewList": [],
+      "URDColor": "FFFFFF",
+      "RColor": "FFFFFF",
+      "RDColor": "FFFFFF",
+      "activityStoreList": [],
+      "bannerList": [],
+      "bannerCapsuleList": [],
+      "giftList": [],
+      "joinPlotId": -1,
+      "joinQuestId": -1,
+      "activityRankList": [
+        {
+          "id": 84300075
+        }
+      ],
+      "activityRewardRankList": [
+        {
+          "id": 84300075
+        }
+      ],
+      "city": -1,
+      "activityCardPack": -1,
+      "signBattleUI": "UI/Activity/ActivitySignBattle/SignBattleLevelAlice",
+      "isCloseReward": false,
+      "isDynamicEndTime": false,
+      "needRegisterTime": "",
+      "signBattleLimitLv": 999,
+      "signBattleInitLevel": 8,
+      "signLevelList": [
+        {
+          "id": 20103028
+        },
+        {
+          "id": 20103030
+        },
+        {
+          "id": 20103026
+        },
+        {
+          "id": 20103024
+        },
+        {
+          "id": 20103031
+        },
+        {
+          "id": 20103025
+        },
+        {
+          "id": 20103029
+        },
+        {
+          "id": 20103027
+        }
+      ],
+      "signBattleRewards": [
+        {
+          "id": 82601601,
+          "num": 1
+        }
+      ],
+      "signBattleTimeExtra": 5,
+      "signBattleExtract": 80500445,
       "videoHttp": "",
       "joinGetItem": [],
       "rankingReward": [

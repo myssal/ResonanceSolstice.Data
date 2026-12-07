@@ -33,6 +33,7 @@ local Luabehaviour = {
     end
     DataModel.RefreshActivityData()
     Controller:Init(id)
+    Controller:RequestWorldBossInfo()
     if DataModel.ActivitySignNextRefreshTimeStamp > 0 then
       View.timer = Timer.New(1, function()
         if DataModel.ActivitySignNextRefreshTimeStamp > 0 then

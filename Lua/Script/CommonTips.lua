@@ -504,24 +504,8 @@ function CommonTips.OpenConvertTips(data, yesFuc)
 end
 
 function CommonTips.OpenStoreBuy(isMoveEnergyOpen)
-  local json = {}
-  json.shops = PlayerData.ServerData.shops
-  json.shopId = 80300003
-  if PlayerData.RechargeGoods == nil then
-    Net:SendProto("shop.info", function(json)
-      if isMoveEnergyOpen then
-        json.shopId = 80300323
-        json.isMoveEnergyOpen = true
-      end
-      UIManager:Open("UI/Store/Store", Json.encode(json))
-    end)
-    return
-  end
-  if isMoveEnergyOpen then
-    json.shopId = 80300323
-    json.isMoveEnergyOpen = true
-  end
-  UIManager:Open("UI/Store/Store", Json.encode(json))
+  local shopId = isMoveEnergyOpen and 80300323 or 80300003
+  UIManager:Open("UI/Store/Store", Json.encode({shopId = shopId, isMoveEnergyOpen = isMoveEnergyOpen}))
 end
 
 function CommonTips.OpenBreakSuccessTip(list)
@@ -623,6 +607,16 @@ function CommonTips.OpenRoleResonanceSuccess(RoleData, CA, id)
   list.id = id
   list.RoleCA = CA
   UIManager:Open("UI/CharacterInfo/Group_ResonanceSuccess", Json.encode(list))
+end
+
+function CommonTips.GetRoleSkillIntensifyPreviewDesc(skill)
+  local value = skill.minAttrSN
+  if skill.isPercent then
+    value = ClearFollowZero(value * 100, 3) .. "%"
+  else
+    value = ClearFollowZero(value, 3)
+  end
+  return string.format(skill.description, value)
 end
 
 function CommonTips.OpenRoleResonanceSkillSuccess(data, level)

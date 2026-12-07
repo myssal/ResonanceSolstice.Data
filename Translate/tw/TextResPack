@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-11-20 15:28:19
+#this file was auto generated in 2026-12-04 18:28:42
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -1444,6 +1444,8 @@ ui/activity/activitysignin/1.5anniversary/title
 ui/activity/activitysignin/1.5anniversary/translatetwuiactivityactivitysignin1.5anniversaryatlas
 ui/activity/activitysignin/allsaintsday/title
 ui/activity/activitysignin/allsaintsday/translatetwuiactivityactivitysigninallsaintsdayatlas
+ui/activity/activitysignin/bs/title-ch
+ui/activity/activitysignin/bs/translatetwuiactivityactivitysigninbsatlas
 ui/activity/activitysignin/fire2nd/title-ch
 ui/activity/activitysignin/fire2nd/translatetwuiactivityactivitysigninfire2ndatlas
 ui/activity/activitysignin/goldweek/title-ch
@@ -1489,6 +1491,7 @@ ui/activity/blacktea/main/translatetwuiactivityblackteamainatlas
 ui/activity/blacktea/stage/icon_all
 ui/activity/blacktea/stage/icon_individual
 ui/activity/blacktea/stage/translatetwuiactivityblackteastageatlas
+ui/activity/bs/activity/alicelevel
 ui/activity/bs/activity/cardpack
 ui/activity/bs/activity/gaonan
 ui/activity/bs/activity/jiandna
@@ -1706,6 +1709,9 @@ ui/bp_quest/season31/translatetwuibp_questseason31atlas
 ui/bp_quest/season32/store_big_battlepass
 ui/bp_quest/season32/tittle
 ui/bp_quest/season32/translatetwuibp_questseason32atlas
+ui/bp_quest/season33/battlepass
+ui/bp_quest/season33/tittle
+ui/bp_quest/season33/translatetwuibp_questseason33atlas
 ui/bp_quest/season4/tittle
 ui/bp_quest/season4/translatetwuibp_questseason4atlas
 ui/bp_quest/season5/tittle
@@ -1718,6 +1724,10 @@ ui/bp_quest/season8/tittle
 ui/bp_quest/season8/translatetwuibp_questseason8atlas
 ui/bp_quest/season9/tittle
 ui/bp_quest/season9/translatetwuibp_questseason9atlas
+ui/bp_quest/season_ikara/store_big_battlepassikara
+ui/bp_quest/season_ikara/tittle
+ui/bp_quest/season_ikara/translatetwuibp_questseason_ikaraatlas
+ui/bp_quest/season_ikara/translatetwuibp_questseason_ikarastore_big_battlepassikaraatlas
 ui/bp_quest/season_redhood/store_big_battlepass
 ui/bp_quest/season_redhood/tittle
 ui/bp_quest/season_redhood/translatetwuibp_questseason_redhoodatlas
@@ -1953,6 +1963,7 @@ ui/gacha/bg/2026/ruby_title
 ui/gacha/bg/2026/teresa_tltle
 ui/gacha/bg/2026/translatetwuigachabg2026atlas
 ui/gacha/bg/2026001/akatsuki_title
+ui/gacha/bg/2026001/alice_title
 ui/gacha/bg/2026001/atfa_title
 ui/gacha/bg/2026001/emilie_logo
 ui/gacha/bg/2026001/ftdg_title

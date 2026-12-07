@@ -60,7 +60,7 @@ local ViewFunction = {
     if buyNum == 1 then
       Net:SendProto("monopoly.grid_shop_buy", function(json)
         data.num = data.num - 1
-        PlayerData:GetGoodsById(data.moneyId).num = PlayerData:GetGoodsById(data.moneyId).num - data.price
+        PlayerData:ConsumeGoods(data.moneyId, data.price)
         View.StaticGrid_BuffList.grid.self:RefreshAllElement()
         monopolyDataModel.AddBackItemNum(data.id, 1)
         View.Img_Livia.Img_Des.Group_ItemNum.Txt_Own:SetText(monopolyDataModel.GetAllItemsCount())
@@ -149,7 +149,7 @@ local ViewFunction = {
       monopolyDataModel.AddBackItemNum(data.id, DataModel.selectNum)
       View.Group_BuyTips:SetActive(false)
       data.num = data.num - DataModel.selectNum
-      PlayerData:GetGoodsById(data.moneyId).num = PlayerData:GetGoodsById(data.moneyId).num - data.price * DataModel.selectNum
+      PlayerData:ConsumeGoods(data.moneyId, data.price * DataModel.selectNum)
       View.StaticGrid_BuffList.grid.self:RefreshAllElement()
       View.Img_Livia.Img_Des.Group_ItemNum.Txt_Own:SetText(monopolyDataModel.GetAllItemsCount())
       showItem(data.id, DataModel.selectNum)

@@ -519,6 +519,20 @@ function Controller:RefreshPlot()
   end
 end
 
+function Controller:RequestWorldBossInfo()
+  for _, row in ipairs(DataModel.LeftList) do
+    if row.activeCA.mod == "\228\184\150\231\149\140BOSS" and not row.isCountDownNow and not row.isShowLvNow and not row.isTaskNow and not row.isShowTradeLvNow and PlayerData:GetActivityData(row.id) and (row ~= DataModel.LeftActivityCA or not UIManager:IsPanelOpened(row.showUI)) then
+      local activityId = row.id
+      Net:SendProto("activity.get_boss_info", function(json)
+        if json.activity then
+          json.activity.world_bosses = json.world_bosses
+          PlayerData:RefreshActivityData(activityId, json.activity)
+        end
+      end, activityId)
+    end
+  end
+end
+
 function Controller:RefreshLeftRedState()
   local Btn_Time = View.ScrollView_Tab.Viewport.Content.Btn_Time
   local Btn_Main = View.ScrollView_Tab.Viewport.Content.Btn_Main

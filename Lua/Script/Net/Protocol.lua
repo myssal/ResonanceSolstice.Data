@@ -65,8 +65,12 @@ Protocol["hero.set_equips"] = function(roleId, equipId, index)
     index = index
   }
 end
-Protocol["shop.info"] = function(shopIds)
-  return {shopIds = shopIds}
+Protocol["shop.info"] = function(shopIds, includeGiftShops, failCb)
+  return {
+    shopIds = shopIds,
+    includeGiftShops = includeGiftShops,
+    failCb = failCb
+  }
 end
 Protocol["shop.buy"] = function(shopId, itemIndex, num, itemId)
   return {
@@ -284,6 +288,13 @@ Protocol["item.use_items"] = function(itemId, num, choice, itemType)
     num = num,
     choice = choice,
     itemType = itemType
+  }
+end
+Protocol["item.use_pass_rebate"] = function(itemId, battlePassId, failCb)
+  return {
+    itemId = tostring(itemId),
+    battlePassId = tostring(battlePassId),
+    failCb = failCb
   }
 end
 Protocol["meal.takeout"] = function(num)
@@ -1922,8 +1933,13 @@ end
 Protocol["cube.event"] = function(pos)
   return {coord = pos}
 end
-Protocol["cube.trigger"] = function(opid)
-  return {oplId = opid}
+Protocol["cube.trigger"] = function(opid, eventId, coord, failCb)
+  return {
+    oplId = opid,
+    eventId = eventId and tostring(eventId),
+    coord = coord,
+    failCb = failCb
+  }
 end
 Protocol["cube.lose_bf"] = function(orderID, data)
   return {optionId = orderID, buffs = data}

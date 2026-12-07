@@ -188,9 +188,7 @@ local ViewFunction = {
       CommonTips.OpenTips(b[1].txt)
       return
     end
-    Net:SendProto("shop.info", function(json)
-      UIManager:Open("UI/Store/Store", Json.encode(json))
-    end)
+    UIManager:Open("UI/Store/Store")
   end,
   GachaNew_Group_Currency_Group_Tenpulls_Btn_Buy_Click = function(btn, str)
     local a, b = PlayerData:OpenStoreCondition()
@@ -198,9 +196,7 @@ local ViewFunction = {
       CommonTips.OpenTips(b[1].txt)
       return
     end
-    Net:SendProto("shop.info", function(json)
-      UIManager:Open("UI/Store/Store", Json.encode(json))
-    end)
+    UIManager:Open("UI/Store/Store")
   end,
   GachaNew_Group_Currency_Group_Diamond_Btn_Buy_Click = function(btn, str)
     CommonTips.OpenStoreBuy()

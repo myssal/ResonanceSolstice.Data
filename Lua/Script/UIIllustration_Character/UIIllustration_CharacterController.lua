@@ -10,9 +10,14 @@ function Controller:Init()
   DataModel.AllUnitList = {}
   DataModel.NowShowList = {}
   local unitList = PlayerData:GetFactoryData(80900001).unitList
+  local enumSideList = PlayerData:GetRoleCampFilterList(true)
+  local listedCamps = {}
+  for _, camp in ipairs(enumSideList) do
+    listedCamps[camp.tagId] = true
+  end
   DataModel.AllUnitNum = table.count(unitList)
   local allGetNum = 0
-  for k, v in pairs(unitList) do
+  for _, v in ipairs(unitList) do
     local row = {}
     local ca = PlayerData:GetFactoryData(v.id)
     row.qualityInt = ca.qualityInt
@@ -25,6 +30,14 @@ function Controller:Init()
     row.line = ca.line
     local tagCA = PlayerData:GetFactoryData(ca.sideId)
     row.tagIcon = tagCA.icon
+    if not listedCamps[row.sideId] then
+      table.insert(enumSideList, {
+        tagId = row.sideId,
+        sideName = tagCA.sideName,
+        icon = tagCA.icon
+      })
+      listedCamps[row.sideId] = true
+    end
     local portrailData = PlayerData:GetFactoryData(row.viewId)
     row.roleRes = portrailData.roleListResUrl
     row.server = PlayerData:GetRoleById(row.id)
@@ -37,21 +50,14 @@ function Controller:Init()
       row.sortIndex = 1
     end
     table.insert(DataModel.AllUnitList, row)
-    local filterCampId = PlayerData:GetRoleCampFilterId(row.sideId)
-    if DataModel.UnitList[filterCampId] == nil then
-      DataModel.UnitList[filterCampId] = {}
+    if DataModel.UnitList[row.sideId] == nil then
+      DataModel.UnitList[row.sideId] = {}
     end
-    if getNumList[filterCampId] == nil then
-      getNumList[filterCampId] = 0
-      if row.isGet then
-        getNumList[filterCampId] = 1
-      end
-    elseif row.isGet then
-      getNumList[filterCampId] = getNumList[filterCampId] + 1
+    if row.isGet then
+      getNumList[row.sideId] = (getNumList[row.sideId] or 0) + 1
     end
-    table.insert(DataModel.UnitList[filterCampId], row)
+    table.insert(DataModel.UnitList[row.sideId], row)
   end
-  local enumSideList = PlayerData:GetRoleCampFilterList(true)
   DataModel.EnumSideList = {}
   table.insert(DataModel.EnumSideList, {
     id = "",

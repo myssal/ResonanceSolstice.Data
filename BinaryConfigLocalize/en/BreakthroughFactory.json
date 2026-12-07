@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "C332AE55114C8C2044AF08EC555D8CEF4EB5AE717728645CF93F4E37ABFCCE49",
+  "hash": "2104BFDDC8AD2B0D31A73B85FBF10278BC3A565ADB0F00E7C8B932CA5E4D6189",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134398061179649357,
+    "date": 134408538058700934,
     "etc": "factory=BreakthroughFactory"
   },
-  "count": 896,
+  "count": 908,
   "records": [
     {
       "id": 12100008,
@@ -17415,7 +17415,7 @@
       "idCN": "05五星/联动雾境/赫卡蒂/觉醒1-悲之湖",
       "mod": "基础突破",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "悲之湖",
       "path": "RolePlus/00Gift/Hecate/ZhiZhiHai",
       "attriDetialList": [],
       "attributeList": [],
@@ -17431,7 +17431,7 @@
         }
       ],
       "tempdesc": "每召唤1枚【灵击陨石】，自身攻击力+0.3%，上限99%",
-      "desc": "placeholder",
+      "desc": "每召唤1枚【灵击陨石】，自身攻击力+0.3%，上限99%",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -17440,7 +17440,7 @@
       "idCN": "05五星/联动雾境/赫卡蒂/觉醒2-死之湖",
       "mod": "基础突破",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "死之湖",
       "path": "RolePlus\\00Gift\\Hecate\\SiZhiHu",
       "attriDetialList": [],
       "attributeList": [],
@@ -17456,7 +17456,7 @@
         }
       ],
       "tempdesc": "【灵击陨石】有25%概率分裂成3枚",
-      "desc": "placeholder",
+      "desc": "【灵击陨石】有25%概率分裂成3枚",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -17486,7 +17486,7 @@
       "idCN": "05五星/联动雾境/赫卡蒂/觉醒5-澄之海",
       "mod": "基础突破",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "澄之海",
       "path": "RolePlus\\00Gift\\Hecate\\ChengZhiHai",
       "attriDetialList": [],
       "attributeList": [],
@@ -17502,7 +17502,7 @@
         }
       ],
       "tempdesc": "【神谕】抽到的卡牌本场战斗所需费用-1\\n获得【神谕】时，使自身攻击力和防御力+50，上限150，持续60秒",
-      "desc": "placeholder",
+      "desc": "【神谕】抽到的卡牌本场战斗所需费用-1\\n获得【神谕】时，使自身攻击力和防御力+50，上限150，持续60秒",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -17511,7 +17511,7 @@
       "idCN": "05五星/联动雾境/赫卡蒂/觉醒4-忘之湖",
       "mod": "基础突破",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "忘之湖",
       "path": "RolePlus\\00Gift\\Hecate\\WangZhiHu",
       "attriDetialList": [],
       "attributeList": [],
@@ -17527,7 +17527,7 @@
         }
       ],
       "tempdesc": "【雨之海】每次生效时，额外召唤1枚【灵击陨石】",
-      "desc": "placeholder",
+      "desc": "【雨之海】每次生效时，额外召唤1枚【灵击陨石】",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -17694,7 +17694,7 @@
       "idCN": "05五星/阿妮塔/陈书闲/觉醒5-山泉水月",
       "mod": "基础突破",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Mountain Stream",
       "path": "RolePlus\\00Gift\\Chenshuxian\\ShanQuanShuiYue",
       "attriDetialList": [],
       "attributeList": [],
@@ -17710,7 +17710,7 @@
         }
       ],
       "tempdesc": "【醒神单丛】的持续时间延长3秒\\n【醒神单丛】持续期间，目标使用3费及以上技能牌时，有33%概率从牌库将1张目标或自身技能牌加入手牌",
-      "desc": "placeholder",
+      "desc": "[Jade Elixir] lasts for 3 seconds.\\nDuring [Jade Elixir], when target uses 3+ Cost Card, there's 33% chance to add 1 target or own Skill card to Deck.",
       "skillChangeList": [],
       "skillParamOffsetList": [
         {
@@ -17751,7 +17751,7 @@
       "idCN": "05五星/阿妮塔/陈书闲/觉醒2-心火渐沸",
       "mod": "基础突破",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Flowing Heartfire",
       "path": "RolePlus\\00Gift\\Chenshuxian\\XinHuoJianFei",
       "attriDetialList": [],
       "attributeList": [],
@@ -17767,7 +17767,7 @@
         }
       ],
       "tempdesc": "【醒神单丛】持续期间，目标每次命中有20%概率额外造成1段火焰伤害，同时触发【点燃】，伤害类特殊效果除外\\n每层【焦灼】使触发该效果的概率+3%",
-      "desc": "placeholder",
+      "desc": "During [Jade Elixir], every time when target hits, there's 20% chance to trigger 1 instance of Fire DMG, also triggering <color=#FF6666>Ignite</color>, excluding DMG effects.\\nThe triggering chance of the effect +3% per stack of [Anxiety].",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -17776,7 +17776,7 @@
       "idCN": "05五星/阿妮塔/陈书闲/觉醒1-心焦火燎",
       "mod": "基础突破",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Burning Mind",
       "path": "RolePlus\\00Gift\\Chenshuxian\\XinJiaoHuoLIao",
       "attriDetialList": [],
       "attributeList": [],
@@ -17792,7 +17792,7 @@
         }
       ],
       "tempdesc": "使处于【躁动】状态下的我方每秒攻击力+1%，上限60%",
-      "desc": "placeholder",
+      "desc": "The ATK of allies in [Restless] +1% per second, up to 60%.",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -17838,7 +17838,7 @@
       "idCN": "05五星/阿妮塔/陈书闲/觉醒4-韵高致静",
       "mod": "基础突破",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Cleanse Mind",
       "path": "RolePlus\\00Gift\\Chenshuxian\\YunGaoZhiJing",
       "attriDetialList": [],
       "attributeList": [],
@@ -17854,7 +17854,7 @@
         }
       ],
       "tempdesc": "使用3费及以上技能牌时，获得0.5点费用",
-      "desc": "placeholder",
+      "desc": "When using 3+ Cost Skill card, gain 0.5 Cost.",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -22208,8 +22208,8 @@
           "skillId": 12305254
         }
       ],
-      "tempdesc": "每层【潜行者的恐惧】使目标受到的伤害增加7%\\n有目标【潜行者的恐惧】达到13层后，爱丽丝进入【伏行】状态，使【无尽的箱庭】将入手的【假面】自动打出",
-      "desc": "每层【潜行者的恐惧】使目标受到的伤害增加7%\\n有目标【潜行者的恐惧】达到13层后，爱丽丝进入【伏行】状态，使【无尽的箱庭】将入手的【假面】自动打出",
+      "tempdesc": "每层【潜行者的恐惧】使目标受到的伤害增加6%\\n有目标【潜行者的恐惧】达到13层后，爱丽丝进入【伏行】状态，使【无尽的箱庭】将入手的【假面】自动打出",
+      "desc": "每层【潜行者的恐惧】使目标受到的伤害增加6%\\n有目标【潜行者的恐惧】达到13层后，爱丽丝进入【伏行】状态，使【无尽的箱庭】将入手的【假面】自动打出",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -22254,8 +22254,8 @@
           "skillId": 12305251
         }
       ],
-      "tempdesc": "每使用1张【假面】，对随机敌方目标施加1层【预告】\\n每施加2层【预告】，抽1张牌，优先晦暗属性卡牌\\n牌库轮换时，使场上的所有【预告】立即结算，造成1段晦暗伤害，层数越多伤害越高，同时每1层额外附加1种随机异常状态",
-      "desc": "每使用1张【假面】，对随机敌方目标施加1层【预告】\\n每施加2层【预告】，抽1张牌，优先晦暗属性卡牌\\n牌库轮换时，使场上的所有【预告】立即结算，造成1段晦暗伤害，层数越多伤害越高，同时每1层额外附加1种随机异常状态",
+      "tempdesc": "每使用1张【假面】，对随机敌方施加1层【预告】；每施加2层【预告】，抽1张牌，优先晦暗属性卡牌\\n牌库轮换时，使我方全体【躁动】，同时使场上所有【预告】立即结算：造成1段晦暗伤害，层数越多伤害越高；每层额外附加1种随机异常状态",
+      "desc": "每使用1张【假面】，对随机敌方施加1层【预告】；每施加2层【预告】，抽1张牌，优先晦暗属性卡牌\\n牌库轮换时，使我方全体<color=#FF6666>【躁动】</color>，同时使场上所有【预告】立即结算：造成1段晦暗伤害，层数越多伤害越高；每层额外附加1种随机异常状态",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -22341,8 +22341,8 @@
           "skillId": 12305253
         }
       ],
-      "tempdesc": "自身和队长每使用1张自身技能牌，基于该卡费用对随机敌方目标造成等量段数晦暗属性伤害",
-      "desc": "自身和队长每使用1张自身技能牌，基于该卡费用对随机敌方目标造成等量段数晦暗属性伤害",
+      "tempdesc": "自身和【邀约】目标每使用1张自身技能牌，基于该卡费用对随机敌方目标造成等量段数晦暗属性伤害",
+      "desc": "自身和【邀约】目标每使用1张自身技能牌，基于该卡费用对随机敌方目标造成等量段数晦暗属性伤害",
       "skillChangeList": [],
       "skillParamOffsetList": []
     },
@@ -22423,6 +22423,306 @@
       ],
       "tempdesc": "",
       "desc": "",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100380,
+      "idCN": "05五星/神秘联动/联动5号/觉醒5",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "",
+      "path": "RolePlus\\00Gift\\LDTest5\\NuZhan",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700325,
+          "num": 1
+        }
+      ],
+      "skillList": [],
+      "tempdesc": "",
+      "desc": "",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100389,
+      "idCN": "05五星/神秘联动/联动5号/觉醒0",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "",
+      "path": "",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700325,
+          "num": 1
+        }
+      ],
+      "skillList": [],
+      "tempdesc": "",
+      "desc": "",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100390,
+      "idCN": "05五星/神秘联动/联动5号/觉醒1",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "",
+      "path": "RolePlus\\00Gift\\LDTest5\\RuiYi",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700325,
+          "num": 1
+        }
+      ],
+      "skillList": [],
+      "tempdesc": "",
+      "desc": "",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100395,
+      "idCN": "05五星/神秘联动/联动5号/觉醒2",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "",
+      "path": "RolePlus\\00Gift\\LDTest5\\LiuDian",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700325,
+          "num": 1
+        }
+      ],
+      "skillList": [],
+      "tempdesc": "",
+      "desc": "",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100398,
+      "idCN": "05五星/神秘联动/联动5号/觉醒3-斗志",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "Battle Will",
+      "path": "RolePlus\\00Gift\\Box\\DouZhi",
+      "attriDetialList": [],
+      "attributeList": [
+        {
+          "attributeType": "Atk",
+          "numType": "Number",
+          "num_SN": 1500000
+        },
+        {
+          "attributeType": "Def",
+          "numType": "Number",
+          "num_SN": 1500000
+        },
+        {
+          "attributeType": "HpMax",
+          "numType": "Percent",
+          "num_SN": 1500
+        }
+      ],
+      "materialList": [
+        {
+          "itemId": 11700325,
+          "num": 1
+        }
+      ],
+      "skillList": [],
+      "tempdesc": "攻击力+150\\n防御力+150\\n生命值+15%",
+      "desc": "ATK+150\\nDEF+150\\nHP+15%",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100401,
+      "idCN": "05五星/神秘联动/联动5号/觉醒4",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "",
+      "path": "RolePlus\\00Gift\\LDTest5\\XueChao",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700325,
+          "num": 1
+        }
+      ],
+      "skillList": [],
+      "tempdesc": "",
+      "desc": "",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100404,
+      "idCN": "05五星/联动BS/梅贝尔/觉醒5-夜空的神秘",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "夜空的神秘",
+      "path": "RolePlus/00Gift/Mabel/YeKongDeShenMi",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700326,
+          "num": 1
+        }
+      ],
+      "skillList": [
+        {
+          "skillId": 12305329
+        }
+      ],
+      "tempdesc": "每3秒回复自身30%生命值\\n队友使用技能牌时，有33%概率额外释放1次，触发间隔10秒（2次成功触发的最小间隔）",
+      "desc": "每3秒回复自身30%生命值\\n队友使用技能牌时，有33%概率额外释放1次，触发间隔10秒（2次成功触发的最小间隔）",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100405,
+      "idCN": "05五星/联动BS/梅贝尔/觉醒0",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "",
+      "path": "",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700326,
+          "num": 1
+        }
+      ],
+      "skillList": [],
+      "tempdesc": "",
+      "desc": "",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100406,
+      "idCN": "05五星/联动BS/梅贝尔/觉醒2-海兰里斯酒",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "海兰里斯酒",
+      "path": "RolePlus/00Gift/Mabel/HaiLanLiSiZhiJiu",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700326,
+          "num": 1
+        }
+      ],
+      "skillList": [
+        {
+          "skillId": 12305327
+        }
+      ],
+      "tempdesc": "自身【使魔】的技能有33%概率额外释放1次",
+      "desc": "自身【使魔】的技能有33%概率额外释放1次",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100423,
+      "idCN": "05五星/联动BS/梅贝尔/觉醒1-门与钥",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "门与钥",
+      "path": "RolePlus/00Gift/Mabel/MenYuYao",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700326,
+          "num": 1
+        }
+      ],
+      "skillList": [
+        {
+          "skillId": 12305326
+        }
+      ],
+      "tempdesc": "自身【使魔】释放技能时，我方全体攻击力+3%，上限66%",
+      "desc": "自身【使魔】释放技能时，我方全体攻击力+3%，上限66%",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100425,
+      "idCN": "05五星/联动BS/梅贝尔/觉醒3-斗志",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "Battle Will",
+      "path": "RolePlus\\00Gift\\Box\\DouZhi",
+      "attriDetialList": [],
+      "attributeList": [
+        {
+          "attributeType": "Atk",
+          "numType": "Number",
+          "num_SN": 1500000
+        },
+        {
+          "attributeType": "Def",
+          "numType": "Number",
+          "num_SN": 1500000
+        },
+        {
+          "attributeType": "HpMax",
+          "numType": "Percent",
+          "num_SN": 1500
+        }
+      ],
+      "materialList": [
+        {
+          "itemId": 11700326,
+          "num": 1
+        }
+      ],
+      "skillList": [],
+      "tempdesc": "攻击力+150\\n防御力+150\\n生命值+15%",
+      "desc": "ATK+150\\nDEF+150\\nHP+15%",
+      "skillChangeList": [],
+      "skillParamOffsetList": []
+    },
+    {
+      "id": 12100426,
+      "idCN": "05五星/联动BS/梅贝尔/觉醒4-虚无的微笑",
+      "mod": "基础突破",
+      "isInformalData": false,
+      "name": "虚无的微笑",
+      "path": "RolePlus/00Gift/Mabel/XuWuDeWeiXiao",
+      "attriDetialList": [],
+      "attributeList": [],
+      "materialList": [
+        {
+          "itemId": 11700326,
+          "num": 1
+        }
+      ],
+      "skillList": [
+        {
+          "skillId": 12305328
+        }
+      ],
+      "tempdesc": "每获得6张卡牌，若手牌中有【玩耍】，将【玩耍】丢弃；若手牌中没有【玩耍】，则将【玩耍】加入手牌",
+      "desc": "每获得6张卡牌，若手牌中有【玩耍】，将【玩耍】丢弃；若手牌中没有【玩耍】，则将【玩耍】加入手牌",
       "skillChangeList": [],
       "skillParamOffsetList": []
     }

@@ -97,7 +97,7 @@ local ViewFunction = {
         PlayerData.SolicitData.leafletNum = PlayerData.SolicitData.leafletNum - DataModel.publicizeNum + returnNum
       else
         local returnNum = json.return_adv or 0
-        PlayerData:GetGoodsById(11400072).num = PlayerData:GetGoodsById(11400072).num - DataModel.publicizeNum + returnNum
+        PlayerData:ConsumeGoods(11400072, DataModel.publicizeNum - returnNum)
       end
       local victorList = {}
       if json.addVisitor then

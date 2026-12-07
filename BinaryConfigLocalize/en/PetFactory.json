@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "D32D14D723DDF5C84F511190CEF022332E1DDAA3D9BD566FCE1D2949756C969B",
+  "hash": "69A5B888A78BF9B19734A4CF5E5F14B02E1DDAA3D9BD566FCE1D2949756C969B",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448015327620,
+    "date": 134408538264480149,
     "etc": "factory=PetFactory"
   },
   "count": 64,
@@ -881,7 +881,7 @@
       "idCN": "夏威夷服装暹罗猫",
       "mod": "基础宠物",
       "isInformalData": false,
-      "petName": "Hawaiian clothing Siamese cat",
+      "petName": "Aloha Siamese",
       "petIconPath": "Item/Pet/Big/xiaweiyifuzhuangxianluomao",
       "petVarity": 12600437,
       "petSpecies": 12600452,
@@ -892,7 +892,7 @@
       "ties": [],
       "unlockedItem": [],
       "homeCharacter": 70000346,
-      "des": "Outfits for vacationing to warm islands, where there shouldn't be any magic that turns cats black..."
+      "des": "Outfits for vacationing at warm islands, where there shouldn't be any magic that turns cats black..."
     },
     {
       "id": 83400050,

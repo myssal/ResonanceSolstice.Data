@@ -55,9 +55,7 @@ local ViewFunction = {
       CommonTips.OpenTips(b[1].txt)
       return
     end
-    Net:SendProto("shop.info", function(json)
-      UIManager:Open("UI/Store/Store", Json.encode(json))
-    end)
+    UIManager:Open("UI/Store/Store")
   end,
   CityMap_Group_TopRight_Btn_Headhunt_Click = function(btn, str)
     Net:SendProto("recruit.pool_info", function(json)

@@ -162,6 +162,7 @@ function Net.Callback(response, cb, failCb, protocol)
     PlayerData.ServerData.server_now = json.server_now
   end
   if json.rc == "" then
+    local newLimitedItems = json.reward and json.reward.limited_item
     if Net.CacheProto[cb] then
       Net.CacheProto[cb] = nil
     end
@@ -209,7 +210,7 @@ function Net.Callback(response, cb, failCb, protocol)
       PlayerData:GetHomeInfo().use_free_num = json.use_free_num
     end
     if json.consumables then
-      PlayerData:RemoveRewardServer(json.consumables)
+      PlayerData:RemoveRewardServer(json.consumables, newLimitedItems)
     end
     if json.quest_awards then
       if json.quest_awards.card_pack then
@@ -475,7 +476,19 @@ function Net.Callback(response, cb, failCb, protocol)
       end, false)
     else
       if cb ~= nil then
-        cb(json)
+        if newLimitedItems then
+          local previous = PlayerData.NewLimitedItemRewards
+          PlayerData.NewLimitedItemRewards = newLimitedItems
+          local ok, err = xpcall(function()
+            cb(json)
+          end, debug.traceback)
+          PlayerData.NewLimitedItemRewards = previous
+          if not ok then
+            error(err, 0)
+          end
+        else
+          cb(json)
+        end
       end
       if protocol then
         PlayerData:ProtocolCallback(protocol)
@@ -582,15 +595,23 @@ function Net:SendProto(methodName, cb, ...)
   data.remote_id = PlayerData.RemoteId
   data.device_id = GameSetting.RandomUID
   print_r("<color=#00ffffff>\229\174\162\230\136\183\231\171\175=============>\230\156\141\229\138\161\229\153\168</color>", methodName, data)
+  local giftCatalogOwner = data.includeGiftShops == "1" and PlayerData.ServerData
+  
+  local function onResponse(response)
+    if giftCatalogOwner and giftCatalogOwner ~= PlayerData.ServerData then
+      self.CacheProto[cb] = nil
+      return
+    end
+    self.Callback(response, cb, failCb, methodName)
+  end
+  
   if cb then
     self.CacheProto[cb] = {
       methodName = methodName,
       params = data,
       pid = PlayerData.pid,
       platform = PlayerData.platform,
-      cb = function(response)
-        self.Callback(response, cb, failCb, methodName)
-      end
+      cb = onResponse
     }
   end
   ServerConnectManager:Add({
@@ -598,9 +619,7 @@ function Net:SendProto(methodName, cb, ...)
     params = data,
     pid = PlayerData.pid,
     platform = PlayerData.platform,
-    cb = function(response)
-      self.Callback(response, cb, failCb, methodName)
-    end
+    cb = onResponse
   })
 end
 

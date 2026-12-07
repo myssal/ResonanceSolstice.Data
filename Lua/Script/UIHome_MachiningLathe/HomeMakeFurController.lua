@@ -255,14 +255,8 @@ function Controller.StartMake()
       end, nil, GetText(80601984))
       for k, v in pairs(DataModel.costList) do
         local totalCost = v.num * DataModel.selectNum
-        local trainNum = PlayerData:GetGoodsById(v.id).num
-        if 0 < trainNum and totalCost <= trainNum then
-          totalCost = 0
-          PlayerData:GetGoodsById(v.id).num = trainNum - v.num * DataModel.selectNum > 0 and trainNum - v.num * DataModel.selectNum or 0
-        else
-          totalCost = totalCost - trainNum
-          PlayerData:GetGoodsById(v.id).num = 0
-        end
+        local trainNum = math.max(0, PlayerData:GetGoodsById(v.id).num)
+        totalCost = totalCost - PlayerData:ConsumeGoods(v.id, math.min(trainNum, totalCost))
         if 0 < totalCost then
           local rowMaterialData = PlayerData.ServerData.user_prison_info.raw_material[tostring(v.id)]
           local materialNum = rowMaterialData and rowMaterialData.num or 0

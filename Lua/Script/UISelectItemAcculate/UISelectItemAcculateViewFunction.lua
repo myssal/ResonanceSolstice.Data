@@ -100,7 +100,9 @@ local ViewFunction = {
       local UIMaterialController = require("UIMaterialProductionEdit/UIMaterialProductionEditController")
       
       local function callBack()
-        PlayerData.ServerData.items[tostring(itemId)].num = PlayerData.ServerData.items[tostring(itemId)].num - DataModel.selectNum
+        PlayerData:RefreshUseItems({
+          [itemId] = DataModel.selectNum
+        })
         View.self:CloseUI()
         if UIManager:IsPanelOpened("UI/Prison/MaterialProduction/MaterialProductionEdit") then
           UIMaterialController:RefreshOnProductSateChange()

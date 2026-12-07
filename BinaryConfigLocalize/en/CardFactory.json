@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "3FACBCDE8675DE46A40FA586F6D1CD735480DF88B92882BA6FC5BC66B6DF2216",
+  "hash": "8E0A6A29D9FB335C1DD7754EE19F4C17944D054105C00A42F04AB1478BA1BB3C",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134398060995415452,
+    "date": 134408537861895650,
     "etc": "factory=CardFactory"
   },
-  "count": 640,
+  "count": 657,
   "records": [
     {
       "id": 10600004,
@@ -24105,6 +24105,9 @@
         },
         {
           "tagId": 12601405
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -24238,6 +24241,9 @@
         },
         {
           "tagId": 12601406
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -24293,6 +24299,9 @@
         },
         {
           "tagId": 12601504
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -24345,6 +24354,9 @@
         },
         {
           "tagId": 12601504
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -24400,6 +24412,9 @@
         },
         {
           "tagId": 12601504
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -24681,6 +24696,9 @@
         },
         {
           "tagId": 12601405
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -27919,6 +27937,9 @@
         },
         {
           "tagId": 12600001
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -27978,6 +27999,9 @@
         },
         {
           "tagId": 12600001
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -32775,7 +32799,7 @@
       "idCN": "00原版/05五星/联动雾境/赫卡蒂/A",
       "mod": "无动作卡",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "神谕",
       "isCutIn": false,
       "isUseSingleTarget": false,
       "isNoCD": false,
@@ -32843,7 +32867,7 @@
       "idCN": "00原版/05五星/联动雾境/赫卡蒂/B",
       "mod": "基础卡牌",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "月蚀",
       "isCutIn": false,
       "isUseSingleTarget": false,
       "isNoCD": false,
@@ -32892,7 +32916,7 @@
       "idCN": "00原版/05五星/联动雾境/赫卡蒂/S",
       "mod": "基础卡牌",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "雨之海",
       "isCutIn": true,
       "isUseSingleTarget": false,
       "isNoCD": false,
@@ -32951,7 +32975,7 @@
       "idCN": "00原版/05五星/联动雾境/赫卡蒂/S共振1",
       "mod": "基础卡牌",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "雨之海",
       "isCutIn": true,
       "isUseSingleTarget": false,
       "isNoCD": false,
@@ -33201,7 +33225,7 @@
       "idCN": "00原版/05五星/阿妮塔/陈书闲/S",
       "mod": "基础卡牌",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Ancient Teahouse",
       "isCutIn": true,
       "isUseSingleTarget": false,
       "isNoCD": false,
@@ -33271,7 +33295,7 @@
       "idCN": "00原版/05五星/阿妮塔/陈书闲/B",
       "mod": "基础卡牌",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Serve Tea",
       "isCutIn": false,
       "isUseSingleTarget": false,
       "isNoCD": false,
@@ -33327,7 +33351,7 @@
       "idCN": "00原版/05五星/阿妮塔/陈书闲/A",
       "mod": "基础卡牌",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "Jade Elixir",
       "isCutIn": false,
       "isUseSingleTarget": false,
       "isNoCD": false,
@@ -35943,6 +35967,9 @@
         },
         {
           "tagId": 12602071
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -36057,6 +36084,9 @@
         },
         {
           "tagId": 12602061
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -36115,6 +36145,9 @@
         },
         {
           "tagId": 12602073
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -36173,6 +36206,9 @@
         },
         {
           "tagId": 12602074
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -36910,6 +36946,9 @@
         },
         {
           "tagId": 12602082
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -37686,6 +37725,9 @@
         },
         {
           "tagId": 12602142
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -37790,6 +37832,9 @@
         },
         {
           "tagId": 12602173
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -37845,6 +37890,9 @@
         },
         {
           "tagId": 12602174
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -38546,6 +38594,9 @@
         },
         {
           "tagId": 12602147
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -38653,6 +38704,9 @@
         },
         {
           "tagId": 12602148
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -39207,6 +39261,9 @@
         },
         {
           "tagId": 12602218
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -39394,6 +39451,9 @@
         },
         {
           "tagId": 12602226
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -39446,6 +39506,9 @@
         },
         {
           "tagId": 12602233
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -39553,6 +39616,9 @@
         },
         {
           "tagId": 12602236
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -39608,6 +39674,9 @@
         },
         {
           "tagId": 12602230
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -39859,6 +39928,9 @@
         },
         {
           "tagId": 12602254
+        },
+        {
+          "tagId": 12600073
         }
       ],
       "tagOutsideList": [],
@@ -39951,7 +40023,7 @@
       "discardBuffId": -1,
       "discardBySkillBuffId": -1,
       "banishBuffId": -1,
-      "atkAreaType": "FixedArea",
+      "atkAreaType": "Self",
       "atkAreaColor": "Yellow",
       "targetColor": "Normal",
       "disappearEffectId": 11100047,
@@ -39982,7 +40054,7 @@
       "isInformalData": false,
       "name": "KING假面",
       "isCutIn": false,
-      "isUseSingleTarget": true,
+      "isUseSingleTarget": false,
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": false,
@@ -40000,7 +40072,7 @@
       "discardBuffId": -1,
       "discardBySkillBuffId": -1,
       "banishBuffId": -1,
-      "atkAreaType": "Single",
+      "atkAreaType": "FixedArea",
       "atkAreaColor": "Yellow",
       "targetColor": "Normal",
       "disappearEffectId": 11100047,
@@ -40015,6 +40087,9 @@
         },
         {
           "tagId": 12602264
+        },
+        {
+          "tagId": 12600216
         }
       ],
       "tagOutsideList": [],
@@ -40031,7 +40106,7 @@
       "isInformalData": false,
       "name": "QUEEN假面",
       "isCutIn": false,
-      "isUseSingleTarget": true,
+      "isUseSingleTarget": false,
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": false,
@@ -40049,7 +40124,7 @@
       "discardBuffId": -1,
       "discardBySkillBuffId": -1,
       "banishBuffId": -1,
-      "atkAreaType": "Single",
+      "atkAreaType": "FixedArea",
       "atkAreaColor": "Yellow",
       "targetColor": "Normal",
       "disappearEffectId": 11100047,
@@ -40067,6 +40142,9 @@
         },
         {
           "tagId": 12602265
+        },
+        {
+          "tagId": 12600272
         }
       ],
       "tagOutsideList": [],
@@ -40083,7 +40161,7 @@
       "isInformalData": false,
       "name": "JACK假面",
       "isCutIn": false,
-      "isUseSingleTarget": true,
+      "isUseSingleTarget": false,
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": false,
@@ -40101,7 +40179,7 @@
       "discardBuffId": -1,
       "discardBySkillBuffId": -1,
       "banishBuffId": -1,
-      "atkAreaType": "Single",
+      "atkAreaType": "FixedArea",
       "atkAreaColor": "Yellow",
       "targetColor": "Normal",
       "disappearEffectId": 11100047,
@@ -40116,6 +40194,12 @@
         },
         {
           "tagId": 12602266
+        },
+        {
+          "tagId": 12600149
+        },
+        {
+          "tagId": 12602270
         }
       ],
       "tagOutsideList": [],
@@ -40171,7 +40255,7 @@
       "deriveCardList": [],
       "cardAIActionList": [
         {
-          "actionId": 96300009,
+          "actionId": 96300007,
           "conditionId": -1,
           "weight": 1
         }
@@ -40202,6 +40286,15 @@
           "interValNum": 5,
           "isNumCond": true,
           "minNum": 1,
+          "numDuration": 1,
+          "typeEnum": "number"
+        },
+        {
+          "condId": 96300007,
+          "des": 80608012,
+          "interValNum": 1,
+          "isNumCond": false,
+          "minNum": 0,
           "numDuration": 1,
           "typeEnum": "number"
         }
@@ -40296,6 +40389,9 @@
       "tagList": [
         {
           "tagId": 12602263
+        },
+        {
+          "tagId": 12601403
         }
       ],
       "tagOutsideList": [],
@@ -40361,6 +40457,9 @@
       "tagList": [
         {
           "tagId": 12602263
+        },
+        {
+          "tagId": 12601403
         }
       ],
       "tagOutsideList": [],
@@ -40385,6 +40484,1067 @@
       "filterStance": "DeafaultStance",
       "filterPosition": "DefaultPos",
       "isAimSelf": false,
+      "targetCount": 0,
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600639,
+      "idCN": "00原版/05五星/神秘联动/联动5号/A",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "A",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus\\LDTest5\\skillicon\\A",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Yellow",
+      "cardType": "Normal",
+      "sameCardGroupId": -1,
+      "actionId": 10105458,
+      "cost_SN": 30000,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Direction",
+      "atkAreaColor": "Yellow",
+      "targetColor": "AttackTest",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600146
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600640,
+      "idCN": "00原版/05五星/神秘联动/联动5号/B",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "B",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus\\LDTest5\\skillicon\\B",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Blue",
+      "cardType": "Normal",
+      "sameCardGroupId": -1,
+      "actionId": 10105465,
+      "cost_SN": 30000,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Single",
+      "atkAreaColor": "Yellow",
+      "targetColor": "AttackTest",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600009
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600644,
+      "idCN": "00原版/05五星/神秘联动/联动5号/S",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "S",
+      "isCutIn": true,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus\\LDTest5\\skillicon\\S",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Blue",
+      "cardType": "Normal",
+      "sameCardGroupId": -1,
+      "actionId": 10105459,
+      "cost_SN": 50000,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Direction",
+      "atkAreaColor": "Yellow",
+      "targetColor": "AttackTest",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600009
+        },
+        {
+          "tagId": 12600007
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600641,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/A-0",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "死灰复燃",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus/Mabel/skillicon/A-0",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Purple",
+      "cardType": "Normal",
+      "sameCardGroupId": -1,
+      "actionId": 10105466,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Self",
+      "atkAreaColor": "Yellow",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600073
+        },
+        {
+          "tagId": 12602254
+        },
+        {
+          "tagId": 12602272
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [
+        {
+          "actionId": 96300001,
+          "weight": 1
+        }
+      ],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600645,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/A-1",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "睡眠之神",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus/Mabel/skillicon/A-1",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Purple",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "actionId": 10105477,
+      "cost_SN": 30000,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": 10432942,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Self",
+      "atkAreaColor": "Yellow",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600073
+        },
+        {
+          "tagId": 12602272
+        },
+        {
+          "tagId": 12602274
+        },
+        {
+          "tagId": 12602270
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [
+        {
+          "actionId": 96300001,
+          "weight": 1
+        }
+      ],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600646,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/A-2",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "湖栖神",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus/Mabel/skillicon/A-2",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Purple",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "actionId": 10105478,
+      "cost_SN": 30000,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": 10432943,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Self",
+      "atkAreaColor": "Yellow",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600073
+        },
+        {
+          "tagId": 12602272
+        },
+        {
+          "tagId": 12602275
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [
+        {
+          "actionId": 96300001,
+          "weight": 1
+        }
+      ],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600647,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/A-3",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "孕育狂气的黑山羊",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus/Mabel/skillicon/A-3",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Purple",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "actionId": 10105479,
+      "cost_SN": 30000,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": 10432944,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Self",
+      "atkAreaColor": "Yellow",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600073
+        },
+        {
+          "tagId": 12602272
+        },
+        {
+          "tagId": 12602276
+        },
+        {
+          "tagId": 12602254
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [
+        {
+          "actionId": 96300001,
+          "weight": 1
+        }
+      ],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600648,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/B",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "迷宫的款待",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus/Mabel/skillicon/B",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Yellow",
+      "cardType": "Normal",
+      "sameCardGroupId": -1,
+      "actionId": 10105475,
+      "cost_SN": 30000,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Self",
+      "atkAreaColor": "Green",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600146
+        },
+        {
+          "tagId": 12602254
+        },
+        {
+          "tagId": 12602272
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [
+        {
+          "actionId": 96300001,
+          "weight": 1
+        }
+      ],
+      "ExCondList": [
+        {
+          "condId": 96200031,
+          "des": 80608005,
+          "interValNum": 12,
+          "isNumCond": true,
+          "minNum": 0,
+          "numDuration": 1,
+          "typeEnum": "number"
+        }
+      ],
+      "ExActList": [
+        {
+          "condId": 96300009,
+          "des": 80610277
+        },
+        {
+          "condId": 96300010,
+          "des": 80610278
+        },
+        {
+          "condId": 96300018,
+          "des": 80612481,
+          "interValNum": 5,
+          "isNumCond": true,
+          "minNum": 1,
+          "numDuration": 1,
+          "typeEnum": "number"
+        },
+        {
+          "condId": 96300007,
+          "des": 80608012,
+          "interValNum": 1,
+          "isNumCond": false,
+          "minNum": 0,
+          "numDuration": 1,
+          "typeEnum": "number"
+        }
+      ],
+      "linkCardId": []
+    },
+    {
+      "id": 10600649,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/S",
+      "mod": "基础卡牌",
+      "isInformalData": false,
+      "name": "虚无的宣告",
+      "isCutIn": true,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus/Mabel/skillicon/S",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Purple",
+      "cardType": "Normal",
+      "sameCardGroupId": -1,
+      "actionId": 10105467,
+      "cost_SN": 60000,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Self",
+      "atkAreaColor": "Yellow",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600073
+        },
+        {
+          "tagId": 12600007
+        },
+        {
+          "tagId": 12602254
+        },
+        {
+          "tagId": 12602270
+        },
+        {
+          "tagId": 12602272
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [
+        {
+          "actionId": 96300001,
+          "weight": 1
+        }
+      ],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600650,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/A-4",
+      "mod": "无动作卡",
+      "isInformalData": false,
+      "name": "玩耍",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": false,
+      "iconPath": "RolePlus/Mabel/skillicon/A-3",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Black",
+      "cardType": "Normal",
+      "sameCardGroupId": -1,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "Self",
+      "atkAreaColor": "Yellow",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12600037
+        },
+        {
+          "tagId": 12602254
+        },
+        {
+          "tagId": 12602272
+        },
+        {
+          "tagId": 12602273
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": [],
+      "distance_SN": 20000,
+      "radius_SN": 2400000,
+      "isUseTargetFilter": false,
+      "isIgnoreInvisibleEnemy": true,
+      "targetType": "Self",
+      "targetTagList": [],
+      "tagType": "And",
+      "halfWidth_SN": 2400000,
+      "attributeType": "HpMax",
+      "condition": "All",
+      "numberType": "Number",
+      "number_SN": 0,
+      "buffTypeFO": -1,
+      "buffFO": -1,
+      "buffJudgeType": "Greater",
+      "buffLevel": 0,
+      "filterStance": "DeafaultStance",
+      "filterPosition": "DefaultPos",
+      "isAimSelf": false,
+      "targetCount": 1
+    },
+    {
+      "id": 10600651,
+      "idCN": "06敌方/23联动BS/地狱王子/切削腿脚",
+      "mod": "无动作卡",
+      "isInformalData": false,
+      "name": "切削腿脚",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": true,
+      "iconPath": "",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Red",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "FixedArea",
+      "atkAreaColor": "Green",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12601403
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "distance_SN": 20000,
+      "radius_SN": 60000,
+      "isUseTargetFilter": false,
+      "isIgnoreInvisibleEnemy": true,
+      "targetType": "Self",
+      "targetTagList": [],
+      "tagType": "And",
+      "halfWidth_SN": 0,
+      "attributeType": "HpMax",
+      "condition": "All",
+      "numberType": "Number",
+      "number_SN": 0,
+      "buffTypeFO": -1,
+      "buffFO": -1,
+      "buffJudgeType": "Greater",
+      "buffLevel": 0,
+      "filterStance": "DeafaultStance",
+      "filterPosition": "DefaultPos",
+      "isAimSelf": true,
+      "targetCount": 0,
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600653,
+      "idCN": "06敌方/23联动BS/地狱王子/地狱之炎",
+      "mod": "无动作卡",
+      "isInformalData": false,
+      "name": "地狱之炎",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": true,
+      "iconPath": "",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Red",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "FixedArea",
+      "atkAreaColor": "Green",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12601403
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "distance_SN": 20000,
+      "radius_SN": 60000,
+      "isUseTargetFilter": false,
+      "isIgnoreInvisibleEnemy": true,
+      "targetType": "Self",
+      "targetTagList": [],
+      "tagType": "And",
+      "halfWidth_SN": 0,
+      "attributeType": "HpMax",
+      "condition": "All",
+      "numberType": "Number",
+      "number_SN": 0,
+      "buffTypeFO": -1,
+      "buffFO": -1,
+      "buffJudgeType": "Greater",
+      "buffLevel": 0,
+      "filterStance": "DeafaultStance",
+      "filterPosition": "DefaultPos",
+      "isAimSelf": true,
+      "targetCount": 0,
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600654,
+      "idCN": "06敌方/23联动BS/地狱王子/泼洒硫酸",
+      "mod": "无动作卡",
+      "isInformalData": false,
+      "name": "泼洒硫酸",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": true,
+      "iconPath": "",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Red",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "FixedArea",
+      "atkAreaColor": "Green",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12601403
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "distance_SN": 20000,
+      "radius_SN": 60000,
+      "isUseTargetFilter": false,
+      "isIgnoreInvisibleEnemy": true,
+      "targetType": "Self",
+      "targetTagList": [],
+      "tagType": "And",
+      "halfWidth_SN": 0,
+      "attributeType": "HpMax",
+      "condition": "All",
+      "numberType": "Number",
+      "number_SN": 0,
+      "buffTypeFO": -1,
+      "buffFO": -1,
+      "buffJudgeType": "Greater",
+      "buffLevel": 0,
+      "filterStance": "DeafaultStance",
+      "filterPosition": "DefaultPos",
+      "isAimSelf": true,
+      "targetCount": 0,
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600655,
+      "idCN": "06敌方/23联动BS/地狱王子/蛇腹剑",
+      "mod": "无动作卡",
+      "isInformalData": false,
+      "name": "蛇腹剑",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": true,
+      "iconPath": "",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Red",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "FixedArea",
+      "atkAreaColor": "Green",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12601403
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "distance_SN": 20000,
+      "radius_SN": 60000,
+      "isUseTargetFilter": false,
+      "isIgnoreInvisibleEnemy": true,
+      "targetType": "Self",
+      "targetTagList": [],
+      "tagType": "And",
+      "halfWidth_SN": 0,
+      "attributeType": "HpMax",
+      "condition": "All",
+      "numberType": "Number",
+      "number_SN": 0,
+      "buffTypeFO": -1,
+      "buffFO": -1,
+      "buffJudgeType": "Greater",
+      "buffLevel": 0,
+      "filterStance": "DeafaultStance",
+      "filterPosition": "DefaultPos",
+      "isAimSelf": true,
+      "targetCount": 0,
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600656,
+      "idCN": "06敌方/23联动BS/地狱王子/恐怖的手术",
+      "mod": "无动作卡",
+      "isInformalData": false,
+      "name": "恐怖的手术",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": true,
+      "iconPath": "",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Red",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "FixedArea",
+      "atkAreaColor": "Green",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12601403
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "distance_SN": 20000,
+      "radius_SN": 60000,
+      "isUseTargetFilter": false,
+      "isIgnoreInvisibleEnemy": true,
+      "targetType": "Self",
+      "targetTagList": [],
+      "tagType": "And",
+      "halfWidth_SN": 0,
+      "attributeType": "HpMax",
+      "condition": "All",
+      "numberType": "Number",
+      "number_SN": 0,
+      "buffTypeFO": -1,
+      "buffFO": -1,
+      "buffJudgeType": "Greater",
+      "buffLevel": 0,
+      "filterStance": "DeafaultStance",
+      "filterPosition": "DefaultPos",
+      "isAimSelf": true,
+      "targetCount": 0,
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600657,
+      "idCN": "06敌方/23联动BS/地狱王子/飞刀投掷",
+      "mod": "无动作卡",
+      "isInformalData": false,
+      "name": "飞刀投掷",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": true,
+      "iconPath": "",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Red",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "FixedArea",
+      "atkAreaColor": "Green",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12601403
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "distance_SN": 20000,
+      "radius_SN": 60000,
+      "isUseTargetFilter": false,
+      "isIgnoreInvisibleEnemy": true,
+      "targetType": "Self",
+      "targetTagList": [],
+      "tagType": "And",
+      "halfWidth_SN": 0,
+      "attributeType": "HpMax",
+      "condition": "All",
+      "numberType": "Number",
+      "number_SN": 0,
+      "buffTypeFO": -1,
+      "buffFO": -1,
+      "buffJudgeType": "Greater",
+      "buffLevel": 0,
+      "filterStance": "DeafaultStance",
+      "filterPosition": "DefaultPos",
+      "isAimSelf": true,
+      "targetCount": 0,
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
+    },
+    {
+      "id": 10600652,
+      "idCN": "06敌方/23联动BS/地狱王子/枪火击溃",
+      "mod": "无动作卡",
+      "isInformalData": false,
+      "name": "枪火击溃",
+      "isCutIn": false,
+      "isUseSingleTarget": false,
+      "isNoCD": false,
+      "isUseInHand": false,
+      "isNotDiscard": true,
+      "iconPath": "",
+      "backPath": "",
+      "roleImgPath": "",
+      "color": "Red",
+      "cardType": "UseOnce",
+      "sameCardGroupId": -1,
+      "cost_SN": 0,
+      "inhandBuffId": -1,
+      "inhandOverBuffId": -1,
+      "startBuffId": -1,
+      "discardBuffId": -1,
+      "discardBySkillBuffId": -1,
+      "banishBuffId": -1,
+      "atkAreaType": "FixedArea",
+      "atkAreaColor": "Green",
+      "targetColor": "Normal",
+      "disappearEffectId": 11100047,
+      "appearEffectId": 11100046,
+      "createEffectId": 11100106,
+      "destroyEffectId": -1,
+      "createTweenDelay": 30,
+      "isCostX": false,
+      "tagList": [
+        {
+          "tagId": 12601403
+        }
+      ],
+      "tagOutsideList": [],
+      "deriveCardList": [],
+      "cardAIActionList": [],
+      "distance_SN": 20000,
+      "radius_SN": 60000,
+      "isUseTargetFilter": false,
+      "isIgnoreInvisibleEnemy": true,
+      "targetType": "Self",
+      "targetTagList": [],
+      "tagType": "And",
+      "halfWidth_SN": 0,
+      "attributeType": "HpMax",
+      "condition": "All",
+      "numberType": "Number",
+      "number_SN": 0,
+      "buffTypeFO": -1,
+      "buffFO": -1,
+      "buffJudgeType": "Greater",
+      "buffLevel": 0,
+      "filterStance": "DeafaultStance",
+      "filterPosition": "DefaultPos",
+      "isAimSelf": true,
       "targetCount": 0,
       "ExCondList": [],
       "ExActList": [],

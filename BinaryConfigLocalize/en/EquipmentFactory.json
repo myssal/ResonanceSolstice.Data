@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "873CC5FCBAAF0D84724A1D57604891EF0EEF9B511BBCA549F1DFDE5997E5C220",
+  "hash": "E4842214BACB4D69AA7D15D601EB409DC35A4B1FC1B9B0E86C307275B4846D58",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447878783326,
+    "date": 134408538108563760,
     "etc": "factory=EquipmentFactory"
   },
   "count": 203,
@@ -11304,7 +11304,15 @@
       "disappearSkillList": [],
       "iconPath": "Item\\weapon\\Diguo\\Small\\37",
       "tipsPath": "Item\\weapon\\Diguo\\Big\\37",
-      "Getway": []
+      "Getway": [
+        {
+          "DisplayName": "“箱庭内外”-活动商店",
+          "FromLevel": -1,
+          "UIName": "",
+          "Way3": "",
+          "funcId": -1
+        }
+      ]
     }
   ]
 }

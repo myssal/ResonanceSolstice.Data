@@ -211,16 +211,20 @@ function DataModel:InitRoleTrustData()
         table.insert(tempList, n)
       end
     end
-    for i, j in pairs(file_cfg.roleTalkAudio) do
-      local _audioCfg = PlayerData:GetFactoryData(j.audioList, "ListFactory")
-      local hasRole = true
-      for x, y in pairs(_audioCfg.roleList) do
-        if not table.contains(roleIds, tostring(y.id)) then
-          hasRole = false
+    for _, talkAudio in pairs(file_cfg.roleTalkAudio or {}) do
+      local audioListId = tonumber(talkAudio.audioList)
+      local audioCfg = audioListId and 0 < audioListId and PlayerData:GetFactoryData(audioListId, "ListFactory")
+      if audioCfg and audioCfg.roleList and audioCfg.VoiceList and audioCfg.VoiceList[1] then
+        local hasRole = true
+        for _, role in pairs(audioCfg.roleList) do
+          if not table.contains(roleIds, tostring(role.id)) then
+            hasRole = false
+            break
+          end
         end
-      end
-      if hasRole then
-        table.insert(tempList, j)
+        if hasRole then
+          table.insert(tempList, talkAudio)
+        end
       end
     end
     if roleId then

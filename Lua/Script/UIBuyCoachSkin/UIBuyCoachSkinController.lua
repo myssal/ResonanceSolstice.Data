@@ -79,36 +79,35 @@ function Controller:GoBack(cb)
 end
 
 function Controller:ClickGoShop()
-  Net:SendProto("shop.info", function(json)
-    View.self:CloseUI()
-    local skinCA = PlayerData:GetFactoryData(DataModel.initParamsData.skinId)
-    local mainStoreList = PlayerData:GetFactoryData(99900001).mainStoreList
-    local shopId = 80300924
-    local storeId
-    for i, v in ipairs(mainStoreList) do
-      local listCA = PlayerData:GetFactoryData(v.id)
-      if listCA and listCA.mainStoreList and #listCA.mainStoreList > 0 and skinCA.skinStore == listCA.mainStoreList[1].id then
-        shopId = v.id
-        break
-      end
+  local json = {}
+  View.self:CloseUI()
+  local skinCA = PlayerData:GetFactoryData(DataModel.initParamsData.skinId)
+  local mainStoreList = PlayerData:GetFactoryData(99900001).mainStoreList
+  local shopId = 80300924
+  local storeId
+  for i, v in ipairs(mainStoreList) do
+    local listCA = PlayerData:GetFactoryData(v.id)
+    if listCA and listCA.mainStoreList and #listCA.mainStoreList > 0 and skinCA.skinStore == listCA.mainStoreList[1].id then
+      shopId = v.id
+      break
     end
-    json.shopId = shopId
-    if skinCA.skinItem and 0 < skinCA.skinItem then
-      local commodityId
-      local storeCA = PlayerData:GetFactoryData(skinCA.skinStore)
-      for i, v in ipairs(storeCA.shopList) do
-        local commodityCA = PlayerData:GetFactoryData(v.id)
-        for i1, v1 in ipairs(commodityCA.rewardList) do
-          if skinCA.skinItem == v1.id then
-            commodityId = v.id
-            break
-          end
+  end
+  json.shopId = shopId
+  if skinCA.skinItem and 0 < skinCA.skinItem then
+    local commodityId
+    local storeCA = PlayerData:GetFactoryData(skinCA.skinStore)
+    for i, v in ipairs(storeCA.shopList) do
+      local commodityCA = PlayerData:GetFactoryData(v.id)
+      for i1, v1 in ipairs(commodityCA.rewardList) do
+        if skinCA.skinItem == v1.id then
+          commodityId = v.id
+          break
         end
       end
-      json.subIndex = commodityId
     end
-    UIManager:Open("UI/Store/Store", Json.encode(json))
-  end)
+    json.subIndex = commodityId
+  end
+  UIManager:Open("UI/Store/Store", Json.encode(json))
 end
 
 return Controller

@@ -79,7 +79,7 @@ function DataModel:SetRightRoleSkillIntensify(obj, row, index)
     obj.transform:Find("Txt_T").transform:GetComponent(typeof(CS.Seven.UITxt)):SetActive(false)
   end
   obj.transform:Find("Group_CellS/Txt_Name").transform:GetComponent(typeof(CS.Seven.UITxt)):SetText(row.name)
-  obj.transform:Find("Group_CellS/Txt_Des").transform:GetComponent(typeof(CS.Seven.UITxt)):SetText(string.format(row.description, row.digitSN))
+  obj.transform:Find("Group_CellS/Txt_Des").transform:GetComponent(typeof(CS.Seven.UITxt)):SetText(CommonTips.GetRoleSkillIntensifyPreviewDesc(row))
   local Hight = 0
   local hight_des = obj.transform:Find("Group_CellS/Txt_Des").transform:GetComponent(typeof(CS.Seven.UITxt)):GetHeight()
   if hight_des > SkillHightBase then

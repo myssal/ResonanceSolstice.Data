@@ -153,8 +153,7 @@ local ViewFunction = {
     Net:SendProto("home.upgrade_train_weapon", function(json)
       for i, v in ipairs(DataModel.costMaterailList) do
         if v.id ~= 11400001 then
-          local nowValue = PlayerData:GetGoodsById(v.id).num - v.num
-          PlayerData:GetGoodsById(v.id).num = nowValue
+          PlayerData:ConsumeGoods(v.id, v.num)
         end
       end
       DataModel.serverWeaponData.lv = DataModel.serverWeaponData.lv + 1

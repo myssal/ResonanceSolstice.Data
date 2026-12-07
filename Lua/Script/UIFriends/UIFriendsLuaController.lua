@@ -40,7 +40,7 @@ local function LoadRolePaint(roleId)
     DataModel.offsetY = viewCA.SpineBGY and viewCA.SpineBGY or 0
     local x = DataModel.bgSpineX - DataModel.offsetX
     local y = viewCA.SpineBGY and viewCA.SpineBGY or 0
-    View.Group_CallingCard.Group_Assistant.Img_SpineBG.transform.localPosition = Vector3(x, y, 0)
+    View.Group_CallingCard.Group_Assistant.Img_SpineBG.transform.localPosition = Vector3(x - 134, y - 113, 0)
     local scale = viewCA.SpineBGScale or 1
     View.Group_CallingCard.Group_Assistant.Img_SpineBG.transform.localScale = Vector3(scale, scale, 0)
   end

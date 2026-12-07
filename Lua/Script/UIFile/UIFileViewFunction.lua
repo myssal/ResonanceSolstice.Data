@@ -43,12 +43,12 @@ local function PlayRoleSound(soundId, data)
   end
   nowsoundId = soundId
   View.Group_Audio.Img_AudioTextBg:SetActive(true)
-  local StoryText = data.StoryText
-  View.Group_Audio.Img_AudioTextBg.Txt_Text:SetText(StoryText)
+  local storyText = FormatCrewLine(data.StoryText)
+  View.Group_Audio.Img_AudioTextBg.Txt_Text:SetText(storyText)
   local txtHeight = View.Group_Audio.Img_AudioTextBg.Txt_Text:GetHeight()
   View.Group_Audio.Img_AudioTextBg:SetHeight(txtHeight + 80)
   View.Group_Audio.Img_AudioTextBg.Txt_Text:SetHeight(txtHeight)
-  View.Group_Audio.Img_AudioTextBg.Txt_Text:SetTweenContent(StoryText)
+  View.Group_Audio.Img_AudioTextBg.Txt_Text:SetTweenContent(storyText)
   if DataModel.soundIsExist == false then
     coroutineSound = View.self:StartC(LuaUtil.cs_generator(function()
       coroutine.yield(CS.UnityEngine.WaitForSeconds(3))

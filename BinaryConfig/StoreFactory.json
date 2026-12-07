@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "88402C026331A98B021DBCED2D28539D955054C29DA93CE4D5C7CCDE159ECA13",
+  "hash": "1B2B4828B41DDAB2275238CC13046F2B80A7338512B3EC1658A28308FA464389",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447908220275,
+    "date": 134408538138642414,
     "etc": "factory=StoreFactory"
   },
-  "count": 128,
+  "count": 129,
   "records": [
     {
       "id": 40300003,
@@ -16293,6 +16293,42 @@
           "id": 11400001
         }
       ]
+    },
+    {
+      "id": 40300170,
+      "idCN": "15扭蛋币/魔女2旧币处理",
+      "mod": "商店",
+      "isInformalData": false,
+      "storeName": "",
+      "unlockConditions": false,
+      "conditions": -1,
+      "maxShopNum": 10,
+      "autoRefresh": false,
+      "refreshTimeList": [],
+      "moneyList": [],
+      "freeRefreshNum": 1,
+      "pngSelect": "",
+      "pngNotSelect": "",
+      "shopList": [
+        {
+          "id": 40202082,
+          "weight": 1
+        }
+      ],
+      "storeType": "Regular",
+      "TextLockId": -1,
+      "showUI": "Group_DiamondStore",
+      "commodityFixedList": [],
+      "specialShopList": [],
+      "isRecordTimes": false,
+      "rewardList": [],
+      "isStationRefresh": false,
+      "capacityType": [],
+      "refreshType": "Daily",
+      "isTime": false,
+      "startTime": "",
+      "endTime": "",
+      "currencyShow": []
     }
   ]
 }

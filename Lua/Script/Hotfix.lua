@@ -1,5 +1,12 @@
 local Hofix = {}
-if GameSetting.platform == "Harmony" or GameSetting.IsOpenXLuaHotfix ~= nil and GameSetting.IsOpenXLuaHotfix == false then
+if GameSetting.platform == "Harmony" then
+  local major, minor, patch = HotfixSetting.clientAppVersion:match("^(%d+)%.(%d+)%.(%d+)")
+  major, minor, patch = tonumber(major), tonumber(minor), tonumber(patch)
+  if not major or major < 1 or major == 1 and (minor < 7 or minor == 7 and patch < 3) then
+    return
+  end
+end
+if GameSetting.IsOpenXLuaHotfix ~= nil and GameSetting.IsOpenXLuaHotfix == false then
   return
 end
 xlua.hotfix(CS.Battle.BuffTriggerDamage, "Compare", function(self, buffDamage)

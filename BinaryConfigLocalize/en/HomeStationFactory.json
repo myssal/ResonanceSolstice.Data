@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "8F23A93BDD7AD4870C8D4E92F390DAE0C27C290312EC2F5935A59529DCB943B3",
+  "hash": "72E00978A8E428AB14636107BBF4220EC27C290312EC2F5935A59529DCB943B3",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448009146827,
+    "date": 134408538254640342,
     "etc": "factory=HomeStationFactory"
   },
   "count": 39,
@@ -11262,7 +11262,7 @@
       "name": "Viti Plantation",
       "nameId": 80612087,
       "nameEN": "Viti Plantation",
-      "desNew": "A remote and environmentally beautiful but relatively isolated forest farm, has seen a decline in production in recent years, yet it still maintains its status as an important timber-producing area.",
+      "desNew": "A secluded plantation in a remote location, blessed with beautiful scenery but relatively isolated. Its output has declined in recent years, yet it remains an important source of timber.",
       "recommendLevel": 60,
       "dangerLevel": 9,
       "attachedToCity": 83000052,
@@ -11383,7 +11383,7 @@
         {
           "cityMapId": 86400512,
           "dungeonId": -1,
-          "name": "探索城市",
+          "name": "Explore City",
           "recommendLevel": 1,
           "sceneId": 80307982,
           "state": 1
@@ -12382,9 +12382,9 @@
         {
           "basisNum": 0,
           "constructNum": 2000,
-          "desc": "“归雾节”结束后，林场内为此所作的种种准备和布置尚未消失。尝试消除这场雾灾对林场的影响，将其还原为本来的森林……商会有很多工作要做。",
+          "desc": "Even after the Samhain Festival ended, the preparations and decorations made are still kept. The COLUMBA tries to mitigate the negative effects caused by the mist and restore the area to the forest it once was... still much work to do.",
           "id": 80307825,
-          "name": "维蒂林场修复计划1期",
+          "name": "Viti Plantation Restoration Plan · Phase 1",
           "nameBtn": "Phase 1",
           "nameEN": "STATION CONSTRUCTION PLAN",
           "overNum": 0,
@@ -12397,9 +12397,9 @@
         {
           "basisNum": 0,
           "constructNum": 5000,
-          "desc": "“归雾节”结束后，林场内为此所作的种种准备和布置尚未消失。尝试消除这场雾灾对林场的影响，将其还原为本来的森林……商会有很多工作要做。",
+          "desc": "Even after the Samhain Festival ended, the preparations and decorations made are still kept. The COLUMBA tries to mitigate the negative effects caused by the mist and restore the area to the forest it once was... still much work to do.",
           "id": 80307824,
-          "name": "维蒂林场修复计划2期",
+          "name": "Viti Plantation Restoration Plan · Phase 2",
           "nameBtn": "Phase 2",
           "nameEN": "STATION CONSTRUCTION PLAN",
           "overNum": 0,

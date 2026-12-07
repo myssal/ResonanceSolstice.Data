@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "0AC81A24EC37D8989FD8FEF74291839D41728B131FB9F39382696FB328888ED0",
+  "hash": "D7C9810362ECF70EBE72017A13ACBFC641728B131FB9F39382696FB328888ED0",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396448061104914,
+    "date": 134408538320980425,
     "etc": "factory=TurntableBattleFactory"
   },
   "count": 1,
@@ -570,6 +570,9 @@
         },
         {
           "id": 87700265
+        },
+        {
+          "id": 87700268
         }
       ],
       "countDay": 0,

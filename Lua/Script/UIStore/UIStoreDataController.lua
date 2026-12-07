@@ -443,6 +443,13 @@ end
 
 function Controller:ClickGiftStoreGroupGiftElement(btn, str)
   local row = DataModel.GiftStoreList[tonumber(str)]
+  if not row then
+    return
+  end
+  if not DataModel.IsGiftWindowActive(row.saleWindow) then
+    CommonTips.OpenTips(80601523)
+    return
+  end
   local commoditData = row.commoditData
   if row.isLock then
     CommonTips.OpenTips(80601023)
@@ -452,44 +459,23 @@ function Controller:ClickGiftStoreGroupGiftElement(btn, str)
     CommonTips.OpenTips(80600077)
     return
   end
-  if DataModel:ShopIsActive(row.id) == false then
-    local function refersh()
-      Net:SendProto("shop.info", function(json)
-        View.Group_GiftStore.NewScrollGrid_List.grid.self:SetDataCount(table.count(DataModel.GiftStoreList))
-        
-        View.Group_GiftStore.NewScrollGrid_List.grid.self:RefreshAllElement()
-        View.Group_GiftStore.NewScrollGrid_List.grid.self:MoveToTop()
-      end)
-    end
-    
-    CommonTips.OnPrompt(80601523, nil, nil, refersh)
-    return
-  end
   local params = {}
   params.name = row.name
   params.num = row.num
   params.weight = row.weight
   params.image = row.image
   params.id = row.id
+  params.saleWindow = row.saleWindow
   params.isFree = row.isFree
   params.isMoveEnergyOpen = DataModel.isMoveEnergyOpen
   
   local function callback()
-    if DataModel:ShopIsActive(row.id) == false then
-      local function refersh()
-        Net:SendProto("shop.info", function(json)
-          View.Group_GiftStore.NewScrollGrid_List.grid.self:SetDataCount(table.count(DataModel.GiftStoreList))
-          
-          View.Group_GiftStore.NewScrollGrid_List.grid.self:RefreshAllElement()
-          View.Group_GiftStore.NewScrollGrid_List.grid.self:MoveToTop()
-        end)
-      end
-      
-      CommonTips.OnPrompt(80601523, nil, nil, refersh)
+    if not DataModel.IsGiftWindowActive(row.saleWindow) then
+      CommonTips.OpenTips(80601523)
       return
     end
     local metaId = tostring(row.id)
-    local shopId = DataModel.Shop_Id
+    local shopId = tonumber(row.saleWindow.shopId)
     local name = row.commoditData.name
     local payAmount = row.commoditData.value
     local priceStr = PayProductHelper.GetProductDisplayPrice(metaId, true)
@@ -503,7 +489,8 @@ function Controller:ClickGiftStoreGroupGiftElement(btn, str)
     PayHelper.Buy(metaId, function(json)
       CommonTips.OpenShowItem(json.reward)
       local list = {}
-      local recharge = PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)]
+      PlayerData.RechargeGoods = PlayerData.RechargeGoods or {}
+      local recharge = PlayerData.RechargeGoods[tostring(shopId)]
       list.num = 1
       list.last_auto_refresh = TimeUtil:GetServerTimeStamp()
       if recharge then
@@ -515,8 +502,9 @@ function Controller:ClickGiftStoreGroupGiftElement(btn, str)
           recharge[tostring(row.id)] = list
         end
       else
-        PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)] = {}
-        PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)][tostring(row.id)] = list
+        PlayerData.RechargeGoods[tostring(shopId)] = {
+          [tostring(row.id)] = list
+        }
       end
       Controller.OpenStorePage()
       if DataModel.isMoveEnergyOpen then
@@ -602,18 +590,10 @@ function Controller:SetSkinPreStoreGroupNewGiftElement(element, elementIndex)
       end
     end
   end
-  if commoditData.isTriggerTime then
-    local continueTime = commoditData.continueTime
-    local endTime = DataModel.GetStoreFirstLoginTime() + continueTime * 3600 - TimeUtil:GetServerTimeStamp()
-    if 0 < endTime then
-      local time = TimeUtil:SecondToTable(endTime)
-      Btn_Item.Group_Bottom.Group_LimitTime:SetActive(true)
-      Btn_Item.Group_Bottom.Group_LimitTime.Txt_Time:SetText(string.format(GetText(80601059), time.day, time.hour))
-    end
-  elseif commoditData.isTime == true then
-    local lastTime = TimeUtil:LastTime(commoditData.endTime)
-    if 0 < lastTime then
-      local time = TimeUtil:SecondToTable(lastTime)
+  if 0 < row.saleWindow.endAt then
+    local remaining = row.saleWindow.endAt - TimeUtil:GetServerTimeStamp()
+    if 0 < remaining then
+      local time = TimeUtil:SecondToTable(remaining)
       Btn_Item.Group_Bottom.Group_LimitTime:SetActive(true)
       Btn_Item.Group_Bottom.Group_LimitTime.Txt_Time:SetText(string.format(GetText(80601059), time.day, time.hour))
     end
@@ -651,6 +631,13 @@ end
 
 function Controller:ClickSkinPreStoreGroupNewGiftElement(btn, str)
   local row = DataModel.SkinPreStore[tonumber(str)]
+  if not row then
+    return
+  end
+  if not DataModel.IsGiftWindowActive(row.saleWindow) then
+    CommonTips.OpenTips(80601523)
+    return
+  end
   if row.isLock then
     CommonTips.OpenTips(80601023)
     return
@@ -666,14 +653,19 @@ function Controller:ClickSkinPreStoreGroupNewGiftElement(btn, str)
   params.weight = row.weight
   params.image = row.image
   params.id = row.id
+  params.saleWindow = row.saleWindow
   params.isFree = row.isFree
   params.isMoveEnergyOpen = DataModel.isMoveEnergyOpen
   params.skinHomeSkillId = row.skinHomeSkillId
   params.skinHomeSkillDesc = row.skinHomeSkillDesc
   
   local function callback()
+    if not DataModel.IsGiftWindowActive(row.saleWindow) then
+      CommonTips.OpenTips(80601523)
+      return
+    end
     local metaId = tostring(row.id)
-    local shopId = DataModel.Shop_Id
+    local shopId = tonumber(row.saleWindow.shopId)
     local name = row.commoditData.name
     local payAmount = row.commoditData.value
     local priceStr = PayProductHelper.GetProductDisplayPrice(metaId, true)
@@ -687,7 +679,8 @@ function Controller:ClickSkinPreStoreGroupNewGiftElement(btn, str)
     PayHelper.Buy(metaId, function(json)
       CommonTips.OpenShowItem(json.reward)
       local list = {}
-      local recharge = PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)]
+      PlayerData.RechargeGoods = PlayerData.RechargeGoods or {}
+      local recharge = PlayerData.RechargeGoods[tostring(shopId)]
       list.num = 1
       if recharge then
         if recharge[tostring(row.id)] then
@@ -698,8 +691,9 @@ function Controller:ClickSkinPreStoreGroupNewGiftElement(btn, str)
           recharge[tostring(row.id)] = list
         end
       else
-        PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)] = {}
-        PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)][tostring(row.id)] = list
+        PlayerData.RechargeGoods[tostring(shopId)] = {
+          [tostring(row.id)] = list
+        }
       end
       Controller.OpenStorePage()
       if DataModel.isMoveEnergyOpen then
@@ -741,6 +735,9 @@ end
 
 function Controller:ClickGroupGiftGroupLabelElement(index, compel)
   index = tonumber(index)
+  if not DataModel.GiftStoreListLabel[index] then
+    index = 1
+  end
   if compel == nil and index and index == DataModel.GiftTopIndex then
     return
   end
@@ -749,7 +746,11 @@ function Controller:ClickGroupGiftGroupLabelElement(index, compel)
   DataModel:GetGiftLabelList(index)
   if DataModel.isFirstGiftStore == true then
     View.Group_GiftStore.NewScrollGrid_List.grid.self:StartC(LuaUtil.cs_generator(function()
+      local shop = DataModel.Now_ShopList
       coroutine.yield(CS.UnityEngine.WaitForEndOfFrame())
+      if DataModel.Now_ShopList ~= shop then
+        return
+      end
       View.Group_GiftStore.NewScrollGrid_List.grid.self:SetDataCount(table.count(DataModel.GiftStoreList))
       View.Group_GiftStore.NewScrollGrid_List.grid.self:RefreshAllElement()
       View.Group_GiftStore.NewScrollGrid_List.grid.self:MoveToTop()
@@ -781,6 +782,9 @@ end
 
 function Controller:ClickGroupSkinLabelElement(index, compel)
   index = tonumber(index)
+  if not DataModel.SkinPreStoreLabel[index] then
+    index = 1
+  end
   if compel == nil and index and index == DataModel.SkinTopIndex then
     return
   end
@@ -789,7 +793,11 @@ function Controller:ClickGroupSkinLabelElement(index, compel)
   DataModel:GetSkinPreLabelList(index)
   if DataModel.isFirstSkinPreStore == true then
     View.Group_SkinPreStore.NewScrollGrid_List.grid.self:StartC(LuaUtil.cs_generator(function()
+      local shop = DataModel.Now_ShopList
       coroutine.yield(CS.UnityEngine.WaitForEndOfFrame())
+      if DataModel.Now_ShopList ~= shop then
+        return
+      end
       View.Group_SkinPreStore.NewScrollGrid_List.grid.self:SetDataCount(table.count(DataModel.SkinPreStore))
       View.Group_SkinPreStore.NewScrollGrid_List.grid.self:RefreshAllElement()
       View.Group_SkinPreStore.NewScrollGrid_List.grid.self:MoveToTop()
@@ -837,13 +845,16 @@ function Controller.ChooseTopList(index)
   if DataModel.Now_ShopList then
     View[DataModel.Now_ShopList.showUI]:SetActive(false)
   end
-  if table.count(row.ca.mainStoreList) == 1 then
-    DataModel.Shop_Id = PlayerData:GetFactoryData(row.ca.mainStoreList[1].id).id
-    DataModel.Now_ShopList = {}
-    DataModel.Now_ShopList = PlayerData:GetFactoryData(row.ca.mainStoreList[1].id)
-    DataModel.Now_ShopList.shopList = PlayerData:GetFactoryData(row.ca.mainStoreList[1].id).shopList
-    DataModel.Now_ShopList.server = PlayerData.ServerData.shops[tostring(40300008)]
-    Controller.OpenStorePage()
+  local tab = row.ca or PlayerData:GetFactoryData(row.id, "ListFactory")
+  if tab and tab.mainStoreList and #tab.mainStoreList == 1 then
+    local shop = PlayerData:GetFactoryData(tab.mainStoreList[1].id, "StoreFactory")
+    if shop then
+      DataModel.Shop_Id = shop.id
+      DataModel.Now_ShopList = shop
+      local shops = PlayerData.ServerData.shops or {}
+      DataModel.Now_ShopList.server = shops[tostring(40300008)]
+      Controller.OpenStorePage()
+    end
   end
 end
 
@@ -913,8 +924,8 @@ function Controller.OpenStorePage()
         DataModel.RoleStoreList[count] = v
         DataModel.RoleStoreList[count].index = k
         DataModel.RoleStoreList[count].server = {}
-        if PlayerData.ServerData.shops[tostring(DataModel.Shop_Id)] then
-          for c, d in pairs(PlayerData.ServerData.shops[tostring(DataModel.Shop_Id)].items) do
+        if (PlayerData.ServerData.shops or {})[tostring(DataModel.Shop_Id)] then
+          for c, d in pairs((PlayerData.ServerData.shops or {})[tostring(DataModel.Shop_Id)].items) do
             if tonumber(d.id) == tonumber(v.id) then
               DataModel.RoleStoreList[count].server = d
             end
@@ -931,14 +942,31 @@ function Controller.OpenStorePage()
   DataModel.isFirstGiftStore = true
   if DataModel.Now_ShopList.showUI == "Group_GiftStore" then
     UIManager:LoadSplitPrefab(View, "UI/Store/Store", "Group_GiftStore")
+    local oldGroups = DataModel.GiftStoreListLabel
+    local oldGroup = oldGroups and oldGroups[DataModel.GiftTopIndex]
     DataModel:GetAllGiftList()
+    if oldGroup then
+      DataModel.GiftTopIndex = 1
+      for i, group in ipairs(DataModel.GiftStoreListLabel) do
+        if group.groupId == oldGroup.groupId then
+          DataModel.GiftTopIndex = i
+          break
+        end
+      end
+    end
     View.Group_GiftStore.Group_Label.self:SetActive(DataModel.isTabGiftSequence)
     local element = View.ScrollGrid_TopButton.grid.self:GetElementByIndex(DataModel.TopIndex - 1)
-    element.Btn_Top.Img_RedPoint:SetActive(DataModel.GetStoreRedState(DataModel.Shop_Id))
+    if element then
+      element.Btn_Top.Img_RedPoint:SetActive(DataModel.GetStoreRedState(DataModel.Shop_Id))
+    end
     if DataModel.isTabGiftSequence then
       if DataModel.isFirstGiftStoreLabel == true then
         View.Group_GiftStore.Group_Label.NewScrollGrid_List.grid.self:StartC(LuaUtil.cs_generator(function()
+          local shop = DataModel.Now_ShopList
           coroutine.yield(CS.UnityEngine.WaitForEndOfFrame())
+          if DataModel.Now_ShopList ~= shop then
+            return
+          end
           View.Group_GiftStore.Group_Label.NewScrollGrid_List.grid.self:SetDataCount(table.count(DataModel.GiftStoreListLabel))
           View.Group_GiftStore.Group_Label.NewScrollGrid_List.grid.self:RefreshAllElement()
           View.Group_GiftStore.Group_Label.NewScrollGrid_List.grid.self:MoveToTop()
@@ -955,7 +983,11 @@ function Controller.OpenStorePage()
       DataModel:GetGiftList()
       if DataModel.isFirstGiftStore == true then
         View.Group_GiftStore.NewScrollGrid_List.grid.self:StartC(LuaUtil.cs_generator(function()
+          local shop = DataModel.Now_ShopList
           coroutine.yield(CS.UnityEngine.WaitForEndOfFrame())
+          if DataModel.Now_ShopList ~= shop then
+            return
+          end
           View.Group_GiftStore.NewScrollGrid_List.grid.self:SetDataCount(table.count(DataModel.GiftStoreList))
           View.Group_GiftStore.NewScrollGrid_List.grid.self:RefreshAllElement()
           View.Group_GiftStore.NewScrollGrid_List.grid.self:MoveToTop()
@@ -974,12 +1006,27 @@ function Controller.OpenStorePage()
   DataModel.isFirstSkinPreStoreLabel = true
   if DataModel.Now_ShopList.showUI == "Group_SkinPreStore" then
     UIManager:LoadSplitPrefab(View, "UI/Store/Store", "Group_SkinPreStore")
+    local oldGroups = DataModel.SkinPreStoreLabel
+    local oldGroup = oldGroups and oldGroups[DataModel.SkinTopIndex]
     DataModel:GetAllSkinPreList()
+    if oldGroup then
+      DataModel.SkinTopIndex = 1
+      for i, group in ipairs(DataModel.SkinPreStoreLabel) do
+        if group.groupId == oldGroup.groupId then
+          DataModel.SkinTopIndex = i
+          break
+        end
+      end
+    end
     View.Group_SkinPreStore.Group_Label.self:SetActive(DataModel.isTabSkinSequence)
     if DataModel.isTabSkinSequence then
       if DataModel.isFirstSkinPreStoreLabel == true then
         View.Group_SkinPreStore.Group_Label.NewScrollGrid_List.grid.self:StartC(LuaUtil.cs_generator(function()
+          local shop = DataModel.Now_ShopList
           coroutine.yield(CS.UnityEngine.WaitForEndOfFrame())
+          if DataModel.Now_ShopList ~= shop then
+            return
+          end
           View.Group_SkinPreStore.Group_Label.NewScrollGrid_List.grid.self:SetDataCount(table.count(DataModel.SkinPreStoreLabel))
           View.Group_SkinPreStore.Group_Label.NewScrollGrid_List.grid.self:RefreshAllElement()
           View.Group_SkinPreStore.Group_Label.NewScrollGrid_List.grid.self:MoveToTop()
@@ -996,7 +1043,11 @@ function Controller.OpenStorePage()
       DataModel:GetSkinPreList()
       if DataModel.isFirstSkinPreStore == true then
         View.Group_SkinPreStore.NewScrollGrid_List.grid.self:StartC(LuaUtil.cs_generator(function()
+          local shop = DataModel.Now_ShopList
           coroutine.yield(CS.UnityEngine.WaitForEndOfFrame())
+          if DataModel.Now_ShopList ~= shop then
+            return
+          end
           View.Group_SkinPreStore.NewScrollGrid_List.grid.self:SetDataCount(table.count(DataModel.SkinPreStore))
           View.Group_SkinPreStore.NewScrollGrid_List.grid.self:RefreshAllElement()
           View.Group_SkinPreStore.NewScrollGrid_List.grid.self:MoveToTop()
@@ -1023,7 +1074,11 @@ function Controller.OpenStorePage()
         end
         row.commoditData = commoditData
         row.isMax = false
-        local recharge = PlayerData.RechargeGoods[tostring(DataModel.Shop_Id)]
+        if row.type == "Buy" and DataModel.IsCatalogGiftShop(commoditData.correspondStore) then
+          row.giftShopId = commoditData.correspondStore
+        end
+        local purchaseShopId = row.giftShopId or DataModel.Shop_Id
+        local recharge = (PlayerData.RechargeGoods or {})[tostring(purchaseShopId)]
         row.num = 0
         if recharge and recharge[tostring(v.id)] then
           local num = recharge[tostring(v.id)].num
@@ -1044,6 +1099,8 @@ function Controller.OpenStorePage()
         local isStoreOpen = true
         if v.storeId == 80307398 then
           isStoreOpen = DataModel.GetStoreIsOpened(v.storeId)
+        elseif row.giftShopId then
+          isStoreOpen = DataModel:ShopIsActive(row.id, row.giftShopId)
         end
         if v.funcId ~= -1 then
           local funcCommon = require("Common/FuncCommon")
@@ -1089,7 +1146,10 @@ function Controller.OpenStorePage()
     View.Group_RecommendStore.Btn_Medal.Txt_Num:SetText(PlayerData:GetGoodsById(11400005).num)
     DataModel.RecommedIndex = nil
     View.Group_RecommendStore.ScrollGrid_List.grid.self:MoveToTop()
-    DataModel.ChooseRecommedStore(1)
+    View.Group_RecommendStore.Btn_Recommend:SetActive(0 < #DataModel.RecommendList)
+    if 0 < #DataModel.RecommendList then
+      DataModel.ChooseRecommedStore(1)
+    end
   end
   if DataModel.Now_ShopList.showUI == "Group_RestStore" then
     local function refresh()
@@ -1104,7 +1164,7 @@ function Controller.OpenStorePage()
       View.Group_RestStore.ScrollGrid_List.grid.self:RefreshAllElement()
     end
     
-    if PlayerData.ServerData.shops[tostring(DataModel.Shop_Id)] ~= nil then
+    if DataModel.loadingMainStoreInfo or (PlayerData.ServerData.shops or {})[tostring(DataModel.Shop_Id)] then
       refresh()
     else
       Net:SendProto("shop.info", function(json)
@@ -1123,7 +1183,7 @@ function Controller.OpenStorePage()
       View.Group_Exchange.Group_Middle.ScrollGrid_List.grid.self:MoveToTop()
     end
     
-    if PlayerData.ServerData.shops[tostring(DataModel.Shop_Id)] ~= nil then
+    if DataModel.loadingMainStoreInfo or (PlayerData.ServerData.shops or {})[tostring(DataModel.Shop_Id)] then
       refresh()
     else
       Net:SendProto("shop.info", function(json)

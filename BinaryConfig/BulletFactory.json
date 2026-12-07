@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "48783F2A50111ABD3EC648024D0FD55AB61B9192D88E86A4708FB0879089914A",
+  "hash": "CCB3ED635A25F80855E289ABDEC2571D547DDA3FAD20E725870B25B50A4B77EA",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447831844293,
+    "date": 134408538051914824,
     "etc": "factory=BulletFactory"
   },
-  "count": 915,
+  "count": 916,
   "records": [
     {
       "id": 11200009,
@@ -6492,7 +6492,7 @@
     },
     {
       "id": 11200320,
-      "idCN": "敌方/000角色/园丁/卡莱雅/A召唤303",
+      "idCN": "敌方/000角色/阿妮塔/卡莱雅/A召唤303",
       "mod": "抛物线",
       "isInformalData": false,
       "bulletViewId": 11300248,
@@ -7000,7 +7000,7 @@
     },
     {
       "id": 11200189,
-      "idCN": "敌方/000角色/园丁/卡洛琳/B雷球悬浮1",
+      "idCN": "敌方/000角色/阿妮塔/卡洛琳/B雷球悬浮1",
       "mod": "悬浮",
       "isInformalData": false,
       "disappearEffectList": [],
@@ -7022,7 +7022,7 @@
     },
     {
       "id": 11200200,
-      "idCN": "敌方/000角色/园丁/卡洛琳/B雷球悬浮2",
+      "idCN": "敌方/000角色/阿妮塔/卡洛琳/B雷球悬浮2",
       "mod": "悬浮",
       "isInformalData": false,
       "disappearEffectList": [],
@@ -7044,7 +7044,7 @@
     },
     {
       "id": 11200251,
-      "idCN": "敌方/000角色/园丁/卡洛琳/B雷球悬浮3",
+      "idCN": "敌方/000角色/阿妮塔/卡洛琳/B雷球悬浮3",
       "mod": "悬浮",
       "isInformalData": false,
       "disappearEffectList": [],
@@ -7797,7 +7797,7 @@
     },
     {
       "id": 11200396,
-      "idCN": "敌方/000角色/园丁/伊尔/404治疗",
+      "idCN": "敌方/000角色/阿妮塔/伊尔/404治疗",
       "mod": "镭射",
       "isInformalData": false,
       "bulletViewId": 11300203,
@@ -20947,7 +20947,7 @@
     },
     {
       "id": 11200779,
-      "idCN": "敌方/000角色/教国/赫卡蒂/技能03",
+      "idCN": "敌方/000角色/联动教国/赫卡蒂/技能03",
       "mod": "地面直线弹",
       "isInformalData": false,
       "bulletViewId": 11300429,
@@ -24522,7 +24522,7 @@
     },
     {
       "id": 11200883,
-      "idCN": "敌方/000角色/园丁/佩罗塔/普攻",
+      "idCN": "敌方/000角色/阿妮塔/佩罗塔/普攻",
       "mod": "地面直线弹",
       "isInformalData": false,
       "bulletViewId": 11300008,
@@ -24561,7 +24561,7 @@
     },
     {
       "id": 11200884,
-      "idCN": "敌方/000角色/园丁/佩罗塔/A麻痹",
+      "idCN": "敌方/000角色/阿妮塔/佩罗塔/A麻痹",
       "mod": "抛物线",
       "isInformalData": false,
       "bulletViewId": 11300008,
@@ -24603,7 +24603,7 @@
     },
     {
       "id": 11200885,
-      "idCN": "敌方/000角色/园丁/佩罗塔/S-0治疗",
+      "idCN": "敌方/000角色/阿妮塔/佩罗塔/S-0治疗",
       "mod": "抛物线",
       "isInformalData": false,
       "bulletViewId": 11300008,
@@ -24641,7 +24641,7 @@
     },
     {
       "id": 11200886,
-      "idCN": "敌方/000角色/园丁/佩罗塔/S-0伤害",
+      "idCN": "敌方/000角色/阿妮塔/佩罗塔/S-0伤害",
       "mod": "抛物线",
       "isInformalData": false,
       "bulletViewId": 11300008,
@@ -27610,7 +27610,7 @@
         }
       ],
       "isGroundEffectUseHitTimes": false,
-      "groundSoundId": -1,
+      "groundSoundId": 30008361,
       "isGroundSoundUseHitTimes": false,
       "envBuffId": -1,
       "hitTimes": 2,
@@ -27697,6 +27697,28 @@
       "durationFrame": 360,
       "xlSN": -10000,
       "xrSN": 10000
+    },
+    {
+      "id": 11200298,
+      "idCN": "我方/05五星/联动BS/爱丽丝/普攻",
+      "mod": "镭射",
+      "isInformalData": false,
+      "bulletViewId": 11300052,
+      "speedX_SN": 5000,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": -1,
+      "hitSoundId": -1,
+      "scaleTag": "",
+      "hitEffect": 11103686,
+      "totalFrame": 60,
+      "dontBindOwner": true,
+      "hitFrameList": [
+        {
+          "hitFrame": 1
+        }
+      ]
     }
   ]
 }

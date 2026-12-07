@@ -145,7 +145,7 @@ local Luabehaviour = {
       local fileCA = PlayerData:GetFactoryData(detail.fileList[1].file)
       local nowLanguage = GameSetting.currentSVLanguage == "zh" and 1 or 2
       View.Group_Info.Txt_Name.Txt_CV.Txt_:SetText(fileCA["CvName" .. nowLanguage])
-      View.Txt_Lines:SetText(detail.getCharacter)
+      View.Txt_Lines:SetText(FormatCrewLine(detail.getCharacter))
       local tagCA = PlayerData:GetFactoryData(detail.sideId)
       View.Group_Info.Img_Camp:SetSprite(tagCA.icon)
       View.Group_Quality.Img_Camp:SetSprite(tagCA.icon)

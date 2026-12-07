@@ -37,23 +37,7 @@ function Controller.ShowPanel()
 end
 
 function Controller.RefreshRedDot()
-  local data = PlayerData.ServerData.all_activities.ing[tostring(DataModel.activityId)]
-  local hasReward = false
-  for k, v in pairs(data.world_bosses) do
-    local bossCfg = PlayerData:GetFactoryData(k)
-    local maxRewardCount = #bossCfg.bossRewardList
-    local canRecvCount = 0
-    local curBossHpPercent = v.hp / bossCfg.bossHp
-    for i = 1, maxRewardCount do
-      if curBossHpPercent <= bossCfg.bossRewardList[i].ratio then
-        canRecvCount = i
-      end
-    end
-    if canRecvCount > #data.boss[k].received then
-      hasReward = true
-      break
-    end
-  end
+  local hasReward = not DataModel.awaitingBossInfo and PlayerData.HasClaimableWorldBossReward(DataModel.activityId)
   View.Group_Main.Btn_Reward.Img_Red:SetActive(hasReward)
 end
 

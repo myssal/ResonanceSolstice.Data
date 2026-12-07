@@ -412,8 +412,7 @@ local ViewFunction = {
         DataModel.UpdateSyntheticList(json.battery, costWeaponkey)
         for k, v in pairs(DataModel.cost_list) do
           if v.id ~= cost_weapon and v.id ~= 11400001 then
-            local num = PlayerData:GetGoodsById(v.id).num
-            PlayerData:GetGoodsById(v.id).num = num - v.num
+            PlayerData:ConsumeGoods(v.id, v.num)
           end
         end
         View.Group_Ding.Btn_YN.Txt_Num:SetText(PlayerData:GetUserInfo().gold)

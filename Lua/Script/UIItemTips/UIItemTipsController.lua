@@ -37,7 +37,9 @@ function Controller.RefreshMain()
   local factoryName = DataManager:GetFactoryNameById(DataModel.Id)
   DataModel.ItemInfo = PlayerData:GetGoodsById(DataModel.Id)
   if DataModel.LimitedTimeData then
-    DataModel.ItemInfo.num = DataModel.LimitedTimeData.num
+    DataModel.ItemInfo = {
+      num = DataModel.LimitedTimeData.num
+    }
   end
   local data = PlayerData:GetFactoryData(DataModel.Id, factoryName)
   DataModel.Data = data
@@ -46,7 +48,11 @@ function Controller.RefreshMain()
   View.Group_Goto.self:SetActive(false)
   View.Group_Compose.self:SetActive(false)
   View.Group_BatchCompose.self:SetActive(false)
-  View.Group_Sale.self:SetActive(DataModel.Data.saletype == "Sale" and DataModel.ItemInfo.num ~= 0)
+  local hasSaleStock = DataModel.ItemInfo.num ~= 0
+  if PlayerData:GetBasicItemInventory(DataModel.Id, data) then
+    hasSaleStock = next(DataModel.SaleData) ~= nil
+  end
+  View.Group_Sale.self:SetActive(DataModel.Data.saletype == "Sale" and hasSaleStock)
   View.Group_Convert.self:SetActive(DataModel.Data.isBreakChange == true)
   if next(DataModel.SaleData) == nil then
     if DataModel.Data.isBreakChange == false then

@@ -142,7 +142,12 @@ local ViewFunction = {
     UIManager:Open("UI/Activity/BS/BSLevelPlus")
   end,
   BSActivity_Group_Join_Group_Level_Group_SignBattle2_Btn_SignBattle_Click = function(btn, str)
-    local signBattleId = 0
+    if not DataModel.levelQuestIsComplete then
+      local questName = PlayerData:GetFactoryData(DataModel.levelQuestId).name
+      CommonTips.OpenTips(string.format(GetText(80607102), questName))
+      return
+    end
+    local signBattleId = PlayerData:GetFactoryData(DataModel.activityId)
     if not signBattleId then
       return
     end
@@ -150,14 +155,19 @@ local ViewFunction = {
       local caBat = PlayerData:GetFactoryData(signBattleId.signBattleActivityId)
       if caBat and not string.nilorempty(caBat.signBattleUI) then
         UIManager:Open(caBat.signBattleUI, Json.encode({
-          activityId = signBattleId.signBattleActivityId,
+          activityId = signBattleId.signBattle2ActivityId,
           mainActivityId = DataModel.activityId
         }))
       end
     end
   end,
   BSActivity_Group_Join_Group_Level_Group_SignBattle3_Btn_SignBattle_Click = function(btn, str)
-    local signBattleId = 0
+    if not DataModel.levelQuestIsComplete then
+      local questName = PlayerData:GetFactoryData(DataModel.levelQuestId).name
+      CommonTips.OpenTips(string.format(GetText(80607102), questName))
+      return
+    end
+    local signBattleId = PlayerData:GetFactoryData(DataModel.activityId)
     if not signBattleId then
       return
     end
@@ -165,7 +175,7 @@ local ViewFunction = {
       local caBat = PlayerData:GetFactoryData(signBattleId.signBattleActivityId)
       if caBat and not string.nilorempty(caBat.signBattleUI) then
         UIManager:Open(caBat.signBattleUI, Json.encode({
-          activityId = signBattleId.signBattleActivityId,
+          activityId = signBattleId.signBattle3ActivityId,
           mainActivityId = DataModel.activityId
         }))
       end

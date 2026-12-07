@@ -537,7 +537,7 @@ local function RefreshRightData(index)
           local iconImg = obj.transform:Find("Img_SkillIconBg/Img_SkillIcon"):GetComponent(typeof(CS.Seven.UIImg))
           iconImg:SetSprite(skillCA.iconPath)
           local desTxt = obj.transform:Find("Txt_SkillDetail"):GetComponent(typeof(CS.Seven.UITxt))
-          desTxt:SetText(string.format(skillCA.description, skillCA.digitSN))
+          desTxt:SetText(CommonTips.GetRoleSkillIntensifyPreviewDesc(skillCA))
           table.insert(DataModel.InstantiateList, obj)
         end
       end

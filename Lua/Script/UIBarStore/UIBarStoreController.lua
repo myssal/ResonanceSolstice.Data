@@ -215,10 +215,7 @@ function Controller:ClickResourceElement(str)
   if currency.click == "Tips" then
     CommonTips.OpenPreRewardDetailTips(currency.id)
   elseif currency.click == "Hua" then
-    Net:SendProto("shop.info", function(json)
-      json.shopId = 80300003
-      UIManager:Open("UI/Store/Store", Json.encode(json))
-    end)
+    CommonTips.OpenStoreBuy()
   end
 end
 

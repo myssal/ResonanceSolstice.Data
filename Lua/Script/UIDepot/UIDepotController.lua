@@ -213,7 +213,8 @@ function Controller:ChangeTab(index, refresh)
     View.Group_Other.self:SetActive(index ~= EnumDefine.Depot.Equipment)
     View.Group_TopRight.self:SetActive(index == EnumDefine.Depot.Equipment)
     local new = Controller.TabEnum[DataModel.Index]
-    local data = DataModel:GetDataByType(new.enum, DataModel.Sort, refresh)
+    local refreshItems = refresh or index == EnumDefine.Depot.Item or index == EnumDefine.Depot.Key
+    local data = DataModel:GetDataByType(new.enum, DataModel.Sort, refreshItems)
     DataModel.Now_List = data
     local aniName = ""
     if index == 1 or index == 2 or index == 5 then
@@ -426,11 +427,12 @@ function Controller:RandomPlayRoleSound()
       View.sound = sound
       DataModel:GetNextSoundTime()
       View.Img_DialogBox:SetActive(true)
-      View.Img_DialogBox.Txt_Dialog:SetText(roleAudio.StoryText)
+      local storyText = FormatCrewLine(roleAudio.StoryText)
+      View.Img_DialogBox.Txt_Dialog:SetText(storyText)
       local txtHeight = View.Img_DialogBox.Txt_Dialog:GetHeight()
       View.Img_DialogBox:SetHeight(txtHeight + 80)
       View.Img_DialogBox.Txt_Dialog:SetHeight(txtHeight)
-      View.Img_DialogBox.Txt_Dialog:SetTweenContent(roleAudio.StoryText)
+      View.Img_DialogBox.Txt_Dialog:SetTweenContent(storyText)
       if View.coroutineSound then
         View.self:StopC(View.coroutineSound)
         View.coroutineSound = nil

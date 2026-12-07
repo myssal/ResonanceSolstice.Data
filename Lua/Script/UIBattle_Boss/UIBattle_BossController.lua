@@ -9,17 +9,7 @@ function Controller:ClickBattle()
   local levelId = row.levelId
   if PlayerData:GetGoodsById(row.itemCost[1].id).num < row.itemCost[1].num then
     local function callback()
-      local json = {}
-      
-      json.shops = PlayerData.ServerData.shops
-      json.shopId = 80300004
-      if PlayerData.RechargeGoods == nil then
-        Net:SendProto("shop.info", function(json)
-          UIManager:Open("UI/Store/Store", Json.encode(json))
-        end)
-      else
-        UIManager:Open("UI/Store/Store", Json.encode(json))
-      end
+      UIManager:Open("UI/Store/Store", Json.encode({shopId = 80300004}))
     end
     
     CommonTips.OnPrompt(80607449, nil, nil, callback)

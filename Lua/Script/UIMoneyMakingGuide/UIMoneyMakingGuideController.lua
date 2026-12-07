@@ -75,10 +75,7 @@ function Controller:ClickHomeTrade()
 end
 
 function Controller:OpenShop()
-  Net:SendProto("shop.info", function(json)
-    json.shopId = 80300323
-    UIManager:Open("UI/Store/Store", Json.encode(json))
-  end)
+  UIManager:Open("UI/Store/Store", Json.encode({shopId = 80300323}))
 end
 
 function Controller:OpenNote()

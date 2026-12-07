@@ -27,9 +27,11 @@ local Luabehaviour = {
     View.Group_Join.Group_Level.Group_Finish.Img_:SetSprite(GetResPath(88300363))
     View.Group_Join.Group_Level.Group_Skin.Img_Bg:SetSprite(GetResPath(88300364))
     View.Group_Join.Group_Level.Group_SignBattle.Img_:SetSprite(GetResPath(88300365))
-    View.Group_Join.Group_Level.Img_SignBattle:SetSprite(GetResPath(88300365))
-    View.Group_Join.Group_Level.Group_SignBattle2.Img_:SetSprite(GetResPath(88300366))
+    View.Group_Join.Group_Level.Img_unlock1:SetSprite(GetResPath(88300366))
+    View.Group_Join.Group_Level.Group_SignBattle2.Img_:SetSprite(GetResPath(88300368))
+    View.Group_Join.Group_Level.Img_unlock2:SetSprite(GetResPath(88300366))
     View.Group_Join.Group_Level.Group_SignBattle3.Img_:SetSprite(GetResPath(88300367))
+    View.Group_Join.Group_Level.Img_unlock3:SetSprite(GetResPath(88300366))
     local startY = string.sub(DataModel.startTime, 1, 4) or 0
     local startMonth = string.sub(DataModel.startTime, 6, 7) or 0
     local startDay = string.sub(DataModel.startTime, 9, 10) or 0
@@ -80,6 +82,27 @@ local Luabehaviour = {
         View.Group_Join.Group_Level.Group_SignBattle:SetActive(true)
       end
       View.Group_Join.Group_Store.Txt_Num:SetText(PlayerData:GetGoodsById(11401327).num or 0)
+      local signBattleId = PlayerData:GetFactoryData(DataModel.activityId)
+      Debug.Log(signBattleId.signBattleActivityId)
+      Debug.Log(signBattleId.signBattle2ActivityId)
+      if signBattleId.signBattleActivityId == -1 then
+        View.Group_Join.Group_Level.Img_unlock1:SetActive(true)
+        View.Group_Join.Group_Level.Group_SignBattle:SetActive(false)
+      else
+        View.Group_Join.Group_Level.Img_unlock1:SetActive(false)
+      end
+      if signBattleId.signBattle2ActivityId == -1 then
+        View.Group_Join.Group_Level.Img_unlock2:SetActive(true)
+        View.Group_Join.Group_Level.Group_SignBattle2:SetActive(false)
+      else
+        View.Group_Join.Group_Level.Img_unlock2:SetActive(false)
+      end
+      if signBattleId.signBattle3ActivityId == -1 then
+        View.Group_Join.Group_Level.Img_unlock3:SetActive(true)
+        View.Group_Join.Group_Level.Group_SignBattle3:SetActive(false)
+      else
+        View.Group_Join.Group_Level.Img_unlock3:SetActive(false)
+      end
     end
   end,
   awake = function()

@@ -50,9 +50,7 @@ local ViewFunction = {
       CommonTips.OpenTips(b[1].txt)
       return
     end
-    Net:SendProto("shop.info", function(json)
-      Controller:ExitTo("UI/Store/Store", Json.encode(json))
-    end)
+    Controller:ExitTo("UI/Store/Store")
   end,
   MainUI_Group_Common_Group_TopRight_Btn_Headhunt_Click = function(btn, str)
     Net:SendProto("recruit.pool_info", function(json)
@@ -704,15 +702,17 @@ local ViewFunction = {
           CommonTips.OpenTips(b[1].txt)
           return
         end
-        Net:SendProto("shop.info", function(json)
+        local store = require("UIStore/UIStoreDataModel")
+        store.RequestMainStoreInfo(function()
           local param = Json.decode(uiParam)
-          local recharge = PlayerData.RechargeGoods[tostring(param.storeId)]
+          local recharge = (PlayerData.RechargeGoods or {})[tostring(param.storeId)]
           if recharge and recharge[tostring(param.subIndex)] and recharge[tostring(param.subIndex)].num > 0 then
             if View.Group_Common.Group_TopRight.Btn_Headhunt.self.IsActive then
               Controller:ExitTo("UI/Gacha/GachaNew")
             end
           elseif View.Group_Common.Group_TopRight.Btn_Store.self.IsActive then
-            Controller:ExitTo(uiURL, uiParam)
+            param.mainStoreInfoReady = true
+            Controller:ExitTo(uiURL, Json.encode(param))
           end
         end)
       else

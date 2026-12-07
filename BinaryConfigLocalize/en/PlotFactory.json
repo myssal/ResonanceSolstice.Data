@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "ED8B32079EF5BB98366F6E076681CCD243D418DC227FC40E739A76CF69FA61AE",
+  "hash": "55C6C5624B751676028AC4E8FB94BD6F43D418DC227FC40E739A76CF69FA61AE",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447886288783,
+    "date": 134408538114251570,
     "etc": "factory=PlotFactory"
   },
   "count": 4503,
@@ -76605,12 +76605,12 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "Could you please explain it again, Teacher Luo?",
+      "text_1": "Could you please explain it again, Teacher Anethum?",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": 20700740,
       "parg_1": "选项1-1",
-      "text_2": "Long time no see, Dolamys.",
+      "text_2": "Long time no see, D-Ramis.",
       "girlText_2": "",
       "plotList_2": [],
       "paragraph_2": 20700740,
@@ -77053,12 +77053,12 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "Dora, you're here",
+      "text_1": "Ramis, you're here",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": 20700745,
       "parg_1": "选项2-1",
-      "text_2": "The new type of fishing boat designed by Anethum Design",
+      "text_2": "New fishing boat designed by Anethum",
       "girlText_2": "",
       "plotList_2": [],
       "paragraph_2": 20700745,
@@ -77314,7 +77314,7 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "Study materials from Luoge when reminiscing",
+      "text_1": "Study materials from Anethum",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": -1,
@@ -77421,7 +77421,7 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "Sure thing! Here is the translation:\"Great, great!\"",
+      "text_1": "Great, great!",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": 20700749,
@@ -77478,7 +77478,7 @@
       "plotList_1": [],
       "paragraph_1": 20700749,
       "parg_1": "选项3-1",
-      "text_2": "Is this okay???",
+      "text_2": "Does this work???",
       "girlText_2": "",
       "plotList_2": [],
       "paragraph_2": 20700749,
@@ -77998,7 +77998,7 @@
       "idCN": "剧情回顾/第九章",
       "mod": "剧情回顾",
       "isInformalData": false,
-      "MainTitle": "Chapter 9: Returnee from the Void Sea",
+      "MainTitle": "Chapter 9: Return from the Desolate Sea",
       "TitleEN": "Return from the Desolate Sea",
       "TitlePlot": "EP 9",
       "MaleVideo": 82400032,
@@ -78072,21 +78072,21 @@
           "IncludeParagraph": 80307714,
           "Picture": "RolePlus/Anethum/Face",
           "SecTitle": "Anita Training",
-          "SecTitleDesc": "根据伊利亚德的吩咐，你准时来到贡露城的机构参与阿妮塔的新人培训，在那里你与朵拉弥丝重逢，并且见到了你们的指导老师莳萝。",
+          "SecTitleDesc": "According to Eliade's instructions, you arrive on time at the institute in Gronru City to participate in Anita's new employee training. There, you reunite with D-Ramis and meet your mentor, Shilo.",
           "UnlockOption": 20700740
         },
         {
           "IncludeParagraph": 80307715,
           "Picture": "RolePlus/Anethum/Face",
           "SecTitle": "Lengthy course",
-          "SecTitleDesc": "莳萝的讲课过于枯燥，你和朵拉弥丝无法抵挡睡意，这让莳萝很不高兴。",
+          "SecTitleDesc": "Anethum's lectures are too dull, you and D-Ramis cannot resist the drowsiness, which makes Anethum very unhappy.",
           "UnlockOption": 20700741
         },
         {
           "IncludeParagraph": 80307716,
           "Picture": "RolePlus/DRamis/Face",
           "SecTitle": "Begin practice",
-          "SecTitleDesc": "贡露城的人们都在为即将到来的捕鱼大赛做准备，而你和朵拉弥丝肩负莳萝布置的任务，开始了实践环节。",
+          "SecTitleDesc": "The people of Gronru City are all preparing for the upcoming fishing competition, while you and D-Ramis have taken on quests assigned by Anethum and have begun the practical segment.",
           "UnlockOption": 20700742
         },
         {
@@ -78149,7 +78149,7 @@
           "IncludeParagraph": 80307748,
           "Picture": "RolePlus/DRamis/Face",
           "SecTitle": "Brutal knockout stage",
-          "SecTitleDesc": "好不容易让参赛选手们愿意听你说话，你们却从莳萝那里得知了新的坏消息，幕后黑手竟然在你们的船和观众席上设置了炸弹。",
+          "SecTitleDesc": "It was not easy to get the contestants to listen to you, but then you received new bad news from Shi Luo: the mastermind had actually planted bombs on your ship and in the audience seating area.",
           "UnlockOption": 20700751
         },
         {
@@ -81141,7 +81141,7 @@
       "idCN": "剧情回顾/角色试用/陈书闲-求索万物之中",
       "mod": "剧情回顾",
       "isInformalData": false,
-      "MainTitle": "求索万物之中",
+      "MainTitle": "Seek Within Everything That Happens",
       "TitleEN": "Seek Within Everything That Happens",
       "TitlePlot": "",
       "MaleVideo": 82400037,
@@ -81151,36 +81151,36 @@
         {
           "IncludeParagraph": 80308075,
           "Picture": "RolePlus/Tennie/Face",
-          "SecTitle": "家宴邀请",
-          "SecTitleDesc": "收到了来自陈书闲的乔迁宴邀请，但是是由苔妮转告的……？",
+          "SecTitle": "Banquet Invitation",
+          "SecTitleDesc": "An invitation to Chen Shuxian's housewarming party, delivered by Tennie...?",
           "UnlockOption": 20700768
         },
         {
           "IncludeParagraph": 80308076,
           "Picture": "RolePlus/Chenshuxian/Face",
-          "SecTitle": "变身",
-          "SecTitleDesc": "与苔妮一同来到陈书闲的新实验室，但眼前的这个人是谁啊！？",
+          "SecTitle": "Henshin",
+          "SecTitleDesc": "Arrived at Chen Shuxian's new lab with Tennie, only to find... Who the hell are you!?",
           "UnlockOption": 20700800
         },
         {
           "IncludeParagraph": 80308077,
           "Picture": "RolePlus/Chenshuxian/Face",
-          "SecTitle": "回忆与链接",
-          "SecTitleDesc": "陈书闲拿出了与苔妮的旧照片，说起了他们曾经的故事。",
+          "SecTitle": "Memory and Link",
+          "SecTitleDesc": "Chen Shuxian brought out an old photo of her and Tennie, reminiscing about their days together.",
           "UnlockOption": 20700801
         },
         {
           "IncludeParagraph": 80308078,
           "Picture": "RolePlus/Chenshuxian/Face",
           "SecTitle": "Ferris Wheel",
-          "SecTitleDesc": "陈书闲和小苔妮关于过往的回忆，游乐园是一个充满了快乐也可以容纳泪水的地方。",
+          "SecTitleDesc": "Memories of Chen Shuxian and little Tennie's past. The amusement park is a place filled with laughter and tears.",
           "UnlockOption": 20700802
         },
         {
           "IncludeParagraph": 80308079,
           "Picture": "RolePlus/Chenshuxian/Face",
-          "SecTitle": "“邪恶”家宴",
-          "SecTitleDesc": "我与苔妮、陈书闲这个奇怪的家庭的关系，在“邪恶”的家宴中更近一步。",
+          "SecTitle": "Vicious Banquet",
+          "SecTitleDesc": "My bond with Tennie and Chen Shuxian's strange family grows closer at their vicious banquet.",
           "UnlockOption": 20700803
         }
       ]
@@ -104655,7 +104655,7 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "她在哪里？",
+      "text_1": "Where is she?",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": -1,

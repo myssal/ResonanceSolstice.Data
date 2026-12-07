@@ -39,19 +39,31 @@ local ViewFunction = {
     CommonTips.OpenPreRewardDetailTips(tonumber(str))
   end,
   WorldBossReward_Group_RewardList_ScrollGrid_Level_Group_Item_Group_Btn_Btn_On_Click = function(btn, str)
+    local activityId = DataModel.activityId
+    local bossId = DataModel.curBossId
+    local rewardIndex = tonumber(str) - 1
     Net:SendProto("activity.recv_boss", function(json)
+      local activity = PlayerData.ServerData.all_activities.ing[tostring(activityId)]
+      local playerBoss = activity and activity.boss and activity.boss[tostring(bossId)]
+      if playerBoss then
+        playerBoss.received = playerBoss.received or {}
+        if not table.contains(playerBoss.received, rewardIndex) then
+          table.insert(playerBoss.received, rewardIndex)
+        end
+      end
+      if playerBoss and activity.world_bosses and DataModel.activityId == activityId and UIManager:IsPanelOpened("UI/Activity/ActivityWorldBoss/WorldBossReward") then
+        Controller.ShowPanel(DataModel.curSelect)
+      end
+      if UIManager:IsPanelOpened("UI/Activity/ActivityWorldBoss/ActivityWorldBoss") then
+        require("UIActivityWorldBoss/UIActivityWorldBossController").RefreshRedDot()
+      end
+      if UIManager:IsPanelOpened("UI/Activity/ActivityWorldBoss/WorldBoss") then
+        require("UIWorldBoss/UIWorldBossController").RefreshRedDot()
+      end
       if json.reward then
         CommonTips.OpenShowItem(json.reward)
       end
-      table.insert(PlayerData.ServerData.all_activities.ing[tostring(DataModel.activityId)].boss[tostring(DataModel.curBossId)].received, tonumber(str) - 1)
-      Controller.ShowPanel(DataModel.curSelect)
-      if UIManager:IsPanelOpened("UI/ActivityWorldBoss/ActivityWorldBoss") then
-        require("UIActivityWorldBoss/UIActivityWorldBossController").RefreshRedDot()
-      end
-      if UIManager:IsPanelOpened("UI/ActivityWorldBoss/WorldBoss") then
-        require("UIWorldBoss/UIWorldBossController").RefreshRedDot()
-      end
-    end, DataModel.activityId, DataModel.curBossId, tonumber(str) - 1)
+    end, activityId, bossId, rewardIndex)
   end,
   WorldBossReward_Btn_Return_Click = function(btn, str)
     UIManager:GoBack()

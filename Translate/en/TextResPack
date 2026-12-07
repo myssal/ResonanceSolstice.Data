@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-11-20 15:28:20
+#this file was auto generated in 2026-12-04 18:28:43
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -507,6 +507,32 @@ story/2024summer/ev3-6
 story/2024summer/ev3-7
 story/2024summer/ev3-8
 story/2024summer/ev3-9
+story/blacksoul/bs-1
+story/blacksoul/bs-10
+story/blacksoul/bs-11
+story/blacksoul/bs-12-a
+story/blacksoul/bs-12
+story/blacksoul/bs-13
+story/blacksoul/bs-14
+story/blacksoul/bs-15
+story/blacksoul/bs-16-b
+story/blacksoul/bs-16
+story/blacksoul/bs-17
+story/blacksoul/bs-18
+story/blacksoul/bs-19
+story/blacksoul/bs-2
+story/blacksoul/bs-20
+story/blacksoul/bs-21
+story/blacksoul/bs-3
+story/blacksoul/bs-4
+story/blacksoul/bs-5
+story/blacksoul/bs-6
+story/blacksoul/bs-7
+story/blacksoul/bs-8
+story/blacksoul/bs-9
+story/blacksoul/bs-c
+story/blacksoul/bs-d
+story/blacksoul/bs-e
 story/chengyuanyiwen/arina/arc4-1
 story/chengyuanyiwen/arina/arc4-2
 story/chengyuanyiwen/arina/arc4-3
@@ -1058,6 +1084,11 @@ story/te3/te3-2
 story/te3/te3-3
 story/te3/te3-4
 story/te3/te3-5
+story/te5/te5-1
+story/te5/te5-2
+story/te5/te5-3
+story/te5/te5-4
+story/te5/te5-5
 story/tuoche/拖车-七号自由港
 story/tuoche/拖车-修格里城
 story/tuoche/拖车-发射中心
@@ -1127,6 +1158,9 @@ ui/activity/activitysignbattle/images_chelsea/activitysignbattlelevel_logo
 ui/activity/activitysignbattle/images_chelsea/translateenuiactivityactivitysignbattleimages_chelseaatlas
 ui/activity/activitysignbattle/images_chloe/activitysignbattlelevel_btn_start
 ui/activity/activitysignbattle/images_chloe/translateenuiactivityactivitysignbattleimages_chloeatlas
+ui/activity/activitysignbattle/images_dramisskin/activitysignbattlelevel_logo_1
+ui/activity/activitysignbattle/images_dramisskin/activitysignbattlelevel_logo_2
+ui/activity/activitysignbattle/images_dramisskin/translateenuiactivityactivitysignbattleimages_dramisskinatlas
 ui/activity/activitysignbattle/images_eliade/activitysignbattlelevel_bg
 ui/activity/activitysignbattle/images_eliade/translateenuiactivityactivitysignbattleimages_eliadeactivitysignbattlelevel_bgatlas
 ui/activity/activitysignbattle/images_helena/activitysignbattlelevel_logo
@@ -1152,6 +1186,8 @@ ui/activity/activitysignin/ironsaga/title
 ui/activity/activitysignin/ironsaga/translateenuiactivityactivitysigninironsagaatlas
 ui/activity/activitysignin/murdercase/title
 ui/activity/activitysignin/murdercase/translateenuiactivityactivitysigninmurdercaseatlas
+ui/activity/activitysignin/nationalday2025/title
+ui/activity/activitysignin/nationalday2025/translateenuiactivityactivitysigninnationalday2025atlas
 ui/activity/activitysignin/spring2025/title
 ui/activity/activitysignin/spring2025/translateenuiactivityactivitysigninspring2025atlas
 ui/activity/activitysignin/witchespark/logo
@@ -1318,6 +1354,9 @@ ui/bp_quest/season20/tittle
 ui/bp_quest/season20/translateenuibp_questseason20atlas
 ui/bp_quest/season26/tittle
 ui/bp_quest/season26/translateenuibp_questseason26atlas
+ui/bp_quest/season30/store_big_battlepass
+ui/bp_quest/season30/tittle
+ui/bp_quest/season30/translateenuibp_questseason30atlas
 ui/bp_quest/season4/tittle
 ui/bp_quest/season4/translateenuibp_questseason4atlas
 ui/bp_quest/season5/tittle
@@ -1492,6 +1531,7 @@ ui/gacha/bg/arina_title
 ui/gacha/bg/chelsea_title
 ui/gacha/bg/chloe_title
 ui/gacha/bg/dorothy_title
+ui/gacha/bg/dramis_title
 ui/gacha/bg/dustin_title
 ui/gacha/bg/eliade_title
 ui/gacha/bg/first_title

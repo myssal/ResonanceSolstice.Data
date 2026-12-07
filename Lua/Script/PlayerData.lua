@@ -929,7 +929,45 @@ function PlayerData:GetItems()
 end
 
 function PlayerData:GetLimitedItems()
+  self.ServerData.limited_items = self.ServerData.limited_items or {}
   return self.ServerData.limited_items
+end
+
+function PlayerData:GetItemStackDeadline(id, itemCA)
+  if itemCA.mod == "\229\159\186\231\161\128\233\129\147\229\133\183" and 0 < (itemCA.limitedTime or 0) then
+    local stack = self:GetItems()[tostring(id)]
+    return stack and type(stack.dead_line) == "string" and stack.dead_line or ""
+  end
+  return type(itemCA.endTime) == "string" and itemCA.endTime or ""
+end
+
+function PlayerData:GetBasicItemInventory(id, itemCA, excludedInstances)
+  if not itemCA or itemCA.mod ~= "\229\159\186\231\161\128\233\129\147\229\133\183" then
+    return nil
+  end
+  id = tostring(id)
+  local now = TimeUtil:GetServerTimeStamp()
+  local limitedNum = 0
+  for uid, item in pairs(self:GetLimitedItems()) do
+    if now < item.dead_line and tostring(item.id) == id and (not excludedInstances or not excludedInstances[uid]) then
+      limitedNum = limitedNum + 1
+    end
+  end
+  if limitedNum == 0 and 0 >= (itemCA.limitedTime or 0) then
+    return nil
+  end
+  local stack = self:GetItems()[id]
+  local stackNum = stack and math.max(0, stack.num - (stack.binding or 0)) or 0
+  local endTime = self:GetItemStackDeadline(id, itemCA)
+  if endTime ~= "" and now >= TimeUtil:TimeStamp(endTime) then
+    stackNum = 0
+  end
+  return {
+    id = id,
+    num = stackNum + limitedNum,
+    limitedNum = limitedNum,
+    stackNum = stackNum
+  }
 end
 
 local function GetPassDataByKind(data, kind)
@@ -1204,7 +1242,10 @@ function PlayerData:GetGoodsById(id)
   local preThreeStrId = string.sub(strId, 1, 3)
   if preThreeStrId == "114" then
     local itemCA = PlayerData:GetFactoryData(id)
-    if itemCA.limitedTime and itemCA.limitedTime > 0 then
+    local basicInventory = self:GetBasicItemInventory(strId, itemCA)
+    if basicInventory then
+      return basicInventory
+    elseif itemCA.limitedTime and itemCA.limitedTime > 0 then
       local num = 0
       local curTime = TimeUtil:GetServerTimeStamp()
       for k, v in pairs(self:GetLimitedItems()) do
@@ -1217,7 +1258,7 @@ function PlayerData:GetGoodsById(id)
       local endTimeStamp = TimeUtil:TimeStamp(itemCA.endTime)
       local curTime = TimeUtil:GetServerTimeStamp()
       local t = {num = 0, endTime = endTimeStamp}
-      if endTimeStamp >= curTime and self.ServerData.items[strId] then
+      if (endTimeStamp > curTime or curTime == endTimeStamp and itemCA.mod ~= "\229\159\186\231\161\128\233\129\147\229\133\183") and self.ServerData.items[strId] then
         t = self.ServerData.items[strId]
         t.endTime = endTimeStamp
       end
@@ -1293,14 +1334,64 @@ function PlayerData:GetGoodsById(id)
   return {num = 0}
 end
 
-function PlayerData:RefreshUseItems(items)
-  for k, v in pairs(items) do
-    if self.ServerData.limited_items[k] then
-      self.ServerData.limited_items[k] = nil
-      break
+function PlayerData:ConsumeGoods(id, num, newLimitedItems)
+  local itemId = tostring(id)
+  local instances = self:GetLimitedItems()
+  if instances[itemId] then
+    instances[itemId] = nil
+    return 1
+  end
+  if 0 < num and string.sub(itemId, 1, 3) == "114" then
+    local itemCA = self:GetFactoryData(id, "ItemFactory")
+    if itemCA and itemCA.mod == "\229\159\186\231\161\128\233\129\147\229\133\183" then
+      local now = TimeUtil:GetServerTimeStamp()
+      local available = {}
+      newLimitedItems = newLimitedItems or self.NewLimitedItemRewards
+      for uid, item in pairs(instances) do
+        if tostring(item.id) == itemId and now < item.dead_line and (not newLimitedItems or not newLimitedItems[uid]) then
+          table.insert(available, uid)
+        end
+      end
+      if 0 < #available or 0 < (itemCA.limitedTime or 0) then
+        table.sort(available, function(a, b)
+          local aDeadline, bDeadline = instances[a].dead_line, instances[b].dead_line
+          if aDeadline == bDeadline then
+            return a < b
+          end
+          return aDeadline < bDeadline
+        end)
+        local used = math.min(num, #available)
+        for i = 1, used do
+          instances[available[i]] = nil
+        end
+        local remaining = num - used
+        local stack = self:GetItems()[itemId]
+        local deadline = self:GetItemStackDeadline(itemId, itemCA)
+        if 0 < remaining and stack and (deadline == "" or now < TimeUtil:TimeStamp(deadline)) then
+          local stackUsed = math.min(remaining, math.max(0, stack.num))
+          used = used + stackUsed
+          stack.num = stack.num - stackUsed
+          if stack.num == 0 and itemId ~= "11400333" then
+            self:GetItems()[itemId] = nil
+          elseif stack.binding then
+            stack.binding = stackUsed < stack.binding and stack.binding - stackUsed or nil
+          end
+        end
+        return used
+      end
     end
-    local item = self:GetGoodsById(tostring(k))
-    item.num = item.num - v
+  end
+  local item = self:GetGoodsById(id)
+  if item.num then
+    item.num = item.num - num
+    return num
+  end
+  return 0
+end
+
+function PlayerData:RefreshUseItems(items)
+  for id, num in pairs(items) do
+    self:ConsumeGoods(tostring(id), num)
   end
 end
 
@@ -1343,6 +1434,14 @@ function PlayerData:GetItemByIndex(index)
 end
 
 function PlayerData:GetItemById(id)
+  local itemCA = self:GetFactoryData(id, "ItemFactory")
+  local inventory = self:GetBasicItemInventory(id, itemCA)
+  if inventory then
+    return inventory
+  end
+  if itemCA and itemCA.mod == "\229\159\186\231\161\128\233\129\147\229\133\183" and self:GetItemStackDeadline(id, itemCA) ~= "" then
+    return self:GetGoodsById(id)
+  end
   return self.ServerData.items[tostring(id)] or {num = 0}
 end
 
@@ -3018,11 +3117,9 @@ function PlayerData:CheckBookRead(type, id)
   end
 end
 
-local function RemoveItemServer(list, reduce)
-  for k, v in pairs(reduce) do
-    if PlayerData:GetGoodsById(k).num then
-      PlayerData:GetGoodsById(k).num = PlayerData:GetGoodsById(k).num - v.num
-    end
+local function RemoveItemServer(reduce, newLimitedItems)
+  for id, item in pairs(reduce) do
+    PlayerData:ConsumeGoods(id, item.num, newLimitedItems)
   end
 end
 
@@ -3047,10 +3144,10 @@ local function RemoveFuelNumServer(list, reduce)
   end
 end
 
-function PlayerData:RemoveRewardServer(row)
+function PlayerData:RemoveRewardServer(row, newLimitedItems)
   for k, v in pairs(row) do
-    if k == "item" then
-      RemoveItemServer(PlayerData:GetItems(), v)
+    if k == "item" or k == "limited_item" then
+      RemoveItemServer(v, newLimitedItems)
     end
     if k == "goods" then
       RemoveGoodsServer(PlayerData:GetGoods(), v)
@@ -3071,7 +3168,7 @@ function PlayerData:RemoveDepotServer(row)
     local index = tonumber(string.sub(k, 1, 3))
     local type = config[index]
     if type == "item" then
-      RemoveItemServer(PlayerData:GetItems(), v)
+      RemoveItemServer(v)
     end
     if type == "goods" then
       RemoveGoodsServer(PlayerData:GetGoods(), v)
@@ -3339,8 +3436,24 @@ function PlayerData:GetSaleItem(id, itemType)
   end
   id = tonumber(id)
   local factoryData = PlayerData:GetFactoryData(id, factoryName)
-  if factoryData.saletypeInt == 1 then
-    if serverData and serverData.num > 0 then
+  local isBasicItem = itemType == EnumDefine.Depot.Item and factoryData.mod == "\229\159\186\231\161\128\233\129\147\229\133\183"
+  local basicInventory = isBasicItem and self:GetBasicItemInventory(id, factoryData)
+  local stackDeadline = isBasicItem and self:GetItemStackDeadline(id, factoryData)
+  if isBasicItem and factoryData.saletype == "Sale" and (basicInventory or stackDeadline ~= "") then
+    local num = basicInventory and basicInventory.limitedNum or 0
+    if stackDeadline == "" then
+      num = num + basicInventory.stackNum
+    end
+    if 0 < num then
+      table.insert(data, {
+        server = {num = num},
+        factoryData = factoryData,
+        id = id,
+        isDue = false
+      })
+    end
+  elseif factoryData.saletypeInt == 1 then
+    if serverData and 0 < serverData.num then
       table.insert(data, {
         server = serverData,
         factoryData = factoryData,
@@ -3348,7 +3461,7 @@ function PlayerData:GetSaleItem(id, itemType)
         isDue = false
       })
     end
-  elseif factoryData.saletypeInt == 2 and serverData and serverData.dead_line ~= "" and serverData.num > 0 then
+  elseif factoryData.saletypeInt == 2 and serverData and serverData.dead_line ~= "" and 0 < serverData.num then
     local currentTime = TimeUtil:GetServerTimeStamp()
     local deadTime = TimeUtil:TimeStamp(serverData.dead_line)
     if currentTime > deadTime then
@@ -3517,7 +3630,7 @@ function PlayerData:GetRoleCampFilterList(isBook)
   local result = {}
   local seen = {}
   for _, v in ipairs(source) do
-    local tagId = self:GetRoleCampFilterId(isBook and v.id or v.tagId)
+    local tagId = isBook and v.id or self:GetRoleCampFilterId(v.tagId)
     if not seen[tagId] then
       seen[tagId] = true
       local ca = self:GetFactoryData(tagId)
@@ -4844,6 +4957,9 @@ end
 
 function PlayerData:ProtocolCallback(protocolName)
   QuestTrace.ProtocolCallback(protocolName)
+  if (protocolName == "activity.get_boss_info" or protocolName == "activity.recv_boss") and UIManager:IsPanelOpened("UI/Activity/ActivityMain") then
+    require("UIActivityMain/UIActivityMainController"):RefreshLeftRedState()
+  end
 end
 
 function PlayerData:GetStoreBuyTipsConfig(id)
@@ -7449,54 +7565,64 @@ function PlayerData.ConvertActivityItem(activityId)
   if not convertList or #convertList == 0 then
     return
   end
-  for i, v in ipairs(convertList) do
-    local itemData = PlayerData:GetItemById(v.oldItemId)
-    if 0 < itemData.num then
-      PlayerData.ServerData.items[tostring(v.oldItemId)] = nil
-      itemData.num = itemData.num * v.ratio
-      itemData.id = tostring(v.newItemId)
-      PlayerData.ServerData.items[tostring(v.newItemId)] = itemData
+  local items = PlayerData:GetItems()
+  for _, v in ipairs(convertList) do
+    local oldId, newId = tostring(v.oldItemId), tostring(v.newItemId)
+    local oldCA = PlayerData:GetFactoryData(oldId, "ItemFactory")
+    local newCA = PlayerData:GetFactoryData(newId, "ItemFactory")
+    local oldInventory = PlayerData:GetBasicItemInventory(oldId, oldCA, PlayerData.NewLimitedItemRewards)
+    local newIsLimited = newCA and newCA.mod == "\229\159\186\231\161\128\233\129\147\229\133\183" and 0 < (newCA.limitedTime or 0)
+    if oldInventory or newIsLimited then
+      local oldStack = items[oldId]
+      local num = oldInventory and oldInventory.num or oldStack and oldStack.num or 0
+      if 0 < num then
+        if oldInventory then
+          PlayerData:ConsumeGoods(oldId, num)
+        else
+          items[oldId] = nil
+        end
+        local converted = math.floor(num * v.ratio + 0.5)
+        if newCA and not newIsLimited and 0 < converted then
+          local stack = items[newId] or {
+            id = newId,
+            num = 0,
+            dead_line = newCA.endTime
+          }
+          stack.num = stack.num + converted
+          items[newId] = stack
+        end
+      end
+    else
+      local itemData = PlayerData:GetItemById(oldId)
+      if 0 < itemData.num then
+        items[oldId] = nil
+        itemData.num = itemData.num * v.ratio
+        itemData.id = newId
+        items[newId] = itemData
+      end
     end
   end
 end
 
-function PlayerData.GetWorldBossRedDotState(id)
-  local data = PlayerData.ServerData.all_activities.ing[tostring(id)]
-  if not data then
+function PlayerData.HasClaimableWorldBossReward(activityId)
+  local activity = PlayerData:GetActivityData(activityId)
+  if not (activity and activity.world_bosses) or not activity.boss then
     return false
   end
-  local bossData = data.world_bosses or data.boss
-  if not bossData then
-    return false
-  end
-  local allRecv = true
-  for k, v in pairs(bossData) do
-    local bossCfg = PlayerData:GetFactoryData(k)
-    local maxRewardCount = #bossCfg.bossRewardList
-    local canRecvCount = 0
-    local curBossHpPercent = v.hp / bossCfg.bossHp
-    for i = 1, maxRewardCount do
-      if curBossHpPercent <= bossCfg.bossRewardList[i].ratio then
-        canRecvCount = i
+  for bossId, worldBoss in pairs(activity.world_bosses) do
+    local playerBoss = activity.boss[bossId]
+    local bossCfg = playerBoss and worldBoss.hp and PlayerData:GetFactoryData(bossId)
+    if bossCfg and bossCfg.bossHp and bossCfg.bossHp > 0 then
+      local hpPercent = worldBoss.hp / bossCfg.bossHp
+      local killCount = playerBoss.kill or 0
+      for index, reward in ipairs(bossCfg.bossRewardList or {}) do
+        if hpPercent <= reward.ratio and killCount >= reward.bossBattleTimes and not table.contains(playerBoss.received, index - 1) then
+          return true
+        end
       end
     end
-    local hasRecv = maxRewardCount
-    if v.received then
-      hasRecv = #v.received
-    elseif data.boss and data.boss[k] and data.boss[k].received then
-      hasRecv = #data.boss[k].received
-    end
-    if canRecvCount > hasRecv then
-      return true
-    end
-    if maxRewardCount > hasRecv then
-      allRecv = false
-    end
   end
-  if allRecv then
-    return false
-  end
-  return 0 < data.times
+  return false
 end
 
 function PlayerData.IsExistRewardForGuideAsset()

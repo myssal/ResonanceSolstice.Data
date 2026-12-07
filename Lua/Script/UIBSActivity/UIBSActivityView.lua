@@ -167,22 +167,6 @@ local BSActivity = {
       Txt_1 = nil,
       Img_bi = nil
     },
-    Group_Skip = {
-      self = nil,
-      Btn_ = nil,
-      Group_Can = {
-        self = nil,
-        Img_Icon = nil,
-        Txt_1 = nil,
-        Img_EN = nil
-      },
-      Group_Finish = {
-        self = nil,
-        Img_ = nil,
-        Img_bgtext = nil,
-        Txt_ = nil
-      }
-    },
     Group_Level = {
       self = nil,
       Group_Can = {
@@ -215,12 +199,12 @@ local BSActivity = {
         Img_Icon = nil,
         Img_bi = nil
       },
-      Img_SignBattle = nil,
       Group_SignBattle = {
         self = nil,
         Img_ = nil,
         Txt_ = nil,
         Btn_SignBattle = nil,
+        Img_unlock = nil,
         Img_bi = nil,
         Img_lock = nil,
         Img_tip = {self = nil, Txt_ = nil}
@@ -232,7 +216,8 @@ local BSActivity = {
         Btn_SignBattle = nil,
         Img_bi = nil,
         Img_lock = nil,
-        Img_tip = {self = nil, Txt_ = nil}
+        Img_tip = {self = nil, Txt_ = nil},
+        Img_unlock = nil
       },
       Group_SignBattle3 = {
         self = nil,
@@ -241,10 +226,27 @@ local BSActivity = {
         Btn_SignBattle = nil,
         Img_bi = nil,
         Img_lock = nil,
-        Img_tip = {self = nil, Txt_ = nil}
+        Img_tip = {self = nil, Txt_ = nil},
+        Img_unlock = nil
       }
     },
     Group_Plot = {
+      self = nil,
+      Btn_ = nil,
+      Group_Can = {
+        self = nil,
+        Img_Icon = nil,
+        Txt_1 = nil,
+        Img_EN = nil
+      },
+      Group_Finish = {
+        self = nil,
+        Img_ = nil,
+        Img_bgtext = nil,
+        Txt_ = nil
+      }
+    },
+    Group_Skip = {
       self = nil,
       Btn_ = nil,
       Group_Can = {

@@ -362,16 +362,15 @@ local ViewFunction = {
     CommonTips.OpenHelp(DataModel.ActivityCA.helpId)
   end,
   ActivityMain_Group_ActivitySignIn_Group_Main_ScrollGrid_Main_Group_Item_Img_BG_Group_Reward_StaticGrid_Reward_Group_SignRWItem_Btn_Item_Click = function(btn, str)
-    if not str or str == "" then
+    local itemId = tonumber(str)
+    if not itemId or not PlayerData:GetFactoryData(itemId) then
       return
     end
-    local cfg = PlayerData:GetFactoryData(str)
-    if not cfg then
-      return
+    if DataManager:GetFactoryNameById(itemId) == "ProfilePhotoFactory" then
+      CommonTips.OpenPhotoItemTips(itemId)
+    else
+      CommonTips.OpenPreItemTips({itemId = itemId})
     end
-    CommonTips.OpenPreItemTips({
-      itemId = tonumber(str)
-    })
   end,
   ActivityMain_Group_BlackTea_Group_Join_Group_Plot_Group_Level_Btn__Click = function(btn, str)
     UIManager:Open("UI/Activity/BlackTea/BlackLevel", Json.encode({

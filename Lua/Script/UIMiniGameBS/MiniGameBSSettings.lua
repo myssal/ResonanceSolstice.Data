@@ -86,9 +86,8 @@ local Config = {
     30008294,
     30008295
   },
-  rank = {minimumRows = 10},
   typingInterval = 0.028,
-  speed = 85,
+  speed = 110,
   radius = 6,
   footOffset = 70,
   bounds = {

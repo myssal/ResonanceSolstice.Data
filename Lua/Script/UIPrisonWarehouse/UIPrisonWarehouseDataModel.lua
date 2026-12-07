@@ -118,17 +118,20 @@ function DataModel.InitWarehouseData()
       end
     end
   end
-  local curItems = PlayerData:GetItems()
-  for i, v in pairs(curItems) do
-    if 0 < v.num then
-      local cfg = PlayerData:GetFactoryData(i)
-      if cfg and (cfg.isDisplayInMaterialWare or cfg.isDisplayInFinishedlWare) then
-        local row = {
-          info = cfg,
+  for id, stack in pairs(PlayerData:GetItems()) do
+    local itemCA = PlayerData:GetFactoryData(id)
+    if itemCA and (itemCA.isDisplayInMaterialWare or itemCA.isDisplayInFinishedlWare) then
+      local inventory = PlayerData:GetBasicItemInventory(id, itemCA)
+      local num = inventory and inventory.stackNum or stack.num
+      if not inventory and itemCA.mod == "\229\159\186\231\161\128\233\129\147\229\133\183" then
+        num = math.max(0, PlayerData:GetItemById(id).num - (stack.binding or 0))
+      end
+      if 0 < num then
+        table.insert(DataModel.TrainGoods, {
+          info = itemCA,
           type = DataModel.PropType.Item,
-          num = v.num
-        }
-        table.insert(DataModel.TrainGoods, row)
+          num = num
+        })
       end
     end
   end

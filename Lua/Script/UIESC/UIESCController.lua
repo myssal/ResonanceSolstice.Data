@@ -125,11 +125,7 @@ function Controller:OpenStoreBuyDiamond()
     CommonTips.OpenTips(b[1].txt)
     return
   end
-  Net:SendProto("shop.info", function(json)
-    PlayerData.ServerData.shops = json.shops
-    json.index = 1
-    Controller:ExitTo("UI/Store/Store", Json.encode(json))
-  end)
+  Controller:ExitTo("UI/Store/Store")
 end
 
 function Controller:ClickHead()

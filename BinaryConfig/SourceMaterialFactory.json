@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "1B6CA32051E7445CC029915ABF01918F7C7A91337D371EBC0E470F1887114DFE",
+  "hash": "00D6D133748A277744F6ADDE7C91E7B3F4AC2CC8E523B7CC2741D946067A6501",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134396447876616444,
+    "date": 134408538107359931,
     "etc": "factory=SourceMaterialFactory"
   },
-  "count": 320,
+  "count": 322,
   "records": [
     {
       "id": 11700001,
@@ -13517,6 +13517,78 @@
       "breakPath": "RolePlus/Alice/Face",
       "isBreakChange": false,
       "CorrespondingRole": 10001534,
+      "breakItemList": [
+        {
+          "id": 11400017,
+          "num": 10
+        }
+      ],
+      "sort": 0,
+      "isNotDisplayInBag": true,
+      "endTime": "",
+      "saletype": "NotSale",
+      "rewardList": [],
+      "Getway": [
+        {
+          "DisplayName": "招募",
+          "FromLevel": -1,
+          "UIName": "UI/Gacha/GachaNew",
+          "Way3": ""
+        }
+      ],
+      "isDisplayInMaterialWare": false,
+      "isDisplayInFinishedlWare": false
+    },
+    {
+      "id": 11700325,
+      "idCN": "00觉醒材料/05五星/神秘联动/联动5号",
+      "mod": "突破材料",
+      "isInformalData": false,
+      "name": "联动5号的履历补充",
+      "viewId": -1,
+      "quality": "Golden",
+      "des": "黑月对目标人物履历的进一步的补充，掌握着这份情报的话，就可以更好的发挥其潜力。",
+      "iconPath": "Item\\item\\Small\\bt_ssr",
+      "tipsPath": "Item\\item\\Big\\bt_ssr",
+      "breakPath": "RolePlus/Chenshuxian/Face",
+      "isBreakChange": false,
+      "CorrespondingRole": 10001592,
+      "breakItemList": [
+        {
+          "id": 11400017,
+          "num": 10
+        }
+      ],
+      "sort": 0,
+      "isNotDisplayInBag": true,
+      "endTime": "",
+      "saletype": "NotSale",
+      "rewardList": [],
+      "Getway": [
+        {
+          "DisplayName": "招募",
+          "FromLevel": -1,
+          "UIName": "UI/Gacha/GachaNew",
+          "Way3": ""
+        }
+      ],
+      "isDisplayInMaterialWare": false,
+      "isDisplayInFinishedlWare": false
+    },
+    {
+      "id": 11700326,
+      "idCN": "00觉醒材料/05五星/联动BS/梅贝尔",
+      "mod": "突破材料",
+      "isInformalData": false,
+      "name": "梅贝尔的履历补充",
+      "viewId": -1,
+      "quality": "Golden",
+      "des": "黑月对目标人物履历的进一步的补充，掌握着这份情报的话，就可以更好的发挥其潜力。",
+      "iconPath": "Item\\item\\Small\\bt_ssr",
+      "tipsPath": "Item\\item\\Big\\bt_ssr",
+      "breakPath": "RolePlus/Mabel/Face",
+      "isBreakChange": false,
+      "CorrespondingRole": 10001593,
       "breakItemList": [
         {
           "id": 11400017,

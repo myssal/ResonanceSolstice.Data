@@ -81,6 +81,20 @@ function GetText(id)
   end
 end
 
+function FormatCrewLine(text)
+  if not text or not string.find(text, "{playername}", 1, true) then
+    return text or ""
+  end
+  local userInfo = PlayerData:GetUserInfo()
+  local name = userInfo and userInfo.role_name
+  if not name or name == "" then
+    name = GetText(80610230)
+  end
+  return (string.gsub(text, "{playername}", function()
+    return name
+  end))
+end
+
 function GetTextNPCMod(id, returnTable)
   local idText = PlayerData:GetFactoryData(id, "TextFactory")
   returnTable.soundList = {}

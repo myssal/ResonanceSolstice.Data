@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "11BF102DE5C17C65C2C263D157F5D3FBD6A0FAFDDF5855653B5F31EB6D2D546F",
+  "hash": "1CFBC15B522B7B0E950BD5886243D1DEE79F3CACABFB3FD487B110C1283F9C83",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134398061208177064,
+    "date": 134408538097801311,
     "etc": "factory=TalentFactory"
   },
-  "count": 789,
+  "count": 799,
   "records": [
     {
       "id": 12800002,
@@ -17810,7 +17810,7 @@
       "attriDetialList": [],
       "attributeList": [],
       "tempdesc": "对处于【熔心】/ 【烬灭】状态下的目标，自身造成的火焰伤害提高18%/36%，可叠加",
-      "desc": "对处于<color=#FF6666>【熔心】</color>/ <color=#FF6666>【烬灭】</color>状态下的目标，自身造成的火焰伤害提高18%/36%，可叠加",
+      "desc": "Target under [Heartblaze]/[Extinction], self Fire DMG increases by 18%/36%, can be stacked",
       "awakeLv": 6,
       "skillList": [
         {
@@ -19641,7 +19641,7 @@
       "attriDetialList": [],
       "attributeList": [],
       "tempdesc": "使用【醒神单丛】后，为目标叠加1层【焦灼】\\n每层【焦灼】使目标受到的【躁动】/【狂暴】效果提高10%，上限10层",
-      "desc": "使用【醒神单丛】后，为目标叠加1层【焦灼】\\n每层【焦灼】使目标受到的<color=#FF6666>【躁动】</color>/<color=#FF6666>【狂暴】</color>效果提高10%，上限10层",
+      "desc": "After using [Jade Elixir], add 1 stack of [Anxiety] to target.\\nEach stack of [Anxiety] increases target's taken <color=#FF6666>[Restless]</color>/<color=#FF6666>Berserk</color> by 10%, up to 10 stacks.",
       "awakeLv": 6,
       "skillList": [
         {
@@ -19650,7 +19650,7 @@
       ],
       "skillChangeList": [],
       "skillParamOffsetList": [],
-      "name": "回甘百味",
+      "name": "Layered Aftertaste",
       "skillIntensify": -1,
       "skillActiveUpgrade": [],
       "attributeIntensify": [
@@ -19674,7 +19674,7 @@
       "attriDetialList": [],
       "attributeList": [],
       "tempdesc": "使处于【躁动】状态的我方目标受到的最终伤害降低50%",
-      "desc": "使处于<color=#FF6666>【躁动】</color>状态的我方目标受到的最终伤害降低50%",
+      "desc": "Final taken DMG of allies in <color=#FF6666>[Restless]</color> decreases by 50%.",
       "awakeLv": 2,
       "skillList": [
         {
@@ -19683,7 +19683,7 @@
       ],
       "skillChangeList": [],
       "skillParamOffsetList": [],
-      "name": "清风冷萃",
+      "name": "Cold Brew",
       "skillIntensify": 12302349,
       "skillActiveUpgrade": [],
       "attributeIntensify": [
@@ -19707,7 +19707,7 @@
       "attriDetialList": [],
       "attributeList": [],
       "tempdesc": "每有1名我方处于【躁动】状态下时，每秒获得0.05点费用",
-      "desc": "每有1名我方处于<color=#FF6666>【躁动】</color>状态下时，每秒获得0.05点费用",
+      "desc": "For every allied unit in <color=#FF6666>[Restless]</color>, gain 0.05 Cost per second.",
       "awakeLv": 3,
       "skillList": [
         {
@@ -19716,7 +19716,7 @@
       ],
       "skillChangeList": [],
       "skillParamOffsetList": [],
-      "name": "清火养元",
+      "name": "Health Regimen",
       "skillIntensify": 12304035,
       "skillActiveUpgrade": [],
       "attributeIntensify": [
@@ -19740,7 +19740,7 @@
       "attriDetialList": [],
       "attributeList": [],
       "tempdesc": "每获得1张红卡，回复生命值最低的1名我方5%生命值",
-      "desc": "每获得1张红卡，回复生命值最低的1名我方5%生命值",
+      "desc": "Every time when obtaining a Red Card, restore 5% HP to allied unit with the lowest HP.",
       "awakeLv": 5,
       "skillList": [
         {
@@ -19749,7 +19749,7 @@
       ],
       "skillChangeList": [],
       "skillParamOffsetList": [],
-      "name": "致清导和",
+      "name": "Pacify Mind",
       "skillIntensify": 12304037,
       "skillActiveUpgrade": [],
       "attributeIntensify": [
@@ -24137,8 +24137,8 @@
       "path": "RolePlus/00Gift/Alice/PaXingQianXingZhe",
       "attriDetialList": [],
       "attributeList": [],
-      "tempdesc": "每使用1张【假面】，使目标获得1层【潜行者的恐惧】，上限13层\\n场上每1层【潜行者的恐惧】使我方全体造成的晦暗伤害提高6%",
-      "desc": "每使用1张【假面】，使目标获得1层【潜行者的恐惧】，上限13层\\n场上每1层【潜行者的恐惧】使我方全体造成的晦暗伤害提高6%",
+      "tempdesc": "每使用1张【假面】，使目标获得1层【潜行者的恐惧】，上限13层\\n场上每1层【潜行者的恐惧】使自身和【邀约】目标造成的晦暗伤害提高6%",
+      "desc": "每使用1张【假面】，使目标获得1层【潜行者的恐惧】，上限13层\\n场上每1层【潜行者的恐惧】使自身和【邀约】目标造成的晦暗伤害提高6%",
       "awakeLv": 6,
       "skillList": [
         {
@@ -24236,8 +24236,8 @@
       "path": "RolePlus/00Gift/Alice/LingHunZhiGuang",
       "attriDetialList": [],
       "attributeList": [],
-      "tempdesc": "牌库轮换时，使我方全体回复30%生命值，同时触发【净化】/【躁动】",
-      "desc": "牌库轮换时，使我方全体回复30%生命值，同时触发<color=#7AB2FF>【净化】</color>/<color=#FF6666>【躁动】</color>",
+      "tempdesc": "牌库轮换时，使我方全体回复30%生命值，同时触发【净化】",
+      "desc": "牌库轮换时，使我方全体回复30%生命值，同时触发<color=#7AB2FF>【净化】</color>",
       "awakeLv": 5,
       "skillList": [
         {
@@ -24356,6 +24356,328 @@
       "skillIntensify": -1,
       "skillActiveUpgrade": [],
       "attributeIntensify": []
+    },
+    {
+      "id": 12800790,
+      "idCN": "00原版/05五星/神秘联动/联动5号/共振2",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus\\00Gift\\Chenshuxian\\QingHuoYangYuan",
+      "attriDetialList": [],
+      "attributeList": [],
+      "tempdesc": "",
+      "desc": "",
+      "awakeLv": 3,
+      "skillList": [],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "",
+      "skillIntensify": 12305313,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305971
+        },
+        {
+          "id": 80305972
+        },
+        {
+          "id": 80305973
+        }
+      ]
+    },
+    {
+      "id": 12800791,
+      "idCN": "00原版/05五星/神秘联动/联动5号/共振4",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus\\00Gift\\Chenshuxian\\ZhiQingDaoHe",
+      "attriDetialList": [],
+      "attributeList": [],
+      "tempdesc": "",
+      "desc": "",
+      "awakeLv": 5,
+      "skillList": [],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "",
+      "skillIntensify": 12305315,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305977
+        },
+        {
+          "id": 80305978
+        },
+        {
+          "id": 80305979
+        }
+      ]
+    },
+    {
+      "id": 12800792,
+      "idCN": "00原版/05五星/神秘联动/联动5号/共振5",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus\\00Gift\\Chenshuxian\\HuiGanBaiWei",
+      "attriDetialList": [],
+      "attributeList": [],
+      "tempdesc": "",
+      "desc": "",
+      "awakeLv": 6,
+      "skillList": [],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "",
+      "skillIntensify": -1,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305980
+        },
+        {
+          "id": 80305981
+        },
+        {
+          "id": 80305982
+        }
+      ]
+    },
+    {
+      "id": 12800793,
+      "idCN": "00原版/05五星/神秘联动/联动5号/共振1",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus\\00Gift\\Chenshuxian\\QingFengLengCui",
+      "attriDetialList": [],
+      "attributeList": [],
+      "tempdesc": "",
+      "desc": "",
+      "awakeLv": 2,
+      "skillList": [],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "",
+      "skillIntensify": 12302625,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305968
+        },
+        {
+          "id": 80305969
+        },
+        {
+          "id": 80305970
+        }
+      ]
+    },
+    {
+      "id": 12800794,
+      "idCN": "00原版/05五星/神秘联动/联动5号/共振3-生机",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus\\00Gift\\Box\\ShengJi",
+      "attriDetialList": [],
+      "attributeList": [
+        {
+          "attributeType": "HpMax",
+          "numType": "Percent",
+          "num_SN": 3500
+        }
+      ],
+      "tempdesc": "生命值+35%",
+      "desc": "HP +35%",
+      "awakeLv": 4,
+      "skillList": [],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "Vitality",
+      "skillIntensify": 12305314,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305974
+        },
+        {
+          "id": 80305975
+        },
+        {
+          "id": 80305976
+        }
+      ]
+    },
+    {
+      "id": 12800795,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/共振3-生机",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus\\00Gift\\Box\\ShengJi",
+      "attriDetialList": [],
+      "attributeList": [
+        {
+          "attributeType": "HpMax",
+          "numType": "Percent",
+          "num_SN": 3500
+        }
+      ],
+      "tempdesc": "生命值+35%",
+      "desc": "HP +35%",
+      "awakeLv": 4,
+      "skillList": [],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "Vitality",
+      "skillIntensify": 12305331,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305974
+        },
+        {
+          "id": 80305975
+        },
+        {
+          "id": 80305976
+        }
+      ]
+    },
+    {
+      "id": 12800796,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/共振5-沙特兰兹之主",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus/00Gift/Mabel/ShaTeLanZiZhiZhu",
+      "attriDetialList": [],
+      "attributeList": [],
+      "tempdesc": "场上存在【睡眠之神】时，每秒回复我方全体3%生命值\\n场上存在【湖栖神】时，我方所有概率触发机制概率+5%\\n场上存在【孕育狂气的黑山羊】时，每秒对随机敌方目标叠加1层【异孕】",
+      "desc": "场上存在【睡眠之神】时，每秒回复我方全体3%生命值\\n场上存在【湖栖神】时，我方所有概率触发机制概率+5%\\n场上存在【孕育狂气的黑山羊】时，每秒对随机敌方目标叠加1层【异孕】",
+      "awakeLv": 6,
+      "skillList": [
+        {
+          "skillId": 12305325
+        }
+      ],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "沙特兰兹之主",
+      "skillIntensify": -1,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305980
+        },
+        {
+          "id": 80305981
+        },
+        {
+          "id": 80305982
+        }
+      ]
+    },
+    {
+      "id": 12800797,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/共振1-外来者之魂",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus/00Gift/Mabel/WaiLaiZheZhiHun",
+      "attriDetialList": [],
+      "attributeList": [],
+      "tempdesc": "开局时，从牌库将1张【死灰复燃】加入手牌\\n自身以外的角色获得与目标等级2倍量的攻击力/防御力加成，持续60秒",
+      "desc": "开局时，从牌库将1张【死灰复燃】加入手牌\\n自身以外的角色获得与目标等级2倍量的攻击力/防御力加成，持续60秒",
+      "awakeLv": 2,
+      "skillList": [
+        {
+          "skillId": 12305322
+        }
+      ],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "外来者之魂",
+      "skillIntensify": 12302349,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305968
+        },
+        {
+          "id": 80305969
+        },
+        {
+          "id": 80305970
+        }
+      ]
+    },
+    {
+      "id": 12800798,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/共振2-万物归一者",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus/00Gift/Mabel/WanWuGuiYiZhe",
+      "attriDetialList": [],
+      "attributeList": [],
+      "tempdesc": "自身【使魔】每次释放技能时，获得0.5点费用",
+      "desc": "自身【使魔】每次释放技能时，获得0.5点费用",
+      "awakeLv": 3,
+      "skillList": [
+        {
+          "skillId": 12305323
+        }
+      ],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "万物归一者",
+      "skillIntensify": 12305330,
+      "skillActiveUpgrade": [],
+      "attributeIntensify": [
+        {
+          "id": 80305971
+        },
+        {
+          "id": 80305972
+        },
+        {
+          "id": 80305973
+        }
+      ]
+    },
+    {
+      "id": 12800799,
+      "idCN": "00原版/05五星/联动BS/梅贝尔/共振4-万能钥匙",
+      "mod": "基础天赋",
+      "isInformalData": false,
+      "path": "RolePlus/00Gift/Mabel/WanNengYaoShi",
+      "attriDetialList": [],
+      "attributeList": [],
+      "tempdesc": "【玩耍】被丢弃时，视为使用自身技能牌，同时抽1张牌",
+      "desc": "【玩耍】被丢弃时，视为使用自身技能牌，同时抽1张牌",
+      "awakeLv": 5,
+      "skillList": [
+        {
+          "skillId": 12305324
+        }
+      ],
+      "skillChangeList": [],
+      "skillParamOffsetList": [],
+      "name": "万能钥匙",
+      "skillIntensify": 12305332,
+      "skillActiveUpgrade": [
+        {
+          "id": 12305284
+        }
+      ],
+      "attributeIntensify": [
+        {
+          "id": 80305977
+        },
+        {
+          "id": 80305978
+        },
+        {
+          "id": 80305979
+        }
+      ]
     }
   ]
 }
