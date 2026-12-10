@@ -24,8 +24,6 @@ local Luabehaviour = {
     if openPayPanel then
       DataModel.ClickPayPage()
       View.self:PlayAnim(DataModel.CA.bpPriceOnly == true and "buyBpIn2" or "buyBpIn")
-      View.Group_Pay.Group_Right.Group_Price1.Img_Icon:SetSprite(GetResPath(88300009))
-      View.Group_Pay.Group_Right.Group_Price2.Img_Icon:SetSprite(GetResPath(88300010))
     end
   end,
   awake = function()

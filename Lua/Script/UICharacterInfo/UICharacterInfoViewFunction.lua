@@ -272,6 +272,9 @@ end
 local function AwakeSuccessRefresh(talentId)
   View.Group_CommonTopLeft.self:SetActive(false)
   View.Group_Middle.SpineAnimation_Character:SetActive(false)
+  if DataModel.detailPrefab then
+    DataModel.detailPrefab.host:SetActive(false)
+  end
   View.Group_AwakeSuccess.self:SetActive(true)
   local talent_info = PlayerData:GetFactoryData(talentId)
   local Group_AwakeSuccess = View.Group_AwakeSuccess
@@ -1573,7 +1576,9 @@ local ViewFunction = {
   CharacterInfo_Group_Middle_Drag_Spine_BeginDrag = function(direction, dragPos)
     DataModel.BeginDragPosX = dragPos.x
     local isSpine2 = DataModel.GetShowType() == "Spine2"
-    if isSpine2 then
+    if DataModel.detailPrefab then
+      DataModel.SpinePosX = DataModel.detailPrefab.host:GetAnchoredPositionX()
+    elseif isSpine2 then
       DataModel.SpinePosX = View.Group_Middle.SpineSecondMode_Character:GetAnchoredPositionX()
     else
       DataModel.SpinePosX = View.Group_Middle.SpineAnimation_Character:GetAnchoredPositionX()
@@ -1600,7 +1605,7 @@ local ViewFunction = {
         show = View.Group_Middle.SpineSecondMode_Character
         detail = View.Group_Middle.SpineSecondMode_Character
       elseif isSpine then
-        show = View.Group_Middle.SpineAnimation_Character
+        show = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_Middle.SpineAnimation_Character
         detail = View.Group_Middle.SpineAnimation_Character
       else
         show = View.Group_Middle.Group_Character.Img_Character
@@ -1655,7 +1660,7 @@ local ViewFunction = {
       show = View.Group_Middle.SpineSecondMode_Character
       detail = View.Group_Middle.SpineSecondMode_Character
     elseif isSpine then
-      show = View.Group_Middle.SpineAnimation_Character
+      show = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_Middle.SpineAnimation_Character
       detail = View.Group_Middle.SpineAnimation_Character
     else
       show = View.Group_Middle.Group_Character.Img_Character
@@ -1733,9 +1738,9 @@ local ViewFunction = {
         elseif isSpine2 then
           show = View.Group_Middle.SpineSecondMode_Character
         elseif isSpine then
-          show = View.Group_Middle.SpineAnimation_Character
+          show = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_Middle.SpineAnimation_Character
         else
-          show = View.Group_Middle.Group_Character
+          show = View.Group_Middle.Group_Character.Img_Character
           posX = BtnController.GetPortraitPos(isSpine2)
         end
         show:SetAnchoredPositionX(-(DataModel.DragOverPosX > 0 and Screen.width or -Screen.width))
@@ -2524,7 +2529,11 @@ local ViewFunction = {
   CharacterInfo_Group_AwakeSuccess_Btn_Close_Click = function(btn, str)
     View.Group_AwakeSuccess.self:SetActive(false)
     View.Group_CommonTopLeft.self:SetActive(true)
-    View.Group_Middle.SpineAnimation_Character:SetActive(true)
+    if DataModel.detailPrefab then
+      DataModel.detailPrefab.host:SetActive(true)
+    else
+      View.Group_Middle.SpineAnimation_Character:SetActive(true)
+    end
   end,
   CharacterInfo_Group_AwakeSuccess_old_Btn_Close_Click = function(btn, str)
   end,

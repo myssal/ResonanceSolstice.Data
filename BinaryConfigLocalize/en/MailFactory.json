@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "1AD8147E5041A8285F726DC06A106999BA0E696CA02F61F0520BFDEEE53076A5",
+  "hash": "00911A8419AE4E1640F0ECD289C84DC21621D6871089E2CAD0530D3364E36CB5",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538184905764,
+    "date": 134413104885912272,
     "etc": "factory=MailFactory"
   },
-  "count": 609,
+  "count": 611,
   "records": [
     {
       "id": 80800002,
@@ -13872,6 +13872,50 @@
       "questId": -1,
       "startTime": "2021-01-01 00:00:00",
       "endTime": "2021-08-24 00:00:00"
+    },
+    {
+      "id": 80801255,
+      "idCN": "更新补偿/2026/更新补偿12-07",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "更新补偿12月07日",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 3
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2023-01-01 00:00:00",
+      "endTime": "2026-12-09 00:00:00"
+    },
+    {
+      "id": 80801257,
+      "idCN": "更新补偿/2026/更新补偿12-09",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "更新补偿12月09日",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 3
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2023-01-01 00:00:00",
+      "endTime": "2026-12-11 00:00:00"
     }
   ]
 }

@@ -2,6 +2,59 @@ local DataModel = require("UISquads/UISquadsDataModel")
 local View = require("UISquads/UISquadsView")
 local SquadController = require("UISquads/Controller_Squad")
 
+local function GetExtraEquipAttribute(id)
+  if not id then
+    return nil
+  end
+  local ok, ca = pcall(PlayerData.GetFactoryData, PlayerData, id, "SkillFactory")
+  if not (ok and ca) or ca.mod ~= "\233\154\143\230\156\186\229\177\158\230\128\167\230\138\128\232\131\189" or ca.isBaseAttr ~= true then
+    return nil
+  end
+  local buffId = ca.buffId or -1
+  if type(buffId) ~= "number" or 0 < buffId then
+    return nil
+  end
+  local list = ca.attributeList
+  local attribute = list and list[1]
+  if attribute and #list == 1 and type(attribute.attributeTypeInt) == "number" and type(attribute.attributeType) == "string" and attribute.attributeType ~= "" and type(attribute.numberTypeInt) == "number" and type(attribute.numberType) == "string" and attribute.numberType ~= "" and attribute.value_SN == 0 and attribute.value2_SN == 0 and attribute.value3_SN == 0 then
+    return attribute
+  end
+  return nil
+end
+
+local function GetExtraEquipAffixes(randomAffixes, firstIndex)
+  if not randomAffixes then
+    return ""
+  end
+  local entries = {}
+  local fixedMainAttributes
+  for i = firstIndex, 10 do
+    local affix = randomAffixes[tostring(i)]
+    if affix and affix.id then
+      local value = tonumber(affix.value)
+      if value and -1 < value then
+        local id = math.tointeger(tonumber(affix.id))
+        local attribute = GetExtraEquipAttribute(id)
+        if attribute then
+          local attributeType = attribute.attributeType
+          local valueSN = math.floor(value * 10000)
+          if attribute.numberType == "Number" and (attributeType == "Atk" or attributeType == "Def" or attributeType == "HpMax") then
+            fixedMainAttributes = fixedMainAttributes or {}
+            fixedMainAttributes[attributeType] = (fixedMainAttributes[attributeType] or 0) + valueSN
+          else
+            entries[#entries + 1] = string.format("%d,A,%s,EquipmentAffix,%d", id, affix.value, valueSN)
+          end
+        else
+          entries[#entries + 1] = string.format("%s,A,%s", affix.id, affix.value)
+        end
+      else
+        entries[#entries + 1] = tostring(affix.id)
+      end
+    end
+  end
+  return table.concat(entries, "|"), fixedMainAttributes
+end
+
 function GetRoleInfoByData(roleData, isHelpRole)
   local roleInfo = {}
   local roleId = roleData.id
@@ -46,20 +99,7 @@ function GetRoleInfoByData(roleData, isHelpRole)
   roleInfo.e1s5NumSN = equipData.random_affix and equipData.random_affix["4"] and -1 < equipData.random_affix["4"].value and equipData.random_affix["4"].value * 10000 or 0
   roleInfo.e1s6Id = equipData.random_affix and equipData.random_affix["5"] and equipData.random_affix["5"].id or -1
   roleInfo.e1s6NumSN = equipData.random_affix and equipData.random_affix["5"] and -1 < equipData.random_affix["5"].value and equipData.random_affix["5"].value * 10000 or 0
-  local attrStr1 = ""
-  if equipData.random_affix then
-    for i = 4, 10 do
-      if equipData.random_affix[tostring(i)] and equipData.random_affix[tostring(i)].id then
-        if attrStr1 ~= "" then
-          attrStr1 = attrStr1 .. "|"
-        end
-        attrStr1 = attrStr1 .. equipData.random_affix[tostring(i)].id
-        if -1 < equipData.random_affix[tostring(i)].value then
-          attrStr1 = attrStr1 .. string.format(",A,%s", equipData.random_affix[tostring(i)].value)
-        end
-      end
-    end
-  end
+  local attrStr1, fixedMainAttributes1 = GetExtraEquipAffixes(equipData.random_affix, 4)
   if equipData.id then
     local equipCA = PlayerData:GetFactoryData(equipData.id)
     local pro, lastNum, curNum, extraAttr, lastAttr, extraLv, lastLv, extraSkill, lastSkill, mainSkillUp = PlayerData:GetBreakMainAttr(equipCA, equipData.lv, 0, equipData.bk_lv)
@@ -97,20 +137,7 @@ function GetRoleInfoByData(roleData, isHelpRole)
   roleInfo.e2s5NumSN = equipData.random_affix and equipData.random_affix["4"] and -1 < equipData.random_affix["4"].value and equipData.random_affix["4"].value * 10000 or 0
   roleInfo.e2s6Id = equipData.random_affix and equipData.random_affix["5"] and equipData.random_affix["5"].id or -1
   roleInfo.e2s6NumSN = equipData.random_affix and equipData.random_affix["5"] and -1 < equipData.random_affix["5"].value and equipData.random_affix["5"].value * 10000 or 0
-  local attrStr2 = ""
-  if equipData.random_affix then
-    for i = 5, 10 do
-      if equipData.random_affix[tostring(i)] and equipData.random_affix[tostring(i)].id then
-        if attrStr2 ~= "" then
-          attrStr2 = attrStr2 .. "|"
-        end
-        attrStr2 = attrStr2 .. equipData.random_affix[tostring(i)].id
-        if -1 < equipData.random_affix[tostring(i)].value then
-          attrStr2 = attrStr2 .. string.format(",A,%s", equipData.random_affix[tostring(i)].value)
-        end
-      end
-    end
-  end
+  local attrStr2, fixedMainAttributes2 = GetExtraEquipAffixes(equipData.random_affix, 5)
   if equipData.id then
     local equipCA = PlayerData:GetFactoryData(equipData.id)
     local pro, lastNum, curNum, extraAttr, lastAttr, extraLv, lastLv, extraSkill, lastSkill, mainSkillUp = PlayerData:GetBreakMainAttr(equipCA, equipData.lv, 0, equipData.bk_lv)
@@ -148,20 +175,7 @@ function GetRoleInfoByData(roleData, isHelpRole)
   roleInfo.e3s5NumSN = equipData.random_affix and equipData.random_affix["4"] and -1 < equipData.random_affix["4"].value and equipData.random_affix["4"].value * 10000 or 0
   roleInfo.e3s6Id = equipData.random_affix and equipData.random_affix["5"] and equipData.random_affix["5"].id or -1
   roleInfo.e3s6NumSN = equipData.random_affix and equipData.random_affix["5"] and -1 < equipData.random_affix["5"].value and equipData.random_affix["5"].value * 10000 or 0
-  local attrStr3 = ""
-  if equipData.random_affix then
-    for i = 6, 10 do
-      if equipData.random_affix[tostring(i)] and equipData.random_affix[tostring(i)].id then
-        if attrStr3 ~= "" then
-          attrStr3 = attrStr3 .. "|"
-        end
-        attrStr3 = attrStr3 .. equipData.random_affix[tostring(i)].id
-        if -1 < equipData.random_affix[tostring(i)].value then
-          attrStr3 = attrStr3 .. string.format(",A,%s", equipData.random_affix[tostring(i)].value)
-        end
-      end
-    end
-  end
+  local attrStr3, fixedMainAttributes3 = GetExtraEquipAffixes(equipData.random_affix, 6)
   if equipData.id then
     local equipCA = PlayerData:GetFactoryData(equipData.id)
     local pro, lastNum, curNum, extraAttr, lastAttr, extraLv, lastLv, extraSkill, lastSkill, mainSkillUp = PlayerData:GetBreakMainAttr(equipCA, equipData.lv, 0, equipData.bk_lv)
@@ -196,6 +210,9 @@ function GetRoleInfoByData(roleData, isHelpRole)
   roleInfo.attrStr1 = attrStr1
   roleInfo.attrStr2 = attrStr2
   roleInfo.attrStr3 = attrStr3
+  roleInfo.fixedMainAttributes1 = fixedMainAttributes1
+  roleInfo.fixedMainAttributes2 = fixedMainAttributes2
+  roleInfo.fixedMainAttributes3 = fixedMainAttributes3
   return roleInfo
 end
 

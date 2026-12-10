@@ -45,6 +45,31 @@ function PlotText.Ctor()
   end
 end
 
+local function SetPortraitSpineData(spine, path)
+  spine:SetData(path)
+  local animation = spine:GetComponent(typeof(CS.Spine.Unity.SkeletonAnimation))
+  local renderer = spine:GetComponent(typeof(CS.UnityEngine.MeshRenderer))
+  local meshFilter = spine:GetComponent(typeof(CS.UnityEngine.MeshFilter))
+  local asset = animation.skeletonDataAsset
+  
+  local function HasPortraitMesh()
+    return asset and asset.IsLoaded and animation.valid and animation.skeleton and animation.skeleton.Data == asset:GetSkeletonData(true) and meshFilter.sharedMesh ~= nil
+  end
+  
+  renderer.forceRenderingOff = not HasPortraitMesh()
+  if asset and renderer.forceRenderingOff then
+    View.self:StartC(LuaUtil.cs_generator(function()
+      repeat
+        coroutine.yield(nil)
+        if animation.skeletonDataAsset ~= asset or not spine.gameObject.activeSelf then
+          return
+        end
+      until HasPortraitMesh()
+      renderer.forceRenderingOff = false
+    end))
+  end
+end
+
 local lastFaceID
 
 local function SetImgOrSpine()
@@ -71,7 +96,7 @@ local function SetImgOrSpine()
       local roleSpineCA = PlayerData:GetFactoryData(faceIDCA.roleSpine, "PlotFactory")
       local data = PlayerData:GetFactoryData(roleSpineCA.unitViewID, "UnitViewFactory")
       if data and data.spineUrl and data.spineUrl ~= "" then
-        spine:SetData(data.spineUrl)
+        SetPortraitSpineData(spine, data.spineUrl)
         spine:SetLocalScale(Vector3(faceIDCA.scaleX, faceIDCA.scaleY, 1))
         spine:SetLocalPosition(Vector3(faceIDCA.offsetX, faceIDCA.offsetY, localPosition.z))
         spine:SetActive(true)
@@ -130,7 +155,7 @@ local function SetImgOrSpine()
       do
         local data = PlayerData:GetFactoryData(roleSpineCA.unitViewID, "UnitViewFactory")
         if data and data.spineUrl and data.spineUrl ~= "" then
-          spine:SetData(data.spineUrl)
+          SetPortraitSpineData(spine, data.spineUrl)
           spine:SetLocalScale(Vector3(plotCA.scaleX, plotCA.scaleY, 1))
           spine:SetLocalPosition(Vector3(plotCA.offsetX, plotCA.offsetY, localPosition.z))
           spine:SetActive(true)
@@ -262,7 +287,7 @@ local function HandleExtend()
           v.face = AutoFillID(url)
         end
       else
-        v.face = -1
+        v.face = nil
       end
     end
   end

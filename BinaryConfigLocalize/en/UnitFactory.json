@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "A656D90D0C2ACA616C90AD949F99F8F32739414DAFE11A76E8ABC1C2D3548AB9",
+  "hash": "65262580135CE4975A12268A124120CB7672547F5E8C5238ACA622A190B20290",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408537566374982,
+    "date": 134413104132323461,
     "etc": "factory=UnitFactory"
   },
   "count": 1605,
@@ -3111,7 +3111,7 @@
       "FoodList": [
         {
           "id": 83300011,
-          "letter": "This dessert might not look as yummy as the ones Tistar made, but it should still fill the stomach. Try it."
+          "letter": "This dessert might not look as yummy as the ones Charlotte made, but it should still fill the stomach. Try it."
         }
       ],
       "ProfilePhotoList": [
@@ -221781,7 +221781,7 @@
       ],
       "StoryList": [],
       "CvName": "",
-      "getCharacter": "Hi,ya! Did you eat yet? Forget about checking in and all that! I brought you some food... Clothes? Aww, that's no big deal! Have some soup first!",
+      "getCharacter": "Hi,ya! Did you eat yet? Forget about checking in and all that! I brought you some food... My Clothes? That's no big deal! Have some soup first!",
       "teamUzlShow": true,
       "teamUzl": "https://wiki.biligame.com/resonance/?curid=13726",
       "safeInformation": "",
@@ -228717,7 +228717,7 @@
       "idCN": "00我方/05五星/帝国/蒂丝塔尔",
       "mod": "玩家角色",
       "isInformalData": false,
-      "name": "Tistar",
+      "name": "Charlotte",
       "EnglishName": "Tistar",
       "viewId": 11000701,
       "skinList": [
@@ -263870,6 +263870,7 @@
       "totalCardNum": 5,
       "skillMin": 5,
       "homeCharacter": 70000373,
+      "homeCharacter2": -1,
       "stationStoreCharacter": -1,
       "gotoBed": true,
       "isDoctor": false,
@@ -263944,6 +263945,8 @@
       "birthdayDay": "27",
       "birthdayCake": 11400130,
       "birthdayMessage": "妈妈和我一起做的蛋糕！妈妈说好像把糖弄错种类了，不过应该也会很好吃吧？",
+      "birthFace": "",
+      "birthdayList": [],
       "height": "138cm（暂时）",
       "birthplace": "Shoggolith City",
       "ability": "None",
@@ -263958,7 +263961,7 @@
       "CvName": "",
       "getCharacter": "呀吼~我是多萝西！……被吓到了吗？难道你以为我已经变回去了！？",
       "teamUzlShow": true,
-      "teamUzl": "https://wiki.biligame.com/resonance/?curid=10924",
+      "teamUzl": "https://wiki.biligame.com/resonance/?curid=14834",
       "safeInformation": "",
       "unitInformation": ""
     },
@@ -291641,7 +291644,7 @@
       ],
       "StoryList": [],
       "CvName": "",
-      "getCharacter": "Hi,ya! Did you eat yet? Forget about checking in and all that! I brought you some food... Clothes? Aww, that's no big deal! Have some soup first!",
+      "getCharacter": "Hi,ya! Did you eat yet? Forget about checking in and all that! I brought you some food... My Clothes? That's no big deal! Have some soup first!",
       "teamUzlShow": true,
       "teamUzl": "https://wiki.biligame.com/resonance/?curid=13726",
       "safeInformation": "",
@@ -291724,6 +291727,9 @@
       "skinList": [
         {
           "unitViewId": 11000840
+        },
+        {
+          "unitViewId": 11000868
         }
       ],
       "sideId": 12602257,
@@ -301656,7 +301662,7 @@
       "critDMG_SN": 5000,
       "atkSpeed_SN": 1000000,
       "luck_SN": 0,
-      "line": 1,
+      "line": 3,
       "subLine": 140,
       "isUseCustomCostRestore": false,
       "costRestorePerFrame_SN": 22,
@@ -302148,8 +302154,8 @@
           "skillId": 12305282
         },
         {
-          "skillId": 12305284,
-          "num": 1
+          "num": 1,
+          "skillId": 12305284
         }
       ],
       "noUpgradeSkillList": [],
@@ -302256,17 +302262,17 @@
       "isSpine2": 1,
       "homeSkillList": [
         {
-          "id": 83900304,
+          "id": 83900307,
           "nextIndex": 3,
           "resonanceLv": 1
         },
         {
-          "id": 83900305,
+          "id": 83900308,
           "nextIndex": 0,
           "resonanceLv": 4
         },
         {
-          "id": 83900306,
+          "id": 83900309,
           "nextIndex": -1,
           "resonanceLv": 5
         }
@@ -302326,10 +302332,10 @@
           "des": 12601962
         },
         {
-          "des": 12601225
+          "des": 12601964
         },
         {
-          "des": 12601964
+          "des": 12601958
         }
       ],
       "careerList": [
@@ -302345,28 +302351,28 @@
       ],
       "age": 0,
       "gender": "Female",
-      "birthday": "5月4日",
+      "birthday": "Unknown",
       "birthdayMonth": "1",
       "birthdayDay": "1",
       "birthdayCake": -1,
       "birthdayMessage": "",
       "birthFace": "",
       "birthdayList": [],
-      "height": "154cm",
-      "birthplace": "仙境",
+      "height": "153cm",
+      "birthplace": "虚无",
       "ability": "Unknown",
-      "identity": "???",
+      "identity": "Passenger",
       "basic": "",
       "ResumeList": [
         {
-          "des": "晚上好，亲爱的列车长，故事的另一个主角。多么希望这些文字能够传达给彼方的你，又多么希望你能够作为我想要寻找的人的一部分留在我的身边……可是，大人的世界就是这样不讲道理、又充满了别离，对吗？所以作为替代，我写了这封信，并且夹上我找到的可爱的羽毛一起，希望它能够送到你的身边。请你一定要回信给我哦！"
+          "des": "普通而神秘的无垠号乘客，喜欢故事和沿途的风景，更喜欢的是静静坐在乘客车厢内观看来往乘客的对话和一举一动。虽然说话的语气和事方式有些轻飘飘和不可思议，但博学和聪慧程度可谓无人能及……不过，她也并不是对什么人都愿意提供意见、伸出援手的。有时，她会邀请列车长陪伴在她身旁，看着她自斟自饮一番——背后原因当然是因为列车长在工作时间内不能饮酒啦。"
         }
       ],
       "StoryList": [],
       "CvName": "",
-      "getCharacter": "{playername}？{playername}。您回想起来了吗？我的名字，以及……",
+      "getCharacter": "恭喜。你找到了门扉，转动了钥匙，于是见到了身在此处的我。这一切都是无比地理所当然，不是吗？",
       "teamUzlShow": true,
-      "teamUzl": "https://wiki.biligame.com/resonance/?curid=25286",
+      "teamUzl": "https://wiki.biligame.com/resonance/?curid=25375",
       "safeInformation": "",
       "unitInformation": ""
     },

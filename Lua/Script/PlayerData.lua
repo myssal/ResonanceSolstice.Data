@@ -1205,7 +1205,53 @@ function PlayerData:RefreshItemPersonalConstruction(activityId, num)
   end
 end
 
-function PlayerData:RefreshItem(items)
+local dailyVitalityId = "11400013"
+
+function PlayerData:TryAcceptDailyVitalityDay(serverTime)
+  serverTime = serverTime or TimeUtil:GetServerTimeStamp()
+  local resetAt = self.ServerData.dailyVitalityResetAt
+  if resetAt and serverTime < resetAt then
+    return serverTime >= resetAt - 86400
+  end
+  local refresh = TimeUtil:GetDailyRefreshTimeHour()
+  local nextReset = TimeUtil:GetNextSpecialTimeStamp(refresh.hour, refresh.minute, refresh.second, serverTime)
+  local snapshotTime = self.ServerData.dailyVitalitySnapshotTime
+  if snapshotTime and nextReset <= snapshotTime then
+    return false
+  end
+  if (resetAt or snapshotTime and snapshotTime < nextReset - 86400) and self.ServerData.items then
+    local vitality = self.ServerData.items[dailyVitalityId]
+    if vitality then
+      vitality.num = 0
+    end
+  end
+  self.ServerData.dailyVitalitySnapshotTime = nil
+  self.ServerData.dailyVitalityResetAt = nextReset
+  return true
+end
+
+local function currentItemUpdates(items, serverTime, isSnapshot)
+  if not items[dailyVitalityId] then
+    return items
+  end
+  serverTime = serverTime or TimeUtil:GetServerTimeStamp()
+  local data = PlayerData.ServerData
+  local snapshotTime = data.dailyVitalitySnapshotTime
+  if not data.dailyVitalityResetAt and isSnapshot then
+    if not snapshotTime or serverTime >= snapshotTime then
+      data.dailyVitalitySnapshotTime = serverTime
+      return items
+    end
+  elseif serverTime == snapshotTime or PlayerData:TryAcceptDailyVitalityDay(serverTime) then
+    return items
+  end
+  items = Clone(items)
+  items[dailyVitalityId] = nil
+  return items
+end
+
+function PlayerData:RefreshItem(items, serverTime)
+  items = currentItemUpdates(items, serverTime, true)
   if not self.ServerData.items then
     self.ServerData.items = items
   end
@@ -3027,7 +3073,7 @@ function PlayerData:AddRewardSever(args)
   local protocolName = args.protocolName
   for k, v in pairs(row) do
     if k == "item" then
-      RefreshRewardSever(PlayerData:GetItems(), v, protocolName)
+      RefreshRewardSever(PlayerData:GetItems(), currentItemUpdates(v, args.serverTime), protocolName)
     end
     if k == "limited_item" then
       RefreshRewardLimitedItemServer(PlayerData:GetLimitedItems(), v)
@@ -3282,11 +3328,11 @@ function PlayerData:GetPlayerLevel()
 end
 
 function PlayerData:GetDailyVitality()
-  local num = 0
-  if PlayerData.ServerData.items["11400013"] then
-    return PlayerData.ServerData.items["11400013"].num
+  local item = self.ServerData.items and self.ServerData.items[dailyVitalityId]
+  if item or self.ServerData.dailyVitalitySnapshotTime or self.ServerData.dailyVitalityResetAt then
+    self:TryAcceptDailyVitalityDay()
   end
-  return num
+  return item and item.num or 0
 end
 
 function PlayerData:GetWeeklyVitality()
@@ -6122,32 +6168,26 @@ function PlayerData.IsSendPassengerOver(endId)
   return t and table.count(t) > 0
 end
 
+local numberFormatUnits = {
+  {threshold = 1.0E15, suffix = "q"},
+  {threshold = 1.0E12, suffix = "t"},
+  {threshold = 1.0E9, suffix = "b"},
+  {threshold = 1000000.0, suffix = "m"},
+  {threshold = 1000.0, suffix = "k"}
+}
+
 function PlayerData:NumToFormatString(Num, precision)
-  local num1, num2, formatStr
-  precision = precision or 0
-  local len = string.len(Num)
-  if 4 <= len and len <= 6 then
-    num1, num2 = math.modf(Num / 1000)
-    if 0 < precision and 0 < num2 then
-      return string.format("%." .. precision .. "f", num1 + num2) .. "k"
-    else
-      return string.format("%d", num1) .. "k"
-    end
-  end
-  if 7 <= len and len <= 9 then
-    num1, num2 = math.modf(Num / 1000000)
-    if 0 < precision and 0 < num2 then
-      return string.format("%." .. precision .. "f", num1 + num2) .. "m"
-    else
-      return string.format("%d", num1) .. "m"
-    end
-  end
-  if 10 <= len and len <= 12 then
-    num1, num2 = math.modf(Num / 1000000000)
-    if 0 < precision and 0 < num2 then
-      return string.format("%." .. precision .. "f", num1 + num2) .. "b"
-    else
-      return string.format("%d", num1) .. "b"
+  local value = tonumber(Num)
+  if value then
+    for _, unit in ipairs(numberFormatUnits) do
+      if value >= unit.threshold then
+        local scaled = value / unit.threshold
+        local whole, fraction = math.modf(scaled)
+        if precision and 0 < precision and 0 < fraction then
+          return string.format("%." .. precision .. "f", scaled) .. unit.suffix
+        end
+        return string.format("%.0f", whole) .. unit.suffix
+      end
     end
   end
   return Num

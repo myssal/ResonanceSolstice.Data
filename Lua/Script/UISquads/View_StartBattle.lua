@@ -104,6 +104,17 @@ local function BattleTestFinishCallback()
   end)
 end
 
+local function AddBattleEquipAffixes(extraSkills, flatAttributeSN, affixSkills, fixedMainAttributes)
+  if affixSkills and affixSkills ~= "" then
+    extraSkills[#extraSkills + 1] = affixSkills
+  end
+  if fixedMainAttributes then
+    for attribute, valueSN in pairs(fixedMainAttributes) do
+      flatAttributeSN[attribute] = flatAttributeSN[attribute] + valueSN
+    end
+  end
+end
+
 local function InitBattle(levelId, roleDataList, randomSeed, isBattleTest, battleFinishCallback, enemyLevelMin, difficulty, bgId, enemyLevel, enemyRn, weatherIdList, weatherRateSN, enemyLevelOffset, secondWeatherList, secondWeatherRateSN, secondWeatherCount, enemy_ids, trainWeaponSkill)
   local isLevelFinish = PlayerData.IsLevelFinished(levelId)
   local playerLv = PlayerData:GetUserInfo().lv
@@ -126,59 +137,46 @@ local function InitBattle(levelId, roleDataList, randomSeed, isBattleTest, battl
         useEquip2 = equipData and equipData[tostring(v.unitId)] and equipData[tostring(v.unitId)][2] and equipData[tostring(v.unitId)][2].isUse
         useEquip3 = equipData and equipData[tostring(v.unitId)] and equipData[tostring(v.unitId)][3] and equipData[tostring(v.unitId)][3].isUse
       end
-      local equip1Id = 0 <= tonumber(v.equip1Id) and useEquip1 and tonumber(v.equip1Id) or 11800220
-      local e1Lv = 0 <= tonumber(v.equip1Id) and useEquip1 and v.equip1Lv or 1
-      local e1s1Id = 0 <= tonumber(v.equip1Id) and useEquip1 and v.e1s1Id or -1
-      local e1s2Id = 0 <= tonumber(v.equip1Id) and useEquip1 and v.e1s2Id or -1
-      local e1s3Id = 0 <= tonumber(v.equip1Id) and useEquip1 and v.e1s3Id or -1
-      local e1s4Id = 0 <= tonumber(v.equip1Id) and useEquip1 and v.e1s4Id or -1
-      local equip2Id = 0 <= tonumber(v.equip2Id) and useEquip2 and tonumber(v.equip2Id) or 11800220
-      local e2Lv = 0 <= tonumber(v.equip2Id) and useEquip2 and v.equip2Lv or 1
-      local e2s1Id = 0 <= tonumber(v.equip2Id) and useEquip2 and v.e2s1Id or -1
-      local e2s2Id = 0 <= tonumber(v.equip2Id) and useEquip2 and v.e2s2Id or -1
-      local e2s3Id = 0 <= tonumber(v.equip2Id) and useEquip2 and v.e2s3Id or -1
-      local e2s4Id = 0 <= tonumber(v.equip2Id) and useEquip2 and v.e2s4Id or -1
-      local equip3Id = 0 <= tonumber(v.equip3Id) and useEquip3 and tonumber(v.equip3Id) or -1
+      local equip1Id = tonumber(v.equip1Id) or -1
+      local equip2Id = tonumber(v.equip2Id) or -1
+      local equip3Id = tonumber(v.equip3Id) or -1
+      useEquip1 = useEquip1 and 0 < equip1Id
+      useEquip2 = useEquip2 and 0 < equip2Id
+      useEquip3 = useEquip3 and 0 < equip3Id
+      equip1Id = useEquip1 and equip1Id or 11800220
+      local e1Lv = useEquip1 and v.equip1Lv or 1
+      local e1s1Id = useEquip1 and v.e1s1Id or -1
+      local e1s2Id = useEquip1 and v.e1s2Id or -1
+      local e1s3Id = useEquip1 and v.e1s3Id or -1
+      local e1s4Id = useEquip1 and v.e1s4Id or -1
+      equip2Id = useEquip2 and equip2Id or 11800220
+      local e2Lv = useEquip2 and v.equip2Lv or 1
+      local e2s1Id = useEquip2 and v.e2s1Id or -1
+      local e2s2Id = useEquip2 and v.e2s2Id or -1
+      local e2s3Id = useEquip2 and v.e2s3Id or -1
+      local e2s4Id = useEquip2 and v.e2s4Id or -1
+      local e2s5Id = useEquip2 and v.e2s5Id or -1
+      local e2s5NumSN = useEquip2 and math.floor(tonumber(v.e2s5NumSN)) or 0
+      equip3Id = useEquip3 and equip3Id or -1
+      local extraSkills = {}
+      local flatAttributeSN = {
+        Atk = math.floor(tonumber(petProp.atk * SafeMath.safeNumberTime)),
+        Def = math.floor(tonumber(petProp.def) * SafeMath.safeNumberTime),
+        HpMax = math.floor(tonumber(petProp.hp * SafeMath.safeNumberTime))
+      }
+      if v.extraSkills and v.extraSkills ~= "" then
+        extraSkills[#extraSkills + 1] = v.extraSkills
+      end
       if useEquip1 then
-        if v.extraSkills == nil then
-          v.extraSkills = ""
-        end
-        if v.extraSkills ~= "" then
-          if v.attrStr1 and v.attrStr1 ~= "" then
-            v.attrStr1 = "|" .. v.attrStr1
-          end
-          v.extraSkills = v.extraSkills .. v.attrStr1
-        elseif v.attrStr1 then
-          v.extraSkills = v.extraSkills .. v.attrStr1
-        end
+        AddBattleEquipAffixes(extraSkills, flatAttributeSN, v.attrStr1, v.fixedMainAttributes1)
       end
       if useEquip2 then
-        if v.extraSkills == nil then
-          v.extraSkills = ""
-        end
-        if v.extraSkills ~= "" then
-          if v.attrStr2 and v.attrStr2 ~= "" then
-            v.attrStr2 = "|" .. v.attrStr2
-          end
-          v.extraSkills = v.extraSkills .. v.attrStr2
-        elseif v.attrStr2 then
-          v.extraSkills = v.extraSkills .. v.attrStr2
-        end
+        AddBattleEquipAffixes(extraSkills, flatAttributeSN, v.attrStr2, v.fixedMainAttributes2)
       end
-      if useEquip2 then
-        if v.extraSkills == nil then
-          v.extraSkills = ""
-        end
-        if v.extraSkills ~= "" then
-          if v.attrStr3 and v.attrStr3 ~= "" then
-            v.attrStr3 = "|" .. v.attrStr3
-          end
-          v.extraSkills = v.extraSkills .. v.attrStr3
-        elseif v.attrStr3 then
-          v.extraSkills = v.extraSkills .. v.attrStr3
-        end
+      if useEquip3 then
+        AddBattleEquipAffixes(extraSkills, flatAttributeSN, v.attrStr3, v.fixedMainAttributes3)
       end
-      ReplayManager:AddRole(tonumber(v.unitId), tonumber(v.unitViewId), tonumber(v.skill1Lv), tonumber(v.skill2Lv), tonumber(v.skill3Lv), tonumber(v.lv), tonumber(v.awakeLv), tonumber(v.resonanceLv), tonumber(v.trustLv), tonumber(equip1Id), tonumber(e1Lv), tonumber(e1s1Id), math.floor(tonumber(v.e1s1NumSN)), tonumber(e1s2Id), math.floor(tonumber(v.e1s2NumSN)), tonumber(e1s3Id), math.floor(tonumber(v.e1s3NumSN)), tonumber(e1s4Id), math.floor(tonumber(v.e1s4NumSN)), tonumber(12300776), math.floor(tonumber(petProp.atk * SafeMath.safeNumberTime)), tonumber(12300777), math.floor(tonumber(petProp.def) * SafeMath.safeNumberTime), tonumber(equip2Id), tonumber(e2Lv), tonumber(e2s1Id), math.floor(tonumber(v.e2s1NumSN)), tonumber(e2s2Id), math.floor(tonumber(v.e2s2NumSN)), tonumber(e2s3Id), math.floor(tonumber(v.e2s3NumSN)), tonumber(e2s4Id), math.floor(tonumber(v.e2s4NumSN)), tonumber(v.e2s5Id), math.floor(tonumber(v.e2s5NumSN)), tonumber(12300771), math.floor(tonumber(petProp.hp * SafeMath.safeNumberTime)), tonumber(equip3Id), tonumber(v.equip3Lv), tonumber(v.e3s1Id), math.floor(tonumber(v.e3s1NumSN)), tonumber(v.e3s2Id), math.floor(tonumber(v.e3s2NumSN)), tonumber(v.e3s3Id), math.floor(tonumber(v.e3s3NumSN)), tonumber(v.e3s4Id), math.floor(tonumber(v.e3s4NumSN)), tonumber(v.e3s5Id), math.floor(tonumber(v.e3s5NumSN)), tonumber(v.e3s6Id), math.floor(tonumber(v.e3s6NumSN)), tonumber(v.cardNum1), tonumber(v.cardNum2), -1, 1, v.extraSkills or "", v.squadIndex or k)
+      ReplayManager:AddRole(tonumber(v.unitId), tonumber(v.unitViewId), tonumber(v.skill1Lv), tonumber(v.skill2Lv), tonumber(v.skill3Lv), tonumber(v.lv), tonumber(v.awakeLv), tonumber(v.resonanceLv), tonumber(v.trustLv), tonumber(equip1Id), tonumber(e1Lv), tonumber(e1s1Id), math.floor(tonumber(v.e1s1NumSN)), tonumber(e1s2Id), math.floor(tonumber(v.e1s2NumSN)), tonumber(e1s3Id), math.floor(tonumber(v.e1s3NumSN)), tonumber(e1s4Id), math.floor(tonumber(v.e1s4NumSN)), 12300776, flatAttributeSN.Atk, 12300777, flatAttributeSN.Def, tonumber(equip2Id), tonumber(e2Lv), tonumber(e2s1Id), math.floor(tonumber(v.e2s1NumSN)), tonumber(e2s2Id), math.floor(tonumber(v.e2s2NumSN)), tonumber(e2s3Id), math.floor(tonumber(v.e2s3NumSN)), tonumber(e2s4Id), math.floor(tonumber(v.e2s4NumSN)), tonumber(e2s5Id), e2s5NumSN, 12300771, flatAttributeSN.HpMax, tonumber(equip3Id), tonumber(v.equip3Lv), tonumber(v.e3s1Id), math.floor(tonumber(v.e3s1NumSN)), tonumber(v.e3s2Id), math.floor(tonumber(v.e3s2NumSN)), tonumber(v.e3s3Id), math.floor(tonumber(v.e3s3NumSN)), tonumber(v.e3s4Id), math.floor(tonumber(v.e3s4NumSN)), tonumber(v.e3s5Id), math.floor(tonumber(v.e3s5NumSN)), tonumber(v.e3s6Id), math.floor(tonumber(v.e3s6NumSN)), tonumber(v.cardNum1), tonumber(v.cardNum2), -1, 1, table.concat(extraSkills, "|"), v.squadIndex or k)
     end
   end
   if battleFinishCallback == nil then

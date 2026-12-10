@@ -302,6 +302,7 @@ function Controller:OnRecvMainIndexCheck(json)
     return false
   end
   PlayerData.ServerData = json
+  PlayerData.ServerData.dailyVitalitySnapshotTime = json.server_now
   local questDownload = PlayerData:GetFactoryData(99900001).questDownload
   local IsGuideAsset = GameSetting.IsGuideAsset ~= nil and DownloadAndPlayController.IsGuideAsset
   if IsGuideAsset and questDownload ~= nil and questDownload ~= "" and PlayerData.GetQuestState(questDownload) == EnumDefine.EQuestState.Receive then

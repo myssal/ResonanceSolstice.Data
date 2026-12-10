@@ -15,11 +15,9 @@ DataModel.InfoInitPos = {
   offsetY = 1
 }
 
-local function GetPreviewPoseViewId(row)
-  if not row.isWear then
-    return row.unitViewId
-  end
-  return SkinPoseHelper.GetViewId(row.unitViewId, row.isSpine2)
+local function GetPreviewPose(row)
+  local poseIndex = row.isWear and row.isSpine2 == 0 and row.previewPoseIndex or 0
+  return SkinPoseHelper.GetDisplayPose(row.ca, poseIndex)
 end
 
 function DataModel:Reset()
@@ -40,7 +38,7 @@ function DataModel:ClickLeftSkin(index, isFirst)
   end
   local row = DataModel.SkinList[tonumber(index)]
   row.previewPoseIndex = row.isWear and SkinPoseHelper.GetPoseIndex(row.unitViewId) or 0
-  local previewViewId = GetPreviewPoseViewId(row)
+  local poseCA, prefabUrl = GetPreviewPose(row)
   if DataModel.oldExtraIndex then
     DataModel.SkinList[tonumber(DataModel.ChooseIndex)].qSpineIndex = DataModel.oldExtraIndex
     DataModel.oldExtraIndex = nil
@@ -112,9 +110,8 @@ function DataModel:ClickLeftSkin(index, isFirst)
   local element = View.Img_Bg.Group_Right.Img_Frame.ScrollGrid_SkinList.grid.self:GetElementByIndex(index - 1)
   element.Img_Selected:SetActive(true)
   element.Img_Selected2:SetActive(true)
-  local old = {}
   if DataModel.ChooseIndex and isFirst == nil then
-    old = DataModel.SkinList[tonumber(DataModel.ChooseIndex)]
+    local old = DataModel.SkinList[tonumber(DataModel.ChooseIndex)]
     old.isSelect = false
     local old_element = View.Img_Bg.Group_Right.Img_Frame.ScrollGrid_SkinList.grid.self:GetElementByIndex(DataModel.ChooseIndex - 1)
     if old_element then
@@ -122,16 +119,9 @@ function DataModel:ClickLeftSkin(index, isFirst)
       old_element.Img_Selected2:SetActive(false)
     end
   end
-  local state = false
-  if DataModel.NowSkin then
-    if DataModel.NowSkin.portraitId ~= previewViewId then
-      state = true
-    elseif row.isSpine2 ~= DataModel.NowSkin.isSpine2 then
-      state = true
-    end
-  end
-  if (isFirst == true or state == true) and (not (row.isSpine2 == old.isSpine2 and row.unitViewId == old.unitViewId and DataModel.NowSkin) or DataModel.NowSkin.portraitId ~= previewViewId) then
-    DataModel.CharacterLoad(previewViewId, row.isSpine2 == 1)
+  local current = DataModel.NowSkin
+  if not (not isFirst and current) or current.portraitId ~= tonumber(poseCA.id) or current.prefabUrl ~= prefabUrl or current.isSpine2 ~= row.isSpine2 then
+    DataModel.CharacterLoad(poseCA, row.isSpine2 == 1, prefabUrl)
   end
   View.Group_Special.Img_SKILL:SetActive(row.ca.exchangeEffectList and 0 < table.count(row.ca.exchangeEffectList))
   View.Group_Special.Img_STATE2:SetActive(row.ca.isSpine2 == 1)
@@ -146,7 +136,7 @@ function DataModel:ClickLeftSkin(index, isFirst)
     View.Img_Bg.Group_Left.Group_Bottom.Group_Btn.Btn_HomeSkill:SetActive(row.ca.homeSkill and 0 < row.ca.homeSkill and row.isSpine2 == 0)
   end
   DataModel.ChooseIndex = index
-  DataModel.LoadSpineBg(previewViewId)
+  DataModel.LoadSpineBg(poseCA.id)
 end
 
 function DataModel:OnClickChangePose()
@@ -156,9 +146,9 @@ function DataModel:OnClickChangePose()
     return
   end
   row.previewPoseIndex = SkinPoseHelper.NextPoseIndex(row.unitViewId)
-  local viewId = GetPreviewPoseViewId(row)
-  DataModel.CharacterLoad(viewId, false)
-  DataModel.LoadSpineBg(viewId)
+  local poseCA, prefabUrl = GetPreviewPose(row)
+  DataModel.CharacterLoad(poseCA, false, prefabUrl)
+  DataModel.LoadSpineBg(poseCA.id)
 end
 
 function DataModel:RefreshMinSpine()
@@ -266,9 +256,9 @@ function DataModel:ClickLive2D(state)
   PlayerData:SetPlayerPrefs("int", DataModel.RoleId .. "live2d", state_n)
   if DataModel.live2D ~= state then
     local row = DataModel.SkinList[tonumber(DataModel.ChooseIndex)]
-    local viewId = GetPreviewPoseViewId(row)
-    DataModel.CharacterLoad(viewId, row.isSpine2 == 1)
-    DataModel.LoadSpineBg(viewId)
+    local poseCA, prefabUrl = GetPreviewPose(row)
+    DataModel.CharacterLoad(poseCA, row.isSpine2 == 1, prefabUrl)
+    DataModel.LoadSpineBg(poseCA.id)
   end
   if DataModel.live2D == true then
     DOTweenTools.DOLocalMoveXCallback(Img_Live2dBg.Img_On.transform, 24, 0.25, function()
@@ -340,23 +330,9 @@ local function ShowVideoSkin(receptionistData)
   DataModel.videoScale = receptionistData.videoScale
 end
 
-local function GetDefaultSpineIdleName(receptionistData)
-  local idleName = "idle"
-  local idleListId = receptionistData.SpineIdleListId
-  if idleListId and 0 < idleListId then
-    local idleListData = PlayerData:GetFactoryData(idleListId, "ListFactory")
-    local idleInfo = idleListData and idleListData.posterGirlIdleList and idleListData.posterGirlIdleList[1]
-    if idleInfo and idleInfo.idleName and idleInfo.idleName ~= "" then
-      idleName = idleInfo.idleName
-    end
-  end
-  return idleName
-end
-
 local function ShowSpineSkin(isSpine2, receptionistData)
   local Group_CharacterSkin = View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content
   Group_CharacterSkin.Group_Spine.SpineSecondMode_Character:SetLocalScale(Vector3.one)
-  Group_CharacterSkin.Group_Spine.SpineAnimation_Fade:SetActive(true)
   Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetActive(not isSpine2)
   Group_CharacterSkin.Group_Spine.SpineSecondMode_Character:SetActive(isSpine2)
   local spineUrl = receptionistData.spineUrl
@@ -386,7 +362,7 @@ local function ShowSpineSkin(isSpine2, receptionistData)
     end
     Group_CharacterSkin.Group_Spine.SpineSecondMode_Character:SetPrefab("")
     Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetData(spineUrl)
-    Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetAction(GetDefaultSpineIdleName(receptionistData), true, true)
+    Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetAction(SkinPoseHelper.GetDefaultIdleName(receptionistData), true, true)
     Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetLocalScale(Vector3(100, 100, 1))
     local spineX = -275 + receptionistData.spineX
     local spineY = -1200 + receptionistData.spineY
@@ -398,10 +374,9 @@ local function ShowSpineSkin(isSpine2, receptionistData)
   end
 end
 
-function DataModel.CharacterLoad(id, isSkin2)
+function DataModel.CharacterLoad(receptionistData, isSkin2, prefabUrl)
   DataModel.canDrag = true
   local Group_CharacterSkin = View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content
-  local receptionistData = PlayerData:GetFactoryData(id, "UnitViewFactory")
   local hasLive2D = true
   local hasStaticImg = true
   if isSkin2 then
@@ -412,18 +387,21 @@ function DataModel.CharacterLoad(id, isSkin2)
     hasStaticImg = receptionistData.resUrl ~= ""
   end
   local live2D = PlayerData:GetPlayerPrefs("int", DataModel.RoleId .. "live2d") == 0
-  local isVideo = receptionistData.videoSpine and hasLive2D and live2D
-  if not hasLive2D and not hasStaticImg then
-    CommonTips.OpenTips("SkinView Config Error!")
-    return
-  end
+  DataModel.detailPrefab = SkinPoseHelper.SetDetailPrefab(Group_CharacterSkin.Group_Spine.SpineAnimation_Character, live2D and prefabUrl or nil, receptionistData, View.self)
+  hasLive2D = hasLive2D or DataModel.detailPrefab ~= nil or not live2D and not string.nilorempty(prefabUrl)
+  local isVideo = not DataModel.detailPrefab and receptionistData.videoSpine and hasLive2D and live2D
   Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetActive(false)
   Group_CharacterSkin.Group_Spine.SpineSecondMode_Character:SetActive(false)
   Group_CharacterSkin.Group_Video:SetActive(false)
   Group_CharacterSkin.Group_Character:SetActive(false)
   Group_CharacterSkin.Group_Character2:SetActive(false)
+  Group_CharacterSkin.Group_Spine.SpineAnimation_Fade:SetActive(hasLive2D and live2D and not isVideo and not DataModel.detailPrefab)
   View.Img_Bg.Group_Left.Group_Bottom.Group_Btn.Img_Live2dBg:SetActive(hasLive2D and hasStaticImg)
-  if not hasLive2D or not live2D then
+  if not hasLive2D and not hasStaticImg then
+    CommonTips.OpenTips("SkinView Config Error!")
+  elseif DataModel.detailPrefab then
+    DataModel.Spine2PosX = DataModel.detailPrefab.restX
+  elseif not hasLive2D or not live2D then
     SetMissingConfig(isSkin2, receptionistData)
   elseif isVideo then
     ShowVideoSkin(receptionistData)
@@ -438,7 +416,8 @@ function DataModel.CharacterLoad(id, isSkin2)
   end
   View.Group_CharacterSkin.ScrollView_Skin.self.ScrollRect.enabled = false
   DataModel.NowSkin = {}
-  DataModel.NowSkin.portraitId = tonumber(id)
+  DataModel.NowSkin.portraitId = tonumber(receptionistData.id)
+  DataModel.NowSkin.prefabUrl = prefabUrl
   DataModel.NowSkin.isSpine2 = isSkin2 == true and 1 or 0
   Controller:SetIsSpine2(isSkin2 == true and 1 or 0)
   DataModel.isVideo = isVideo
@@ -473,7 +452,8 @@ function DataModel:MoveSpine2Live2D(_type)
       DOTweenTools.DOLocalMoveXCallback(View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Character2.Img_Character2.transform, posX, 0.25, function()
       end)
     else
-      DOTweenTools.DOLocalMoveXCallback(View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.SpineSecondMode_Character.transform, posX, 0.25, function()
+      local portrait = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.SpineSecondMode_Character
+      DOTweenTools.DOLocalMoveXCallback(portrait.transform, posX, 0.25, function()
       end)
     end
   end
@@ -490,7 +470,8 @@ function DataModel.LoadSpineBg(viewId)
     View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.Img_SpineBG:SetSprite(viewCfg.SpineBackground)
     DataModel.offsetX = viewCfg.SpineBGX and viewCfg.SpineBGX or 0
     DataModel.offsetY = viewCfg.SpineBGY and viewCfg.SpineBGY or 0
-    local x = View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.SpineAnimation_Character.transform.localPosition.x - DataModel.offsetX
+    local portrait = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.SpineAnimation_Character
+    local x = portrait.transform.localPosition.x - DataModel.offsetX
     local y = viewCfg.SpineBGY and viewCfg.SpineBGY or 0
     View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.Img_SpineBG.transform.localPosition = Vector3(x, y, 0)
     local scale = viewCfg.SpineBGScale or 1

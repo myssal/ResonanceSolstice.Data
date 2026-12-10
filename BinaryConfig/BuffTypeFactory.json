@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "63A242F8E541EA1BE525FB0AB5EB16ADFF9ADD24E584EF72B1BE55F5C32BED1F",
+  "hash": "675193BA4D052029EDB8FD277157A1E31EB045CC2968EB59FE160F5CAD1A82BD",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408537859129651,
+    "date": 134413104509835235,
     "etc": "factory=BuffTypeFactory"
   },
-  "count": 136,
+  "count": 137,
   "records": [
     {
       "id": 13000001,
@@ -1124,6 +1124,15 @@
       "idCN": "活动/魔女二期/咕卡/拉结尔之书/动态属性覆盖",
       "mod": "覆盖",
       "overlayTimeType": "NotChange",
+      "overlayType": "UseNew",
+      "isAddValue": false
+    },
+    {
+      "id": 13000137,
+      "idCN": "特殊/爱丽丝/皮肤形态",
+      "mod": "覆盖",
+      "isInformalData": false,
+      "overlayTimeType": "Reset",
       "overlayType": "UseNew",
       "isAddValue": false
     }

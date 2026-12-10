@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "25787E3F12D8B68B63FA3DBDEB59D4D17998221C445962C9239CADE1458496D2",
+  "hash": "688E397F0985168A1B3714F81E9309EFDA5E4E5CFF6106E2C4ECA562E186959B",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538148451270,
+    "date": 134413104841600399,
     "etc": "factory=HomeFurnitureSkinFactory"
   },
   "count": 771,
@@ -32893,7 +32893,7 @@
           "offsetX": 0.008,
           "offsetY": -0.961,
           "offsetZ": -0.071,
-          "resPath": "Home/Furniture/3D/Prefabs/Home_Furniture_Painting_p/Home_Furniture_Painting_47",
+          "resPath": "Home/Furniture/3D/Prefabs/Home_Furniture_Painting_p/Home_Furniture_Painting_86",
           "uiSprite": false
         }
       ],
@@ -32905,9 +32905,9 @@
       "animationList": [],
       "specialFurIcon": false,
       "name": "",
-      "iconPath": "Item/Furniture/Small/mgbsk",
+      "iconPath": "Item/Furniture/Picture/Small/1203",
       "RareType": "白",
-      "tipsPath": "Item/Furniture/Big/mgbsk",
+      "tipsPath": "Item/Furniture/Picture/Big/1203",
       "FurnitureSkinDetail": "",
       "banswitchAnimation": false,
       "PictureUrl": "",

@@ -187,6 +187,7 @@ function Net.Callback(response, cb, failCb, protocol)
       local args = {}
       args.reward = json.reward
       args.protocolName = protocol
+      args.serverTime = json.server_now
       PlayerData.RefreshCardsData(args.reward)
       PlayerData:AddRewardSever(args)
       PrisonData.GetPrisonExpRefresh(json.reward)
@@ -231,7 +232,7 @@ function Net.Callback(response, cb, failCb, protocol)
       PlayerData:RefreshRoles(json.roles)
     end
     if json.items then
-      PlayerData:RefreshItem(json.items)
+      PlayerData:RefreshItem(json.items, json.server_now)
     end
     if json.chapter_level then
       PlayerData:RefreshChapterLevel(json.chapter_level)

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "36AEF6BDC48E9DB12B3F306D5ECFA6D3EF2AA2CC5B4578EFA31E88D9557B23D8",
+  "hash": "797F6E75F70939FF9F990E2C77F60CC9F2EC83CA92DDA62D4FF7D743A8FEACF7",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538056175924,
+    "date": 134413104731587366,
     "etc": "factory=GrowthFactory"
   },
-  "count": 657,
+  "count": 659,
   "records": [
     {
       "id": 12000002,
@@ -12943,6 +12943,24 @@
       "gHp_SN": 160000000,
       "gDef_SN": 75000,
       "gAtk_SN": 73000
+    },
+    {
+      "id": 12000658,
+      "idCN": "02装备/帝国装备/兔子的怀表",
+      "mod": "基础成长",
+      "isInformalData": false,
+      "gHp_SN": 6500000,
+      "gDef_SN": 0,
+      "gAtk_SN": 0
+    },
+    {
+      "id": 12000659,
+      "idCN": "02装备/帝国装备/夜空的神秘",
+      "mod": "基础成长",
+      "isInformalData": false,
+      "gHp_SN": 6700000,
+      "gDef_SN": 0,
+      "gAtk_SN": 0
     }
   ]
 }

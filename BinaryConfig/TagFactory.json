@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "A06F953908514D857635877FB6A1813AA116C4744F0A6FE5BC65CC3ED98A98B5",
+  "hash": "F62324DD62A27216761D39C2B90656B096DFF79397A0B83C8EEC8550FFE1B1FF",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538109851284,
+    "date": 134413104784870697,
     "etc": "factory=TagFactory"
   },
-  "count": 2277,
+  "count": 2279,
   "records": [
     {
       "id": 12600009,
@@ -26556,6 +26556,21 @@
       "mod": "标签",
       "isInformalData": false,
       "tagName": "玩耍到期标记"
+    },
+    {
+      "id": 12602282,
+      "idCN": "战斗/卡牌属性/虚光",
+      "mod": "标签",
+      "isInformalData": false
+    },
+    {
+      "id": 12602245,
+      "idCN": "卡池大保底/07异界招募-梅贝尔",
+      "mod": "卡池大保底",
+      "isInformalData": false,
+      "icon": "",
+      "tagName": "异界招募",
+      "recordTips": "可在本页面查询最近6个月【异界招募-梅贝尔】的招募记录。招募记录存在1分钟左右延迟，若无记录请稍后重新打开。"
     }
   ]
 }

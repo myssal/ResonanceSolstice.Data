@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "20B37C19F47EFA9681B0BEB6899A357BADE1F030A78E05F4AF61D7044556E230",
+  "hash": "5D3AE5A9AE882E116CEE9519317FC921C5E8424FBE3948B3DB6FE172EE030D19",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408537964520161,
+    "date": 134413104634959913,
     "etc": "factory=ConfigFactory"
   },
   "count": 106,
@@ -2338,12 +2338,12 @@
           "kind": 1
         },
         {
-          "count": 2,
+          "count": 3,
           "id": 82500160,
           "kind": 1
         },
         {
-          "count": 1,
+          "count": 2,
           "id": 82500158,
           "kind": 2
         },
@@ -2386,6 +2386,11 @@
           "count": 4,
           "id": 82500121,
           "kind": 4
+        },
+        {
+          "count": 1,
+          "id": 82500165,
+          "kind": 3
         }
       ],
       "BattlePassExchange": false,
@@ -2761,6 +2766,11 @@
         },
         {
           "id": 12602267,
+          "num": 50,
+          "replicateNum": 1
+        },
+        {
+          "id": 12602245,
           "num": 50,
           "replicateNum": 1
         }
@@ -20499,6 +20509,18 @@
         },
         {
           "id": 11401223
+        },
+        {
+          "id": 11401344
+        },
+        {
+          "id": 11401345
+        },
+        {
+          "id": 11401343
+        },
+        {
+          "id": 11401346
         }
       ]
     },
@@ -26612,6 +26634,20 @@
         },
         {
           "countDownMax": 3,
+          "endTime": "2026-12-31 12:00:00",
+          "id": 86000461,
+          "isCompleteBottom": false,
+          "isCountDown": false,
+          "isShow": false,
+          "name": -1,
+          "png": "",
+          "showUI": "",
+          "sort": 0,
+          "startTime": "2026-12-09 12:00:00",
+          "tag": 12601908
+        },
+        {
+          "countDownMax": 3,
           "endTime": "2026-11-18 12:00:00",
           "id": 86000418,
           "isCompleteBottom": false,
@@ -30206,6 +30242,9 @@
       "isInformalData": false,
       "nameEN": "BannerConfig",
       "bannerList": [
+        {
+          "id": 80500449
+        },
         {
           "id": 80500445
         },

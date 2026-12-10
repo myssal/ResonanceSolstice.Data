@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "78EB2CF41F26AD552F358451017506B99215DCA3B430414D13DD498383C76F24",
+  "hash": "809CFEAD366199085E95FF1438DA238EF472A2FEB39475268B274818779D8D25",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538226061134,
+    "date": 134413104930592825,
     "etc": "factory=ValuableFactory"
   },
   "count": 851,
@@ -18344,8 +18344,8 @@
       "purchaseNum": 1,
       "limitBuyType": "Forever",
       "isTime": true,
-      "startTime": "2026-10-19 12:00:00",
-      "endTime": "2026-11-02 12:00:00",
+      "startTime": "2026-12-07 12:00:00",
+      "endTime": "2026-12-21 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,
@@ -28912,7 +28912,7 @@
       "costId": "lsns_20005",
       "correspondStore": 40300008,
       "correspondCharacter": -1,
-      "name": "\"Go! Reflection\" Photo Set",
+      "name": "\"Go! The Thinker\" Photo Set",
       "describe": "",
       "isText": false,
       "showType": "Normal",
@@ -31110,7 +31110,7 @@
       "costId": "lsns_20003",
       "correspondStore": 40300008,
       "correspondCharacter": -1,
-      "name": "适口性验证活动礼包",
+      "name": "Gastronomy Elite Pack",
       "describe": "",
       "isText": false,
       "showType": "Normal",
@@ -31169,7 +31169,7 @@
       "costId": "lsns_20003",
       "correspondStore": 40300008,
       "correspondCharacter": -1,
-      "name": "适口性验证精选礼包",
+      "name": "Gastronomy Superior Pack",
       "describe": "",
       "isText": false,
       "showType": "Normal",
@@ -31228,7 +31228,7 @@
       "costId": "lsns_20003",
       "correspondStore": 40300008,
       "correspondCharacter": -1,
-      "name": "适口性验证至臻礼包",
+      "name": "Gastronomy Deluxe Pack",
       "describe": "",
       "isText": false,
       "showType": "Normal",
@@ -37169,7 +37169,7 @@
       "costId": "lsns_20005",
       "correspondStore": 40300008,
       "correspondCharacter": -1,
-      "name": "“适口性验证”记忆留影组合",
+      "name": "Gastronomy Expert Photo Set",
       "describe": "",
       "isText": false,
       "showType": "Normal",
@@ -55838,19 +55838,15 @@
           "num": 680
         },
         {
-          "id": 11400932,
+          "id": 82601654,
           "num": 1
         },
         {
-          "id": 82601058,
+          "id": 81300878,
           "num": 1
         },
         {
-          "id": 81300781,
-          "num": 1
-        },
-        {
-          "id": 11400933,
+          "id": 11401341,
           "num": 1
         },
         {
@@ -55862,19 +55858,19 @@
           "num": 4
         },
         {
-          "id": 85500273,
+          "id": 85500372,
           "num": 1
         },
         {
-          "id": 85500274,
+          "id": 85500370,
           "num": 1
         },
         {
-          "id": 85500275,
+          "id": 85500371,
           "num": 1
         },
         {
-          "id": 85500276,
+          "id": 85500375,
           "num": 1
         },
         {
@@ -55914,7 +55910,7 @@
       "BattlePassLevelEx4": 0,
       "ShopPassLevel": 0,
       "BattlePassK": 3,
-      "BattlePassL": 4,
+      "BattlePassL": 2,
       "isTriggerTime": false,
       "continueTime": 0,
       "isActGift": false,
@@ -55949,19 +55945,15 @@
           "num": 1
         },
         {
-          "id": 11400932,
+          "id": 82601654,
           "num": 1
         },
         {
-          "id": 82601058,
+          "id": 81300878,
           "num": 1
         },
         {
-          "id": 81300781,
-          "num": 1
-        },
-        {
-          "id": 11400933,
+          "id": 11401341,
           "num": 1
         },
         {
@@ -55973,19 +55965,19 @@
           "num": 4
         },
         {
-          "id": 85500273,
+          "id": 85500372,
           "num": 1
         },
         {
-          "id": 85500274,
+          "id": 85500370,
           "num": 1
         },
         {
-          "id": 85500275,
+          "id": 85500371,
           "num": 1
         },
         {
-          "id": 85500276,
+          "id": 85500375,
           "num": 1
         },
         {
@@ -56049,10 +56041,10 @@
       "des": 80608726,
       "desColor": "#684C92",
       "tipsDesColor": "#684C92",
-      "iconPath": "UI/Store/2611/Store_gift_lvli_70",
+      "iconPath": "UI/Store/2612/Store_gift_lvli_71",
       "iconPathC": "",
       "isHuaBuy": false,
-      "buyPath": "UI/Store/2611/lvli_type_70",
+      "buyPath": "UI/Store/2612/lvli_type_71",
       "isTips": true,
       "rewardList": [
         {
@@ -56060,11 +56052,11 @@
           "num": 2880
         },
         {
-          "id": 11700324,
+          "id": 11700326,
           "num": 1
         },
         {
-          "id": 82601634,
+          "id": 82601665,
           "num": 1
         }
       ],
@@ -56080,8 +56072,8 @@
       "purchaseNum": 1,
       "limitBuyType": "Forever",
       "isTime": true,
-      "startTime": "2026-11-23 12:00:00",
-      "endTime": "2027-01-07 12:00:00",
+      "startTime": "2026-12-09 12:00:00",
+      "endTime": "2027-01-16 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,
@@ -56147,8 +56139,8 @@
       "purchaseNum": 1,
       "limitBuyType": "Forever",
       "isTime": true,
-      "startTime": "2026-11-26 12:00:00",
-      "endTime": "2027-01-06 12:00:00",
+      "startTime": "2026-12-09 12:00:00",
+      "endTime": "2027-01-16 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,
@@ -56214,8 +56206,8 @@
       "purchaseNum": 1,
       "limitBuyType": "Forever",
       "isTime": true,
-      "startTime": "2026-11-26 12:00:00",
-      "endTime": "2027-01-06 12:00:00",
+      "startTime": "2026-12-09 12:00:00",
+      "endTime": "2027-01-16 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,
@@ -56281,8 +56273,8 @@
       "purchaseNum": 1,
       "limitBuyType": "Forever",
       "isTime": true,
-      "startTime": "2026-11-26 12:00:00",
-      "endTime": "2027-01-06 12:00:00",
+      "startTime": "2026-12-09 12:00:00",
+      "endTime": "2027-01-16 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,
@@ -56321,10 +56313,10 @@
       "des": -1,
       "desColor": "",
       "tipsDesColor": "",
-      "iconPath": "UI/Store/2606/Store_gift_icon_166",
+      "iconPath": "UI/Store/2612/Store_gift_icon_217",
       "iconPathC": "",
       "isHuaBuy": false,
-      "buyPath": "UI/Store/2606/gift_type_166",
+      "buyPath": "UI/Store/2612/gift_type_217",
       "isTips": true,
       "rewardList": [
         {
@@ -56332,7 +56324,7 @@
           "num": 180
         },
         {
-          "id": 11401077,
+          "id": 11401343,
           "num": 1
         },
         {
@@ -56351,9 +56343,9 @@
       "purchase": true,
       "purchaseNum": 1,
       "limitBuyType": "Forever",
-      "isTime": false,
-      "startTime": "",
-      "endTime": "",
+      "isTime": true,
+      "startTime": "2026-12-09 12:00:00",
+      "endTime": "2027-01-16 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,
@@ -56392,10 +56384,10 @@
       "des": -1,
       "desColor": "",
       "tipsDesColor": "",
-      "iconPath": "UI/Store/2606/Store_gift_icon_166",
+      "iconPath": "UI/Store/2612/Store_gift_icon_215",
       "iconPathC": "",
       "isHuaBuy": false,
-      "buyPath": "UI/Store/2606/gift_type_166",
+      "buyPath": "UI/Store/2612/gift_type_215",
       "isTips": true,
       "rewardList": [
         {
@@ -56403,7 +56395,7 @@
           "num": 180
         },
         {
-          "id": 11401077,
+          "id": 11401344,
           "num": 1
         },
         {
@@ -56422,9 +56414,9 @@
       "purchase": true,
       "purchaseNum": 1,
       "limitBuyType": "Forever",
-      "isTime": false,
-      "startTime": "",
-      "endTime": "",
+      "isTime": true,
+      "startTime": "2026-12-09 12:00:00",
+      "endTime": "2027-01-16 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,
@@ -56463,10 +56455,10 @@
       "des": -1,
       "desColor": "",
       "tipsDesColor": "",
-      "iconPath": "UI/Store/2606/Store_gift_icon_166",
+      "iconPath": "UI/Store/2612/Store_gift_icon_216",
       "iconPathC": "",
       "isHuaBuy": false,
-      "buyPath": "UI/Store/2606/gift_type_166",
+      "buyPath": "UI/Store/2612/gift_type_216",
       "isTips": true,
       "rewardList": [
         {
@@ -56474,7 +56466,7 @@
           "num": 180
         },
         {
-          "id": 11401077,
+          "id": 11401345,
           "num": 1
         },
         {
@@ -56493,9 +56485,9 @@
       "purchase": true,
       "purchaseNum": 1,
       "limitBuyType": "Forever",
-      "isTime": false,
-      "startTime": "",
-      "endTime": "",
+      "isTime": true,
+      "startTime": "2026-12-09 12:00:00",
+      "endTime": "2027-01-16 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,
@@ -56534,10 +56526,10 @@
       "des": -1,
       "desColor": "",
       "tipsDesColor": "",
-      "iconPath": "UI/Store/2606/Store_gift_icon_166",
+      "iconPath": "UI/Store/2612/Store_gift_icon_218",
       "iconPathC": "",
       "isHuaBuy": false,
-      "buyPath": "UI/Store/2606/gift_type_166",
+      "buyPath": "UI/Store/2612/gift_type_218",
       "isTips": true,
       "rewardList": [
         {
@@ -56545,7 +56537,7 @@
           "num": 180
         },
         {
-          "id": 11401077,
+          "id": 11401346,
           "num": 1
         },
         {
@@ -56564,9 +56556,9 @@
       "purchase": true,
       "purchaseNum": 1,
       "limitBuyType": "Forever",
-      "isTime": false,
-      "startTime": "",
-      "endTime": "",
+      "isTime": true,
+      "startTime": "2026-12-09 12:00:00",
+      "endTime": "2027-01-16 12:00:00",
       "showMainTime": -1,
       "isBuyCondition": false,
       "gradeCondition": 0,

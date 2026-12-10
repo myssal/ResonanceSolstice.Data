@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "122A3B0B176CA1F5E66181BECB9ADDCFE3F363E020F96D4D20D1CC95EAA35E9B",
+  "hash": "97F0E198C82073E02972DB70289477B868133070559E2D995880DC5394BCFE8B",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538261669206,
+    "date": 134413104956907622,
     "etc": "factory=FoodFactory"
   },
   "count": 67,
@@ -46,6 +46,7 @@
       "name": "B.C.R.L. Takeout",
       "foodImagePath": "Item/Food/Bento/RamenBig",
       "foodSettlementImagePath": "",
+      "foodSettlementPrefab": "UI/HomeKeepFastFood/TrustSettlement",
       "des": "",
       "battleBuffImagePath": "",
       "energy": 30
@@ -597,6 +598,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -1179,6 +1185,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -1760,6 +1771,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -2340,6 +2356,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -2934,6 +2955,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -3527,6 +3553,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -4119,6 +4150,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -4980,6 +5016,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -5560,6 +5601,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -6142,6 +6188,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -6722,6 +6773,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -7316,6 +7372,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -7908,6 +7969,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -8502,6 +8568,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -9094,6 +9165,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -9701,6 +9777,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -10307,6 +10388,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -10912,6 +10998,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -11531,6 +11622,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -12149,6 +12245,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -12766,6 +12867,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -13390,6 +13496,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -13999,6 +14110,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -14622,6 +14738,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -15231,6 +15352,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -15854,6 +15980,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -16475,6 +16606,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -17110,6 +17246,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -17731,6 +17872,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -18366,6 +18512,11 @@
           "buff": 84100013,
           "id": 10001534,
           "like": 12600377
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -19000,6 +19151,11 @@
           "buff": 84100013,
           "id": 10001534,
           "like": 12600377
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -19646,6 +19802,11 @@
           "buff": 84100013,
           "id": 10001534,
           "like": 12600377
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -20280,6 +20441,11 @@
           "buff": 84100013,
           "id": 10001534,
           "like": 12600377
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -20926,6 +21092,11 @@
           "buff": 84100016,
           "id": 10001534,
           "like": 12600380
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -21515,11 +21686,6 @@
           "like": 12600378
         },
         {
-          "buff": 84100016,
-          "id": 10001491,
-          "like": 12600380
-        },
-        {
           "buff": 84100015,
           "id": 10001531,
           "like": 12600379
@@ -21533,6 +21699,11 @@
           "buff": 84100016,
           "id": 10001534,
           "like": 12600380
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -22147,6 +22318,11 @@
           "buff": 84100014,
           "id": 10001534,
           "like": 12600378
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -22741,6 +22917,11 @@
           "buff": 84100014,
           "id": 10001534,
           "like": 12600378
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -23347,6 +23528,11 @@
           "buff": 84100014,
           "id": 10001534,
           "like": 12600378
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -23961,6 +24147,11 @@
           "buff": 84100014,
           "id": 10001534,
           "like": 12600378
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -24607,6 +24798,11 @@
           "buff": 84100016,
           "id": 10001534,
           "like": 12600380
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -25208,6 +25404,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],
@@ -25831,6 +26032,11 @@
           "buff": 84100013,
           "id": 10001534,
           "like": 12600377
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -26465,6 +26671,11 @@
           "buff": 84100014,
           "id": 10001534,
           "like": 12600378
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -27071,6 +27282,11 @@
           "buff": 84100014,
           "id": 10001534,
           "like": 12600378
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -27665,6 +27881,11 @@
           "buff": 84100014,
           "id": 10001534,
           "like": 12600378
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -28279,6 +28500,11 @@
           "buff": 84100014,
           "id": 10001534,
           "like": 12600378
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -28905,6 +29131,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -29527,6 +29758,11 @@
           "buff": 84100013,
           "id": 10001534,
           "like": 12600377
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -30173,6 +30409,11 @@
           "buff": 84100016,
           "id": 10001534,
           "like": 12600380
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -30787,6 +31028,11 @@
           "buff": 84100015,
           "id": 10001534,
           "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
+          "like": 12600379
         }
       ],
       "iconBuffDesLCZ": "UI/HomeKeepFastFood/IconBuffLCZ",
@@ -31396,6 +31642,11 @@
         {
           "buff": 84100015,
           "id": 10001534,
+          "like": 12600379
+        },
+        {
+          "buff": 84100015,
+          "id": 10001593,
           "like": 12600379
         }
       ],

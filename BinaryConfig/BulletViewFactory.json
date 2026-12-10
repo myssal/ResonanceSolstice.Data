@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "B8662AD9261FD261A51E304450C81F94CE85AEE22B435A54CFEBD2EC1E588129",
+  "hash": "B32044AB1A289DB552C590B42849592C67C982E264BCEB946083180BCF28B169",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538055359699,
+    "date": 134413104730677829,
     "etc": "factory=BulletViewFactory"
   },
-  "count": 470,
+  "count": 471,
   "records": [
     {
       "id": 11300008,
@@ -6049,12 +6049,23 @@
     },
     {
       "id": 11300052,
-      "idCN": "我方/05五星/联动BS/爱丽丝/普攻",
+      "idCN": "我方/05五星/联动BS/爱丽丝/原版/普攻",
       "mod": "镭射3D",
       "isInformalData": false,
       "scale": 1.0,
       "isFlip": false,
       "resUrl": "CommonEffect/Particle/Prafabs/Role/Alice/Alice_attack_01_ammo",
+      "isUI": false,
+      "sortOrder": "Front"
+    },
+    {
+      "id": 11300054,
+      "idCN": "我方/05五星/联动BS/爱丽丝/彼之抱拥/普攻",
+      "mod": "镭射3D",
+      "isInformalData": false,
+      "scale": 1.0,
+      "isFlip": false,
+      "resUrl": "CommonEffect/Particle/Prafabs/Role/Alice_Three/Alice_Three_attack_01_ammo",
       "isUI": false,
       "sortOrder": "Front"
     }

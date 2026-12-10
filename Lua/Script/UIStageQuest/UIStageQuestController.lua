@@ -38,9 +38,6 @@ function Controller:OpenDaily()
   
   if DataModel.IsRefreshDaily then
     Net:SendProto("quest.list", function(json)
-      if PlayerData.ServerData.items["11400013"] then
-        PlayerData.ServerData.items["11400013"].num = 0
-      end
       if json.quests.activity_day_quests then
         PlayerData.ServerData.quests.activity_day_quests = json.quests.activity_day_quests
       end

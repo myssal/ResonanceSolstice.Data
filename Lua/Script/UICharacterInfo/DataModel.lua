@@ -126,6 +126,9 @@ DataModel.AttributeBreakConfig = {
 }
 
 function DataModel.GetShowType()
+  if DataModel.detailPrefab then
+    return "Spine"
+  end
   local portraitId = DataModel.RoleData.current_skin[1]
   if portraitId == nil or portraitId == 0 then
     local viewCa = PlayerData:GetFactoryData(DataModel.RoleCA.viewId, "UnitViewFactory")
@@ -220,7 +223,8 @@ function DataModel.LoadSpineBg(viewId)
     if DataModel.DragOverPosX and DataModel.DragOverPosX ~= 0 then
       x = 0 < DataModel.DragOverPosX and -Screen.width or Screen.width
     else
-      x = View.Group_Middle.SpineAnimation_Character.transform.localPosition.x - DataModel.offsetX
+      local portrait = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_Middle.SpineAnimation_Character
+      x = portrait.transform.localPosition.x - DataModel.offsetX
     end
     local y = viewCfg.SpineBGY and viewCfg.SpineBGY or 0
     View.Group_Middle.Img_SpineBG.transform.localPosition = Vector3(x, y, 0)
@@ -231,8 +235,13 @@ function DataModel.LoadSpineBg(viewId)
 end
 
 function DataModel.SpineBgFollow()
+  local prefab = DataModel.detailPrefab
+  if prefab and prefab.spine and prefab.spine.animation.skeleton then
+    prefab.spine.animation.skeleton.A = View.Group_Middle.SpineAnimation_Character.color.a
+  end
   if View.Group_Middle.Img_SpineBG.IsActive then
-    local x = View.Group_Middle.SpineAnimation_Character.transform.localPosition.x - DataModel.offsetX
+    local portrait = prefab and prefab.host or View.Group_Middle.SpineAnimation_Character
+    local x = portrait.transform.localPosition.x - DataModel.offsetX
     local pos = Vector3(x, DataModel.offsetY, 0)
     View.Group_Middle.Img_SpineBG.transform.localPosition = pos
     local alpha = View.Group_Middle.SpineAnimation_Character.color.a

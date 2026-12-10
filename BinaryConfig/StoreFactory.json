@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "1B2B4828B41DDAB2275238CC13046F2B80A7338512B3EC1658A28308FA464389",
+  "hash": "551831CECAD8FFC526F5400CF813E2A446ACFFD9CEABBA9D519E579D38673A88",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538138642414,
+    "date": 134413104828288736,
     "etc": "factory=StoreFactory"
   },
   "count": 129,
@@ -4304,21 +4304,6 @@
           "sequence": 2,
           "storeId": 80307398,
           "tabPng": "UI/Store/Store_gift_tab_week",
-          "type": "SkipStore"
-        },
-        {
-          "andPath": "",
-          "comSequence": 1,
-          "funcId": -1,
-          "id": 82102993,
-          "iosPath": "",
-          "isBattlePass": false,
-          "name": "妙妙脆角",
-          "otherUI": "",
-          "png": "UI/Store/2611/Store_big_206",
-          "sequence": 4,
-          "storeId": 80301713,
-          "tabPng": "UI/Store/2611/Store_gift_tab_206",
           "type": "SkipStore"
         },
         {
@@ -9598,6 +9583,22 @@
       "pngSelect": "",
       "pngNotSelect": "",
       "shopList": [
+        {
+          "id": 82103134,
+          "weight": 1
+        },
+        {
+          "id": 82103135,
+          "weight": 1
+        },
+        {
+          "id": 82103133,
+          "weight": 1
+        },
+        {
+          "id": 82103136,
+          "weight": 1
+        },
         {
           "id": 82102412,
           "weight": 1

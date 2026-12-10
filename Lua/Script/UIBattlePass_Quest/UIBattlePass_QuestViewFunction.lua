@@ -28,8 +28,6 @@ local ViewFunction = {
   BattlePass_Quest_Group_Reward_Quest_Group_Common_Group_Left_Btn_BuyBp_Click = function(btn, str)
     DataModel.ClickPayPage()
     View.self:PlayAnim(DataModel.CA.bpPriceOnly == true and "buyBpIn2" or "buyBpIn")
-    View.Group_Pay.Group_Right.Group_Price1.Img_Icon:SetSprite(GetResPath(88300009))
-    View.Group_Pay.Group_Right.Group_Price2.Img_Icon:SetSprite(GetResPath(88300010))
   end,
   BattlePass_Quest_Group_Reward_Quest_Group_Common_Group_LevelReward_Btn_1_Click = function(btn, str)
   end,

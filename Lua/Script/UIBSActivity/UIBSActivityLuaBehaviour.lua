@@ -30,8 +30,6 @@ local Luabehaviour = {
     View.Group_Join.Group_Level.Img_unlock1:SetSprite(GetResPath(88300366))
     View.Group_Join.Group_Level.Group_SignBattle2.Img_:SetSprite(GetResPath(88300368))
     View.Group_Join.Group_Level.Img_unlock2:SetSprite(GetResPath(88300366))
-    View.Group_Join.Group_Level.Group_SignBattle3.Img_:SetSprite(GetResPath(88300367))
-    View.Group_Join.Group_Level.Img_unlock3:SetSprite(GetResPath(88300366))
     local startY = string.sub(DataModel.startTime, 1, 4) or 0
     local startMonth = string.sub(DataModel.startTime, 6, 7) or 0
     local startDay = string.sub(DataModel.startTime, 9, 10) or 0
@@ -96,12 +94,6 @@ local Luabehaviour = {
         View.Group_Join.Group_Level.Group_SignBattle2:SetActive(false)
       else
         View.Group_Join.Group_Level.Img_unlock2:SetActive(false)
-      end
-      if signBattleId.signBattle3ActivityId == -1 then
-        View.Group_Join.Group_Level.Img_unlock3:SetActive(true)
-        View.Group_Join.Group_Level.Group_SignBattle3:SetActive(false)
-      else
-        View.Group_Join.Group_Level.Img_unlock3:SetActive(false)
       end
     end
   end,

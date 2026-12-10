@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "55C6C5624B751676028AC4E8FB94BD6F43D418DC227FC40E739A76CF69FA61AE",
+  "hash": "9F09800CDF73999887A80A78CDE09D4EF29D1559999A2D95B0682290DA5BDB51",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538114251570,
+    "date": 134413104790477804,
     "etc": "factory=PlotFactory"
   },
-  "count": 4503,
+  "count": 4504,
   "records": [
     {
       "id": 20600001,
@@ -78044,7 +78044,7 @@
           "IncludeParagraph": 80307710,
           "Picture": "RolePlus/Ikara/Student/Face",
           "SecTitle": "Farewell moment",
-          "SecTitleDesc": "After experiencing cycling with Ikara, you take her to the station where the escort Tistar has been waiting for a long time.",
+          "SecTitleDesc": "After experiencing cycling with Ikara, you take her to the station where the escort Charlotte has been waiting for a long time.",
           "UnlockOption": 20700736
         },
         {
@@ -78113,7 +78113,7 @@
         {
           "IncludeParagraph": 80307743,
           "Picture": "NPC/Story/Simon",
-          "SecTitle": "Luolei Family",
+          "SecTitle": "Rolwe Family",
           "SecTitleDesc": "Upon learning that you were going to participate in the competition, Simon was very amazed and decided he would join as well. With the support of Simon's mother and sister, his father finally relented and agreed.",
           "UnlockOption": 20700746
         },
@@ -78141,7 +78141,7 @@
         {
           "IncludeParagraph": 80307747,
           "Picture": "RolePlus/DRamis/Face",
-          "SecTitle": "Goblin shark",
+          "SecTitle": "Ghost Lantern Shark",
           "SecTitleDesc": "The competition entered the second stage, and suddenly a mysterious monster fish appeared and started attacking the contestants. The attacked contestants turned into CR, while the audience thought it was just part of the show...",
           "UnlockOption": 20700750
         },
@@ -78149,7 +78149,7 @@
           "IncludeParagraph": 80307748,
           "Picture": "RolePlus/DRamis/Face",
           "SecTitle": "Brutal knockout stage",
-          "SecTitleDesc": "It was not easy to get the contestants to listen to you, but then you received new bad news from Shi Luo: the mastermind had actually planted bombs on your ship and in the audience seating area.",
+          "SecTitleDesc": "You finally got the contestants to listen to you, but then Anethum brought more bad news: the mastermind had planted bombs on your boats and in the audience stands.",
           "UnlockOption": 20700751
         },
         {
@@ -78949,7 +78949,7 @@
       "plotList_1": [],
       "paragraph_1": 20700751,
       "parg_1": "选项1-1",
-      "text_2": "The siblings are the children of the President of Lorelei.",
+      "text_2": "Those siblings are President Rolwe's children.",
       "girlText_2": "",
       "plotList_2": [],
       "paragraph_2": 20700751,
@@ -81151,8 +81151,8 @@
         {
           "IncludeParagraph": 80308075,
           "Picture": "RolePlus/Tennie/Face",
-          "SecTitle": "Banquet Invitation",
-          "SecTitleDesc": "An invitation to Chen Shuxian's housewarming party, delivered by Tennie...?",
+          "SecTitle": "Party Invitation",
+          "SecTitleDesc": "An invitation to Chen Shuxian's housewarming party, but sent by Tennie...?",
           "UnlockOption": 20700768
         },
         {
@@ -81179,8 +81179,8 @@
         {
           "IncludeParagraph": 80308079,
           "Picture": "RolePlus/Chenshuxian/Face",
-          "SecTitle": "Vicious Banquet",
-          "SecTitleDesc": "My bond with Tennie and Chen Shuxian's strange family grows closer at their vicious banquet.",
+          "SecTitle": "\"Dark\" Party",
+          "SecTitleDesc": "My bond with Tennie and Chen Shuxian's strange family grows closer at their \"dark\" party.",
           "UnlockOption": 20700803
         }
       ]
@@ -105198,6 +105198,25 @@
           "UnlockOption": 20701000
         }
       ]
+    },
+    {
+      "id": 20604514,
+      "idCN": "头像/朱利安/微笑",
+      "mod": "文本剧情",
+      "isInformalData": false,
+      "textType": "GeneralText",
+      "contextList": [],
+      "alignment": "UpperLeft",
+      "isReplaceName": false,
+      "replaceType": "{playername}",
+      "role": -1,
+      "roleSpine": 20601722,
+      "offsetX": -50.0,
+      "offsetY": -1350.0,
+      "scaleX": 100.0,
+      "scaleY": 100.0,
+      "keepTime": 0.0,
+      "isWaitFinish": true
     }
   ]
 }

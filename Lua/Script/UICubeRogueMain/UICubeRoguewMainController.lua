@@ -1025,12 +1025,13 @@ function Controller.GetEquips(quality)
   return result
 end
 
-function Controller.GetBuffs(quality)
+function Controller.GetBuffs(quality, unenhancedOnly)
   local result = {}
-  for k, v in pairs(PlayerData.TempCache.CubeRogueData.inside_buffs) do
+  local cubeData = PlayerData.TempCache.CubeRogueData
+  for k, v in pairs(cubeData and cubeData.inside_buffs or {}) do
     local cfg = GetCA(k, "RogueBuffFactory")
-    v.quality = cfg.quality
-    if not cfg.isSpecial and (quality == "All" or v.quality == quality) then
+    if cfg and not cfg.isSpecial and (quality == "All" or cfg.quality == quality) and (not unenhancedOnly or (v.intensify or 0) == 0) then
+      v.quality = cfg.quality
       v.id = k
       table.insert(result, v)
     end
@@ -1997,48 +1998,47 @@ function Controller.StartEvent()
   end
 end
 
+local function getOptionLimitReason(optionCfg)
+  local reason
+  for _, order in ipairs(optionCfg.optionFuncList) do
+    local funcCfg = GetCA(order.id, "RogueOrderFactory")
+    if funcCfg.orderType == "Discard" and funcCfg.isEnough then
+      for _, item in pairs(funcCfg.discardList) do
+        if PlayerData:GetGoodsById(item.id).num < item.num then
+          reason = GetText(funcCfg.insufficientTips)
+        end
+        break
+      end
+    elseif funcCfg.orderType == "LoseBuff" then
+      if #Controller.GetBuffs(funcCfg.qualityType, funcCfg.loseType ~= "Select") < funcCfg.param then
+        reason = GetText(funcCfg.insufficientTips)
+      end
+    elseif funcCfg.orderType == "LoseEquip" then
+      if #Controller.GetEquips(funcCfg.qualityType) < funcCfg.param then
+        reason = GetText(funcCfg.insufficientTips)
+      end
+    elseif funcCfg.orderType == "Intensify" then
+      if #Controller.GetBuffs(funcCfg.qualityType) < funcCfg.param then
+        reason = GetText(funcCfg.insufficientTips)
+      end
+    elseif funcCfg.orderType == "Action" and funcCfg.param < 0 and DataModel.GetMaxRoundNum() - DataModel.stepNum < math.abs(funcCfg.param) then
+      reason = GetText(funcCfg.insufficientTips)
+    end
+  end
+  return reason
+end
+
 function Controller.InitOptionPanelData(eventCfg)
   Controller.curOptionEvent = eventCfg
   Controller.curSelectOption = -1
   DataModel.AllOptions = {}
-  local op = eventCfg.optionList
-  for k, v in pairs(op) do
-    local cannotSelect
-    local optionCfg = GetCA(v.id, "ActivityListFactory")
-    for m, n in pairs(optionCfg.optionFuncList) do
-      local funcCfg = GetCA(n.id, "RogueOrderFactory")
-      if funcCfg.orderType == "Discard" and funcCfg.isEnough then
-        for i, j in pairs(funcCfg.discardList) do
-          local isEnough = PlayerData:GetGoodsById(j.id).num >= j.num
-          if not isEnough then
-            cannotSelect = GetText(funcCfg.insufficientTips)
-          end
-          break
-        end
-      elseif funcCfg.orderType == "LoseBuff" then
-        local hasCount = #Controller.GetBuffs(funcCfg.qualityType)
-        if hasCount < funcCfg.param then
-          cannotSelect = GetText(funcCfg.insufficientTips)
-        end
-      elseif funcCfg.orderType == "LoseEquip" then
-        local hasCount = #Controller.GetEquips(funcCfg.qualityType)
-        if hasCount < funcCfg.param then
-          cannotSelect = GetText(funcCfg.insufficientTips)
-        end
-      elseif funcCfg.orderType == "Intensify" then
-        local hasCount = #Controller.GetBuffs(funcCfg.qualityType)
-        if hasCount < funcCfg.param then
-          cannotSelect = GetText(funcCfg.insufficientTips)
-        end
-      elseif funcCfg.orderType == "Action" and funcCfg.param < 0 and DataModel.GetMaxRoundNum() - DataModel.stepNum < math.abs(funcCfg.param) then
-        cannotSelect = GetText(funcCfg.insufficientTips)
-      end
-    end
-    table.insert(DataModel.AllOptions, {
-      index = k,
-      cfg = optionCfg,
-      cannotSel = cannotSelect
-    })
+  for index, option in ipairs(eventCfg.optionList) do
+    local cfg = GetCA(option.id, "ActivityListFactory")
+    DataModel.AllOptions[index] = {
+      index = index,
+      cfg = cfg,
+      cannotSel = getOptionLimitReason(cfg)
+    }
   end
 end
 
@@ -2173,16 +2173,38 @@ function Controller.OptionConfirmClick(str)
   Controller.ConfirmOption(tonumber(str))
 end
 
-function Controller.SelectOption(index)
-  Controller.curSelectOption = index
+local function refreshOptionGrid()
   if Controller.curOptionGrid then
     Controller.curOptionGrid.grid.self:RefreshAllElement()
   end
 end
 
+local function getAvailableOption(index)
+  local data = DataModel.AllOptions and DataModel.AllOptions[index]
+  if not data then
+    return
+  end
+  data.cannotSel = getOptionLimitReason(data.cfg)
+  if data.cannotSel then
+    if Controller.curSelectOption == index then
+      Controller.curSelectOption = -1
+    end
+    refreshOptionGrid()
+    return
+  end
+  return data
+end
+
+function Controller.SelectOption(index)
+  if getAvailableOption(index) then
+    Controller.curSelectOption = index
+    refreshOptionGrid()
+  end
+end
+
 function Controller.ConfirmOption(index)
-  local data = DataModel.AllOptions[index]
-  if data == nil then
+  local data = getAvailableOption(index)
+  if not data or Controller.curSelectOption ~= index then
     return
   end
   local needTrigger = true

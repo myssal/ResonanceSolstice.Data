@@ -1,6 +1,7 @@
 local View = require("UIChangePosterGirl/UIChangePosterGirlView")
 local DataModel = require("UIChangePosterGirl/UIChangePosterGirlDataModel")
 local RoomBackDataModel = require("UIChoseBG/UIChoseBGDataModel")
+local SkinPoseHelper = require("Common/SkinPoseHelper")
 local Controller = {}
 local btnScreen
 
@@ -123,6 +124,9 @@ function Controller.ShowTab(value, refresh)
           scroll.self:SetActive(true)
         else
           scroll.self:SetActive(false)
+          SkinPoseHelper.SetPosterGirlPrefab(scroll.Viewport.Content.Group_Spine.SpineSecondMode_Character, nil)
+          DataModel.PosterGirlAnimState[i] = nil
+          DataModel.activeBtnList[i] = nil
         end
       else
         break
@@ -471,8 +475,7 @@ function Controller:InitChangeBtn()
   end
 end
 
-local function ShowStaticImage()
-  local tabIndex = tabIndex or DataModel.curSelectTab
+local function ShowStaticImage(tabIndex)
   local receptionistData = DataModel.ReceptionistData
   local isSkin2 = DataModel.SkinUnitViewIsSpine
   local Group_CharacterSkin = View.Group_CharacterSkin["ScrollView_Skin" .. tabIndex].Viewport.Content
@@ -599,7 +602,7 @@ local function PlayPosterGirlClick(index, clickName, idleName)
   if not (state and DataModel.isLock) or DataModel.PosterGirlChangeSpine then
     return
   end
-  local spine = View.Group_CharacterSkin["ScrollView_Skin" .. index].Viewport.Content.Group_Spine.SpineAnimation_Character
+  local spine = state.spine
   spine:SetClickAction(clickName, function()
     if DataModel.PosterGirlAnimState[index] ~= state then
       return
@@ -658,11 +661,14 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
   Group_CharacterSkin.Group_Spine.Btn_ChangeAnimation:SetActive(false)
   Group_CharacterSkin.transform.localScale = Vector3.one
   Group_CharacterSkin.transform.localPosition = Vector3.zero
-  local receptionistData = PlayerData:GetFactoryData(viewId, "UnitViewFactory")
+  local viewCA = PlayerData:GetFactoryData(viewId, "UnitViewFactory")
+  local poseIndex = isSkin2 == 1 and 0 or DataModel.GetPosIndex(viewId, tabIndex)
+  local receptionistData, prefabUrl = SkinPoseHelper.GetPosterGirlPose(viewCA, poseIndex, tabIndex)
+  local hasPrefab = not string.nilorempty(prefabUrl)
   DataModel.ReceptionistData = receptionistData
-  DataModel.isVideo = receptionistData.videoSpine
+  DataModel.isVideo = not hasPrefab and viewCA.videoSpine
   DataModel.isSpine2 = isSkin2 == 1
-  local canChangePos = #receptionistData.extraSpineList > 0 and not DataModel.isSpine2
+  local canChangePos = 0 < #viewCA.extraSpineList and not DataModel.isSpine2
   DataModel.SkinUnitViewId = viewId
   DataModel.SkinUnitViewIsSpine = isSkin2
   DataModel.Live2DState = DataModel.IsLive2D(viewId, isSkin2, tabIndex)
@@ -671,25 +677,18 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
   DataModel.hasBg = receptionistData.SpineBackground ~= "" and isSkin2 == 0
   DataModel.CurrentUnitId = roleId
   DataModel.CurrentUnitCA = PlayerData:GetFactoryData(roleId)
-  local spineIndex = DataModel.GetPosIndex(viewId, tabIndex)
-  if 0 < spineIndex and spineIndex <= #receptionistData.extraSpineList then
-    DataModel.ReceptionistData = PlayerData:GetFactoryData(receptionistData.extraSpineList[spineIndex].id)
-    receptionistData = DataModel.ReceptionistData
-  end
-  local hasLive2D = true
-  if DataModel.isVideo then
-    hasLive2D = receptionistData.videoPath ~= ""
-  elseif DataModel.isSpine2 then
-    hasLive2D = receptionistData.spine2Url ~= ""
-  else
-    hasLive2D = receptionistData.spineUrl ~= ""
-  end
+  local livePath = DataModel.isVideo and receptionistData.videoPath or DataModel.isSpine2 and receptionistData.spine2Url or receptionistData.spineUrl
+  local hasLive2D = hasPrefab or not string.nilorempty(livePath)
   DataModel.hasLive2D = hasLive2D
   View.Group_CharacterState.Btn_Live2D:SetActive(hasLive2D)
   local canDrag = not DataModel.isSpine2 and not DataModel.isVideo and not receptionistData.moveBoolen or (DataModel.isVideo or DataModel.isSpine2) and receptionistData.moveBoolen
   View.Group_Character.Btn_ChangePosition:SetActive(canDrag)
   View.Group_Character.Btn_ChangePose.self:SetActive(canChangePos)
-  Group_CharacterSkin.Group_Spine.Img_SpineBG:SetActive(false)
+  local group = Group_CharacterSkin.Group_Spine
+  local prefabHost = group.SpineSecondMode_Character
+  local prefabPath = hasPrefab and prefabUrl or DataModel.isSpine2 and not DataModel.isVideo and receptionistData.spine2Url
+  local prefabSpine = SkinPoseHelper.SetPosterGirlPrefab(prefabHost, DataModel.Live2DState and prefabPath or nil, View.self)
+  group.Img_SpineBG:SetActive(false)
   if DataModel.isVideo then
     if DataModel.Live2DState and hasLive2D then
       View.Group_PaidMask.self:SetActive(true)
@@ -708,9 +707,9 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
       Group_CharacterSkin.Group_Video.Video_Chara:SetAnchoredPosition(Vector2(receptionistData.videoX, receptionistData.videoY))
       Group_CharacterSkin.Group_Video.Video_Chara:SetLocalScale(Vector3.one * receptionistData.videoScale)
     else
-      ShowStaticImage()
+      ShowStaticImage(tabIndex)
     end
-  elseif DataModel.isSpine2 then
+  elseif DataModel.isSpine2 and not hasPrefab then
     if DataModel.Live2DState and hasLive2D then
       Group_CharacterSkin.Group_Video:SetActive(false)
       Group_CharacterSkin.Group_Spine:SetActive(true)
@@ -720,9 +719,9 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
       Group_CharacterSkin.Group_Spine.SpineAnimation_Fade:SetActive(true)
       Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetData("")
       Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetActive(false)
-      Group_CharacterSkin.Group_Spine.SpineSecondMode_Character:SetActive(true)
-      local spineUrl = receptionistData.spine2Url
-      Group_CharacterSkin.Group_Spine.SpineSecondMode_Character:SetPrefab(spineUrl)
+      if prefabSpine then
+        prefabSpine:SetAction("idle", true)
+      end
       local spine2X = receptionistData.spine2X
       local spine2Y = receptionistData.spine2Y
       if receptionistData.moveBoolen then
@@ -736,7 +735,7 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
       end
       DataModel.Spine2PosX = spine2X
     else
-      ShowStaticImage()
+      ShowStaticImage(tabIndex)
     end
   elseif DataModel.Live2DState and hasLive2D then
     Group_CharacterSkin.Group_Video:SetActive(false)
@@ -744,33 +743,43 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
     Group_CharacterSkin.Group_Character:SetActive(false)
     Group_CharacterSkin.Group_Character2:SetActive(false)
     View.Group_PaidMask.self:SetActive(receptionistData.moveBoolen)
-    Group_CharacterSkin.Group_Spine.SpineAnimation_Fade:SetActive(true)
-    Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetActive(true)
-    Group_CharacterSkin.Group_Spine.SpineSecondMode_Character:SetPrefab("")
-    Group_CharacterSkin.Group_Spine.SpineSecondMode_Character:SetActive(false)
+    group.SpineAnimation_Fade:SetActive(not hasPrefab)
+    local spine = group.SpineAnimation_Character
+    spine:SetActive(not hasPrefab)
     local spineUrl = receptionistData.spineUrl
     local spineX = receptionistData.spineX
     local spineY = receptionistData.spineY
     local spineScale = receptionistData.spineScale
-    if receptionistData.moveBoolen then
+    if not hasPrefab and receptionistData.moveBoolen then
       spineX = spineX + receptionistData.spine2X
       spineY = spineY + receptionistData.spine2Y
     end
     if receptionistData.spineFemale ~= "" and (PlayerData:GetUserInfo().gender or 1) == 0 then
       spineUrl = receptionistData.spineFemale
     end
-    local idleList = GetPosterGirlIdleList(receptionistData)
-    local idleName = idleList[1] and idleList[1].idleName or "idle"
-    if idleName == "" then
-      idleName = "idle"
+    local idleName = SkinPoseHelper.GetDefaultIdleName(receptionistData)
+    local anchor = hasPrefab and prefabHost or spine
+    if hasPrefab then
+      spine:SetData("")
+      anchor:SetLocalPosition(Vector3(spineX, spineY, 0))
+      anchor:SetLocalScale(Vector3(spineScale, spineScale, 1))
+      DataModel.Spine2PosX = spineX
+      spine = prefabSpine
+    else
+      spine:SetData(spineUrl, idleName)
+      anchor:SetLocalScale(Vector3(100 * spineScale, 100 * spineScale, 1))
+      anchor:SetLocalPosition(Vector3(-370 + spineX, -1200 + spineY, 0))
     end
-    DataModel.PosterGirlAnimState[tabIndex] = {receptionistData = receptionistData, idleName = idleName}
-    Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetData(spineUrl, idleName)
-    Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetAction(idleName, true, true)
-    self:SetupPosterGirlIdleState(tabIndex, receptionistData, idleName)
-    Group_CharacterSkin.Group_Spine.Btn_ChangeAnimation:SetActive(DataModel.isLock and not DataModel.PosterGirlChangeSpine)
-    Group_CharacterSkin.Group_Spine.SpineAnimation_Character:SetLocalScale(Vector3(100 * spineScale, 100 * spineScale, 1))
-    Group_CharacterSkin.Group_Spine.SpineAnimation_Character.transform.localPosition = Vector3(-370 + spineX, -1200 + spineY, 0)
+    if spine then
+      DataModel.PosterGirlAnimState[tabIndex] = {
+        receptionistData = receptionistData,
+        idleName = idleName,
+        spine = spine
+      }
+      spine:SetAction(idleName, true, true)
+      self:SetupPosterGirlIdleState(tabIndex, receptionistData, idleName)
+      group.Btn_ChangeAnimation:SetActive(DataModel.isLock and not DataModel.PosterGirlChangeSpine)
+    end
     local scaleNum = DataModel.GetScale(viewId)
     scaleNum = scaleNum == 0 and 1 or scaleNum
     View.Group_Change.Slider_Scale:SetSliderValue(scaleNum)
@@ -786,14 +795,14 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
       Img_SpineBG:SetSprite(receptionistData.SpineBackground)
       local bgX = receptionistData.SpineBGX
       local bgY = receptionistData.SpineBGY
-      local x = Group_CharacterSkin.Group_Spine.SpineAnimation_Character.transform.localPosition.x - bgX
+      local x = anchor.transform.localPosition.x - bgX
       Img_SpineBG.transform.localPosition = Vector3(x, bgY, 0)
       local scale = 0 >= receptionistData.SpineBGScale and 1 or receptionistData.SpineBGScale
       Img_SpineBG.transform.localScale = Vector3(scale, scale, 0)
       Img_SpineBG:SetActive(DataModel.SkinBgState)
     end
   else
-    ShowStaticImage()
+    ShowStaticImage(tabIndex)
   end
   View.Group_SkinStage.Img_Effect.self:SetActive((receptionistData.frontFixEffectUrl ~= "" or receptionistData.bottomFixEffectUrl ~= "") and isSkin2 == 0 and DataModel.Live2DState)
   View.Group_SkinStage.Img_BG.self:SetActive(DataModel.hasBg)
@@ -1186,7 +1195,13 @@ function Controller:ChangePose()
   self:RefreshPosterGirlClickState()
   View.self:SetEnableAnimator(false)
   local viewGroup = View.Group_CharacterSkin["ScrollView_Skin" .. DataModel.curSelectTab]
-  if DataModel.Live2DState then
+  local _, nextPrefabUrl = SkinPoseHelper.GetPosterGirlPose(receptionistData, spineIndex, DataModel.curSelectTab)
+  if DataModel.Live2DState and (viewGroup.Viewport.Content.Group_Spine.SpineSecondMode_Character.IsActive or not string.nilorempty(nextPrefabUrl)) then
+    self:CharacterLoad(DataModel.CurrentUnitId, DataModel.SkinUnitViewId, DataModel.SkinUnitViewIsSpine)
+    DataModel.PosterGirlChangeSpine = false
+    self:RefreshPosterGirlClickState()
+    View.self:SetEnableAnimator(true)
+  elseif DataModel.Live2DState then
     DOTweenTools.DOFadeColorCallback(viewGroup.Viewport.Content.Group_Spine.SpineAnimation_Character, Color(1, 1, 1, 0), 0.3, function()
       Controller:CharacterLoad(DataModel.CurrentUnitId, DataModel.SkinUnitViewId, DataModel.SkinUnitViewIsSpine)
       DOTweenTools.DOFadeColorCallback(viewGroup.Viewport.Content.Group_Spine.SpineAnimation_Character, Color(1, 1, 1, 1), 0.3, function()

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "8E0A6A29D9FB335C1DD7754EE19F4C17944D054105C00A42F04AB1478BA1BB3C",
+  "hash": "69C8B17F010DDF707AB02F2E67BF0F8C72F9659BC98CC6763828C83214AFC652",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408537861895650,
+    "date": 134413104513468882,
     "etc": "factory=CardFactory"
   },
   "count": 657,
@@ -31805,7 +31805,7 @@
       "cost_SN": 0,
       "inhandBuffId": 10424538,
       "inhandOverBuffId": -1,
-      "startBuffId": -1,
+      "startBuffId": 10424601,
       "discardBuffId": 10424601,
       "discardBySkillBuffId": -1,
       "banishBuffId": -1,
@@ -33739,6 +33739,9 @@
         },
         {
           "tagId": 12602073
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -33924,6 +33927,9 @@
         },
         {
           "tagId": 12602074
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -34615,6 +34621,9 @@
         },
         {
           "tagId": 12602073
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -34674,6 +34683,9 @@
         },
         {
           "tagId": 12602006
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -34732,6 +34744,9 @@
         },
         {
           "tagId": 12602074
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -35451,6 +35466,9 @@
         },
         {
           "tagId": 12602194
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -35512,6 +35530,9 @@
         },
         {
           "tagId": 12601918
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -35570,6 +35591,9 @@
         },
         {
           "tagId": 12601918
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -36087,6 +36111,9 @@
         },
         {
           "tagId": 12602270
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -36148,6 +36175,9 @@
         },
         {
           "tagId": 12602270
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -36209,6 +36239,9 @@
         },
         {
           "tagId": 12602270
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -37893,6 +37926,9 @@
         },
         {
           "tagId": 12602270
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -38313,6 +38349,9 @@
         },
         {
           "tagId": 12602074
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -38368,6 +38407,9 @@
         },
         {
           "tagId": 12602159
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -38487,6 +38529,9 @@
         },
         {
           "tagId": 12602073
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -40035,9 +40080,6 @@
       "tagList": [
         {
           "tagId": 12600073
-        },
-        {
-          "tagId": 12602254
         }
       ],
       "tagOutsideList": [],
@@ -40649,9 +40691,9 @@
       "sameCardGroupId": -1,
       "actionId": 10105466,
       "cost_SN": 0,
-      "inhandBuffId": -1,
+      "inhandBuffId": 10433503,
       "inhandOverBuffId": -1,
-      "startBuffId": -1,
+      "startBuffId": 10432902,
       "discardBuffId": -1,
       "discardBySkillBuffId": -1,
       "banishBuffId": -1,
@@ -40667,9 +40709,6 @@
       "tagList": [
         {
           "tagId": 12600073
-        },
-        {
-          "tagId": 12602254
         },
         {
           "tagId": 12602272
@@ -40732,6 +40771,9 @@
           "tagId": 12602274
         },
         {
+          "tagId": 12600090
+        },
+        {
           "tagId": 12602270
         }
       ],
@@ -40790,6 +40832,15 @@
         },
         {
           "tagId": 12602275
+        },
+        {
+          "tagId": 12600087
+        },
+        {
+          "tagId": 12600088
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -40903,6 +40954,9 @@
           "tagId": 12600146
         },
         {
+          "tagId": 12600149
+        },
+        {
           "tagId": 12602254
         },
         {
@@ -41000,6 +41054,21 @@
           "tagId": 12600007
         },
         {
+          "tagId": 12601698
+        },
+        {
+          "tagId": 12602071
+        },
+        {
+          "tagId": 12600082
+        },
+        {
+          "tagId": 12602074
+        },
+        {
+          "tagId": 12600275
+        },
+        {
           "tagId": 12602254
         },
         {
@@ -41007,6 +41076,9 @@
         },
         {
           "tagId": 12602272
+        },
+        {
+          "tagId": 12602282
         }
       ],
       "tagOutsideList": [],
@@ -41032,7 +41104,7 @@
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": false,
-      "iconPath": "RolePlus/Mabel/skillicon/A-3",
+      "iconPath": "RolePlus/Mabel/skillicon/A-4",
       "backPath": "",
       "roleImgPath": "",
       "color": "Black",
@@ -41042,7 +41114,7 @@
       "inhandBuffId": -1,
       "inhandOverBuffId": -1,
       "startBuffId": -1,
-      "discardBuffId": -1,
+      "discardBuffId": 10433407,
       "discardBySkillBuffId": -1,
       "banishBuffId": -1,
       "atkAreaType": "Self",
@@ -41059,9 +41131,6 @@
           "tagId": 12600037
         },
         {
-          "tagId": 12602254
-        },
-        {
           "tagId": 12602272
         },
         {
@@ -41071,9 +41140,6 @@
       "tagOutsideList": [],
       "deriveCardList": [],
       "cardAIActionList": [],
-      "ExCondList": [],
-      "ExActList": [],
-      "linkCardId": [],
       "distance_SN": 20000,
       "radius_SN": 2400000,
       "isUseTargetFilter": false,
@@ -41093,11 +41159,14 @@
       "filterStance": "DeafaultStance",
       "filterPosition": "DefaultPos",
       "isAimSelf": false,
-      "targetCount": 1
+      "targetCount": 1,
+      "ExCondList": [],
+      "ExActList": [],
+      "linkCardId": []
     },
     {
       "id": 10600651,
-      "idCN": "06敌方/23联动BS/地狱王子/切削腿脚",
+      "idCN": "06敌方/23联动BS/地狱王子/01-切削腿脚",
       "mod": "无动作卡",
       "isInformalData": false,
       "name": "切削腿脚",
@@ -41106,7 +41175,7 @@
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": true,
-      "iconPath": "",
+      "iconPath": "EnemyPlus/card/Lorde/card_skill_01",
       "backPath": "",
       "roleImgPath": "",
       "color": "Red",
@@ -41162,7 +41231,7 @@
     },
     {
       "id": 10600653,
-      "idCN": "06敌方/23联动BS/地狱王子/地狱之炎",
+      "idCN": "06敌方/23联动BS/地狱王子/03-地狱之炎",
       "mod": "无动作卡",
       "isInformalData": false,
       "name": "地狱之炎",
@@ -41171,7 +41240,7 @@
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": true,
-      "iconPath": "",
+      "iconPath": "EnemyPlus/card/Lorde/card_skill_03",
       "backPath": "",
       "roleImgPath": "",
       "color": "Red",
@@ -41227,7 +41296,7 @@
     },
     {
       "id": 10600654,
-      "idCN": "06敌方/23联动BS/地狱王子/泼洒硫酸",
+      "idCN": "06敌方/23联动BS/地狱王子/04-泼洒硫酸",
       "mod": "无动作卡",
       "isInformalData": false,
       "name": "泼洒硫酸",
@@ -41236,7 +41305,7 @@
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": true,
-      "iconPath": "",
+      "iconPath": "EnemyPlus/card/Lorde/card_skill_04",
       "backPath": "",
       "roleImgPath": "",
       "color": "Red",
@@ -41292,7 +41361,7 @@
     },
     {
       "id": 10600655,
-      "idCN": "06敌方/23联动BS/地狱王子/蛇腹剑",
+      "idCN": "06敌方/23联动BS/地狱王子/05-蛇腹剑",
       "mod": "无动作卡",
       "isInformalData": false,
       "name": "蛇腹剑",
@@ -41301,7 +41370,7 @@
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": true,
-      "iconPath": "",
+      "iconPath": "EnemyPlus/card/Lorde/card_skill_05",
       "backPath": "",
       "roleImgPath": "",
       "color": "Red",
@@ -41357,7 +41426,7 @@
     },
     {
       "id": 10600656,
-      "idCN": "06敌方/23联动BS/地狱王子/恐怖的手术",
+      "idCN": "06敌方/23联动BS/地狱王子/06-恐怖的手术",
       "mod": "无动作卡",
       "isInformalData": false,
       "name": "恐怖的手术",
@@ -41366,7 +41435,7 @@
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": true,
-      "iconPath": "",
+      "iconPath": "EnemyPlus/card/Lorde/card_skill_06",
       "backPath": "",
       "roleImgPath": "",
       "color": "Red",
@@ -41422,7 +41491,7 @@
     },
     {
       "id": 10600657,
-      "idCN": "06敌方/23联动BS/地狱王子/飞刀投掷",
+      "idCN": "06敌方/23联动BS/地狱王子/07-飞刀投掷",
       "mod": "无动作卡",
       "isInformalData": false,
       "name": "飞刀投掷",
@@ -41431,7 +41500,7 @@
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": true,
-      "iconPath": "",
+      "iconPath": "EnemyPlus/card/Lorde/card_skill_07",
       "backPath": "",
       "roleImgPath": "",
       "color": "Red",
@@ -41487,7 +41556,7 @@
     },
     {
       "id": 10600652,
-      "idCN": "06敌方/23联动BS/地狱王子/枪火击溃",
+      "idCN": "06敌方/23联动BS/地狱王子/02-枪火击溃",
       "mod": "无动作卡",
       "isInformalData": false,
       "name": "枪火击溃",
@@ -41496,7 +41565,7 @@
       "isNoCD": false,
       "isUseInHand": false,
       "isNotDiscard": true,
-      "iconPath": "",
+      "iconPath": "EnemyPlus/card/Lorde/card_skill_02",
       "backPath": "",
       "roleImgPath": "",
       "color": "Red",

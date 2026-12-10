@@ -6,6 +6,14 @@ local function RegMod(factoryName, modNames)
   end
 end
 
+local buffFactory = CS.CBus.Instance:GetFactory("BuffFactory", true, true)
+if buffFactory ~= nil and buffFactory:GetMod("\229\136\135\230\141\162\232\167\146\232\137\178\232\167\134\229\155\190") == nil then
+  buffFactory:RegModOutside("\229\136\135\230\141\162\232\167\146\232\137\178\232\167\134\229\155\190")
+  local form = buffFactory:GetMod("\229\136\135\230\141\162\232\167\146\232\137\178\232\167\134\229\155\190")
+  local sustain = buffFactory:GetMod("\230\140\129\231\187\173\230\149\136\230\158\156")
+  form.classType = sustain.classType
+  form.caType = sustain.caType
+end
 RegMod("ForgeListFactory", {
   "\229\136\182\228\189\156\229\136\151\232\161\168"
 })

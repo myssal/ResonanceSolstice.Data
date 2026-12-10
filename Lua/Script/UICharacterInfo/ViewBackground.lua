@@ -13,16 +13,27 @@ local module = {
     end
     View.Group_Middle.SpineAnimation_Character:SetActive(false)
     View.Group_Middle.SpineSecondMode_Character:SetActive(false)
-    local displayPortraitId = portraitId
-    if tonumber(portraitId) == tonumber(DataModel.RoleData.current_skin[1]) then
-      displayPortraitId = SkinPoseHelper.GetViewId(portraitId, DataModel.RoleData.current_skin[2])
+    local poseIndex = 0
+    local secondPose = isSkin
+    if secondPose == nil then
+      secondPose = tonumber(DataModel.RoleData.current_skin[2]) == 1
     end
-    local portrailData = PlayerData:GetFactoryData(displayPortraitId, "UnitViewFactory")
+    if not secondPose and tonumber(portraitId) == tonumber(DataModel.RoleData.current_skin[1]) then
+      poseIndex = SkinPoseHelper.GetPoseIndex(portraitId)
+    end
+    local viewCA = PlayerData:GetFactoryData(portraitId, "UnitViewFactory")
+    local portrailData, prefabUrl = SkinPoseHelper.GetDisplayPose(viewCA, poseIndex)
     local live2D = PlayerData:GetPlayerPrefs("int", DataModel.RoleId .. "live2d")
     DataModel.live2D = live2D
     local isSpine2 = false
-    local isVideo = portrailData.videoSpine and live2D == 0 and portrailData.videoPath ~= ""
-    if isVideo then
+    DataModel.detailPrefab = SkinPoseHelper.SetDetailPrefab(View.Group_Middle.SpineAnimation_Character, live2D == 0 and prefabUrl or nil, portrailData, View.self)
+    local isVideo = not DataModel.detailPrefab and portrailData.videoSpine and live2D == 0 and portrailData.videoPath ~= ""
+    if DataModel.detailPrefab then
+      isSpine2 = secondPose
+      View.Group_Middle.Group_Character.self:SetActive(false)
+      View.Group_Middle.Video_Character:SetActive(false)
+    elseif isVideo then
+      View.Group_Middle.Group_Character.self:SetActive(false)
       View.Group_Middle.Video_Character:SetActive(true)
       local resPath = portrailData.videoPath
       if portrailData.videoFemale ~= "" and (PlayerData:GetUserInfo().gender or 1) == 0 then
@@ -33,7 +44,7 @@ local module = {
       View.Group_Middle.Video_Character:SetLocalScale(Vector3.one * portrailData.videoScale)
     else
       View.Group_Middle.Video_Character:SetActive(false)
-      if portrailData.spineUrl ~= "" or portrailData.spine2Url ~= "" then
+      if not (live2D ~= 1 or string.nilorempty(prefabUrl)) or portrailData.spineUrl ~= "" or portrailData.spine2Url ~= "" then
         View.Group_Middle.Group_Character.self:SetActive(false)
         View.Group_Middle.SpineAnimation_Character:SetActive(true)
         local spineUrl = portrailData.spineUrl
@@ -150,12 +161,12 @@ local module = {
         end
       end
     end
-    View.Group_Middle.Group_Mask.self:SetActive(portrailData.videoSpine or isSpine2 or portrailData.moveBoolen)
+    View.Group_Middle.Group_Mask.self:SetActive(not DataModel.detailPrefab and portrailData.videoSpine or isSpine2 or portrailData.moveBoolen)
     DataModel.NowSkin = {}
     DataModel.NowSkin.portraitId = tonumber(portraitId)
     DataModel.NowSkin.isSpine2 = isSpine2 == true and 1 or 0
     DataModel.isVideo = isVideo
-    DataModel.LoadSpineBg(displayPortraitId)
+    DataModel.LoadSpineBg(portrailData.id)
   end
 }
 return module

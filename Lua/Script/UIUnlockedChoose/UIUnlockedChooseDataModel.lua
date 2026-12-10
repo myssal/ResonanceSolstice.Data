@@ -2,6 +2,7 @@ local View = require("UIUnlockedChoose/UIUnlockedChooseView")
 local DataModel = {}
 local MoneyItemId = 11400001
 local DiamondItemId = 11400005
+local DeputyCertificateItemId = 11401058
 
 local function GetItemId(itemId)
   return tonumber(itemId) or itemId
@@ -201,6 +202,20 @@ function DataModel.OpenDiamondGetway()
   JumpToDiamondStore()
 end
 
+local function GetUnlockPromptText(data)
+  local itemId = GetItemId(data.id)
+  if itemId == MoneyItemId then
+    return string.format(GetText(80613029), data.num)
+  elseif itemId == DiamondItemId then
+    return string.format(GetText(80613030), data.num)
+  elseif itemId == DeputyCertificateItemId then
+    return GetText(80613031)
+  end
+  local item = GetItemConfig(itemId) or {}
+  local cost = string.format(GetText(80601981), item.name or tostring(itemId), data.num)
+  return string.format(GetText(80612333), cost)
+end
+
 function DataModel.ClickElement(elementIndex)
   local data = GetMaterialData(elementIndex)
   if data == nil then
@@ -210,7 +225,9 @@ function DataModel.ClickElement(elementIndex)
     OpenNotEnoughItemPrompt(data.id)
     return
   end
-  SendUnlock(elementIndex, data)
+  CommonTips.OnPrompt(GetUnlockPromptText(data), nil, nil, function()
+    SendUnlock(elementIndex, data)
+  end, nil, true, true)
 end
 
 return DataModel

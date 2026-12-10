@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "CCB3ED635A25F80855E289ABDEC2571D547DDA3FAD20E725870B25B50A4B77EA",
+  "hash": "DC5196EF0EDACC59EBF78B14DA2CFB96CBF212B1D6B0DD829279BEDB075A8D52",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538051914824,
+    "date": 134413104726751195,
     "etc": "factory=BulletFactory"
   },
-  "count": 916,
+  "count": 923,
   "records": [
     {
       "id": 11200009,
@@ -27700,7 +27700,7 @@
     },
     {
       "id": 11200298,
-      "idCN": "我方/05五星/联动BS/爱丽丝/普攻",
+      "idCN": "我方/05五星/联动BS/爱丽丝/原版/普攻",
       "mod": "镭射",
       "isInformalData": false,
       "bulletViewId": 11300052,
@@ -27719,6 +27719,130 @@
           "hitFrame": 1
         }
       ]
+    },
+    {
+      "id": 11200323,
+      "idCN": "我方/05五星/神秘联动/联动5号/原版/普攻枪击",
+      "mod": "追踪",
+      "isInformalData": false,
+      "bulletViewId": 11300008,
+      "speedX_SN": 4500,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": 11103789,
+      "hitSoundId": -1,
+      "scaleTag": ""
+    },
+    {
+      "id": 11200392,
+      "idCN": "我方/05五星/神秘联动/联动5号/原版/共振2蝴蝶",
+      "mod": "追踪",
+      "isInformalData": false,
+      "bulletViewId": 11300008,
+      "speedX_SN": 4500,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": 11103806,
+      "hitSoundId": -1,
+      "scaleTag": ""
+    },
+    {
+      "id": 11200448,
+      "idCN": "我方/05五星/神秘联动/联动5号/原版/A",
+      "mod": "追踪",
+      "isInformalData": false,
+      "bulletViewId": 11300008,
+      "speedX_SN": 4500,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": 11103812,
+      "hitSoundId": -1,
+      "scaleTag": ""
+    },
+    {
+      "id": 11200643,
+      "idCN": "我方/05五星/联动BS/爱丽丝/彼之抱拥/普攻",
+      "mod": "镭射",
+      "isInformalData": false,
+      "bulletViewId": 11300054,
+      "speedX_SN": 5000,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": -1,
+      "hitSoundId": -1,
+      "scaleTag": "",
+      "hitEffect": 11103932,
+      "totalFrame": 60,
+      "dontBindOwner": true,
+      "hitFrameList": [
+        {
+          "hitFrame": 1
+        }
+      ]
+    },
+    {
+      "id": 11200713,
+      "idCN": "我方/05五星/联动BS/梅贝尔/原版/普攻",
+      "mod": "追踪",
+      "isInformalData": false,
+      "bulletViewId": 11300008,
+      "speedX_SN": 5000,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": 11103933,
+      "hitSoundId": -1,
+      "scaleTag": ""
+    },
+    {
+      "id": 11200749,
+      "idCN": "我方/05五星/联动BS/梅贝尔/原版/使魔/梦坠结局特效",
+      "mod": "抛物线",
+      "isInformalData": false,
+      "bulletViewId": 11300008,
+      "speedX_SN": 120000,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": -1,
+      "hitSoundId": -1,
+      "scaleTag": "",
+      "groundEffectList": [
+        {
+          "effectId": 11103941
+        }
+      ],
+      "isDoBuffOnly": true,
+      "xOffSetStart_SN": 0
+    },
+    {
+      "id": 11200917,
+      "idCN": "我方/05五星/联动BS/梅贝尔/原版/使魔/空间撕裂特效",
+      "mod": "抛物线",
+      "isInformalData": false,
+      "bulletViewId": 11300008,
+      "speedX_SN": 120000,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": -1,
+      "hitSoundId": -1,
+      "scaleTag": "",
+      "groundEffectList": [
+        {
+          "effectId": 11104064
+        },
+        {
+          "effectId": 11100848
+        }
+      ],
+      "isDoBuffOnly": true,
+      "xOffSetStart_SN": 0,
+      "yOffSetStart_SN": 30000
     }
   ]
 }

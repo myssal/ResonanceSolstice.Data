@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "2481655BE363C00BE0F9643EA9091E95D18DB1159344885CA72CC574F17DA832",
+  "hash": "BA06EC930876C74347BF752519D25C71B9170A551B4B1B830D1BA97783A6648E",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538267686452,
+    "date": 134413104962987325,
     "etc": "factory=HomeSkillFactory"
   },
-  "count": 306,
+  "count": 309,
   "records": [
     {
       "id": 83900001,
@@ -5282,6 +5282,55 @@
       "city": -1,
       "goodsList": [],
       "tagId": 12601849
+    },
+    {
+      "id": 83900307,
+      "idCN": "交易所/全种类买卖/梅贝尔/万能钥匙",
+      "mod": "增加可购买数量",
+      "isInformalData": false,
+      "name": "万能钥匙",
+      "desc": "全种类交易品可买入数量+%s%%",
+      "descStore": "全种类交易品可买入数量+%s%%",
+      "tag": 1,
+      "sort": 930,
+      "homeSkillType": "AddQty",
+      "param": 0.1,
+      "isReplace": true,
+      "isPCT": true,
+      "city": -1,
+      "goodsList": []
+    },
+    {
+      "id": 83900308,
+      "idCN": "增加上限/载货上限/梅贝尔/迷宫的恩惠",
+      "mod": "基础技能",
+      "isInformalData": false,
+      "name": "迷宫的恩惠",
+      "desc": "Train cargo capacity limit +%s.",
+      "descStore": "Train cargo capacity limit +%s.",
+      "tag": 4,
+      "sort": 0,
+      "homeSkillType": "RiseSpaceLimited",
+      "param": 5.0,
+      "isReplace": true,
+      "isPCT": false
+    },
+    {
+      "id": 83900309,
+      "idCN": "交易所/全种类买卖/梅贝尔/万能钥匙+",
+      "mod": "增加可购买数量",
+      "isInformalData": false,
+      "name": "万能钥匙+",
+      "desc": "全种类交易品可买入数量+%s%%",
+      "descStore": "全种类交易品可买入数量+%s%%",
+      "tag": 1,
+      "sort": 929,
+      "homeSkillType": "AddQty",
+      "param": 0.05,
+      "isReplace": true,
+      "isPCT": true,
+      "city": -1,
+      "goodsList": []
     }
   ]
 }

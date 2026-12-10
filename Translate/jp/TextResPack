@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-12-04 18:28:40
+#this file was auto generated in 2026-12-10 01:19:34
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -1602,6 +1602,7 @@ ui/activity/bs/activity/gaonan
 ui/activity/bs/activity/jiandna
 ui/activity/bs/activity/lockedlevel
 ui/activity/bs/activity/logo
+ui/activity/bs/activity/meble
 ui/activity/bs/activity/mission
 ui/activity/bs/activity/rank
 ui/activity/bs/activity/redhoodlevel
@@ -1842,6 +1843,8 @@ ui/bp_quest/season6/tittle
 ui/bp_quest/season6/translatejpuibp_questseason6atlas
 ui/bp_quest/season7/tittle
 ui/bp_quest/season7/translatejpuibp_questseason7atlas
+ui/bp_quest/season_alice/store_big_battlepass
+ui/bp_quest/season_alice/tittle
 ui/bp_quest/season_ikara/store_big_battlepassikara
 ui/bp_quest/season_ikara/tittle
 ui/bp_quest/season_ikara/translatejpuibp_questseason_ikaraatlas
@@ -2102,6 +2105,7 @@ ui/gacha/bg/2026001/atfa_title
 ui/gacha/bg/2026001/emilie_logo
 ui/gacha/bg/2026001/ftdg_title
 ui/gacha/bg/2026001/ilonatwilight_title
+ui/gacha/bg/2026001/mabel_title
 ui/gacha/bg/2026001/redhood_title
 ui/gacha/bg/2026001/simon_title
 ui/gacha/bg/2026001/translatejpuigachabg2026001atlas

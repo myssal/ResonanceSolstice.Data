@@ -3,6 +3,7 @@ local DataModel = require("UIItemSelection/UIItemSelectionDataModel")
 local ViewFunction = require("UIItemSelection/UIItemSelectionViewFunction")
 local Controller = require("UIItemSelection/UIItemSelectionController")
 local ItemAttrManager = require("UICubeRogueMain/CubeRogueItemAttrManager")
+local pendingLossList
 local enum_Type = {
   getWeapon = 1,
   loseWeapon = 2,
@@ -39,10 +40,41 @@ local function InitGrid(state)
   end
 end
 
+local function ReloadEmptyLossList(orderId)
+  local list = DataModel.dataList
+  local run = PlayerData.TempCache.CubeRogueData
+  pendingLossList = list
+  Net:SendProto("cube.info", function(json)
+    if pendingLossList ~= list then
+      return
+    end
+    pendingLossList = nil
+    if DataModel.dataList ~= list or PlayerData.TempCache.CubeRogueData ~= run or not UIManager:IsPanelOpened("UI/CubeRogue/ItemSelection/ItemSelection") then
+      return
+    end
+    local cube = json and json.cube
+    if not run or type(cube) ~= "table" or tostring(cube.cube_id) ~= tostring(run.cube_id) or type(cube.selected) ~= "table" then
+      return
+    end
+    local candidates = cube.selected[tostring(orderId)]
+    if type(candidates) ~= "table" or not next(candidates) then
+      return
+    end
+    for id, item in pairs(candidates) do
+      local cfg = GetCA(tonumber(id), "RogueBuffFactory")
+      if not (type(item) == "table" and cfg and cfg.quality) or not GetCA(cfg.correspondingTeam, "RogueTeamFactory") then
+        return
+      end
+    end
+    Controller.ShowList(candidates)
+  end)
+end
+
 local Luabehaviour = {
   serialize = function()
   end,
   deserialize = function(initParams)
+    pendingLossList = nil
     local data = Json.decode(initParams)
     if data.ptype == "get_equip_buff_select" then
       DataModel.cfg = GetCA(tonumber(data.id), "ActivityListFactory")
@@ -65,6 +97,9 @@ local Luabehaviour = {
       InitGrid(etype)
       Controller.showRefreshBtn = nil
       Controller.ShowList(data.data)
+      if etype == enum_Type.loseBuff and DataModel.maxSelect == 1 and #DataModel.dataList == 0 then
+        ReloadEmptyLossList(DataModel.cfg.id)
+      end
     end
   end,
   awake = function()
@@ -76,6 +111,7 @@ local Luabehaviour = {
   update = function()
   end,
   ondestroy = function()
+    pendingLossList = nil
   end,
   enable = function()
   end,

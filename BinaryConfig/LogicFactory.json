@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "C65EF46F024FEE4319DD5EAEFE41A7B48A5ED421EDFD6D42DB6044D79A0A4A7B",
+  "hash": "759BF65AB9C4C1372ED1F5180A5E6E8BB31EED936725F07124B822CA3E94A6A4",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538164963230,
+    "date": 134413104863179217,
     "etc": "factory=LogicFactory"
   },
-  "count": 211,
+  "count": 212,
   "records": [
     {
       "id": 60000002,
@@ -2856,6 +2856,16 @@
       "autoRecycle": false,
       "script": "main:\n    getc CBus Instance\n    cgf GetManager \"BattleControlManager\"\n    getp curGSBuff target ca\n    cgf GetValue \"sideId\"\n    if\n        getp id\n        set $side\n        if $side eq 12600035\n            ret 1\n        endif\n        if $side eq 12600023\n            ret 1\n        endif\n        if $side eq 12600031\n            ret 1\n        endif\n    endif\n    ret 2",
       "cacheAsGMF": true
+    },
+    {
+      "id": 60000224,
+      "idCN": "角色/梅贝尔/B/兵比较首张同卡",
+      "mod": "执行GS脚本",
+      "isInformalData": false,
+      "debug": false,
+      "autoRecycle": false,
+      "returnType": "int",
+      "script": "main:\ngetc CBus Instance\ncgf GetManager \"BattleControlManager\"\ngetp curGSBuff\nset $buff\nget $buff snapshot\nset $snap\nget $snap targetCard\nset $card\nget $buff ca id\nifeq 10433410\n    set $ref 0\n    if $card\n        get $card ca id\n        set $id\n        getc SafeMath\n        cgf IntToSafeNumber $id\n        set $ref\n    endif\n    callWith $snap SetAttributeBase $ref \"MabelPawnFirstCard\" \"Number\" $true\n    ret 0\nendif\nifnot $card\n    ret 2\nendif\ncallWith $snap GetValueSN \"MabelPawnFirstCard\" $true\nset $raw\nifnot $raw\n    ret 2\nendif\ngetc SafeMath\ncgf SafeNumberToInt $raw\nset $firstId\nget $card ca id\nset $id\ngetc Battle.CardSystem\ncgf IsSameCard $firstId $id\nif\n    ret 1\nendif\nret 2"
     }
   ]
 }

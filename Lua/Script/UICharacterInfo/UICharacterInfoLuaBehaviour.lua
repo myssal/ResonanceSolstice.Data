@@ -67,6 +67,7 @@ local Luabehaviour = {
     DataModel.SpineBgFollow()
   end,
   ondestroy = function()
+    DataModel.detailPrefab = nil
     ResonanceOneKey.Destroy()
   end
 }

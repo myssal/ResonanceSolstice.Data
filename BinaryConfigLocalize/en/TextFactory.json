@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "22CE4F0ECF36B23734FF0F3BB41B5407AF7FDBCCED168E2F1F3749B9F0B5D02D",
+  "hash": "65F3D20CDA7FF286AE6C0E9F2AE455B060176765A0C506230E73E170B94DB4A0",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538170966388,
+    "date": 134413104870965826,
     "etc": "factory=TextFactory"
   },
-  "count": 13216,
+  "count": 13229,
   "records": [
     {
       "id": 80600001,
@@ -108419,21 +108419,21 @@
       "idCN": "签到挑战/研究进度",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Research Progress"
+      "text": "Progress"
     },
     {
       "id": 80611838,
       "idCN": "签到挑战/完成研究领取",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Complete research to claim"
+      "text": "Reward"
     },
     {
       "id": 80611839,
       "idCN": "签到挑战/开始研究",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Start researching"
+      "text": "Start"
     },
     {
       "id": 80611835,
@@ -108447,7 +108447,7 @@
       "idCN": "签到挑战/等待研究",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Awaiting research"
+      "text": "Discover"
     },
     {
       "id": 80611852,
@@ -120976,6 +120976,97 @@
       "mod": "UI文本",
       "isInformalData": false,
       "text": "我的排名"
+    },
+    {
+      "id": 80613019,
+      "idCN": "活动/奇点演算/重置提示",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "所有关卡的挑战进度将清空，各关敌人恢复满血，是否确认重置？"
+    },
+    {
+      "id": 80613020,
+      "idCN": "活动/奇点演算/活动未开启",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "本期奇点演算关闭，请等待下一期开启"
+    },
+    {
+      "id": 80613021,
+      "idCN": "活动/奇点演算/帮助标题",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "奇点演算"
+    },
+    {
+      "id": 80613022,
+      "idCN": "活动/奇点演算/帮助标签",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "玩法规则"
+    },
+    {
+      "id": 80613023,
+      "idCN": "活动/奇点演算/帮助正文",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "【编队】每轮共有3个关卡，每关可编入最多5名角色。同一名角色每轮只能编入一支队伍。\\n\\n\r【计分】每关结算后，根据敌人剩余血量计算得分，得分即计入本轮总分。排行榜记录本期最高单轮总分。\\n\\n\r【重置】重置后，本轮所有关卡的挑战进度将清空，各关敌人恢复满血。"
+    },
+    {
+      "id": 80613024,
+      "idCN": "签到挑战/窥探进程",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "窥探进程"
+    },
+    {
+      "id": 80613025,
+      "idCN": "签到挑战/等待窥探",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "等待窥探"
+    },
+    {
+      "id": 80613026,
+      "idCN": "签到挑战/开始窥探",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "开始窥探"
+    },
+    {
+      "id": 80613027,
+      "idCN": "签到挑战/重新窥探",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "重新窥探"
+    },
+    {
+      "id": 80613028,
+      "idCN": "签到挑战/窥探完成",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "窥探完成"
+    },
+    {
+      "id": 80613029,
+      "idCN": "主界面/看板娘解锁/铁盟币购买",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "是否花费%d铁盟币解锁栏位"
+    },
+    {
+      "id": 80613030,
+      "idCN": "主界面/看板娘解锁/桦石购买",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "是否花费%d桦石解锁栏位"
+    },
+    {
+      "id": 80613031,
+      "idCN": "主界面/看板娘解锁/道具购买",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "是否消耗一个副官候补证解锁栏位"
     }
   ]
 }

@@ -44,7 +44,7 @@ local function CompareEquipmentUid(a, b)
   return (tonumber(a.id) or 0) < (tonumber(b.id) or 0)
 end
 
-local function MakeEquipmentSort(primary, descending, secondary, tertiary)
+local function MakeEquipmentSort(primary, descending, secondary, tertiary, groupByEquipmentId)
   return function(a, b)
     local result = CompareOrderValue(primary(a), primary(b), descending)
     if result ~= nil then
@@ -59,6 +59,12 @@ local function MakeEquipmentSort(primary, descending, secondary, tertiary)
     if result ~= nil then
       return result
     end
+    if groupByEquipmentId then
+      result = CompareOrderValue(a.id or 0, b.id or 0, false)
+      if result ~= nil then
+        return result
+      end
+    end
     result = CompareOrderValue(tertiary(a), tertiary(b), true)
     if result ~= nil then
       return result
@@ -68,12 +74,12 @@ local function MakeEquipmentSort(primary, descending, secondary, tertiary)
 end
 
 DataModel.SortEquipment = {
-  [EnumDefine.QualitySort.QualityDesc] = MakeEquipmentSort(GetEquipmentQuality, true, GetEquipmentLevel, GetEquipmentObtainTime),
-  [EnumDefine.QualitySort.QualityAsc] = MakeEquipmentSort(GetEquipmentQuality, false, GetEquipmentLevel, GetEquipmentObtainTime),
+  [EnumDefine.QualitySort.QualityDesc] = MakeEquipmentSort(GetEquipmentQuality, true, GetEquipmentLevel, GetEquipmentObtainTime, true),
+  [EnumDefine.QualitySort.QualityAsc] = MakeEquipmentSort(GetEquipmentQuality, false, GetEquipmentLevel, GetEquipmentObtainTime, true),
   [EnumDefine.TimeSort.TimeDesc] = MakeEquipmentSort(GetEquipmentObtainTime, true, GetEquipmentQuality, GetEquipmentLevel),
   [EnumDefine.TimeSort.TimeAsc] = MakeEquipmentSort(GetEquipmentObtainTime, false, GetEquipmentQuality, GetEquipmentLevel),
-  [EnumDefine.LevelSort.LevelDesc] = MakeEquipmentSort(GetEquipmentLevel, true, GetEquipmentQuality, GetEquipmentObtainTime),
-  [EnumDefine.LevelSort.LevelAsc] = MakeEquipmentSort(GetEquipmentLevel, false, GetEquipmentQuality, GetEquipmentObtainTime)
+  [EnumDefine.LevelSort.LevelDesc] = MakeEquipmentSort(GetEquipmentLevel, true, GetEquipmentQuality, GetEquipmentObtainTime, true),
+  [EnumDefine.LevelSort.LevelAsc] = MakeEquipmentSort(GetEquipmentLevel, false, GetEquipmentQuality, GetEquipmentObtainTime, true)
 }
 
 function DataModel:HaveOwnerEquip()

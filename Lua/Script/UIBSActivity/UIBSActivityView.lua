@@ -199,12 +199,13 @@ local BSActivity = {
         Img_Icon = nil,
         Img_bi = nil
       },
+      Img_unlock1 = nil,
+      Img_unlock2 = nil,
       Group_SignBattle = {
         self = nil,
         Img_ = nil,
         Txt_ = nil,
         Btn_SignBattle = nil,
-        Img_unlock = nil,
         Img_bi = nil,
         Img_lock = nil,
         Img_tip = {self = nil, Txt_ = nil}
@@ -216,18 +217,7 @@ local BSActivity = {
         Btn_SignBattle = nil,
         Img_bi = nil,
         Img_lock = nil,
-        Img_tip = {self = nil, Txt_ = nil},
-        Img_unlock = nil
-      },
-      Group_SignBattle3 = {
-        self = nil,
-        Img_ = nil,
-        Txt_ = nil,
-        Btn_SignBattle = nil,
-        Img_bi = nil,
-        Img_lock = nil,
-        Img_tip = {self = nil, Txt_ = nil},
-        Img_unlock = nil
+        Img_tip = {self = nil, Txt_ = nil}
       }
     },
     Group_Plot = {

@@ -152,30 +152,11 @@ local ViewFunction = {
       return
     end
     if TimeUtil:IsActive(DataModel.startTime, DataModel.endTime) then
-      local caBat = PlayerData:GetFactoryData(signBattleId.signBattleActivityId)
+      local caBat = PlayerData:GetFactoryData(signBattleId.signBattle2ActivityId)
       if caBat and not string.nilorempty(caBat.signBattleUI) then
+        Debug.Log(signBattleId.signBattle2ActivityId)
         UIManager:Open(caBat.signBattleUI, Json.encode({
           activityId = signBattleId.signBattle2ActivityId,
-          mainActivityId = DataModel.activityId
-        }))
-      end
-    end
-  end,
-  BSActivity_Group_Join_Group_Level_Group_SignBattle3_Btn_SignBattle_Click = function(btn, str)
-    if not DataModel.levelQuestIsComplete then
-      local questName = PlayerData:GetFactoryData(DataModel.levelQuestId).name
-      CommonTips.OpenTips(string.format(GetText(80607102), questName))
-      return
-    end
-    local signBattleId = PlayerData:GetFactoryData(DataModel.activityId)
-    if not signBattleId then
-      return
-    end
-    if TimeUtil:IsActive(DataModel.startTime, DataModel.endTime) then
-      local caBat = PlayerData:GetFactoryData(signBattleId.signBattleActivityId)
-      if caBat and not string.nilorempty(caBat.signBattleUI) then
-        UIManager:Open(caBat.signBattleUI, Json.encode({
-          activityId = signBattleId.signBattle3ActivityId,
           mainActivityId = DataModel.activityId
         }))
       end

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "69A5B888A78BF9B19734A4CF5E5F14B02E1DDAA3D9BD566FCE1D2949756C969B",
+  "hash": "BAF96DA1D23CCA69ED1AA3A12A894A99AC7E01A0DE1449B1276B11019E2CDD84",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538264480149,
+    "date": 134413104959726360,
     "etc": "factory=PetFactory"
   },
-  "count": 64,
+  "count": 65,
   "records": [
     {
       "id": 83400002,
@@ -1163,6 +1163,24 @@
       "unlockedItem": [],
       "homeCharacter": 70000393,
       "des": "真相只有咪个！"
+    },
+    {
+      "id": 83400065,
+      "idCN": "冬装暹罗猫",
+      "mod": "基础宠物",
+      "isInformalData": false,
+      "petName": "冬装暹罗猫",
+      "petIconPath": "Item/Pet/Big/2026/dongzhuangxianluomao",
+      "petVarity": 12600437,
+      "petSpecies": 12600452,
+      "petFoodInt": 55,
+      "wasteoutput": 6,
+      "petBaseScore": 383,
+      "petState": 8,
+      "ties": [],
+      "unlockedItem": [],
+      "homeCharacter": 70000398,
+      "des": "做好了保暖措施，应该不会变得非常黑了。"
     }
   ]
 }

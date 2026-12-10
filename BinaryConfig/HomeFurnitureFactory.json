@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "7A9C16EE6EFEB7E3D6CB6E8E5F1C52936FE0A595F9EBD25ED5D739BE9A0130BE",
+  "hash": "D2B0D221295B8733342933119F81BE7D49A174A51E85B120CD2A3DF36D7D8976",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408538139888853,
+    "date": 134413104830868820,
     "etc": "factory=HomeFurnitureFactory"
   },
   "count": 878,
@@ -86301,7 +86301,7 @@
       "isInformalData": false,
       "name": "滴落的污渍",
       "describe": "一副被彻底摧毁了的少女肖像画。她在哪里？她是谁？",
-      "iconPath": "Item/Furniture/Small/mgbsk",
+      "iconPath": "Item/Furniture/Picture/Small/1203",
       "rarity": "White",
       "type": 12600319,
       "isDefault": false,
@@ -86325,7 +86325,7 @@
       "focusCamMove": false,
       "isHideInDesign": false,
       "isForbiddenMoveInDesign": false,
-      "tipsPath": "Item/Furniture/Big/mgbsk",
+      "tipsPath": "Item/Furniture/Picture/Big/1203",
       "bag": 12601230,
       "beStored": true,
       "SkinList": [],

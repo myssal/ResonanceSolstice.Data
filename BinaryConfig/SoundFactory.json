@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "EC2A62453544EFFE9585B2FDC88D5678EC4B7818B1577240BE6E0D3D137B08CD",
+  "hash": "8E1E7ED78D0738403C56DBE16360C1FBDB3DC29CBE28C7BBA188517890A24C44",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408537552494863,
+    "date": 134413104115373816,
     "etc": "factory=SoundFactory"
   },
-  "count": 8416,
+  "count": 8421,
   "records": [
     {
       "id": 30000001,
@@ -94054,6 +94054,72 @@
         },
         {
           "sound": 30008209
+        }
+      ]
+    },
+    {
+      "id": 30008218,
+      "idCN": "语音/原版/Mabel/技能1",
+      "mod": "基础音效",
+      "isInformalData": false,
+      "resUrl": "Sound/CV_Japanese/Mabel/Voice_Mabel_Skill_009",
+      "startTime": 0.0,
+      "endTime": 0.0,
+      "isBindAction": false,
+      "intervalFrame": 1
+    },
+    {
+      "id": 30008219,
+      "idCN": "语音/原版/Mabel/技能2",
+      "mod": "基础音效",
+      "isInformalData": false,
+      "resUrl": "Sound/CV_Japanese/Mabel/Voice_Mabel_Skill_010",
+      "startTime": 0.0,
+      "endTime": 0.0,
+      "isBindAction": false,
+      "intervalFrame": 1
+    },
+    {
+      "id": 30008224,
+      "idCN": "语音/原版/Mabel/技能3",
+      "mod": "基础音效",
+      "isInformalData": false,
+      "resUrl": "Sound/CV_Japanese/Mabel/Voice_Mabel_Skill_011",
+      "startTime": 0.0,
+      "endTime": 0.0,
+      "isBindAction": false,
+      "intervalFrame": 1
+    },
+    {
+      "id": 30008226,
+      "idCN": "语音/原版/Mabel/技能4",
+      "mod": "基础音效",
+      "isInformalData": false,
+      "resUrl": "Sound/CV_Japanese/Mabel/Voice_Mabel_Skill_012",
+      "startTime": 0.0,
+      "endTime": 0.0,
+      "isBindAction": false,
+      "intervalFrame": 1
+    },
+    {
+      "id": 30008228,
+      "idCN": "语音/原版/Mabel/小技能随机",
+      "mod": "随机音效",
+      "isInformalData": false,
+      "resUrl": "",
+      "isBindAction": false,
+      "list": [
+        {
+          "sound": 30008218
+        },
+        {
+          "sound": 30008219
+        },
+        {
+          "sound": 30008224
+        },
+        {
+          "sound": 30008226
         }
       ]
     }

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "564C0C7C45F902A2DCEB1242ED1AA36DC0C63AD5F6E55A5795C213526058C2CA",
+  "hash": "A5735CAC3B72A10230166109896C694CC0C63AD5F6E55A5795C213526058C2CA",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134408537859277170,
+    "date": 134413104510038282,
     "etc": "factory=ControllerFactory"
   },
   "count": 737,
@@ -30831,16 +30831,40 @@
       "targetInvisibleEffectId": -1,
       "effectOffsetX": 0.0,
       "effectOffsetY": 0.0,
-      "actionList": [
+      "actionList": [],
+      "normalAttackCritID": -1,
+      "skillList": [
         {
-          "actionID": 10105460
+          "activeTime": 4.0,
+          "activeFrame": 241,
+          "actionId": 10105460,
+          "rangeSN": -10000
         },
         {
-          "actionID": 10105457
+          "activeTime": 8.0,
+          "activeFrame": 481,
+          "actionId": 10105457,
+          "rangeSN": -10000
+        },
+        {
+          "activeTime": 12.0,
+          "activeFrame": 721,
+          "actionId": 10105458,
+          "rangeSN": -10000
+        },
+        {
+          "activeTime": 22.0,
+          "activeFrame": 1321,
+          "actionId": 10105465,
+          "rangeSN": -10000
+        },
+        {
+          "activeTime": 32.0,
+          "activeFrame": 1921,
+          "actionId": 10105459,
+          "rangeSN": -10000
         }
       ],
-      "normalAttackCritID": -1,
-      "skillList": [],
       "isInvisibleBeforeShowUp": false,
       "showupSkillList": [],
       "skillLoopDelayFrame": 0,
@@ -30912,6 +30936,12 @@
         },
         {
           "actionID": 10105481
+        },
+        {
+          "actionID": 10105533
+        },
+        {
+          "actionID": 10105534
         }
       ],
       "enemySkillList": [],
@@ -30951,6 +30981,12 @@
         },
         {
           "actionID": 10105493
+        },
+        {
+          "actionID": 10105535
+        },
+        {
+          "actionID": 10105536
         }
       ],
       "enemySkillList": [],
@@ -30990,6 +31026,12 @@
         },
         {
           "actionID": 10105487
+        },
+        {
+          "actionID": 10105537
+        },
+        {
+          "actionID": 10105538
         }
       ],
       "enemySkillList": [],

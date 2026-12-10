@@ -169,6 +169,7 @@ local Luabehaviour = {
     DataModel.UpdateScaleSlider()
   end,
   ondestroy = function()
+    DataModel.detailPrefab = nil
   end,
   enable = function()
   end,

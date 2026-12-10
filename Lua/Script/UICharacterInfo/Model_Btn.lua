@@ -163,6 +163,9 @@ function BtnController.GetPortraitPos(isSpine2)
 end
 
 function BtnController.GetSpinePortraitPos(isSpine2)
+  if DataModel.detailPrefab then
+    return DataModel.detailPrefab.restX
+  end
   local viewId = SkinPoseHelper.GetViewId(DataModel.RoleData.current_skin[1], DataModel.RoleData.current_skin[2])
   local portrailData = PlayerData:GetFactoryData(viewId, "UnitViewFactory")
   local pos = Vector3(-275 + portrailData.spineX, -1200 + portrailData.spineY, 0)
