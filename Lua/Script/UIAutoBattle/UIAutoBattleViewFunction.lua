@@ -222,7 +222,7 @@ local function TryAddDiscardBtn(curData)
   return isChange
 end
 
-local function TryCorrrectData(data)
+local function RestoreConfigRoleList(data)
   if data.roleList == nil then
     data.roleList = {
       -1,
@@ -257,10 +257,6 @@ local function TryCorrrectData(data)
       data.header = data.roleList[1]
     end
   end
-  RemoveNoCACard(data)
-  DataModel:CheckDirtyCard(data, data.roleList)
-  DataModel:CheckCardList(data, data.roleList)
-  DataModel:CheckEquipCard(data, data.roleList)
 end
 
 local function SelectSettingMode(mode, isInit)
@@ -364,9 +360,18 @@ local function RefreshAll()
   View.self:PlayAnimOnce("AutoBattle_In")
 end
 
+local function ShowMissingRoles(roleIds)
+  local names = {}
+  for i = 1, #roleIds do
+    local roleCA = PlayerData:GetFactoryData(roleIds[i], "UnitFactory")
+    names[i] = roleCA and roleCA.name or tostring(roleIds[i])
+  end
+  local message = string.format(GetText(80608565), table.concat(names, GetText(80608608)))
+  CommonTips.OnPrompt(message, "80600068", "80600067")
+end
+
 local function TryLoadDataByConfig(data, noPrompt)
-  TryCorrrectData(data)
-  local isSameRole = true
+  RestoreConfigRoleList(data)
   local rt = 1
   local roleListMap = {}
   for i = 1, #DataModel.roleList do
@@ -374,21 +379,30 @@ local function TryLoadDataByConfig(data, noPrompt)
       roleListMap[DataModel.roleList[i]] = 1
     end
   end
-  local iRoleListMap = {}
+  local importRoles = {}
+  local missingFromTeam = {}
   for i = 1, #data.roleList do
-    if data.roleList[i] ~= -1 then
-      iRoleListMap[data.roleList[i]] = 1
-    end
-  end
-  if table.count(roleListMap) ~= table.count(iRoleListMap) then
-    isSameRole = false
-  else
-    for k, v in pairs(iRoleListMap) do
-      if roleListMap[k] == nil then
-        isSameRole = false
+    local roleId = data.roleList[i]
+    if roleId ~= -1 and not importRoles[roleId] then
+      importRoles[roleId] = true
+      if not roleListMap[roleId] then
+        missingFromTeam[#missingFromTeam + 1] = roleId
       end
     end
   end
+  local isSameRole = #missingFromTeam == 0 and table.count(roleListMap) == table.count(importRoles)
+  if DataModel.teamKey == "RandomBattle" and not isSameRole then
+    if 0 < #missingFromTeam then
+      ShowMissingRoles(missingFromTeam)
+    else
+      CommonTips.OpenTips(GetText(80608784))
+    end
+    return
+  end
+  RemoveNoCACard(data)
+  DataModel:CheckDirtyCard(data, data.roleList)
+  DataModel:CheckCardList(data, data.roleList)
+  DataModel:CheckEquipCard(data, data.roleList)
   local notHaveRoles = {}
   if isSameRole then
     if data.header ~= DataModel.header and (data.header ~= nil or DataModel.header ~= -1) then
@@ -704,15 +718,7 @@ local function TryLoadDataByConfig(data, noPrompt)
     if DataModel.isInBattle == true then
       CommonTips.OpenTips(GetText(80608784))
     else
-      local notHaveRolesStr = ""
-      for i = 1, #notHaveRoles do
-        local roleCA = PlayerData:GetFactoryData(notHaveRoles[i])
-        if notHaveRolesStr ~= "" then
-          notHaveRolesStr = notHaveRolesStr .. GetText(80608608)
-        end
-        notHaveRolesStr = notHaveRolesStr .. roleCA.name
-      end
-      CommonTips.OnPrompt(string.format(GetText(80608565), notHaveRolesStr), "80600068", "80600067")
+      ShowMissingRoles(notHaveRoles)
     end
   end
   return rt

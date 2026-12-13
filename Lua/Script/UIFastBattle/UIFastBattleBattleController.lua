@@ -303,6 +303,7 @@ function Controller.TryBattle(isAutoBattle)
       numText = 80607079
     }
     local extraParam = {
+      stationId = DataModel.StationId,
       openType = 2,
       curSelectIndex = MainDataModel.curSelectIndex,
       isMainActivityIn = false,

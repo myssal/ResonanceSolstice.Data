@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "EF39A4190B397157BA41FA09CEDD0724B9F921B71C486D36C6A4406AD227F41B",
+  "hash": "AFFEB73C85C7EB9546720F6BA4FFD481B9F921B71C486D36C6A4406AD227F41B",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134413104166431370,
+    "date": 134416333937589004,
     "etc": "factory=ListFactory"
   },
   "count": 9227,
@@ -746344,7 +746344,7 @@
         },
         {
           "skillName": "Reinforcement",
-          "skillText": "开局触发，使我方全体【躁动】，持续20秒。同时使自身受到的伤害降低30%"
+          "skillText": "Triggered at the start of battle, apply [Restless] to all allies for 20 seconds and reduce self taken DMG by 30%."
         }
       ]
     },
@@ -746394,11 +746394,11 @@
         },
         {
           "skillName": "Reinforcement",
-          "skillText": "开局触发，使我方全体【躁动】，持续20秒。同时使自身受到的伤害降低30%"
+          "skillText": "Triggered at the start of battle, apply [Restless] to all allies for 20 seconds and reduce self taken DMG by 30%."
         },
         {
           "skillName": "Reinforcement",
-          "skillText": "开局后每50秒触发1次，使我方全体【躁动】，同时驱散我方全体的攻击力提升效果，"
+          "skillText": "Triggered once every 50 seconds after the battle starts, apply [Restless] on all allies and dispel all ATK Buffs of all allies."
         }
       ]
     },

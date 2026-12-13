@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-12-10 01:19:36
+#this file was auto generated in 2026-12-13 02:02:38
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -1157,6 +1157,7 @@ ui/activity/activityrecharge/02/txt_title
 ui/activity/activitysignbattle/images_chelsea/activitysignbattlelevel_logo
 ui/activity/activitysignbattle/images_chelsea/translateenuiactivityactivitysignbattleimages_chelseaatlas
 ui/activity/activitysignbattle/images_chenshuxian/activitysignbattlelevel_logo
+ui/activity/activitysignbattle/images_chenshuxian/translateenuiactivityactivitysignbattleimages_chenshuxianatlas
 ui/activity/activitysignbattle/images_chloe/activitysignbattlelevel_btn_start
 ui/activity/activitysignbattle/images_chloe/translateenuiactivityactivitysignbattleimages_chloeatlas
 ui/activity/activitysignbattle/images_dramisskin/activitysignbattlelevel_logo_1

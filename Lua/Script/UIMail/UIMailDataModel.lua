@@ -61,6 +61,21 @@ function DataModel:CloseMailInfo()
   View.Group_MailInfo_Normal.self:SetActive(false)
 end
 
+function DataModel:BuildMailData(key)
+  local mail = PlayerData.ServerData.mails[key]
+  if not mail then
+    return nil
+  end
+  local isConfigMail = string.sub(key, 1, 3) == "808"
+  local data = Clone(mail)
+  if isConfigMail or data.reward then
+    data.reward = PlayerData:SetNoShowRewardList(data.reward)
+  end
+  data.now_time = math.max(0, (data.deadline or 0) - PlayerData.ServerData.server_now)
+  data.recv = data.recv or 1
+  return data, isConfigMail
+end
+
 function DataModel:RefreshData(index)
   if index then
     DataModel.ChooseIndex = index
@@ -74,22 +89,13 @@ function DataModel:RefreshData(index)
   local count_n = 1
   local count_i = 1
   for k, v in pairs(PlayerData.ServerData.mails) do
-    local front = tonumber(string.sub(k, 1, 3))
-    if front == 808 then
-      v.read = tonumber(v.read)
-      DataModel.NomalMails[count_n] = Clone(v)
-      DataModel.NomalMails[count_n].reward = PlayerData:SetNoShowRewardList(DataModel.NomalMails[count_n].reward)
-      local now_time = (v.deadline or 0) - PlayerData.ServerData.server_now
-      if now_time < 0 then
-        now_time = 0
-      end
-      DataModel.NomalMails[count_n].now_time = now_time
-      if v.recv == nil then
-        DataModel.NomalMails[count_n].recv = 1
-      end
-      if v.read and v.read ~= 0 and v.recv and v.recv ~= 0 then
-        DataModel.CanDelete_Nomal = DataModel.CanDelete_Nomal + 1
-      end
+    v.read = tonumber(v.read)
+    local mail, isConfigMail = self:BuildMailData(k)
+    DataModel.NomalMails[count_n] = mail
+    if v.read and v.read ~= 0 and v.recv and v.recv ~= 0 then
+      DataModel.CanDelete_Nomal = DataModel.CanDelete_Nomal + 1
+    end
+    if isConfigMail then
       if v.recv and v.recv == 0 and v.reward then
         DataModel.CanReceive_Nomal = DataModel.CanReceive_Nomal + 1
       end
@@ -99,19 +105,6 @@ function DataModel:RefreshData(index)
         v.isSpecial = true
       end
     else
-      v.read = tonumber(v.read)
-      DataModel.NomalMails[count_n] = v
-      local now_time = (v.deadline or 0) - PlayerData.ServerData.server_now
-      if now_time < 0 then
-        now_time = 0
-      end
-      DataModel.NomalMails[count_n].now_time = now_time
-      if v.recv == nil then
-        DataModel.NomalMails[count_n].recv = 1
-      end
-      if v.read and v.read ~= 0 and v.recv and v.recv ~= 0 then
-        DataModel.CanDelete_Nomal = DataModel.CanDelete_Nomal + 1
-      end
       if v.recv and v.recv == 0 then
         DataModel.CanReceive_Nomal = DataModel.CanReceive_Nomal + 1
       end

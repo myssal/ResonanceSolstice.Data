@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-12-10 01:19:36
+#this file was auto generated in 2026-12-13 02:02:38
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -1727,6 +1727,7 @@ ui/bp_quest/season9/tittle
 ui/bp_quest/season9/translatetwuibp_questseason9atlas
 ui/bp_quest/season_alice/store_big_battlepass
 ui/bp_quest/season_alice/tittle
+ui/bp_quest/season_alice/translatetwuibp_questseason_aliceatlas
 ui/bp_quest/season_ikara/store_big_battlepassikara
 ui/bp_quest/season_ikara/tittle
 ui/bp_quest/season_ikara/translatetwuibp_questseason_ikaraatlas

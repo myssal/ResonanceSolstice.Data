@@ -1377,6 +1377,13 @@ local function CloseNewAwake()
   View.Group_AwakeCheck.self:SetActive(false)
 end
 
+local function GetSpineSwipeTarget()
+  if DataModel.detailPrefab then
+    return View.Group_Middle.Drag_Spine
+  end
+  return View.Group_Middle.SpineAnimation_Character
+end
+
 local ViewFunction = {
   CharacterInfo_Group_TopRight_Btn_TabInfo_Click = function(btn, str)
     changeTab(1)
@@ -1605,7 +1612,7 @@ local ViewFunction = {
         show = View.Group_Middle.SpineSecondMode_Character
         detail = View.Group_Middle.SpineSecondMode_Character
       elseif isSpine then
-        show = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_Middle.SpineAnimation_Character
+        show = GetSpineSwipeTarget()
         detail = View.Group_Middle.SpineAnimation_Character
       else
         show = View.Group_Middle.Group_Character.Img_Character
@@ -1660,7 +1667,7 @@ local ViewFunction = {
       show = View.Group_Middle.SpineSecondMode_Character
       detail = View.Group_Middle.SpineSecondMode_Character
     elseif isSpine then
-      show = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_Middle.SpineAnimation_Character
+      show = GetSpineSwipeTarget()
       detail = View.Group_Middle.SpineAnimation_Character
     else
       show = View.Group_Middle.Group_Character.Img_Character
@@ -1679,7 +1686,9 @@ local ViewFunction = {
     DataModel.DragOverViewPosX = viewPosX + (dragPosX - DataModel.BeginDragPosX) * CharacterDragSetting.DragViewRatio
     local limit = Screen.width / 200
     local offset = math.abs(DataModel.DragOverPosX - posX)
-    show:SetAnchoredPositionX(DataModel.DragOverPosX)
+    if not DataModel.detailPrefab then
+      show:SetAnchoredPositionX(DataModel.DragOverPosX)
+    end
     if isVideo then
       local rawImg = detail:GetRawImg()
       rawImg.color = Color(1, 1, 1, 1 - offset / Screen.width * 4)
@@ -1738,7 +1747,7 @@ local ViewFunction = {
         elseif isSpine2 then
           show = View.Group_Middle.SpineSecondMode_Character
         elseif isSpine then
-          show = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_Middle.SpineAnimation_Character
+          show = GetSpineSwipeTarget()
         else
           show = View.Group_Middle.Group_Character.Img_Character
           posX = BtnController.GetPortraitPos(isSpine2)

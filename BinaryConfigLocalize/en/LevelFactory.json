@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "3CBCC2956B63FF5CB2723A15732A6BCBEDCBFC69A82AED2DEDE7B4DC0CFB71A1",
+  "hash": "28418EB007C9F388278D9D1490694E78BF9A79BAD5547380D60E533DA4DA0492",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134413104518673822,
+    "date": 134416334225628143,
     "etc": "factory=LevelFactory"
   },
   "count": 3682,
@@ -629188,7 +629188,7 @@
       "isUseScript": false,
       "isUseLevelRole": false,
       "isAlwaysWin": false,
-      "timeLimit": 7200,
+      "timeLimit": 0,
       "paragraphId": -1,
       "levelBuffList": [],
       "mvpType": "CoreCount",
@@ -629196,7 +629196,7 @@
       "defaultAutoCode": -1,
       "canChangeCaptain": false,
       "isUploadRankCount": false,
-      "rankType": "signBattleBuffTwentyOne",
+      "rankType": "signBattleGold",
       "isCanHelp": false,
       "isSkipWin": false,
       "activityId": -1,
@@ -629220,7 +629220,7 @@
       "questList": [],
       "isShowEnemySkill": true,
       "saleLevelType": "SignBattle",
-      "levelCoreId": 85300028,
+      "levelCoreId": -1,
       "levelBgType": "Normal",
       "levelStar": "ThreeStar",
       "reputation": 0,
@@ -629254,7 +629254,7 @@
       "levelIcon": "",
       "iconName": "",
       "isPlotLimited": false,
-      "isForbidStopTimeLua": true,
+      "isForbidStopTimeLua": false,
       "islandBossProtect": 0.0
     },
     {

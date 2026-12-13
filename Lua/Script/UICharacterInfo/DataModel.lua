@@ -220,7 +220,7 @@ function DataModel.LoadSpineBg(viewId)
     DataModel.offsetX = viewCfg.SpineBGX and viewCfg.SpineBGX or 0
     DataModel.offsetY = viewCfg.SpineBGY and viewCfg.SpineBGY or 0
     local x
-    if DataModel.DragOverPosX and DataModel.DragOverPosX ~= 0 then
+    if not DataModel.detailPrefab and DataModel.DragOverPosX and DataModel.DragOverPosX ~= 0 then
       x = 0 < DataModel.DragOverPosX and -Screen.width or Screen.width
     else
       local portrait = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_Middle.SpineAnimation_Character

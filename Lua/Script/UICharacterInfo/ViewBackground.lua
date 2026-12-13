@@ -26,7 +26,7 @@ local module = {
     local live2D = PlayerData:GetPlayerPrefs("int", DataModel.RoleId .. "live2d")
     DataModel.live2D = live2D
     local isSpine2 = false
-    DataModel.detailPrefab = SkinPoseHelper.SetDetailPrefab(View.Group_Middle.SpineAnimation_Character, live2D == 0 and prefabUrl or nil, portrailData, View.self)
+    DataModel.detailPrefab = SkinPoseHelper.SetDetailPrefab(View.Group_Middle.SpineAnimation_Character, live2D == 0 and prefabUrl or nil, portrailData, View.self, -10)
     local isVideo = not DataModel.detailPrefab and portrailData.videoSpine and live2D == 0 and portrailData.videoPath ~= ""
     if DataModel.detailPrefab then
       isSpine2 = secondPose

@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-12-10 01:19:36
+#this file was auto generated in 2026-12-13 02:02:38
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -375,6 +375,13 @@ item/collectioncard/blacktea/small/mole
 item/collectioncard/blacktea/small/nobelknight
 item/collectioncard/blacktea/small/translatekritemcollectioncardblackteasmallatlas
 item/collectioncard/blacktea/small/youqian
+item/collectioncard/bs/big/01
+item/collectioncard/bs/big/02
+item/collectioncard/bs/big/03
+item/collectioncard/bs/big/04
+item/collectioncard/bs/big/05
+item/collectioncard/bs/big/06
+item/collectioncard/bs/big/07
 item/collectioncard/bullettrain/big/chaser
 item/collectioncard/bullettrain/big/groove
 item/collectioncard/bullettrain/big/knight
@@ -1506,6 +1513,18 @@ ui/activity/blacktea/main/translatekruiactivityblackteamainatlas
 ui/activity/blacktea/stage/icon_all
 ui/activity/blacktea/stage/icon_individual
 ui/activity/blacktea/stage/translatekruiactivityblackteastageatlas
+ui/activity/bs/activity/alicelevel
+ui/activity/bs/activity/cardpack
+ui/activity/bs/activity/gaonan
+ui/activity/bs/activity/jiandna
+ui/activity/bs/activity/lockedlevel
+ui/activity/bs/activity/logo
+ui/activity/bs/activity/mission
+ui/activity/bs/activity/rank
+ui/activity/bs/activity/redhoodlevel
+ui/activity/bs/activity/store
+ui/activity/bs/mission/logo
+ui/activity/bs/store/logo
 ui/activity/bullettrain/main/logo
 ui/activity/bullettrain/main/translatekruiactivitybullettrainmainatlas
 ui/activity/bullettrain/mission/mission_logo
@@ -1733,6 +1752,8 @@ ui/bp_quest/season32/tittle
 ui/bp_quest/season32/translatekruibp_questseason32atlas
 ui/bp_quest/season9/tittle
 ui/bp_quest/season9/translatekruibp_questseason9atlas
+ui/bp_quest/season_redhood/store_big_battlepass
+ui/bp_quest/season_redhood/tittle
 ui/bp_quest/season_shana/tittle
 ui/bp_quest/season_shana/translatekruibp_questseason_shanaatlas
 ui/buildlevel/icon_complete
@@ -1740,6 +1761,7 @@ ui/buildlevel/translatekruibuildlevelatlas
 ui/collectioncard/images/blacktea/cover
 ui/collectioncard/images/blacktea/decoration
 ui/collectioncard/images/blacktea/translatekruicollectioncardimagesblackteaatlas
+ui/collectioncard/images/bs/decoration
 ui/collectioncard/images/bullettrain/decoration
 ui/collectioncard/images/bullettrain/translatekruicollectioncardimagesbullettrainatlas
 ui/collectioncard/images/child/decoration
@@ -2274,5 +2296,6 @@ v2/video/cv_japanese/signbattle/pv_chloe
 v2/video/cv_japanese/signbattle/pv_helena
 v2/video/cv_japanese/signbattle/pv_shana
 v2/video/cv_japanese/signbattle/pv_tistar
+v2/video/cv_japanese/signbattle/bs/bs
 v2/video/cv_japanese/signbattle/lanque/pv_lanque
 v2/video/cv_japanese/signbattle/pv_chenshuxian/pv_chenshuxian

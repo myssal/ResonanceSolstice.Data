@@ -42,7 +42,8 @@ function Controller:SetActiveBtnShare(a)
 end
 
 function Controller:TrySetActiveSliderScale(a)
-  if self:IsSpine2() then
+  local DataModel = require("UISkinPreview/UISkinPreviewDataModel")
+  if self:IsSpine2() or DataModel.detailPrefab then
     return
   end
   self:SetActiveSliderScale(a)

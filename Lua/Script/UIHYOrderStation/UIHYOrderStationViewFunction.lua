@@ -7,6 +7,7 @@ local CommonItem = require("Common/BtnItem")
 local ViewFunction = {
   HYOrderStation_Group_CommonTopLeft_Btn_Return_Click = function(btn, str)
     if DataModel.curMenuTab ~= DataModel.MenuTab.None then
+      Controller.RefreshStationAppearance()
       Controller.RefreshMainPanel()
       View.self:PlayAnim("Back")
       DataModel.curMenuTab = DataModel.MenuTab.None

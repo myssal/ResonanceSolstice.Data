@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "6D5EEFC5F6E361D4D20FE4260FECBAFAEED6A7426CB02E03BD61A53F1E55BD78",
+  "hash": "380E511858848A345D68B625492A187DEED6A7426CB02E03BD61A53F1E55BD78",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134413104630606104,
+    "date": 134416334317367663,
     "etc": "factory=LevelRoleFactory"
   },
   "count": 576,
@@ -24616,9 +24616,9 @@
       "skill3Lv": 1,
       "resonanceLv": 5,
       "awakeLv": 5,
-      "equip1Id": 11800009,
+      "equip1Id": 11800240,
       "equip1Lv": 60,
-      "e1s1Id": 12301143,
+      "e1s1Id": 12300944,
       "e1s1NumSN": 0,
       "e1s2Id": 12300799,
       "e1s2NumSN": 1000,

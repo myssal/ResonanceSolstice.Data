@@ -819,12 +819,12 @@ function DataModel.GetTagTimeIsActive(key, activityId)
     end
   elseif activeCA.mod == "\231\153\187\229\189\149\232\167\163\233\148\129\230\140\145\230\136\152" then
     local SignBattleLevelDataModel = require("UIActivitySignBattleLevel/UIActivitySignBattleLevelDataModel")
-    if SignBattleLevelDataModel.signBattleData[tostring(activeCA.id)] then
-      local end_ts = SignBattleLevelDataModel.signBattleData[tostring(activeCA.id)].end_ts
-      local end_time = os.time(TimeUtil:GetNewTimeTable(end_ts))
-      if SignBattleLevelDataModel.signBattleData[tostring(activeCA.id)].unlock_level_max_index and end_time >= TimeUtil:GetServerTimeStamp() then
-        isActive = true
-      end
+    local signBattleData = SignBattleLevelDataModel.signBattleData
+    local activityData = signBattleData and signBattleData[tostring(activeCA.id)]
+    if activityData and activityData.unlock_level_max_index then
+      local endTime = TimeUtil:TimeStamp(activityData.end_ts)
+      local serverTime = TimeUtil:GetServerTimeStamp()
+      isActive = endTime ~= -1 and endTime >= serverTime
     end
   elseif activeCA.isTriggerTime and (not PlayerData:GetActivityAct(activeCA.id) or not activeCA.isJoin) then
     local startTime = TimeUtil:GetFutureTimeBySomeTimeStamp(0, 5, DataModel.GetPlayerFirstLoginTime() + activeCA.putTime * 86400)

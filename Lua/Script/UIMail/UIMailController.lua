@@ -37,7 +37,7 @@ function UIMailController:OnMailEvent()
   local data = DataModel.OpenData
   Net:SendProto("mail.accredit", function(json)
     CommonTips.OpenTips(80602513)
-    DataModel.OpenData = PlayerData.ServerData.mails[tostring(data.id)]
+    DataModel.OpenData = DataModel:BuildMailData(tostring(data.id)) or data
     if not data.reward then
       View.Group_MailInfo_Normal.Btn_Receive.self:SetActive(false)
     end

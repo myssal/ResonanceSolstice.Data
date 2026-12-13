@@ -2798,6 +2798,20 @@ local function RefreshStamp(id, num)
   end
 end
 
+local function IsConcealedItem(id)
+  if ConcealList == nil then
+    ConcealList = {}
+    local config = PlayerData:GetFactoryData(99900001, "ConfigFactory")
+    for _, item in pairs(config.defaultConcealList) do
+      local itemId = tonumber(item.id)
+      if itemId then
+        ConcealList[itemId] = true
+      end
+    end
+  end
+  return ConcealList[tonumber(id)] == true
+end
+
 local function RefreshRewardSever(list, add, protocolName)
   local gotWord = false
   for k, v in pairs(add) do
@@ -2911,14 +2925,7 @@ local function RefreshRewardSever(list, add, protocolName)
         PlayerData.AddUserMonopolyExp(v.num)
       end
     end
-    if ConcealList == nil then
-      ConcealList = {}
-      local d_list = PlayerData:GetFactoryData(99900001).defaultConcealList
-      for k, v in pairs(d_list) do
-        ConcealList[tostring(v.id)] = true
-      end
-    end
-    if ConcealList[k] == true then
+    if IsConcealedItem(k) then
       PlayerData.CurrentBattleId = nil
       PlayerData.CurrentMultiBattleIds = {}
     end
@@ -7131,18 +7138,8 @@ end
 
 function PlayerData:SetNoShowRewardList(list)
   local row = {}
-  if list == nil or table.count(list) == 0 then
-    return row
-  end
-  if ConcealList == nil then
-    ConcealList = {}
-    local d_list = PlayerData:GetFactoryData(99900001).defaultConcealList
-    for k, v in pairs(d_list) do
-      ConcealList[tostring(v.id)] = true
-    end
-  end
-  for k, v in pairs(list) do
-    if ConcealList[v.id] == nil then
+  for _, v in pairs(list or {}) do
+    if not IsConcealedItem(v.id) then
       table.insert(row, v)
     end
   end

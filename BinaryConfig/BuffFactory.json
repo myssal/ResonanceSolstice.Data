@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "0FACE92C8BFD6D584EB3277489E048D97112431304F277B5D4B9CC384D7C2B91",
+  "hash": "F4C961559DA98F1BBC5118C888EEA1C89C861D07EC405EFABF2A39D7A4E2927E",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134413104358181765,
+    "date": 134416334093778558,
     "etc": "factory=BuffFactory"
   },
   "count": 32420,
@@ -997365,7 +997365,7 @@
       "level": 1,
       "levelMax": 1,
       "summonId": 10001596,
-      "buffId": 10433106
+      "buffId": 10432941
     },
     {
       "id": 10432944,
@@ -999080,8 +999080,8 @@
     },
     {
       "id": 10433025,
-      "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/血之针/梅贝尔受伤监听",
-      "mod": "额外附加buff-指定伤害buff",
+      "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/血之针/湖栖神施加的常驻反伤",
+      "mod": "反伤",
       "isInformalData": false,
       "cantBeDispelled": true,
       "bForever": true,
@@ -999090,13 +999090,8 @@
       "overlayTimeType": "NotChange",
       "level": 1,
       "levelMax": 1,
-      "onlyToSelf": true,
-      "isDamageTrigger": true,
-      "excuteBeforeDamage": 2,
-      "toDamageSource": true,
-      "snapshotSource": 2,
-      "isRefreshSnapshot": true,
-      "buffId": 10433327
+      "buff": 10433327,
+      "customTag": "MabelBloodNeedleIncoming"
     },
     {
       "id": 10433026,
@@ -1000366,9 +1000361,14 @@
           "targetType": "Target"
         },
         {
+          "buffId": 10433376,
+          "targetType": "Target"
+        },
+        {
           "buffId": 10433096,
           "targetType": "Target"
         },
+        {},
         {},
         {
           "buffId": 10432912,
@@ -1000553,16 +1000553,12 @@
     },
     {
       "id": 10433106,
-      "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/召唤/湖栖神初始化",
-      "mod": "BUFF树",
+      "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/血之针/清除梅贝尔的常驻反伤",
+      "mod": "驱散对应buff",
       "isInformalData": false,
-      "treeRoot": [
-        {
-          "buffId": 10432941,
-          "targetType": "Target"
-        },
-        {}
-      ]
+      "targetBuffId": 10433025,
+      "dispelTime": 1,
+      "isTriggerDispelEffect": false
     },
     {
       "id": 10433107,
@@ -1006347,20 +1006343,16 @@
     },
     {
       "id": 10433321,
-      "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/血之针/受击者本帧标记",
-      "mod": "持续效果",
+      "idCN": "BUFF/00我方/05五星/梅贝尔/使魔/血之针/判断梅贝尔尚无常驻反伤",
+      "mod": "判断层级",
       "isInformalData": false,
-      "cantBeDispelled": true,
-      "bForever": false,
-      "durationFrame": 1,
-      "overlayType": "NotChange",
-      "overlayTimeType": "Reset",
-      "level": 1,
-      "levelMax": 1
+      "judgeBuffId": 10433025,
+      "judgeType": "Equal",
+      "judgeLevel": 0
     },
     {
       "id": 10433322,
-      "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/血之针/记录受击前生命并标记",
+      "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/血之针/记录受击前生命并补挂常驻反伤",
       "mod": "BUFF树",
       "isInformalData": false,
       "treeRoot": [
@@ -1006376,6 +1006368,11 @@
           "buffId": 10433321,
           "targetType": "Target"
         },
+        {
+          "buffId": 10433025,
+          "targetType": "Target"
+        },
+        {},
         {},
         {},
         {}
@@ -1006412,7 +1006409,7 @@
       "condition": "All",
       "radius_SN": 240000,
       "targetCount": 1,
-      "filterBuffFO": 10433321,
+      "filterBuffFO": 10433025,
       "filterBuffJudgeType": "Greater",
       "filterBuffLevel": 0,
       "isForceSearch": true,
@@ -1006459,6 +1006456,10 @@
           "targetType": "Target"
         },
         {
+          "buffId": 10431772,
+          "targetType": "Owner"
+        },
+        {
           "buffId": 10433408,
           "targetType": "Target"
         },
@@ -1006471,12 +1006472,13 @@
         {},
         {},
         {},
+        {},
         {}
       ]
     },
     {
       "id": 10433328,
-      "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/血之针/从召唤动作初始化受伤监听",
+      "idCN": "快乐BUFF树/00我方/05五星/梅贝尔/使魔/血之针/召唤时初始化受击监听并清除旧反伤",
       "mod": "BUFF树",
       "isInformalData": false,
       "treeRoot": [
@@ -1006493,8 +1006495,8 @@
           "targetType": "Target"
         },
         {
-          "buffId": 10433025,
-          "targetType": "Target"
+          "buffId": 10433106,
+          "targetType": "Owner"
         },
         {},
         {},
@@ -1010217,15 +1010219,41 @@
       "idCN": "BUFF/00我方/05五星/梅贝尔/A-0/动作期间不转向",
       "mod": "禁止转向",
       "isInformalData": false,
+      "battleTagIdList": [],
+      "typeTagList": [],
+      "baseEffect": "OtherEffect",
+      "isNotChangePos": false,
       "isBindAction": true,
       "isDispelFightEnd": true,
-      "baseEffect": "OtherEffect",
-      "cantBeDispelled": true,
-      "bForever": true,
+      "isNotRecordDamageAsCard": false,
+      "iconUrl": "",
+      "cantBeDispelled": false,
+      "bForever": false,
+      "durationFrame": 1,
+      "sourceBase": "FixedValue",
+      "customDataTagBase": "",
+      "buffTypeFO": -1,
       "overlayType": "NotChange",
+      "sourceList": [],
       "overlayTimeType": "NotChange",
       "level": 1,
-      "levelMax": 1
+      "levelTag": "",
+      "levelMax": 1,
+      "levelMaxTag": "",
+      "maxLevelBuffId": -1,
+      "isSameAttribute": false,
+      "attributeChangeList": [],
+      "baseValue_SN": 10000,
+      "baseRateTag": "",
+      "timeUpEffectList": [],
+      "dispelEffectList": [],
+      "appearEffectList": [],
+      "buffEffectByLevel": [],
+      "disappearEffectList": [],
+      "bDamageWithLevel": false,
+      "bShowLevel": false,
+      "showLevelInfoId": -1,
+      "sound": -1
     },
     {
       "id": 10433501,

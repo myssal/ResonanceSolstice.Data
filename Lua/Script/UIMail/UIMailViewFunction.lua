@@ -4,7 +4,7 @@ local CommonItem = require("Common/BtnItem")
 local Controller = require("UIMail/UIMailController")
 
 local function ShowOnlyMail(data, element)
-  if data.reward then
+  if data.reward and data.reward[1] then
     element.Group_Item.self:SetActive(true)
     element.Img_Null:SetActive(false)
     CommonItem:SetItem(element.Group_Item, data.reward[1])
@@ -56,7 +56,7 @@ local function OpenMailDetail(data)
     View.Group_MailInfo_Normal.self:SetActive(true)
     Group_MailInfo_Normal = View.Group_MailInfo_Normal
     Group_MailInfo_Normal.ScrollGrid_Rewards.self:SetActive(false)
-    if data.reward then
+    if data.reward and data.reward[1] then
       Group_MailInfo_Normal.ScrollGrid_Rewards.self:SetActive(true)
       Group_MailInfo_Normal.ScrollGrid_Rewards.grid.self:SetDataCount(table.count(data.reward))
       Group_MailInfo_Normal.ScrollGrid_Rewards.grid.self:RefreshAllElement()
@@ -90,8 +90,8 @@ local function OpenMailDetail(data)
     if GameSetting.isNonBreakingSpaceUsed ~= nil then
       GameSetting.isNonBreakingSpaceUsed = isNonBreakingSpaceUsed
     end
-  else
-    CommonTips.OpenPreRewardDetailTips(DataModel.OpenData.reward[1].id, DataModel.OpenData)
+  elseif data.reward and data.reward[1] then
+    CommonTips.OpenPreRewardDetailTips(data.reward[1].id, data)
   end
 end
 

@@ -21,6 +21,7 @@ local DataModel = {
   SkinPreviewChooseIndex = nil,
   CurrentRoleData = nil,
   PosterGirlChangeSpine = nil,
+  canAdjustPosition = {},
   PosterGirlAnimState = {},
   activeBtnList = {},
   NeedSerializeOnGetwayJump = nil
@@ -218,6 +219,7 @@ end
 function DataModel:Init()
   DataModel.curSelectTab = nil
   DataModel.PosterGirlChangeSpine = false
+  DataModel.canAdjustPosition = {}
   DataModel.PosterGirlAnimState = {}
   DataModel.activeBtnList = {}
   DataModel.InitTab()

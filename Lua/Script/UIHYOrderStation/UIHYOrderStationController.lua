@@ -7,7 +7,15 @@ local WeekOrderData = require("UIHYOrderStation/PrisonHyWeekOrderData")
 local CommonBtn = require("Common/BtnItem")
 local Controller = {}
 
+function Controller.RefreshStationAppearance()
+  local buildCA = HyOrderStationData.buildCA
+  View.Img_BG:SetSprite(buildCA.bgPath)
+  NPCDialog.SetNPC(View.Group_NPC, buildCA.npcId)
+  Controller.NpcTalk()
+end
+
 function Controller.RefreshOnShow()
+  Controller.RefreshStationAppearance()
   if HyOrderStationData.curMenuTab == HyOrderStationData.MenuTab.Order then
     OrderData.InitData()
     OrderData.SortOrderList()
@@ -28,11 +36,7 @@ function Controller.RefreshMainPanel()
   View.Group_Quest:SetActive(false)
   View.Group_WeekOrder:SetActive(false)
   View.Group_Exchange:SetActive(false)
-  local buildCA = HyOrderStationData.buildCA
-  NPCDialog.SetNPC(View.Group_NPC, buildCA.npcId)
   HomeCommon.SetReputationElement(View.Group_Reputation, HyOrderStationData.StationId)
-  Controller.NpcTalk()
-  View.Img_BG:SetSprite(buildCA.bgPath)
   View.Group_Main.Btn_Order.Img_RedPoint:SetActive(OrderData.GetRedPoint())
   local stationCA = PlayerData:GetFactoryData(HyOrderStationData.StationId, "HomeStationFactory")
   View.Group_Main.Group_NpcInfo.Group_Station.Txt_Station:SetText(stationCA.name)

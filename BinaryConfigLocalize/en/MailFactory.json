@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "00911A8419AE4E1640F0ECD289C84DC21621D6871089E2CAD0530D3364E36CB5",
+  "hash": "46B21EDDA90B557B592899BA505A1B49ED90E3C6688BAF0A85240981DFE02F89",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134413104885912272,
+    "date": 134416334525319000,
     "etc": "factory=MailFactory"
   },
-  "count": 611,
+  "count": 614,
   "records": [
     {
       "id": 80800002,
@@ -13916,6 +13916,72 @@
       "questId": -1,
       "startTime": "2023-01-01 00:00:00",
       "endTime": "2026-12-11 00:00:00"
+    },
+    {
+      "id": 80801260,
+      "idCN": "更新补偿/2025/tw12.10补偿",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "Update compensation August 21",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 5
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2021-01-01 00:00:00",
+      "endTime": "2021-08-24 00:00:00"
+    },
+    {
+      "id": 80801269,
+      "idCN": "更新补偿/2026/更新补偿12-11",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "更新补偿12月11日",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 3
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2023-01-01 00:00:00",
+      "endTime": "2026-12-12 00:00:00"
+    },
+    {
+      "id": 80801271,
+      "idCN": "更新补偿/2026/更新补偿12-13",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "更新补偿12月13日",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 3
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2023-01-01 00:00:00",
+      "endTime": "2026-12-14 00:00:00"
     }
   ]
 }

@@ -127,9 +127,40 @@ function PrefabSpine:SetClickAction(name, onComplete)
   return true
 end
 
-function SkinPoseHelper.SetPosterGirlPrefab(host, path, owner)
+local function FitPrefabToScreen(target, baseScale, instance, owner)
+  local designWidth = GameSetting.screenWidthDefault
+  local designHeight = GameSetting.screenHeightDefault
+  local lastWidth, lastHeight
+  
+  local function refresh()
+    local width, height = Screen.width, Screen.height
+    if width <= 0 or height <= 0 or width == lastWidth and height == lastHeight then
+      return
+    end
+    lastWidth, lastHeight = width, height
+    local widthRatio, heightRatio = width / designWidth, height / designHeight
+    local scale = baseScale * math.max(widthRatio, heightRatio) / math.min(widthRatio, heightRatio)
+    target:SetLocalScale(Vector3(scale, scale, 1))
+  end
+  
+  refresh()
+  owner:StartC(LuaUtil.cs_generator(function()
+    while true do
+      coroutine.yield(nil)
+      if instance:IsNull() or not instance.activeSelf then
+        return
+      end
+      refresh()
+    end
+  end))
+end
+
+function SkinPoseHelper.SetPosterGirlPrefab(host, path, owner, viewCA, group)
   host:HideDynamicGameObject()
   host:DestroyDynamicGameObject()
+  if group then
+    group:SetLocalScale(Vector3.one)
+  end
   local show = type(path) == "string" and path ~= ""
   host:SetActive(show)
   if not show then
@@ -144,6 +175,13 @@ function SkinPoseHelper.SetPosterGirlPrefab(host, path, owner)
     return
   end
   local instance = host.transform:GetChild(host.transform.childCount - 1).gameObject
+  if viewCA then
+    host:SetLocalPosition(Vector3(viewCA.spineX, viewCA.spineY, 0))
+    if group then
+      host:SetLocalScale(Vector3(viewCA.spineScale, viewCA.spineScale, 1))
+    end
+    FitPrefabToScreen(group or host, group and 1 or viewCA.spineScale, instance, owner)
+  end
   local animation = instance:GetComponentInChildren(typeof(CS.Spine.Unity.SkeletonAnimation), true)
   if not animation or not animation.skeletonDataAsset then
     return nil, true
@@ -157,7 +195,7 @@ function SkinPoseHelper.SetPosterGirlPrefab(host, path, owner)
   }, PrefabSpine), true
 end
 
-function SkinPoseHelper.SetDetailPrefab(spine, path, viewCA, owner)
+function SkinPoseHelper.SetDetailPrefab(spine, path, viewCA, owner, baseOrder)
   local parent = spine.transform.parent
   local anchor = parent:Find("Live2DPrefab")
   if string.nilorempty(path) then
@@ -178,19 +216,17 @@ function SkinPoseHelper.SetDetailPrefab(spine, path, viewCA, owner)
     local renderer = spine.transform:GetComponent(typeof(CS.UnityEngine.MeshRenderer))
     local sorting = obj:AddComponent(typeof(CS.UnityEngine.Rendering.SortingGroup))
     sorting.sortingLayerID = renderer.sortingLayerID
-    sorting.sortingOrder = renderer.sortingOrder - owner.CurrOrder
+    sorting.sortingOrder = baseOrder or renderer.sortingOrder - owner.CurrOrder
     host = obj:AddComponent(typeof(CS.Seven.UIGroup))
     host.root = owner
     host:Init()
   end
   host:SetOrder(owner.CurrOrder)
-  local adapter, loaded = SkinPoseHelper.SetPosterGirlPrefab(host, path, owner)
+  local adapter, loaded = SkinPoseHelper.SetPosterGirlPrefab(host, path, owner, viewCA)
   if not loaded then
     host:SetActive(false)
     return
   end
-  host:SetLocalPosition(Vector3(viewCA.spineX, viewCA.spineY, 0))
-  host:SetLocalScale(Vector3(viewCA.spineScale, viewCA.spineScale, 1))
   if adapter then
     adapter:SetAction(SkinPoseHelper.GetDefaultIdleName(viewCA), true)
   end

@@ -83,6 +83,9 @@ local ViewFunction = {
   SkinPreview_Group_CommonTopLeft2_Btn_Help_Click = function(btn, str)
   end,
   SkinPreview_Img_Bg_Slider_Scale_Slider = function(slider, value)
+    if DataModel.detailPrefab then
+      return
+    end
     View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.transform.localScale = Vector3(value, value, value)
     View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Character.transform.localScale = Vector3(value, value, value)
     DataModel.SetHideTime()

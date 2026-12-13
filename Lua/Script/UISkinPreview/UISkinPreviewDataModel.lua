@@ -375,7 +375,6 @@ local function ShowSpineSkin(isSpine2, receptionistData)
 end
 
 function DataModel.CharacterLoad(receptionistData, isSkin2, prefabUrl)
-  DataModel.canDrag = true
   local Group_CharacterSkin = View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content
   local hasLive2D = true
   local hasStaticImg = true
@@ -400,7 +399,9 @@ function DataModel.CharacterLoad(receptionistData, isSkin2, prefabUrl)
   if not hasLive2D and not hasStaticImg then
     CommonTips.OpenTips("SkinView Config Error!")
   elseif DataModel.detailPrefab then
-    DataModel.Spine2PosX = DataModel.detailPrefab.restX
+    Group_CharacterSkin.transform.localPosition = Vector3.zero
+    Group_CharacterSkin.Group_Spine.transform.localScale = Vector3.one
+    View.Img_Bg.Slider_Scale:SetActive(false)
   elseif not hasLive2D or not live2D then
     SetMissingConfig(isSkin2, receptionistData)
   elseif isVideo then
@@ -421,10 +422,13 @@ function DataModel.CharacterLoad(receptionistData, isSkin2, prefabUrl)
   DataModel.NowSkin.isSpine2 = isSkin2 == true and 1 or 0
   Controller:SetIsSpine2(isSkin2 == true and 1 or 0)
   DataModel.isVideo = isVideo
-  DataModel.canDrag = not isSkin2 and not isVideo and not receptionistData.moveBoolen or (isSkin2 or isVideo) and receptionistData.moveBoolen
+  DataModel.canDrag = not DataModel.detailPrefab and (not isSkin2 and not isVideo and not receptionistData.moveBoolen or (isSkin2 or isVideo) and receptionistData.moveBoolen)
 end
 
 function DataModel:MoveSpine2Live2D(_type)
+  if DataModel.detailPrefab then
+    return
+  end
   if DataModel.isVideo then
     local posX = 0
     local posY = 0
@@ -452,7 +456,7 @@ function DataModel:MoveSpine2Live2D(_type)
       DOTweenTools.DOLocalMoveXCallback(View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Character2.Img_Character2.transform, posX, 0.25, function()
       end)
     else
-      local portrait = DataModel.detailPrefab and DataModel.detailPrefab.host or View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.SpineSecondMode_Character
+      local portrait = View.Group_CharacterSkin.ScrollView_Skin.Viewport.Content.Group_Spine.SpineSecondMode_Character
       DOTweenTools.DOLocalMoveXCallback(portrait.transform, posX, 0.25, function()
       end)
     end

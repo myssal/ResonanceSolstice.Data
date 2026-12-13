@@ -206,6 +206,7 @@ local function InitPlot(index)
 end
 
 local function End(isSkip)
+  PlotText.CancelPendingPortraitLoad()
   isCheckBoxExitPending = false
   if DataModel.UploadingParagraphId > 0 then
     if Net ~= nil then
@@ -407,6 +408,7 @@ local controller = {
   end,
   JumpPlot = function(index)
     if index <= #DataModel.plotList then
+      PlotText.CancelPendingPortraitLoad()
       DataModel.RunSkipCurrentNodeCb()
       ClearCheckBoxReturn()
       isCheckBoxExitPending = false

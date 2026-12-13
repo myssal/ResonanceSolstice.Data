@@ -17,6 +17,8 @@ function DataModel.Init(initParams)
   DataModel.activityId = params.activityId
   DataModel.isBattleReturn = params.isBattleReturn
   DataModel.activityCA = PlayerData:GetFactoryData(DataModel.activityId)
+  PlayerData.TempCache.RogueCache = PlayerData.TempCache.RogueCache or {}
+  PlayerData.TempCache.RogueCache.activityId = DataModel.activityId
   DataModel.SetLevelStageListStartTime()
   DataModel.SetHaveCubeId()
   local remainTime = TimeUtil:GetNextWeekTime(1, 5) - TimeUtil:GetServerTimeStamp()

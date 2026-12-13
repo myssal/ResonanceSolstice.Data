@@ -45,7 +45,14 @@ function PlotText.Ctor()
   end
 end
 
+local portraitLoadVersion = 0
+
+function PlotText.CancelPendingPortraitLoad()
+  portraitLoadVersion = portraitLoadVersion + 1
+end
+
 local function SetPortraitSpineData(spine, path)
+  PlotText.CancelPendingPortraitLoad()
   spine:SetData(path)
   local animation = spine:GetComponent(typeof(CS.Spine.Unity.SkeletonAnimation))
   local renderer = spine:GetComponent(typeof(CS.UnityEngine.MeshRenderer))
@@ -58,10 +65,11 @@ local function SetPortraitSpineData(spine, path)
   
   renderer.forceRenderingOff = not HasPortraitMesh()
   if asset and renderer.forceRenderingOff then
+    local version = portraitLoadVersion
     View.self:StartC(LuaUtil.cs_generator(function()
       repeat
         coroutine.yield(nil)
-        if animation.skeletonDataAsset ~= asset or not spine.gameObject.activeSelf then
+        if version ~= portraitLoadVersion or animation.skeletonDataAsset ~= asset or not spine.gameObject.activeSelf then
           return
         end
       until HasPortraitMesh()

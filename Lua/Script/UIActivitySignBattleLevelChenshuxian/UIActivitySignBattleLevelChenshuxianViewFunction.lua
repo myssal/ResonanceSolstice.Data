@@ -23,7 +23,7 @@ local ViewFunction = {
     end
   end,
   ActivitySignBattleLevelChenshuxian_Group_Main_Btn_Start_Click = function(btn, str)
-    if DataModel.end_Ts and TimeUtil:GetServerTimeStamp() >= os.time(TimeUtil:GetNewTimeTable(DataModel.end_Ts)) then
+    if DataModel.end_Ts and TimeUtil:GetServerTimeStamp() >= TimeUtil:TimeStamp(DataModel.end_Ts) then
       return
     end
     if DataModel.isQuestFinish == false then

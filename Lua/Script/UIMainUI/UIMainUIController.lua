@@ -794,8 +794,6 @@ function Controller:ShowPosterGirl(isShow, showSpine2, forceDisplay)
     local needShow = isShow and i <= #idList and idList[i] ~= ""
     if needShow then
       viewGroup.self:SetActive(true)
-      viewGroup.Viewport.Content.transform.localScale = Vector3.one
-      viewGroup.Viewport.Content.transform.localPosition = Vector3.zero
       local needShowSpine2 = showSpine2
       local isSysRole = false
       if DataModel.IsEvent and (netData.guardId == nil or netData.guardId == "") then
@@ -1152,11 +1150,8 @@ function Controller:RefreshReceptionistData(index, roleId, viewId, isSpine2, sho
   local prefabHost = group.SpineSecondMode_Character
   spine:SetActive(showLive1)
   group.Group_SpineAnimationAlpha:SetActive(showLive1)
-  local prefabSpine = SkinPoseHelper.SetPosterGirlPrefab(prefabHost, showPrefab and prefabUrl or showLive2 and viewCA.spine2Url, View.self)
-  if showPrefab then
-    prefabHost:SetLocalPosition(Vector3(receptionistData.spineX, receptionistData.spineY, 0))
-    prefabHost:SetLocalScale(Vector3(receptionistData.spineScale, receptionistData.spineScale, 1))
-  elseif showLive2 then
+  local prefabSpine = SkinPoseHelper.SetPosterGirlPrefab(prefabHost, showPrefab and prefabUrl or showLive2 and viewCA.spine2Url, View.self, showPrefab and receptionistData, group.self)
+  if showLive2 then
     prefabHost:SetLocalPosition(Vector3.zero)
     prefabHost:SetLocalScale(Vector3(viewCA.state2Overturn and -1 or 1, 1, 1))
   end
@@ -1250,7 +1245,11 @@ function Controller:RefreshReceptionistData(index, roleId, viewId, isSpine2, sho
   else
     viewGroup.Viewport.Content.Group_PosterGirl.Group_CharacterIMG.Img_Character:SetSprite(viewCA.resUrl)
   end
-  if not isVideo and isSpine2 == 0 then
+  viewGroup.self.ScrollRect.enabled = not showPrefab
+  if showPrefab or isVideo or isSpine2 ~= 0 then
+    viewGroup.Viewport.Content.transform.localScale = Vector3.one
+    viewGroup.Viewport.Content.transform.localPosition = Vector3.zero
+  else
     local scaleNum = ChangePosterGirlDataModel.GetScale(viewId, index)
     scaleNum = scaleNum == 0 and 1 or scaleNum
     viewGroup.Viewport.Content.transform.localScale = Vector3(scaleNum, scaleNum, scaleNum)

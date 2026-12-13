@@ -15,13 +15,12 @@ function DragRotate.new(gameObject, spinX, spinY, cfg)
 end
 
 function DragRotate:OnMouseDown()
+  if self.sound then
+    self.sound:Stop()
+    self.sound = nil
+  end
   self.isDragging = true
   self.lastMousePosition = Input.mousePosition
-  if self.cfg and self.cfg.slideSoundList and #self.cfg.slideSoundList > 0 then
-    local soundInfo
-    soundInfo = self.cfg.slideSoundList[math.random(1, #self.cfg.slideSoundList)].id
-    self.sound = SoundManager:CreateSound(soundInfo)
-  end
 end
 
 function DragRotate:OnMouseDrag()
@@ -35,6 +34,10 @@ function DragRotate:OnMouseDrag()
   local rot = Vector3.up * rotationY + (self.rightDir or Vector3.right) * -rotationX
   self.transform:Rotate(rot, CS.UnityEngine.Space.World)
   self.lastMousePosition = currentMousePosition
+  if self.sound == nil and self.cfg and self.cfg.slideSoundList and #self.cfg.slideSoundList > 0 then
+    local soundInfo = self.cfg.slideSoundList[math.random(1, #self.cfg.slideSoundList)].id
+    self.sound = SoundManager:CreateSound(soundInfo)
+  end
   if self.sound and self.sound.audioSource and not self.sound.audioSource.isPlaying then
     self.sound:Play()
   end

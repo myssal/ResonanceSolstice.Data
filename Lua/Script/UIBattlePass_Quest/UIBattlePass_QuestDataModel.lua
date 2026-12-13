@@ -295,6 +295,8 @@ function DataModel.ClickPayPage()
   View.Group_Pay.self:SetActive(true)
   View.Group_Reward_Quest.self:SetActive(false)
   local CA = DataModel.CA
+  local bpPrice = CA.bpPrice
+  local usePremiumStyle = CA.bpPriceOnly == true and tonumber(bpPrice[1].price) == 128
   local Group_Pay = View.Group_Pay
   local Group_LeftBottom = Group_Pay.Group_LeftBottom
   Group_LeftBottom.Img_BpIcon:SetSprite(CA.skinIcon)
@@ -312,11 +314,9 @@ function DataModel.ClickPayPage()
   else
     Group_Pay.Img_PlayerSkin:SetSprite(DataModel.CA.PlayerSkinF)
   end
-  Group_Pay.Img_PlayerSkin.self:SetActive(CA.bpPriceOnly ~= true)
+  Group_Pay.Img_PlayerSkin.self:SetActive(CA.bpPriceOnly ~= true or usePremiumStyle)
   Group_Pay.Img_PlayerSkin.Img_TxtBg:SetSprite(GetResPath(88300089))
-  local bpPrice = CA.bpPrice
   local Group_Price1 = Group_Right.Group_Price1
-  local usePremiumStyle = CA.bpPriceOnly == true and bpPrice[1].price == 128
   Group_Price1.Img_Bg:SetSprite(usePremiumStyle and "UI/BP_Quest/res720/bg2" or "UI/BP_Quest/res720/bg1")
   Group_Price1.Img_Icon:SetSprite(GetResPath(usePremiumStyle and 88300010 or 88300009))
   Group_Price1.Txt_Price1Name:SetText(bpPrice[1].bpName)

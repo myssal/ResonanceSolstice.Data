@@ -75,6 +75,9 @@ local ViewFunction = {
     Controller:ClickLive2D()
   end,
   ChangePosterGirl_Group_Character_Btn_ChangePosition_Click = function(btn, str)
+    if not DataModel.canAdjustPosition[DataModel.curSelectTab] then
+      return
+    end
     DataModel.isLock = false
     View.Group_Change.self:SetActive(not DataModel.isLock)
     Controller.ShowTab(false)
@@ -145,6 +148,9 @@ local ViewFunction = {
     Controller:SavePosition()
   end,
   ChangePosterGirl_Group_Change_Slider_Scale_Slider = function(slider, value)
+    if not DataModel.canAdjustPosition[DataModel.curSelectTab] then
+      return
+    end
     View.Group_CharacterSkin["ScrollView_Skin" .. DataModel.curSelectTab].Viewport.Content.transform.localScale = Vector3(value, value, value)
     DataModel.ScaleState = value
     DataModel:SetHideTime()
@@ -200,6 +206,9 @@ local ViewFunction = {
       Controller:CharacterLoad(roleId, viewId, isSkin2)
       Controller:RefreshPosterGirlFixEffect()
       DataModel.curSelectTab = oldTab
+      if oldTab and oldTab ~= elementIndex then
+        View.Group_Character.Btn_ChangePosition:SetActive(DataModel.canAdjustPosition[oldTab] == true)
+      end
     end
   end,
   ChangePosterGirl_Group_more_ScrollGrid_Btn_Group_Item_Btn__Click = function(btn, str)

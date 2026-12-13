@@ -254,6 +254,12 @@ function DataModel:CheckCardList(curData, roleList)
   return isChange
 end
 
+local function GetRandomBattleEquipIds(unitId)
+  local rbData = require("UIRandomLevel/UIRandomLevelDataModel").rbData
+  local role = rbData and rbData.choice and rbData.choice[tostring(unitId)]
+  return role and role.eid
+end
+
 function DataModel:CheckEquipCard(curData, roleList)
   local cardList = curData.cardList
   local curEquipMap = {}
@@ -269,11 +275,9 @@ function DataModel:CheckEquipCard(curData, roleList)
   local newEquipMap = {}
   for i = 1, #roleList do
     if DataModel.teamKey == "RandomBattle" then
-      local randomBattleDataModel = require("UIRandomLevel/UIRandomLevelDataModel")
-      local role = randomBattleDataModel.rbData.choice[tostring(roleList[i])]
-      if role.eid ~= nil then
-        for k, v in pairs(role.eid) do
-          local equipId = k
+      local equipIds = GetRandomBattleEquipIds(roleList[i])
+      if equipIds then
+        for equipId in pairs(equipIds) do
           newEquipMap[equipId] = true
           if curEquipMap[equipId] ~= true then
             isChange = DataModel:AddCardsByEquipId(curData, equipId, roleList[i])
@@ -391,11 +395,9 @@ function DataModel:GetCardMapByRoleId(cardMap, unitId)
     DataModel:GetCardMapBySkillId(cardMap, skillId)
   end
   if DataModel.teamKey == "RandomBattle" then
-    local randomBattleDataModel = require("UIRandomLevel/UIRandomLevelDataModel")
-    local role = randomBattleDataModel.rbData.choice[tostring(unitId)]
-    if role.eid ~= nil then
-      for k, v in pairs(role.eid) do
-        local equipId = k
+    local equipIds = GetRandomBattleEquipIds(unitId)
+    if equipIds then
+      for equipId in pairs(equipIds) do
         DataModel:GetCardMapByEquipId(cardMap, equipId)
       end
     end

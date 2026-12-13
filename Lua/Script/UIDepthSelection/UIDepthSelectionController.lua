@@ -116,9 +116,12 @@ function Controller:OnBtnLevel(index)
 end
 
 function Controller:OnBtnStart()
-  PlayerData.TempCache.RogueCache = {}
-  PlayerData.TempCache.RogueCache.cubeId = DataModel.cubeId
-  PlayerData.TempCache.RogueCache.difficulty = DataModel.curDiffIndex - 1
+  local previousCache = PlayerData.TempCache.RogueCache
+  PlayerData.TempCache.RogueCache = {
+    activityId = previousCache and previousCache.activityId,
+    cubeId = DataModel.cubeId,
+    difficulty = DataModel.curDiffIndex - 1
+  }
   Net:SendProto("cube.difficulty", function(json)
     PlayerData.TempCache.CubeRogueData.difficulty = DataModel.curDiffIndex - 1
     UIManager:Open("UI/CubeRogue/TacticsSelection/TacticsSelection_New", Json.encode({

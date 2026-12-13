@@ -16,6 +16,7 @@ local Luabehaviour = {
   end,
   start = function()
     Controller.OnPanelOpen()
+    CommonTips.PlayCubeRogueBGM()
   end,
   update = function()
     Controller:Update()

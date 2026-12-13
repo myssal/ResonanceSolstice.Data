@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "65262580135CE4975A12268A124120CB7672547F5E8C5238ACA622A190B20290",
+  "hash": "98799B73D8780915C07F31FDE676B4F77672547F5E8C5238ACA622A190B20290",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134413104132323461,
+    "date": 134416333913522926,
     "etc": "factory=UnitFactory"
   },
   "count": 1605,
@@ -6218,9 +6218,6 @@
       "passiveSkillList": [
         {
           "skillId": 12303513
-        },
-        {
-          "skillId": 12300383
         }
       ],
       "hp_SN": 4000000000,
@@ -302006,7 +302003,7 @@
       "isImmuneAlly": false,
       "isImmuneEnemy": true,
       "ownerDeadAddBuffID": 10405632,
-      "deadAddBuffToOwner": -1,
+      "deadAddBuffToOwner": 10433106,
       "fightEndBuffId": -1,
       "hitPointX_SN": 0,
       "hitPointY_SN": 40000,

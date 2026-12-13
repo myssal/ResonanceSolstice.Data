@@ -245,6 +245,23 @@ function CommonTips.OpenSettlement()
   UIManager:Open("UI/Settlement/Settlement")
 end
 
+function CommonTips.PlayCubeRogueBGM()
+  local rogueCache = PlayerData.TempCache and PlayerData.TempCache.RogueCache
+  local activityId = rogueCache and rogueCache.activityId
+  if activityId == nil then
+    return
+  end
+  local activityCA = PlayerData:GetFactoryData(activityId, "ActivityFactory")
+  local bgmId = activityCA and tonumber(activityCA.voiceActivity)
+  if bgmId == nil or bgmId <= 0 then
+    return
+  end
+  local sound = SoundManager:CreateSound(bgmId)
+  if sound ~= nil then
+    sound:Play()
+  end
+end
+
 function CommonTips.OpenLoading(callback, uiName, pngPath, AniInitCompleteCallback, text)
   if text == nil then
     text = ""

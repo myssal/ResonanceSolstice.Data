@@ -475,6 +475,22 @@ function Controller:InitChangeBtn()
   end
 end
 
+local function ApplySavedPosition(content, tabIndex)
+  local viewId = DataModel.SkinUnitViewId
+  local scale = DataModel.GetScale(viewId, tabIndex)
+  scale = scale == 0 and 1 or scale
+  local posX = DataModel.GetPosX(viewId, tabIndex)
+  local posY = DataModel.GetPosY(viewId, tabIndex)
+  content.transform.localScale = Vector3(scale, scale, scale)
+  content.transform.localPosition = Vector3(posX, posY, 0)
+  if tabIndex == DataModel.curSelectTab then
+    View.Group_Change.Slider_Scale:SetSliderValue(scale)
+    DataModel.ScaleState = scale
+    DataModel.PosX = posX
+    DataModel.PosY = posY
+  end
+end
+
 local function ShowStaticImage(tabIndex)
   local receptionistData = DataModel.ReceptionistData
   local isSkin2 = DataModel.SkinUnitViewIsSpine
@@ -524,16 +540,7 @@ local function ShowStaticImage(tabIndex)
     Group_CharacterSkin.Group_Character.Img_Character:SetLocalScale(Vector3(resScale, resScale, resScale))
     Group_CharacterSkin.Group_Character.Img_Character:SetLocalPosition(Vector3(-370 + resX, resY, 0))
     Group_CharacterSkin.Group_Character.Img_Character:SetNativeSize()
-    local scaleNum = DataModel.GetScale(DataModel.SkinUnitViewId, tabIndex)
-    scaleNum = scaleNum == 0 and 1 or scaleNum
-    View.Group_Change.Slider_Scale:SetSliderValue(scaleNum)
-    Group_CharacterSkin.transform.localScale = Vector3(scaleNum, scaleNum, scaleNum)
-    DataModel.ScaleState = scaleNum
-    local posX = DataModel.GetPosX(DataModel.SkinUnitViewId, tabIndex)
-    local posY = DataModel.GetPosY(DataModel.SkinUnitViewId, tabIndex)
-    Group_CharacterSkin.transform.localPosition = Vector3(posX, posY, 0)
-    DataModel.PosX = posX
-    DataModel.PosY = posY
+    ApplySavedPosition(Group_CharacterSkin, tabIndex)
   end
   DataModel.InfoInitPos.isRecord = false
   local transform = Group_CharacterSkin.transform
@@ -682,12 +689,22 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
   DataModel.hasLive2D = hasLive2D
   View.Group_CharacterState.Btn_Live2D:SetActive(hasLive2D)
   local canDrag = not DataModel.isSpine2 and not DataModel.isVideo and not receptionistData.moveBoolen or (DataModel.isVideo or DataModel.isSpine2) and receptionistData.moveBoolen
-  View.Group_Character.Btn_ChangePosition:SetActive(canDrag)
+  local showPrefab = DataModel.Live2DState and hasPrefab
+  DataModel.canAdjustPosition[tabIndex] = canDrag and not showPrefab
+  if tabIndex == DataModel.curSelectTab then
+    View.Group_Character.Btn_ChangePosition:SetActive(DataModel.canAdjustPosition[tabIndex])
+  end
+  if showPrefab then
+    scroll.self.ScrollRect.enabled = false
+    if tabIndex == DataModel.curSelectTab and not DataModel.isLock then
+      self:ExitPositionEdit()
+    end
+  end
   View.Group_Character.Btn_ChangePose.self:SetActive(canChangePos)
   local group = Group_CharacterSkin.Group_Spine
   local prefabHost = group.SpineSecondMode_Character
   local prefabPath = hasPrefab and prefabUrl or DataModel.isSpine2 and not DataModel.isVideo and receptionistData.spine2Url
-  local prefabSpine = SkinPoseHelper.SetPosterGirlPrefab(prefabHost, DataModel.Live2DState and prefabPath or nil, View.self)
+  local prefabSpine = SkinPoseHelper.SetPosterGirlPrefab(prefabHost, DataModel.Live2DState and prefabPath or nil, View.self, showPrefab and receptionistData, group.self)
   group.Img_SpineBG:SetActive(false)
   if DataModel.isVideo then
     if DataModel.Live2DState and hasLive2D then
@@ -761,8 +778,6 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
     local anchor = hasPrefab and prefabHost or spine
     if hasPrefab then
       spine:SetData("")
-      anchor:SetLocalPosition(Vector3(spineX, spineY, 0))
-      anchor:SetLocalScale(Vector3(spineScale, spineScale, 1))
       DataModel.Spine2PosX = spineX
       spine = prefabSpine
     else
@@ -780,16 +795,9 @@ function Controller:CharacterLoad(roleId, viewId, isSkin2, tabIndex)
       self:SetupPosterGirlIdleState(tabIndex, receptionistData, idleName)
       group.Btn_ChangeAnimation:SetActive(DataModel.isLock and not DataModel.PosterGirlChangeSpine)
     end
-    local scaleNum = DataModel.GetScale(viewId)
-    scaleNum = scaleNum == 0 and 1 or scaleNum
-    View.Group_Change.Slider_Scale:SetSliderValue(scaleNum)
-    Group_CharacterSkin.transform.localScale = Vector3(scaleNum, scaleNum, scaleNum)
-    DataModel.ScaleState = scaleNum
-    local posX = DataModel.GetPosX(viewId)
-    local posY = DataModel.GetPosY(viewId)
-    Group_CharacterSkin.transform.localPosition = Vector3(posX, posY, 0)
-    DataModel.PosX = posX
-    DataModel.PosY = posY
+    if not showPrefab then
+      ApplySavedPosition(Group_CharacterSkin, tabIndex)
+    end
     if DataModel.hasBg then
       local Img_SpineBG = Group_CharacterSkin.Group_Spine.Img_SpineBG
       Img_SpineBG:SetSprite(receptionistData.SpineBackground)
@@ -979,11 +987,25 @@ function Controller:MoveSpine2Live2D(type)
 end
 
 function Controller:ResetPosition()
+  if not DataModel.canAdjustPosition[DataModel.curSelectTab] then
+    return
+  end
   local viewContent = View.Group_CharacterSkin["ScrollView_Skin" .. DataModel.curSelectTab].Viewport.Content
   viewContent.Group_Spine.transform.localScale = Vector3(1, 1, 1)
   viewContent.Group_Character.transform.localScale = Vector3(1, 1, 1)
   viewContent.self:SetLocalPosition(Vector3(0, 0, 0))
   View.Group_Change.Slider_Scale:SetSliderValue(1)
+end
+
+function Controller:ExitPositionEdit()
+  local viewGroup = View.Group_CharacterSkin["ScrollView_Skin" .. DataModel.curSelectTab]
+  DataModel.isLock = true
+  self:ShowUIAni()
+  DataModel:SetHideTime()
+  View.Group_Change.Slider_Scale:SetActive(false)
+  viewGroup.self.ScrollRect.enabled = false
+  viewGroup.self.transform:SetSiblingIndex(DataModel.curSelectTab - 1)
+  Controller.ShowTab(true)
 end
 
 function Controller:ComparePosition(isHome)
@@ -994,49 +1016,33 @@ function Controller:ComparePosition(isHome)
   local now_PosX = viewGroup.Viewport.Content.transform.localPosition.x
   local now_PosY = viewGroup.Viewport.Content.transform.localPosition.y
   scaleNum = scaleNum == 0 and 1 or scaleNum
-  
-  local function callBack()
-    DataModel.isLock = true
-    View.Group_Change.self:SetActive(not DataModel.isLock)
-    Controller:ShowUIAni()
-    DataModel:SetHideTime()
-    View.Group_Change.Slider_Scale:SetActive(false)
-    viewGroup.self.ScrollRect.enabled = false
-    viewGroup.self.transform:SetSiblingIndex(DataModel.curSelectTab - 1)
-    Controller.ShowTab(true)
-  end
-  
   if now_PosX ~= posX or now_PosY ~= posY or DataModel.ScaleState ~= scaleNum then
     CommonTips.OnPrompt(80607609, nil, nil, function()
       if isHome then
         UIManager:GoHome()
         return
       end
-      callBack()
+      self:ExitPositionEdit()
       local index = DataModel.RightChooseIndex
       DataModel.RightChooseIndex = nil
       Controller:ChooseRightRole(index)
     end)
     return
   end
-  callBack()
+  self:ExitPositionEdit()
 end
 
 function Controller:SavePosition()
+  if not DataModel.canAdjustPosition[DataModel.curSelectTab] then
+    return
+  end
   local viewGroup = View.Group_CharacterSkin["ScrollView_Skin" .. DataModel.curSelectTab]
   DataModel.PosX = viewGroup.Viewport.Content.transform.localPosition.x
   DataModel.PosY = viewGroup.Viewport.Content.transform.localPosition.y
   DataModel.SetScale(DataModel.ScaleState, DataModel.SkinUnitViewId)
   DataModel.SetPosX(DataModel.PosX, DataModel.SkinUnitViewId)
   DataModel.SetPosY(DataModel.PosY, DataModel.SkinUnitViewId)
-  DataModel.isLock = true
-  View.Group_Change.self:SetActive(not DataModel.isLock)
-  Controller:ShowUIAni()
-  DataModel:SetHideTime()
-  View.Group_Change.Slider_Scale:SetActive(false)
-  viewGroup.self.ScrollRect.enabled = false
-  viewGroup.self.transform:SetSiblingIndex(DataModel.curSelectTab - 1)
-  Controller.ShowTab(true)
+  self:ExitPositionEdit()
 end
 
 function Controller:GoBackRoleList()

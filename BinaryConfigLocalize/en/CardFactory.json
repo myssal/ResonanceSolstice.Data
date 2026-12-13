@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "69C8B17F010DDF707AB02F2E67BF0F8C72F9659BC98CC6763828C83214AFC652",
+  "hash": "066E0F5C5B112A5B54B8AADCA024786372F9659BC98CC6763828C83214AFC652",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134413104513468882,
+    "date": 134416334220962456,
     "etc": "factory=CardFactory"
   },
   "count": 657,
@@ -40982,34 +40982,7 @@
           "typeEnum": "number"
         }
       ],
-      "ExActList": [
-        {
-          "condId": 96300009,
-          "des": 80610277
-        },
-        {
-          "condId": 96300010,
-          "des": 80610278
-        },
-        {
-          "condId": 96300018,
-          "des": 80612481,
-          "interValNum": 5,
-          "isNumCond": true,
-          "minNum": 1,
-          "numDuration": 1,
-          "typeEnum": "number"
-        },
-        {
-          "condId": 96300007,
-          "des": 80608012,
-          "interValNum": 1,
-          "isNumCond": false,
-          "minNum": 0,
-          "numDuration": 1,
-          "typeEnum": "number"
-        }
-      ],
+      "ExActList": [],
       "linkCardId": []
     },
     {

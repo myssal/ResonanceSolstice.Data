@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "4E2AFEA5F89CF4464CC1F978973ABDFDC27C290312EC2F5935A59529DCB943B3",
+  "hash": "0279657D332A3020A62B3521957A7C95C27C290312EC2F5935A59529DCB943B3",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134413104953477722,
+    "date": 134416334581754704,
     "etc": "factory=HomeStationFactory"
   },
   "count": 39,
@@ -34960,7 +34960,7 @@
       "idCN": "新城市表/S武林源",
       "mod": "基础车站",
       "isInformalData": false,
-      "isOpen": false,
+      "isOpen": true,
       "name": "Wulin",
       "nameId": 80612117,
       "nameEN": "Wulin",
@@ -35009,7 +35009,7 @@
       ],
       "pullOutTimeLineList": [],
       "pos": 679,
-      "isShowInMap": false,
+      "isShowInMap": true,
       "x": -3425.0,
       "y": 50.0,
       "mapIconPath": "UI/MainUI/map_icon_station1",
@@ -36328,7 +36328,7 @@
       "keepSingleMealList": [],
       "keepTeamMealList": [],
       "inviteTimes": 1,
-      "isLeaflet": false,
+      "isLeaflet": true,
       "leafletUnlock": 0,
       "leafletMap": "UI/Flier/cityMap/city_WLY",
       "order": 19,
