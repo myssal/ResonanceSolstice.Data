@@ -46,6 +46,28 @@ function DataModel.GetFriendData()
   return DataModel.FriendList
 end
 
+function DataModel.GetOrderedHelpRoles(help)
+  local heros = help and help.heros or {}
+  local ids = help and help.help_roles
+  if not ids then
+    ids = {}
+    for id in pairs(heros) do
+      ids[#ids + 1] = id
+    end
+    table.sort(ids)
+  end
+  local roles = {}
+  for i = 1, #ids do
+    local id = tostring(ids[i])
+    local role = heros[id]
+    if role then
+      role.id = id
+      roles[#roles + 1] = role
+    end
+  end
+  return roles
+end
+
 function DataModel.UpdateListData(status, data)
   local nowData = {}
   if data then

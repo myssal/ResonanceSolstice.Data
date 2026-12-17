@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "293D3E5FD234184406D02BA1133411A3D5B9F6CB678BFFAB9CE861330E536B4C",
+  "hash": "7FCA4C13B1F3E1AEBABF3DE16682FBCC0F0FA72503A763742EAC4AA877D15597",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334636723752,
+    "date": 134419471911880284,
     "etc": "factory=AbyssPeriodFactory"
   },
   "count": 61,
@@ -2429,7 +2429,7 @@
     },
     {
       "id": 87700265,
-      "idCN": "第60期",
+      "idCN": "BS联动/1期",
       "mod": "默认",
       "isInformalData": false,
       "openLv": 35,
@@ -2470,7 +2470,7 @@
     },
     {
       "id": 87700268,
-      "idCN": "第61期",
+      "idCN": "BS联动/2期",
       "mod": "默认",
       "isInformalData": false,
       "openLv": 35,

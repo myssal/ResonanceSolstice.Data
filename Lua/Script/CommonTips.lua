@@ -550,12 +550,24 @@ function CommonTips.OpenArbitrarilyUI(ui, parms)
       CommonTips.OpenRepLvUp()
     end
     
+    local isIslandDungeon = params and ui == "UI/InsZone/InsZone" and params.GoBackUI == "UI/Playground/Playground"
+    if isIslandDungeon and params.GoBackUIParam then
+      local backParams = Json.decode(params.GoBackUIParam)
+      if backParams and backParams.playgroundId then
+        local playground = PlayerData:GetFactoryData(backParams.playgroundId, "PlaygroundFactory")
+        if playground and playground.sceneName and playground.sceneName ~= "" then
+          params.scene = playground.sceneName
+        end
+      end
+    end
     local scene = "Main"
     if MapNeedleEventData.event and MapNeedleEventData.scene then
       scene = MapNeedleEventData.scene
-    elseif params ~= nil and params.scene then
+    elseif params and params.scene then
       scene = params.scene
-      params.scene = nil
+      if not isIslandDungeon then
+        params.scene = nil
+      end
     end
     if ui == nil or ui == "" then
       CBus:ChangeScene(scene, nil, function()

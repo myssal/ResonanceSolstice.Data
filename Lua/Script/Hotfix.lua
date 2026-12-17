@@ -6,7 +6,8 @@ if GameSetting.platform == "Harmony" then
     return
   end
 end
-if GameSetting.IsOpenXLuaHotfix ~= nil and GameSetting.IsOpenXLuaHotfix == false then
+local enableHotfix = GameSetting.IsOpenXLuaHotfix
+if enableHotfix == false or CS.UnityEngine.Application.isEditor and enableHotfix ~= true then
   return
 end
 xlua.hotfix(CS.Battle.BuffTriggerDamage, "Compare", function(self, buffDamage)
@@ -62,7 +63,82 @@ xlua.hotfix(CS.Battle.BuffTriggerDamage, "ExcuteBuff", function(self, buffDamage
     end
   end
 end)
-xlua.hotfix(CS.Battle.BuffDamage, "SetSnapshot", function(self, snapshot)
+local loaded, patches = pcall(function()
+  local platform, version = GameSetting.platform, HotfixSetting.clientAppVersion
+  local supported = version == "1.7.2" and (platform == "Android" or platform == "IOS" or platform == "StandaloneWindows64")
+  if not supported and (platform ~= "Harmony" or version ~= "1.7.3") then
+    return
+  end
+  local entry = "HotUpdate.BattlePatches.HotfixEntry"
+  if not xlua.import_type(entry) then
+    xlua.load_assembly("HotUpdate")
+    if not xlua.import_type(entry) then
+      return
+    end
+  end
+  return CS.HotUpdate.BattlePatches
+end)
+if not loaded then
+  patches = nil
+end
+
+local function bind(cs, method)
+  local route = patches.HotfixEntry.Bind(typeof(cs), method)
+  if type(route) ~= "string" or route == "direct" then
+    return route
+  end
+  if route == "BridgeTeamAddCost" then
+    local apply = patches.HotfixBattleData.BridgeTeamAddCost
+    return function(self, cost, canMore)
+      apply(self, cost, canMore)
+    end
+  elseif route == "BridgeAddData" then
+    local apply = patches.HotfixBattleData.BridgeAddData
+    return function(self, id, dataType, numSN, side)
+      apply(self, dataType, id, numSN, side == 2)
+    end
+  end
+  return patches[route][method]
+end
+
+local pending, compatible = {}, patches ~= nil
+
+local function register(cs, method, original)
+  local item = {
+    cs = cs,
+    method = method,
+    original = original
+  }
+  pending[#pending + 1] = item
+  if not patches then
+    return
+  end
+  local ok, callback = pcall(bind, cs, method)
+  if ok and (callback == "direct" or type(callback) == "function" or type(callback) == "userdata") then
+    item.callback = callback
+  else
+    compatible = false
+  end
+end
+
+local function installOne(cs, method, callback)
+  if type(callback) == "function" then
+    xlua.hotfix(cs, method, callback)
+  else
+    xlua.private_accessible(cs)
+    if callback ~= "direct" then
+      xlua.access(cs, "__Hotfix0_" .. method, callback)
+    end
+  end
+end
+
+local function install()
+  for _, item in ipairs(pending) do
+    installOne(item.cs, item.method, item.callback)
+  end
+end
+
+register(CS.Battle.BuffDamage, "SetSnapshot", function(self, snapshot)
   base(self):SetSnapshot(snapshot)
   self._snapshot.damageType = self.ca.type
   local teamData = self.owner.teamData
@@ -91,7 +167,7 @@ xlua.hotfix(CS.Battle.BuffDamage, "SetSnapshot", function(self, snapshot)
   teamData.sysUnit.property:SetAttributeBase(tCriDamageSN, "CriDamage")
   teamData.sysUnit.property:handleSnapshot()
 end)
-xlua.hotfix(CS.Battle.CardAICore, "HandleCommonAdjustWeight", function(self, action)
+register(CS.Battle.CardAICore, "HandleCommonAdjustWeight", function(self, action)
   self.currentAction = action
   self.currentCard = action.card
   local length = self._commonAdjustWeightList.Count
@@ -132,11 +208,21 @@ xlua.hotfix(CS.Battle.CardAICore, "HandleCommonAdjustWeight", function(self, act
     end
   end
 end)
+local ready, recordUnitCount = pcall(function()
+  if patches and patches.HotfixEffects.CanRecordUnitCount() then
+    return patches.HotfixEffects.RecordUnitCount
+  end
+end)
 xlua.hotfix(CS.Battle.BuffRecordDataUnitCountByTag, "OnStart", function(self, target)
   base(self):OnStart(target)
   if target.ca.factory.Name == "UnitFactory" then
     local targetMask = 0
     local targetType = self.ca.targetType
+    if ready and type(recordUnitCount) == "function" and targetType ~= "AllyExceptSelf" and targetType ~= "ExceptSelf" and targetType ~= "EnemyExceptSelf" then
+      recordUnitCount(self, target)
+      self:OnEnd()
+      return 0
+    end
     if targetType == "Ally" or targetType == "AllyExceptSelf" or targetType == "Self" then
       targetMask = self.owner.selfMask
     elseif targetType == "Enemy" or targetType == "EnemyExceptSelf" then
@@ -176,7 +262,7 @@ xlua.hotfix(CS.Battle.BuffRecordDataUnitCountByTag, "OnStart", function(self, ta
   self:OnEnd()
   return 0
 end)
-xlua.hotfix(CS.Battle.BuffSpeedUpDot, "Update", function(self)
+register(CS.Battle.BuffSpeedUpDot, "Update", function(self)
   base(self):Update()
   self._intervalFrame = self._intervalFrame + 1
   if self._intervalFrame >= self.ca.intarval then
@@ -198,7 +284,7 @@ xlua.hotfix(CS.Battle.BuffSpeedUpDot, "Update", function(self)
     end
   end
 end)
-xlua.hotfix(CS.Battle.Unit, "DeadHandler", function(self)
+register(CS.Battle.Unit, "DeadHandler", function(self)
   self.controller:SetOrder(CS.Battle.ControllerBase.Order.Null)
   self.isAlive = false
   local summons = CS.System.Collections.Generic.List(CS.Battle.Summon)(self.summonList)
@@ -222,7 +308,7 @@ xlua.hotfix(CS.Battle.Unit, "DeadHandler", function(self)
   self.extraTagList:Clear()
   self:SetExtraTagList(self.ca.tagList, true)
 end)
-xlua.hotfix(CS.Battle.CardAICore, "SetCurrentAction", function(self, action)
+register(CS.Battle.CardAICore, "SetCurrentAction", function(self, action)
   local battleUIManager = self._cbus:GetManager("BattleUIManager")
   if self._currentAction ~= action and self._currentAction ~= nil and self._currentAction.ca.mod == "\228\189\191\231\148\168\229\141\161\231\137\140" then
     battleUIManager.battleUI:CardAISetCardPress(nil)
@@ -236,7 +322,7 @@ xlua.hotfix(CS.Battle.CardAICore, "SetCurrentAction", function(self, action)
   end
   self._currentAction = action
 end)
-xlua.hotfix(CS.Battle.BuffTriggerCumulativeCost, "ReduceCost", function(self, cost_SN)
+register(CS.Battle.BuffTriggerCumulativeCost, "ReduceCost", function(self, cost_SN)
   if not self.ca.isAdd then
     self.curVal = self.curVal + cost_SN
     local targetVal = self.ca.targetSN
@@ -252,7 +338,7 @@ xlua.hotfix(CS.Battle.BuffTriggerCumulativeCost, "ReduceCost", function(self, co
     end
   end
 end)
-xlua.hotfix(CS.Battle.BuffTriggerCumulativeCost, "AddCost", function(self, cost_SN)
+register(CS.Battle.BuffTriggerCumulativeCost, "AddCost", function(self, cost_SN)
   if self.ca.isAdd then
     self.curVal = self.curVal + cost_SN
     local targetVal = self.ca.targetSN
@@ -268,7 +354,7 @@ xlua.hotfix(CS.Battle.BuffTriggerCumulativeCost, "AddCost", function(self, cost_
     end
   end
 end)
-xlua.hotfix(CS.Battle.TeamData, "AddCost", function(self, costSN, canMore, isSkill)
+register(CS.Battle.TeamData, "AddCost", function(self, costSN, canMore, isSkill)
   if canMore == nil then
     canMore = false
   end
@@ -284,26 +370,23 @@ xlua.hotfix(CS.Battle.TeamData, "AddCost", function(self, costSN, canMore, isSki
     costSN = 0 - self._cost_SN
   end
   self._cost_SN = self._cost_SN + costSN
-  if 0 < costSN then
-    self._flowAddPowerIndexSN = self._flowAddPowerIndexSN + costSN
+  local adding = 0 < costSN
+  local total = adding and self._flowAddPowerIndexSN + costSN or -(self._flowReducePowerIndexSN + costSN)
+  local remainder = total % SafeMath.safeNumberTime
+  if adding then
+    self._flowAddPowerIndexSN = remainder
   else
-    self._flowReducePowerIndexSN = self._flowReducePowerIndexSN + costSN
+    self._flowReducePowerIndexSN = -remainder
+  end
+  if total < SafeMath.safeNumberTime then
+    return
   end
   local BroadcastLong = xlua.get_generic_method(CS.EventManager, "Broadcast")(CS.System.Int64)
-  if self._flowAddPowerIndexSN >= SafeMath.safeNumberTime then
-    local addCost = self._flowAddPowerIndexSN
-    self._flowAddPowerIndexSN = self._flowAddPowerIndexSN % SafeMath.safeNumberTime
-    BroadcastLong(self._eventManager, CS.Enum_Event.AdjustBattleCost, self._cost_SN)
-    BroadcastLong(self._eventManager, CS.Enum_Event.AddBattleCost, addCost)
-  end
-  if -self._flowReducePowerIndexSN >= SafeMath.safeNumberTime then
-    local addCost = self._flowReducePowerIndexSN
-    self._flowReducePowerIndexSN = self._flowReducePowerIndexSN % SafeMath.safeNumberTime
-    BroadcastLong(self._eventManager, CS.Enum_Event.AdjustBattleCost, self._cost_SN)
-    BroadcastLong(self._eventManager, CS.Enum_Event.ReduceBattleCost, -addCost)
-  end
+  BroadcastLong(self._eventManager, CS.Enum_Event.AdjustBattleCost, self._cost_SN)
+  local event = adding and CS.Enum_Event.AddBattleCost or CS.Enum_Event.ReduceBattleCost
+  BroadcastLong(self._eventManager, event, total - remainder)
 end)
-xlua.hotfix(CS.Battle.BattleResult, "AddData", function(self, id, dataType, numSN, iPlayerSide)
+register(CS.Battle.BattleResult, "AddData", function(self, id, dataType, numSN, iPlayerSide)
   if iPlayerSide == nil then
     iPlayerSide = 1
   end
@@ -328,20 +411,20 @@ xlua.hotfix(CS.Battle.BattleResult, "AddData", function(self, id, dataType, numS
     elseif dataType == CS.Battle.DataType.GetHeal then
       tList[id].getHeal = tList[id].getHeal + value
     elseif dataType == CS.Battle.DataType.Dieacts then
-      tList[id].dieacts = tList[id].dieacts + value
+      tList[id].dieacts = value
     elseif dataType == CS.Battle.DataType.EnergyCost then
-      tList[id].dieacts = tList[id].energyCost + value
+      tList[id].energyCost = tList[id].energyCost + value
     end
   end
 end)
-xlua.hotfix(CS.Battle.BuffTriggerBase, "OnEnd", function(self)
+register(CS.Battle.BuffTriggerBase, "OnEnd", function(self)
   if self._isStart then
     self._isStart = false
     self:RemoveListener()
   end
   base(self):OnEnd()
 end)
-xlua.hotfix(CS.Battle.LeaderCardConditionCreateCardCount, "ListenerCallBack", function(self, cardProperty)
+register(CS.Battle.LeaderCardConditionCreateCardCount, "ListenerCallBack", function(self, cardProperty)
   if cardProperty.card == nil then
     return
   end
@@ -349,4 +432,21 @@ xlua.hotfix(CS.Battle.LeaderCardConditionCreateCardCount, "ListenerCallBack", fu
     self:AddProgress(self.ca.progAddNum)
   end
 end)
+if not compatible or not pcall(install) then
+  recordUnitCount = nil
+  for _, item in ipairs(pending) do
+    if item.callback ~= "direct" then
+      xlua.hotfix(item.cs, item.method, item.original)
+    end
+  end
+end
+if patches then
+  pcall(function()
+    local cs = CS.Battle.ActionData
+    local callback = bind(cs, "SetBuffExchange")
+    if type(callback) == "function" or type(callback) == "userdata" then
+      installOne(cs, "SetBuffExchange", callback)
+    end
+  end)
+end
 return Hofix

@@ -422,8 +422,7 @@ function WitchData.IsJoin()
 end
 
 function WitchData.IsSelectActionType()
-  local witchesData = WitchData.GetWitchesData()
-  return witchesData.stamina ~= -1
+  return (tonumber(WitchData.GetWitchesData().stamina) or -1) >= 0
 end
 
 function WitchData.IsStaminaEnough(need)
@@ -432,6 +431,9 @@ function WitchData.IsStaminaEnough(need)
 end
 
 function WitchData.IsCanRevive()
+  if not WitchData.IsJoin() or not WitchData.IsSelectActionType() then
+    return false
+  end
   local parkCA = WitchData.GetParkMapCA()
   local witchesData = WitchData.GetWitchesData()
   local revive = witchesData.revive or 0
@@ -439,6 +441,7 @@ function WitchData.IsCanRevive()
 end
 
 function WitchData.ReqJoinActivity(itemId, useNum, limitItem, callBack)
+  local activityId = WitchData.GetActivityId()
   Net:SendProto("activity.req_join", function(json)
     if limitItem then
       PlayerData:RefreshUseItems({
@@ -449,9 +452,12 @@ function WitchData.ReqJoinActivity(itemId, useNum, limitItem, callBack)
         [tostring(itemId)] = useNum
       })
     end
-    local witchesData = WitchData.GetWitchesData()
+    local witchesData = WitchData.GetWitchesData(activityId)
     if json.ticket_id then
       witchesData.ticket_id = json.ticket_id
+      witchesData.stamina = -1
+      witchesData.stamina_max = 0
+      witchesData.boss_times = 0
     end
     if json.free_guka_refresh then
       witchesData.free_guka_refresh = json.free_guka_refresh
@@ -470,12 +476,12 @@ function WitchData.ReqJoinActivity(itemId, useNum, limitItem, callBack)
     if json.pay_guka_refresh then
       witchesData.pay_guka_refresh = json.pay_guka_refresh
     else
-      witchesData.pay_guka_refresh = WitchData.GetParkMapCA().payRefreshNum
+      witchesData.pay_guka_refresh = WitchData.GetParkMapCA(activityId).payRefreshNum
     end
-    if callBack then
+    if callBack and activityId == WitchData.GetActivityId() then
       callBack(json)
     end
-  end, WitchData.GetActivityId(), limitItem)
+  end, activityId, limitItem)
 end
 
 function WitchData.ReqBuyTicket(buyNum, callBack, activityId)
@@ -497,7 +503,8 @@ end
 
 function WitchData.ReqSelectActionType(index, callBack)
   index = tonumber(index)
-  local parkMapCA = WitchData.GetParkMapCA()
+  local activityId = WitchData.GetActivityId()
+  local parkMapCA = WitchData.GetParkMapCA(activityId)
   local info = parkMapCA.initialEnergyList[index]
   local num = PlayerData:GetGoodsById(parkMapCA.extraEnergyCostList[1].id).num
   if num < info.extraCost then
@@ -505,13 +512,13 @@ function WitchData.ReqSelectActionType(index, callBack)
     return
   end
   Net:SendProto("activity.select_init", function(json)
-    local witchesData = WitchData.GetWitchesData()
+    local witchesData = WitchData.GetWitchesData(activityId)
     witchesData.stamina = info.num
     witchesData.stamina_max = info.num
-    if callBack then
+    if callBack and activityId == WitchData.GetActivityId() then
       callBack(json)
     end
-  end, index - 1, WitchData.GetActivityId())
+  end, index - 1, activityId)
 end
 
 WitchData.ELeftType = {
@@ -522,9 +529,13 @@ WitchData.ELeftType = {
 }
 
 function WitchData.ReqLeftActivity(leftType, callBack)
+  if leftType == this.ELeftType.Revive and not WitchData.IsCanRevive() then
+    return
+  end
+  local activityId = WitchData.GetActivityId()
   Net:SendProto("activity.left_func", function(json)
-    local parkCA = WitchData.GetParkMapCA()
-    local witchesData = WitchData.GetWitchesData()
+    local parkCA = WitchData.GetParkMapCA(activityId)
+    local witchesData = WitchData.GetWitchesData(activityId)
     if leftType == this.ELeftType.Abandon then
       witchesData.ticket_id = ""
       witchesData.stamina = -1
@@ -540,10 +551,10 @@ function WitchData.ReqLeftActivity(leftType, callBack)
       witchesData.stamina = parkCA.reviveAction
       witchesData.revive = revive
     end
-    if callBack then
+    if callBack and activityId == WitchData.GetActivityId() then
       callBack(json)
     end
-  end, leftType, WitchData.GetActivityId())
+  end, leftType, activityId)
 end
 
 function WitchData.GetDirection()

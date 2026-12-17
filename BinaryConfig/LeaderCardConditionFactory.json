@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "5C379289DDB90982058B958010654FA07A34DDF83FB5610D5DBDF73E3D92A886",
+  "hash": "298BB27F67A47CC4762944CCCDE542B0965F5A4F31F5A0AEC0154703B928A066",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334224995192,
+    "date": 134419471493846999,
     "etc": "factory=LeaderCardConditionFactory"
   },
-  "count": 140,
+  "count": 142,
   "records": [
     {
       "id": 10800006,
@@ -2135,6 +2135,25 @@
       "mod": "等待秒数",
       "isInformalData": false,
       "progressMax": 35
+    },
+    {
+      "id": 10800142,
+      "idCN": "05五星/联动BS/玛丽·安/35秒",
+      "mod": "等待秒数",
+      "isInformalData": false,
+      "progressMax": 35
+    },
+    {
+      "id": 10800141,
+      "idCN": "05五星/联动BS/格林-复合-cd30获得卡减3",
+      "mod": "累计入手卡牌数量",
+      "isInformalData": false,
+      "isTimeProg": true,
+      "progAddNum": 3,
+      "progressMax": 30,
+      "isOnlyDeck": false,
+      "tagList": [],
+      "tagType": "Or"
     }
   ]
 }

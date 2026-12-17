@@ -231,7 +231,7 @@ function Controller:SetRoleElementByData(element, data)
   else
     element.Img_Decorate:SetSprite(UIConfig.CharacterDecorate[ca.qualityInt])
   end
-  element.Txt_Name:SetText(data.name)
+  element.Txt_Name:SetText(ca.name)
   element.Txt_LVNum:SetText(data.lv)
   if element.Img_Rarity then
     element.Img_Rarity:SetSprite(UIConfig.TipConfig[ca.qualityInt + 1])

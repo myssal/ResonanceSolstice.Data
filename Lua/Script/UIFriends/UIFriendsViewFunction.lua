@@ -216,14 +216,7 @@ local ViewFunction = {
       local viewId = PlayerData:GetFactoryData(data.receptionist_id[1]).viewId
       local viewCA = PlayerData:GetFactoryData(viewId)
       element.Group_Ani.Group_Spine.SpineAnimation_Character:SetActive(false)
-      local helpRoles = data.battle_help.heros
-      DataModel.helpSpineRoles = {}
-      if helpRoles then
-        for k, v in pairs(helpRoles) do
-          v.id = k
-          DataModel.helpSpineRoles[#DataModel.helpSpineRoles + 1] = v
-        end
-      end
+      DataModel.helpSpineRoles = DataModel.GetOrderedHelpRoles(data.battle_help)
       element.Group_Ani.Group_Spine.StaticGrid_HelpRoleList.grid.self:SetDataCount(#DataModel.helpSpineRoles)
       element.Group_Ani.Group_Spine.StaticGrid_HelpRoleList.grid.self:RefreshAllElement()
       Controller.LoadPlayer(data.gender, element.Group_Ani.Group_Spine.SpineAnimation_Player, idx)

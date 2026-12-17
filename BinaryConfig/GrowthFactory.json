@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "F17B14B43B576D604FE1AC55CA741E3DF2EC83CA92DDA62D4FF7D743A8FEACF7",
+  "hash": "5BC70A007812B31209551ECF8620E4A1A2DF1F1536C42A4C0A164E04C6AE659D",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334402603925,
+    "date": 134419471672095725,
     "etc": "factory=GrowthFactory"
   },
-  "count": 659,
+  "count": 661,
   "records": [
     {
       "id": 12000002,
@@ -12892,7 +12892,7 @@
     },
     {
       "id": 12000652,
-      "idCN": "深渊/60期/增援三倍成长/深眠者·沉溺",
+      "idCN": "深渊/BS联动/1期/增援三倍成长/深眠者·沉溺",
       "mod": "基础成长",
       "isInformalData": false,
       "gHp_SN": 720000000,
@@ -12901,7 +12901,7 @@
     },
     {
       "id": 12000653,
-      "idCN": "深渊/60期/增援三倍成长/深眠者·迷惘",
+      "idCN": "深渊/BS联动/1期/增援三倍成长/深眠者·迷惘",
       "mod": "基础成长",
       "isInformalData": false,
       "gHp_SN": 96000000,
@@ -12937,7 +12937,7 @@
     },
     {
       "id": 12000657,
-      "idCN": "深渊/61期/恐兔？/标准Boss生命成长",
+      "idCN": "深渊/BS联动/2期/恐兔？/标准Boss生命成长",
       "mod": "基础成长",
       "isInformalData": false,
       "gHp_SN": 160000000,
@@ -12961,6 +12961,24 @@
       "gHp_SN": 6700000,
       "gDef_SN": 0,
       "gAtk_SN": 0
+    },
+    {
+      "id": 12000661,
+      "idCN": "00原版/05五星/联动BS/玛丽·安",
+      "mod": "基础成长",
+      "isInformalData": false,
+      "gHp_SN": 8900000,
+      "gDef_SN": 91000,
+      "gAtk_SN": 83000
+    },
+    {
+      "id": 12000660,
+      "idCN": "00原版/05五星/联动BS/格林",
+      "mod": "基础成长",
+      "isInformalData": false,
+      "gHp_SN": 9100000,
+      "gDef_SN": 85000,
+      "gAtk_SN": 87000
     }
   ]
 }

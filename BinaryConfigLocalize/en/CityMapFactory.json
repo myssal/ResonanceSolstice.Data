@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "F276A7BE2085D92AA96BF63025BED358F7F6BC4D8A10F64754F5CF35151FBA25",
+  "hash": "7B36D729DE3620A92DD7AF37E580EBEB85BB1B228D02E95159531E0BFDAAC7C6",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334630597994,
+    "date": 134419471905686233,
     "etc": "factory=CityMapFactory"
   },
   "count": 571,
@@ -23003,7 +23003,7 @@
       "name": "怒潮的天威",
       "isSpecial": false,
       "isInstance": false,
-      "iconPath": "EnemyPlus/manual170x170/Boss_Tianwei",
+      "iconPath": "UI/Common/Enemy/UnKnow/BOSS_Tianwei/Boss_Tianwei_Face",
       "nameIconPath": "UI/CityMap/citymap_icon_battlezone",
       "frontIconPath": "",
       "effectPath": "UI/UIEffect/particle/UI_city/UI_cityBtn_01/Group_UI_cityBtn_01",

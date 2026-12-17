@@ -4,12 +4,14 @@ DataModel.showTempLeft = 0
 DataModel.showRevive = 0
 
 function DataModel.SetJsonData(json)
+  DataModel.bossExit = false
   if not json then
     return
   end
   local data = Json.decode(json)
   DataModel.showTempLeft = data.showTempLeft
   DataModel.showRevive = data.showRevive
+  DataModel.bossExit = data.bossExit == true
 end
 
 function DataModel.InitData()
@@ -31,6 +33,7 @@ function DataModel.RefreshOnShow()
   end
   View.Group_Title.Txt_Revive:SetActive(showRevive)
   View.Group_Title.Txt_Finish:SetActive(not showRevive)
+  View.Group_Btn.Btn_Finish.Txt_:SetText(GetText(DataModel.bossExit and 80610074 or 80610572))
 end
 
 function DataModel.ReturnHome()
@@ -54,6 +57,7 @@ function DataModel.ReturnHome()
     end
     local WitchMainDataController = require("UIWitchMain/UIWitchMainDataController")
     WitchMainDataController:Clear()
+    WitchData.ResetData()
     WitchMainDataController = nil
   end
   

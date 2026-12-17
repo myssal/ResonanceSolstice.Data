@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "46B37E1BF00362DAE7C9B0FB5F4A292DF4AC2CC8E523B7CC2741D946067A6501",
+  "hash": "C2FB9855D133D0AD342647F55893F7B1A4F8257B4EE33E517B613B6A470010C5",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334444131204,
+    "date": 134419471715115689,
     "etc": "factory=SourceMaterialFactory"
   },
-  "count": 322,
+  "count": 324,
   "records": [
     {
       "id": 11700001,
@@ -13589,6 +13589,78 @@
       "breakPath": "RolePlus/Mabel/Face",
       "isBreakChange": false,
       "CorrespondingRole": 10001593,
+      "breakItemList": [
+        {
+          "id": 11400017,
+          "num": 10
+        }
+      ],
+      "sort": 0,
+      "isNotDisplayInBag": true,
+      "endTime": "",
+      "saletype": "NotSale",
+      "rewardList": [],
+      "Getway": [
+        {
+          "DisplayName": "招募",
+          "FromLevel": -1,
+          "UIName": "UI/Gacha/GachaNew",
+          "Way3": ""
+        }
+      ],
+      "isDisplayInMaterialWare": false,
+      "isDisplayInFinishedlWare": false
+    },
+    {
+      "id": 11700328,
+      "idCN": "00觉醒材料/05五星/联动BS/玛丽·安",
+      "mod": "突破材料",
+      "isInformalData": false,
+      "name": "玛丽·安的履历补充",
+      "viewId": -1,
+      "quality": "Golden",
+      "des": "黑月对目标人物履历的进一步的补充，掌握着这份情报的话，就可以更好的发挥其潜力。",
+      "iconPath": "Item\\item\\Small\\bt_ssr",
+      "tipsPath": "Item\\item\\Big\\bt_ssr",
+      "breakPath": "RolePlus/MaryAnn/Face",
+      "isBreakChange": false,
+      "CorrespondingRole": 10001611,
+      "breakItemList": [
+        {
+          "id": 11400017,
+          "num": 10
+        }
+      ],
+      "sort": 0,
+      "isNotDisplayInBag": true,
+      "endTime": "",
+      "saletype": "NotSale",
+      "rewardList": [],
+      "Getway": [
+        {
+          "DisplayName": "招募",
+          "FromLevel": -1,
+          "UIName": "UI/Gacha/GachaNew",
+          "Way3": ""
+        }
+      ],
+      "isDisplayInMaterialWare": false,
+      "isDisplayInFinishedlWare": false
+    },
+    {
+      "id": 11700327,
+      "idCN": "00觉醒材料/05五星/联动BS/格林",
+      "mod": "突破材料",
+      "isInformalData": false,
+      "name": "格林的履历补充",
+      "viewId": -1,
+      "quality": "Golden",
+      "des": "黑月对目标人物履历的进一步的补充，掌握着这份情报的话，就可以更好的发挥其潜力。",
+      "iconPath": "Item\\item\\Small\\bt_ssr",
+      "tipsPath": "Item\\item\\Big\\bt_ssr",
+      "breakPath": "RolePlus/Grimm/Face",
+      "isBreakChange": false,
+      "CorrespondingRole": 10001610,
       "breakItemList": [
         {
           "id": 11400017,

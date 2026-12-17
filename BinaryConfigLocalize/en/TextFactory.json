@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "0513DC5F38D18818C127FE6024EE6761EEC967933C8A70F3AAF8F1549B4067F5",
+  "hash": "03E7B916AFF383CF61762B7C5B938BAEFDFC87B68C53A16BEC981509C33B4570",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334513585276,
+    "date": 134419471786002218,
     "etc": "factory=TextFactory"
   },
-  "count": 13233,
+  "count": 13236,
   "records": [
     {
       "id": 80600001,
@@ -121014,14 +121014,14 @@
     },
     {
       "id": 80614530,
-      "idCN": "活动总览/页签名/bs魔塔",
+      "idCN": "活动总览/页签名/冬之塔",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "bs魔塔"
+      "text": "冬之塔"
     },
     {
       "id": 80614531,
-      "idCN": "活动/bs魔塔/玩法入口",
+      "idCN": "活动/冬之塔/玩法入口",
       "mod": "UI文本",
       "isInformalData": false,
       "text": "进入玩法"
@@ -121095,6 +121095,27 @@
       "mod": "UI文本",
       "isInformalData": false,
       "text": "等待窥探"
+    },
+    {
+      "id": 80613034,
+      "idCN": "活动/箱庭内外/关卡/关卡已完成2",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "关卡已完成"
+    },
+    {
+      "id": 80614532,
+      "idCN": "家园/列车长美瞳/瞳色",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "瞳色"
+    },
+    {
+      "id": 80614533,
+      "idCN": "家园/列车长美瞳/选择瞳色",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "选择瞳色"
     }
   ]
 }

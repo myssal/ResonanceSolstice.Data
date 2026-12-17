@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "28418EB007C9F388278D9D1490694E78BF9A79BAD5547380D60E533DA4DA0492",
+  "hash": "2C483BF8950B611A427B9EE0288337CA3271A4D5DB6661FFF0D4CD98D1F39B13",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334225628143,
+    "date": 134419471494405001,
     "etc": "factory=LevelFactory"
   },
   "count": 3682,
@@ -624465,7 +624465,7 @@
     },
     {
       "id": 20103838,
-      "idCN": "12深渊关卡/60期/关卡01上",
+      "idCN": "12深渊关卡/BS联动/1期/关卡01上",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -624620,7 +624620,7 @@
     },
     {
       "id": 20103839,
-      "idCN": "12深渊关卡/60期/关卡01下",
+      "idCN": "12深渊关卡/BS联动/1期/关卡01下",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -624770,7 +624770,7 @@
     },
     {
       "id": 20103840,
-      "idCN": "12深渊关卡/60期/关卡02上",
+      "idCN": "12深渊关卡/BS联动/1期/关卡02上",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -624925,7 +624925,7 @@
     },
     {
       "id": 20103841,
-      "idCN": "12深渊关卡/60期/关卡02下",
+      "idCN": "12深渊关卡/BS联动/1期/关卡02下",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -625075,7 +625075,7 @@
     },
     {
       "id": 20103842,
-      "idCN": "12深渊关卡/60期/关卡03上",
+      "idCN": "12深渊关卡/BS联动/1期/关卡03上",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -625230,7 +625230,7 @@
     },
     {
       "id": 20103843,
-      "idCN": "12深渊关卡/60期/关卡03下",
+      "idCN": "12深渊关卡/BS联动/1期/关卡03下",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -625380,7 +625380,7 @@
     },
     {
       "id": 20103844,
-      "idCN": "12深渊关卡/60期/关卡04上",
+      "idCN": "12深渊关卡/BS联动/1期/关卡04上",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -625535,7 +625535,7 @@
     },
     {
       "id": 20103845,
-      "idCN": "12深渊关卡/60期/关卡04下",
+      "idCN": "12深渊关卡/BS联动/1期/关卡04下",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -627217,7 +627217,7 @@
     },
     {
       "id": 20103846,
-      "idCN": "12深渊关卡/61期/关卡01上",
+      "idCN": "12深渊关卡/BS联动/2期/关卡01上",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -627369,7 +627369,7 @@
     },
     {
       "id": 20103847,
-      "idCN": "12深渊关卡/61期/关卡01下",
+      "idCN": "12深渊关卡/BS联动/2期/关卡01下",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -627516,7 +627516,7 @@
     },
     {
       "id": 20103848,
-      "idCN": "12深渊关卡/61期/关卡02上",
+      "idCN": "12深渊关卡/BS联动/2期/关卡02上",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -627668,7 +627668,7 @@
     },
     {
       "id": 20103849,
-      "idCN": "12深渊关卡/61期/关卡02下",
+      "idCN": "12深渊关卡/BS联动/2期/关卡02下",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -627815,7 +627815,7 @@
     },
     {
       "id": 20103850,
-      "idCN": "12深渊关卡/61期/关卡03上",
+      "idCN": "12深渊关卡/BS联动/2期/关卡03上",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -627967,7 +627967,7 @@
     },
     {
       "id": 20103851,
-      "idCN": "12深渊关卡/61期/关卡03下",
+      "idCN": "12深渊关卡/BS联动/2期/关卡03下",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -628114,7 +628114,7 @@
     },
     {
       "id": 20103852,
-      "idCN": "12深渊关卡/61期/关卡04上",
+      "idCN": "12深渊关卡/BS联动/2期/关卡04上",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,
@@ -628266,7 +628266,7 @@
     },
     {
       "id": 20103853,
-      "idCN": "12深渊关卡/61期/关卡04下",
+      "idCN": "12深渊关卡/BS联动/2期/关卡04下",
       "mod": "深渊关卡",
       "isInformalData": false,
       "isMainChapter": false,

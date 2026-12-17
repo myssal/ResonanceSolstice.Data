@@ -580,7 +580,6 @@ function Controller:RefreshHelpRoles(friendId)
   DataModel.curFriendId = friendId
   View.Group_CallingCard.Group_HelpBattle.StaticGrid_RoleList.self:SetActive(false)
   Net:SendProto("battle.help_info", function(json)
-    local helpRoles = {}
     if DataModel.status == 0 then
       DataModel.helpRoles = json.help.help_roles
       for i = 1, #DataModel.helpRoles do
@@ -597,14 +596,8 @@ function Controller:RefreshHelpRoles(friendId)
         View.Group_CallingCard.Group_HelpBattle.StaticGrid_RwardList.grid.self:RefreshAllElement()
       end
     else
-      helpRoles = json.other_help.heros
-      if helpRoles then
-        for k, v in pairs(helpRoles) do
-          v.id = k
-          DataModel.helpRoles[#DataModel.helpRoles + 1] = v
-          DataModel.helpSpineRoles[#DataModel.helpSpineRoles + 1] = v
-        end
-      end
+      DataModel.helpRoles = DataModel.GetOrderedHelpRoles(json.other_help)
+      DataModel.helpSpineRoles = DataModel.helpRoles
     end
     View.Group_CallingCard.Group_HelpBattle.StaticGrid_RoleList.self:SetActive(true)
     View.Group_CallingCard.Group_HelpBattle.StaticGrid_RoleList.grid.self:RefreshAllElement()

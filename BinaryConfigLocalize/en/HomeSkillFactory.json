@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "4D224EAF9AF1949D4B82BCFFB50D9B08B9170A551B4B1B830D1BA97783A6648E",
+  "hash": "0749026F9E6E181437A8D9904BCFEA6E4F6A56254191D3941BC9281A7E678105",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334589405334,
+    "date": 134419471863496799,
     "etc": "factory=HomeSkillFactory"
   },
-  "count": 309,
+  "count": 312,
   "records": [
     {
       "id": 83900001,
@@ -5331,6 +5331,52 @@
       "isPCT": true,
       "city": -1,
       "goodsList": []
+    },
+    {
+      "id": 83900310,
+      "idCN": "产出/委派巡逻/深渊行者",
+      "mod": "基础技能",
+      "isInformalData": false,
+      "name": "深渊行者",
+      "desc": "BCRL Coins earned from patrol commissions +%s%%.",
+      "descStore": "BCRL Coins earned from patrol commissions +%s%%.",
+      "tag": 2,
+      "sort": 0,
+      "homeSkillType": "AddEntrustReward",
+      "param": 0.03,
+      "isReplace": true,
+      "isPCT": true
+    },
+    {
+      "id": 83900311,
+      "idCN": "交易所/指定类型交易品买卖/武器买卖",
+      "mod": "增加可购买数量",
+      "isInformalData": false,
+      "name": "武器买卖",
+      "desc": "Military Supplies purchase +%s%%",
+      "descStore": "Military Supplies purchase +%s%%",
+      "tag": 1,
+      "sort": 598,
+      "homeSkillType": "AddTypeQty",
+      "param": 0.2,
+      "isReplace": true,
+      "isPCT": true,
+      "tagId": 12601846
+    },
+    {
+      "id": 83900312,
+      "idCN": "产出/委派巡逻/深渊行者+",
+      "mod": "基础技能",
+      "isInformalData": false,
+      "name": "深渊行者+",
+      "desc": "BCRL Coins earned from patrol commissions +%s%%.",
+      "descStore": "BCRL Coins earned from patrol commissions +%s%%.",
+      "tag": 2,
+      "sort": 0,
+      "homeSkillType": "AddEntrustReward",
+      "param": 0.02,
+      "isReplace": true,
+      "isPCT": true
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "8A8C874A09CA9BEEE2917C99059595CAC12A8D8C4BC1A80CD5DB044E7F53D056",
+  "hash": "FE6EBBCC17D96A1D5775A1B3738629BCC12A8D8C4BC1A80CD5DB044E7F53D056",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334527100787,
+    "date": 134419471799856644,
     "etc": "factory=BookFactory"
   },
   "count": 19,
@@ -2398,6 +2398,12 @@
         },
         {
           "id": 82601458
+        },
+        {
+          "id": 82601586
+        },
+        {
+          "id": 82601618
         },
         {
           "id": 82601579

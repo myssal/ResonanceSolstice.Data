@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "D266A218E7EBD72A48242B158BBCAC39C0C63AD5F6E55A5795C213526058C2CA",
+  "hash": "4B91AC8D418D2DAF0E2891C73F2960D54B0A788A6E63647DC52402A069056BE9",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334218276673,
+    "date": 134419471482354096,
     "etc": "factory=ControllerFactory"
   },
-  "count": 737,
+  "count": 739,
   "records": [
     {
       "id": 10300001,
@@ -30774,7 +30774,7 @@
     },
     {
       "id": 10300734,
-      "idCN": "敌方/深渊/60期/下半/祸链囚徒/第四层专用控制器",
+      "idCN": "敌方/深渊/BS联动/1期/下半/祸链囚徒/第四层专用控制器",
       "mod": "BOSSAI",
       "isInformalData": false,
       "targetInvisibleEffectId": 11102488,
@@ -31094,7 +31094,7 @@
     },
     {
       "id": 10300737,
-      "idCN": "敌方/深渊/61期/莱格爆爆静止",
+      "idCN": "敌方/深渊/BS联动/2期/莱格爆爆静止",
       "mod": "基础AI",
       "isInformalData": false,
       "targetInvisibleEffectId": -1,
@@ -31112,6 +31112,64 @@
       "isUseEnergy": false,
       "energySkillList": [],
       "energyRestorePerFrameSN": 0,
+      "isSkillDelay": false,
+      "minDelay": 120,
+      "maxDelay": 360
+    },
+    {
+      "id": 10300739,
+      "idCN": "我方/05五星/联动BS/玛丽·安",
+      "mod": "卡牌AI",
+      "isInformalData": false,
+      "targetInvisibleEffectId": -1,
+      "effectOffsetX": 0.0,
+      "effectOffsetY": 0.0,
+      "actionList": [
+        {
+          "actionID": 10105562
+        }
+      ],
+      "normalAttackCritID": -1,
+      "skillList": [],
+      "isInvisibleBeforeShowUp": false,
+      "showupSkillList": [],
+      "skillLoopDelayFrame": 1,
+      "shapeShiftList": [],
+      "commandList": [],
+      "enemySkillList": [],
+      "isUseEnergy": false,
+      "energySkillList": [],
+      "energyRestorePerFrameSN": 0,
+      "energyBarColor": "#FFB200",
+      "isSkillDelay": false,
+      "minDelay": 120,
+      "maxDelay": 360
+    },
+    {
+      "id": 10300738,
+      "idCN": "我方/05五星/联动BS/格林",
+      "mod": "卡牌AI",
+      "isInformalData": false,
+      "targetInvisibleEffectId": -1,
+      "effectOffsetX": 0.0,
+      "effectOffsetY": 0.0,
+      "actionList": [
+        {
+          "actionID": 10105547
+        }
+      ],
+      "normalAttackCritID": -1,
+      "skillList": [],
+      "isInvisibleBeforeShowUp": false,
+      "showupSkillList": [],
+      "skillLoopDelayFrame": 1,
+      "shapeShiftList": [],
+      "commandList": [],
+      "enemySkillList": [],
+      "isUseEnergy": false,
+      "energySkillList": [],
+      "energyRestorePerFrameSN": 0,
+      "energyBarColor": "#FFB200",
       "isSkillDelay": false,
       "minDelay": 120,
       "maxDelay": 360

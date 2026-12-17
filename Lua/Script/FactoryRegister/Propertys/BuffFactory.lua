@@ -1,5 +1,102 @@
 local buffFactory = CS.CBus.Instance:GetFactory("BuffFactory", true, true)
 if buffFactory ~= nil then
+  local function registerSummonProperties(modelName)
+    local model = buffFactory:GetMod(modelName)
+    
+    local source = model and model:GetPrimaryPropertyVO("propertyList")
+    if source == nil then
+      return
+    end
+    local fields = model.propertyList
+    local original, first, last = {}
+    local count = fields.Count
+    for i = 0, count - 1 do
+      local field = fields[i]
+      original[i] = field
+      if field.isPrimary and field.name == "propertyList" then
+        first = i
+      elseif first and not last then
+        if field.name == "syncOwnerProperty" then
+          return
+        end
+        if field.name == "end" then
+          last = i
+        end
+      end
+    end
+    if not last then
+      return
+    end
+    RegProperty("BuffFactory", {
+      {
+        mod = modelName,
+        name = "propertyList",
+        type = "Array",
+        des = source.des,
+        detail = source.arrayDetailArgs,
+        arg0 = source.arg0,
+        arg1 = source.arg1
+      },
+      {
+        name = "syncOwnerProperty",
+        type = "Bool",
+        arg0 = "False",
+        des = "\229\174\158\230\151\182\229\144\140\230\173\165\229\177\158\230\128\167"
+      },
+      {name = "end"}
+    })
+    local header, sync = fields[count], fields[count + 1]
+    for i = first + 1, last - 1 do
+      local field = original[i]
+      header.childVODic:set_Item(field.name, field)
+    end
+    original[first] = header
+    fields:Clear()
+    for i = 0, count - 1 do
+      if i == last then
+        fields:Add(sync)
+      end
+      fields:Add(original[i])
+    end
+  end
+  
+  registerSummonProperties("\229\143\172\229\148\164\231\137\169")
+  registerSummonProperties("\233\154\143\230\156\186\229\143\172\229\148\164\231\137\169")
+  local halo = buffFactory:GetMod("\229\133\137\231\142\175")
+  if halo ~= nil and halo:GetPrimaryPropertyVO("persistentHalo") == nil then
+    RegProperty("BuffFactory", {
+      {
+        mod = "\229\133\137\231\142\175",
+        name = "persistentHalo",
+        type = "Bool",
+        des = "\230\140\129\231\187\173\229\158\139\229\133\137\231\142\175|\229\188\128\229\144\175\229\144\142\231\187\153\231\172\166\229\144\136\230\157\161\228\187\182\231\154\132\229\141\149\228\189\141\230\140\130\232\189\189\230\149\136\230\158\156\239\188\140\229\133\137\231\142\175\231\187\147\230\157\159\230\151\182\230\146\164\233\148\128\227\128\130\229\173\144\230\149\136\230\158\156\232\175\183\232\174\190\228\184\186\230\176\184\228\185\133\227\128\130\231\148\159\230\149\136\233\151\180\233\154\148\228\184\186-1\230\151\182\228\187\133\229\156\168\229\141\149\228\189\141\232\191\155\229\135\186\227\128\129\229\164\141\230\180\187\231\173\137\228\186\139\228\187\182\230\151\182\233\135\141\230\150\176\231\173\155\233\128\137\239\188\140\233\128\130\229\144\136\229\133\168\233\152\159\229\133\137\231\142\175\227\128\130\233\156\128\232\166\129\230\163\128\230\181\139\231\167\187\229\138\168\229\135\186\229\133\165\232\140\131\229\155\180\230\151\182\229\161\1710\239\188\136\230\175\143\229\184\167\239\188\137\230\136\150\230\173\163\230\149\176N\239\188\136\230\175\143N+1\229\184\167\239\188\137\227\128\130",
+        arg0 = "False"
+      }
+    })
+  end
+  if halo ~= nil and halo:GetPrimaryPropertyVO("addToTeam") == nil then
+    RegProperty("BuffFactory", {
+      {
+        mod = "\229\133\137\231\142\175",
+        name = "addToTeam",
+        type = "Bool",
+        des = "\229\175\185\229\176\143\233\152\159\233\153\132\229\138\160|\228\191\157\231\149\153\229\142\159\233\128\137\228\186\186\239\188\140\230\175\143\230\172\161\231\148\159\230\149\136\233\162\157\229\164\150\231\187\153\230\136\145\230\150\185\229\176\143\233\152\159\233\153\132\229\138\160\228\184\128\230\172\161\227\128\130\230\140\129\231\187\173\229\158\139\229\133\137\231\142\175\231\187\153\229\176\143\233\152\159\230\140\130\232\189\189\228\184\128\228\187\189\239\188\140\229\133\137\231\142\175\231\187\147\230\157\159\230\151\182\230\146\164\233\148\128\227\128\130\228\187\133\231\148\168\228\186\142\230\148\175\230\140\129\229\176\143\233\152\159\228\189\156\228\184\186\231\155\174\230\160\135\231\154\132\230\149\136\230\158\156\227\128\130",
+        arg0 = "False"
+      }
+    })
+  end
+  local dot = buffFactory:GetMod("\229\145\168\230\156\159\230\149\136\230\158\156")
+  if dot ~= nil and dot:GetPrimaryPropertyVO("addToTeam") == nil then
+    RegProperty("BuffFactory", {
+      {
+        mod = "\229\145\168\230\156\159\230\149\136\230\158\156",
+        name = "addToTeam",
+        type = "Bool",
+        des = "\229\175\185\229\176\143\233\152\159\233\153\132\229\138\160|\228\191\157\231\149\153\229\144\132\233\161\185\229\142\159\231\155\174\230\160\135\239\188\140\229\176\134\230\175\143\230\172\161\229\174\158\233\153\133\230\137\167\232\161\140\231\154\132\229\145\168\230\156\159\230\149\136\230\158\156\233\162\157\229\164\150\231\187\153\230\136\145\230\150\185\229\176\143\233\152\159\233\153\132\229\138\160\228\184\128\230\172\161\227\128\130\228\187\133\231\148\168\228\186\142\230\148\175\230\140\129\229\176\143\233\152\159\228\189\156\228\184\186\231\155\174\230\160\135\231\154\132\230\149\136\230\158\156\227\128\130",
+        arg0 = "False"
+      }
+    })
+  end
   local form = buffFactory:GetMod("\229\136\135\230\141\162\232\167\146\232\137\178\232\167\134\229\155\190")
   if form ~= nil and form:GetPrimaryPropertyVO("durationFrame") == nil then
     local properties = buffFactory:GetMod("\230\140\129\231\187\173\230\149\136\230\158\156").propertyList
@@ -7,6 +104,18 @@ if buffFactory ~= nil then
     for i = 0, properties.Count - 1 do
       form.propertyList:Add(properties[i])
     end
+  end
+  local sustain = buffFactory:GetMod("\230\140\129\231\187\173\230\149\136\230\158\156")
+  if sustain ~= nil and sustain:GetPrimaryPropertyVO("recordRandomAttribute") == nil then
+    RegProperty("BuffFactory", {
+      {
+        mod = "\230\140\129\231\187\173\230\149\136\230\158\156",
+        name = "recordRandomAttribute",
+        type = "Bool",
+        des = "\232\174\176\229\189\149\233\154\143\230\156\186\229\177\158\230\128\167|\230\140\137\230\175\143\229\177\130\229\174\158\233\153\133\232\142\183\229\190\151\231\154\132\229\177\158\230\128\167\229\128\188\231\180\175\229\138\160\239\188\140\228\187\133\233\154\143\230\156\186\229\177\158\230\128\167\230\138\128\232\131\189\233\156\128\232\166\129\229\139\190\233\128\137\227\128\130",
+        arg0 = "False"
+      }
+    })
   end
 end
 RegProperty("BuffFactory", {

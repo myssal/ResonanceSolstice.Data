@@ -206,7 +206,7 @@ local function InitPlot(index)
 end
 
 local function End(isSkip)
-  PlotText.CancelPendingPortraitLoad()
+  PlotText.ClearPortrait()
   isCheckBoxExitPending = false
   if DataModel.UploadingParagraphId > 0 then
     if Net ~= nil then
@@ -351,7 +351,7 @@ local controller = {
     View.Video_BG:SetActive(false)
     DataModel.InitAutoSpeed()
     View.Group_Item:SetActive(false)
-    View.Img_Face:SetActive(false)
+    PlotText.ClearPortrait()
     View.Img_Bg:SetActive(true)
     allMod = {}
     DialogReviewDataModel.ClearCoachData()
@@ -408,8 +408,8 @@ local controller = {
   end,
   JumpPlot = function(index)
     if index <= #DataModel.plotList then
-      PlotText.CancelPendingPortraitLoad()
       DataModel.RunSkipCurrentNodeCb()
+      PlotText.ClearPortrait()
       ClearCheckBoxReturn()
       isCheckBoxExitPending = false
       plotIndex = index
@@ -428,6 +428,7 @@ function controller.resetPlotList(resetList)
   if resetList == nil then
     return
   end
+  PlotText.ClearPortrait()
   DataModel.plotList = resetList
   plotIndex = 0
   ClearCheckBoxReturn()

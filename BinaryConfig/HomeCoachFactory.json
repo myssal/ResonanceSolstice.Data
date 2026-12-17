@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "B032B1635E617981EDB5084F7ABF07CF93710F4ACB62FFF345ECE557C1867685",
+  "hash": "6F314AAB35A00A4453A3EF67FDDB184993710F4ACB62FFF345ECE557C1867685",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334496907455,
+    "date": 134419471765229825,
     "etc": "factory=HomeCoachFactory"
   },
   "count": 32,
@@ -4564,7 +4564,7 @@
       "doorOffsetX": 1.0,
       "doorLeftFurniture": -1,
       "doorRightFurniture": -1,
-      "defaultFloor": 81300169,
+      "defaultFloor": 81300872,
       "defaultWallPaper": 81300866,
       "bayInfos": [],
       "limitFloorYInDesign": -1,

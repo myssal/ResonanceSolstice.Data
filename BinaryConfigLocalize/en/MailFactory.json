@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "46B21EDDA90B557B592899BA505A1B49ED90E3C6688BAF0A85240981DFE02F89",
+  "hash": "FBEA41C0F42680BAA7D2953294B9897FFC135C867CA2061BB18956952A9DE4F4",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334525319000,
+    "date": 134419471798178498,
     "etc": "factory=MailFactory"
   },
-  "count": 614,
+  "count": 616,
   "records": [
     {
       "id": 80800002,
@@ -13896,6 +13896,19 @@
       "endTime": "2026-12-09 00:00:00"
     },
     {
+      "id": 80801272,
+      "idCN": "固定模板/奇点演算排行榜奖励",
+      "mod": "基础邮件",
+      "isInformalData": false,
+      "title": "奇点演算排行奖励发放",
+      "content": "奇点演算排行名次奖励已发放，请注意查收。",
+      "addresser": "Moore",
+      "rewards": [],
+      "containEquipment": false,
+      "keepDays": 30,
+      "addresserPath": ""
+    },
+    {
       "id": 80801257,
       "idCN": "更新补偿/2026/更新补偿12-09",
       "mod": "补偿邮件",
@@ -13982,6 +13995,28 @@
       "questId": -1,
       "startTime": "2023-01-01 00:00:00",
       "endTime": "2026-12-14 00:00:00"
+    },
+    {
+      "id": 80801273,
+      "idCN": "更新补偿/2026/更新补偿12-16",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "更新补偿12月16日",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 3
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2023-01-01 00:00:00",
+      "endTime": "2026-12-17 00:00:00"
     }
   ]
 }

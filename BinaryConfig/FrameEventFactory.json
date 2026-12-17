@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "5C2AF9EF91387A8AC421B407AB8CCA7334687F2AC66B1CAC1AEDA0D126B67DBB",
+  "hash": "552BE9FDA24FA489F6E2294AC29A4E84D306A426B5E25A257C81E8A0277A3357",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334086762791,
+    "date": 134419471351613873,
     "etc": "factory=FrameEventFactory"
   },
-  "count": 3907,
+  "count": 3942,
   "records": [
     {
       "id": 10500017,
@@ -49840,7 +49840,7 @@
     },
     {
       "id": 10503897,
-      "idCN": "敌方/深渊/60期/下半/祸链囚徒/出场完毕通知自身召唤",
+      "idCN": "敌方/深渊/BS联动/1期/下半/祸链囚徒/出场完毕通知自身召唤",
       "mod": "给自己上BUFF",
       "isInformalData": false,
       "buffId": 10432673
@@ -49858,27 +49858,6 @@
       "mod": "给自己上BUFF",
       "isInformalData": false,
       "buffId": 10432924
-    },
-    {
-      "id": 10503899,
-      "idCN": "我方/05五星/联动BS/梅贝尔/召唤/睡眠之神",
-      "mod": "给自己上BUFF",
-      "isInformalData": false,
-      "buffId": 10432942
-    },
-    {
-      "id": 10503900,
-      "idCN": "我方/05五星/联动BS/梅贝尔/召唤/湖栖神",
-      "mod": "给自己上BUFF",
-      "isInformalData": false,
-      "buffId": 10432943
-    },
-    {
-      "id": 10503901,
-      "idCN": "我方/05五星/联动BS/梅贝尔/召唤/孕育狂气的黑山羊",
-      "mod": "给自己上BUFF",
-      "isInformalData": false,
-      "buffId": 10432944
     },
     {
       "id": 10502374,
@@ -50091,6 +50070,281 @@
       "buffId": 10413611,
       "targetType": "CurrentTarget",
       "bulletId": 11200713
+    },
+    {
+      "id": 10503836,
+      "idCN": "敌方/23联动BS/地狱王子/card-07-飞刀投掷",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414896
+    },
+    {
+      "id": 10503837,
+      "idCN": "敌方/23联动BS/地狱王子/card-06-恐怖的手术",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414897
+    },
+    {
+      "id": 10503861,
+      "idCN": "敌方/23联动BS/地狱王子/card-05-蛇腹剑",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414914
+    },
+    {
+      "id": 10503869,
+      "idCN": "敌方/23联动BS/地狱王子/card-04-泼洒硫酸",
+      "mod": "子弹事件",
+      "isInformalData": false,
+      "buffId": 10414916,
+      "bulletId": 11200920
+    },
+    {
+      "id": 10503899,
+      "idCN": "我方/05五星/联动BS/梅贝尔/召唤/睡眠之神",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10432942
+    },
+    {
+      "id": 10503913,
+      "idCN": "敌方/23联动BS/地狱王子/card-03-地狱之炎",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414988
+    },
+    {
+      "id": 10503915,
+      "idCN": "敌方/23联动BS/地狱王子/card-01-切削腿脚",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10415023
+    },
+    {
+      "id": 10503901,
+      "idCN": "我方/05五星/联动BS/梅贝尔/召唤/孕育狂气的黑山羊",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10432944
+    },
+    {
+      "id": 10503900,
+      "idCN": "我方/05五星/联动BS/梅贝尔/召唤/湖栖神",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10432943
+    },
+    {
+      "id": 10503914,
+      "idCN": "敌方/23联动BS/地狱王子/card-02-枪火击溃",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414999
+    },
+    {
+      "id": 10503916,
+      "idCN": "敌方/23联动BS/地狱王子/普攻",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414749
+    },
+    {
+      "id": 10503917,
+      "idCN": "敌方/23联动BS/地狱王子/技能1-伤害队长",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414893
+    },
+    {
+      "id": 10503918,
+      "idCN": "敌方/23联动BS/地狱王子/技能1-指定替角",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414889
+    },
+    {
+      "id": 10503920,
+      "idCN": "敌方/23联动BS/地狱王子/技能2-手牌加费",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414846
+    },
+    {
+      "id": 10503921,
+      "idCN": "敌方/23联动BS/地狱王子/技能3-手牌抢戏",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414801
+    },
+    {
+      "id": 10503919,
+      "idCN": "敌方/23联动BS/地狱王子/技能2-全体伤害",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414866
+    },
+    {
+      "id": 10503922,
+      "idCN": "敌方/23联动BS/地狱王子/技能3-全体伤害",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10414838
+    },
+    {
+      "id": 10503924,
+      "idCN": "我方/05五星/联动BS/玛丽·安/普攻1",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10415913,
+      "targetType": "CurrentTarget"
+    },
+    {
+      "id": 10503923,
+      "idCN": "我方/05五星/联动BS/格林/普攻1",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10415726,
+      "targetType": "CurrentTarget"
+    },
+    {
+      "id": 10503934,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第1式切换",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433517
+    },
+    {
+      "id": 10503935,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第1式命中",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10433519,
+      "targetType": "CurrentTarget"
+    },
+    {
+      "id": 10503936,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第1式魂噬",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433520
+    },
+    {
+      "id": 10503937,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第2式切换",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433521
+    },
+    {
+      "id": 10503938,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第2式命中",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10433523,
+      "targetType": "CurrentTarget"
+    },
+    {
+      "id": 10503939,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第2式魂噬",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433524
+    },
+    {
+      "id": 10503940,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第3式切换",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433525
+    },
+    {
+      "id": 10503941,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第3式命中",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10433527,
+      "targetType": "CurrentTarget"
+    },
+    {
+      "id": 10503942,
+      "idCN": "我方/05五星/联动BS/格林/A-0/第3式魂噬",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433528
+    },
+    {
+      "id": 10503943,
+      "idCN": "我方/05五星/联动BS/格林/A-2/命中",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10433531,
+      "targetType": "CurrentTarget"
+    },
+    {
+      "id": 10503944,
+      "idCN": "我方/05五星/联动BS/格林/A-2/崩坏与破盾",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10433532,
+      "targetType": "CurrentTarget"
+    },
+    {
+      "id": 10503945,
+      "idCN": "我方/05五星/联动BS/格林/A-2/回费",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433529
+    },
+    {
+      "id": 10503946,
+      "idCN": "我方/05五星/联动BS/格林/B-0/武器切换",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433540
+    },
+    {
+      "id": 10503947,
+      "idCN": "我方/05五星/联动BS/格林/B-1/强化附加",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433550
+    },
+    {
+      "id": 10503948,
+      "idCN": "我方/05五星/联动BS/格林/B-2/激愤",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433557
+    },
+    {
+      "id": 10503949,
+      "idCN": "我方/05五星/联动BS/格林/S/全体斩击",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433560
+    },
+    {
+      "id": 10503950,
+      "idCN": "我方/05五星/联动BS/格林/S/获得魂噬",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433511
+    },
+    {
+      "id": 10503951,
+      "idCN": "我方/05五星/联动BS/格林/A-1/重击",
+      "mod": "添加Buff",
+      "isInformalData": false,
+      "buffId": 10433574,
+      "targetType": "CurrentTarget"
+    },
+    {
+      "id": 10503952,
+      "idCN": "我方/05五星/联动BS/格林/A-1/魂噬",
+      "mod": "给自己上BUFF",
+      "isInformalData": false,
+      "buffId": 10433511
     }
   ]
 }

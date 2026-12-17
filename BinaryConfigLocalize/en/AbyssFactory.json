@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "ADCC83DAF823FF6CFBD67042298FDC29301518EAF4DD5BC28EC28478D5103F25",
+  "hash": "633F730B5DA1418187C0E2E5ED571537499ED7A385A25B4102BF76F5C36E1CA3",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334636074698,
+    "date": 134419471911230470,
     "etc": "factory=AbyssFactory"
   },
   "count": 265,
@@ -6948,7 +6948,7 @@
     },
     {
       "id": 87600258,
-      "idCN": "深渊/60期/深渊01",
+      "idCN": "深渊/BS联动/1期/深渊01",
       "mod": "默认",
       "isInformalData": false,
       "abyssName": "遗落的童话·一",
@@ -6975,7 +6975,7 @@
     },
     {
       "id": 87600259,
-      "idCN": "深渊/60期/深渊02",
+      "idCN": "深渊/BS联动/1期/深渊02",
       "mod": "默认",
       "isInformalData": false,
       "abyssName": "遗落的童话·二",
@@ -7002,7 +7002,7 @@
     },
     {
       "id": 87600260,
-      "idCN": "深渊/60期/深渊03",
+      "idCN": "深渊/BS联动/1期/深渊03",
       "mod": "默认",
       "isInformalData": false,
       "abyssName": "遗落的童话·三",
@@ -7029,7 +7029,7 @@
     },
     {
       "id": 87600261,
-      "idCN": "深渊/60期/深渊04",
+      "idCN": "深渊/BS联动/1期/深渊04",
       "mod": "默认",
       "isInformalData": false,
       "abyssName": "遗落的童话·四",
@@ -7056,7 +7056,7 @@
     },
     {
       "id": 87600262,
-      "idCN": "深渊/61期/深渊01",
+      "idCN": "深渊/BS联动/2期/深渊01",
       "mod": "默认",
       "isInformalData": false,
       "abyssName": "未归还的童话·一",
@@ -7083,7 +7083,7 @@
     },
     {
       "id": 87600263,
-      "idCN": "深渊/61期/深渊02",
+      "idCN": "深渊/BS联动/2期/深渊02",
       "mod": "默认",
       "isInformalData": false,
       "abyssName": "未归还的童话·二",
@@ -7110,7 +7110,7 @@
     },
     {
       "id": 87600264,
-      "idCN": "深渊/61期/深渊03",
+      "idCN": "深渊/BS联动/2期/深渊03",
       "mod": "默认",
       "isInformalData": false,
       "abyssName": "未归还的童话·三",
@@ -7137,7 +7137,7 @@
     },
     {
       "id": 87600265,
-      "idCN": "深渊/61期/深渊04",
+      "idCN": "深渊/BS联动/2期/深渊04",
       "mod": "默认",
       "isInformalData": false,
       "abyssName": "未归还的童话·四",

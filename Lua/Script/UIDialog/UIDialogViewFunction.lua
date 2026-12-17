@@ -69,15 +69,23 @@ local function HandleSkip2Box()
   end
   local handle_mods = {
     ["\232\131\140\230\153\175"] = 1,
-    ["\229\133\168\229\177\143\233\129\174\231\189\169"] = 1,
-    ["\230\150\135\230\156\172\229\137\167\230\131\133"] = 1
+    ["\229\133\168\229\177\143\233\129\174\231\189\169"] = 1
   }
   local last_mods = {}
   local has_box = false
   local role_count = 0
   local show_role_data = {}
   for i, v in ipairs(DataModel.plotList) do
-    if handle_mods[v.mod] then
+    if v.mod == "\233\154\144\232\151\143\230\150\135\230\156\172" then
+      last_mods["\230\150\135\230\156\172\229\137\167\230\131\133"] = nil
+      last_mods[v.mod] = {ca = v, idx = i}
+    elseif v.mod == "\230\150\135\230\156\172\229\137\167\230\131\133" and PlotText.MatchesGender(v) then
+      last_mods["\233\154\144\232\151\143\230\150\135\230\156\172"] = nil
+      last_mods[v.mod] = {
+        ca = v,
+        previous = last_mods[v.mod]
+      }
+    elseif handle_mods[v.mod] then
       last_mods[v.mod] = {ca = v, idx = i}
     end
     if v.mod == "\231\171\139\231\187\152\231\167\187\229\138\168" then
@@ -166,7 +174,7 @@ local function HandleSkip2Box()
     for k, v in pairs(last_mods) do
       local classMod = Controller.GetClassModName(v.ca.mod)
       if v.ca.mod == "\230\150\135\230\156\172\229\137\167\230\131\133" then
-        classMod.SetLastValue(v.ca)
+        classMod.SetLastValue(v.ca, v.previous)
       else
         classMod:OnStart(v.ca, v.idx)
       end

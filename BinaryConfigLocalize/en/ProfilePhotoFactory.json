@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "852616C416CC5803A698E673D39831066B2B72BFAA017DB86BDA9FD621306C9F",
+  "hash": "50FBC88A235914F82ED404D48711399FACDE75FC8F4E20E76D60BEC07461A3AD",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334576682880,
+    "date": 134419471849844900,
     "etc": "factory=ProfilePhotoFactory"
   },
-  "count": 1662,
+  "count": 1672,
   "records": [
     {
       "id": 82600001,
@@ -24727,7 +24727,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/SlokaiK",
       "tipsPath": "Item/RoleProfile/SlokaiK",
-      "des": "The one who is seated on the throne. The one who rises above all, including Midnight.",
+      "des": "至高无上的“枢纽”。\\n\r\n知晓一切，驾驭一切，包括午夜兔。",
       "convertItem": [
         {
           "id": 11400100,
@@ -24756,7 +24756,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/niluK",
       "tipsPath": "Item/RoleProfile/niluK",
-      "des": "A mechanical creature akin to the visitor from another world. Rumor has it that it devours the pilot with no mercy.",
+      "des": "与异界来客关系匪浅的机体，\\n\r\n有着会吞噬其驾驶者的传说。",
       "convertItem": [
         {
           "id": 11400100,
@@ -29460,13 +29460,14 @@
       "des": "“列车长，节日快乐！虽然老家没有过这个节日的习惯，但我特地给你准备了礼物——打开看看先呀？”",
       "convertItem": [
         {
-          "id": 11400100,
-          "num": 10
+          "id": 11400937,
+          "num": 1
         }
       ],
       "sort": 498,
       "isRole": false,
       "isActivity": true,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -29475,7 +29476,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601087,
@@ -29665,13 +29667,14 @@
       "des": "“前辈，要不要猜猜我给你准备的是什么呢？”",
       "convertItem": [
         {
-          "id": 11400100,
-          "num": 10
+          "id": 11400937,
+          "num": 1
         }
       ],
       "sort": 498,
       "isRole": false,
       "isActivity": true,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -29680,7 +29683,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
       "id": 82601094,
@@ -46749,6 +46753,286 @@
         }
       ],
       "spAdd": "CommonEffect/Particle/Materials/M_shanka"
+    },
+    {
+      "id": 82601689,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn4",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "玛丽·安",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker4",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601688,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn3",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "玛丽·安",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker3",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601687,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "玛丽·安",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker2",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601686,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "玛丽·安",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker1",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601685,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn0",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "玛丽·安",
+      "quality": "White",
+      "imagePath": "RolePlus\\MaryAnn\\Face",
+      "tipsPath": "",
+      "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
+      "convertItem": [],
+      "sort": 2963,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601684,
+      "idCN": "角色/05五星/联动BS/格林/Grimm4",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker4",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601683,
+      "idCN": "角色/05五星/联动BS/格林/Grimm3",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker3",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601682,
+      "idCN": "角色/05五星/联动BS/格林/Grimm2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker2",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601681,
+      "idCN": "角色/05五星/联动BS/格林/Grimm1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker1",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601680,
+      "idCN": "角色/05五星/联动BS/格林/Grimm0",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "RolePlus\\Grimm\\Face",
+      "tipsPath": "",
+      "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
+      "convertItem": [],
+      "sort": 2963,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
     }
   ]
 }

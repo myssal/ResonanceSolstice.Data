@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "08819F50BAA4B270AB6F7E97DB7BF6F2CBF212B1D6B0DD829279BEDB075A8D52",
+  "hash": "D2DE4A986BC1B720C85822772C2D4E0FF695CEEA8597A7931BBE52DF25A3CDF6",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334399101746,
+    "date": 134419471668646503,
     "etc": "factory=BulletFactory"
   },
-  "count": 923,
+  "count": 924,
   "records": [
     {
       "id": 11200009,
@@ -27843,6 +27843,41 @@
       "isDoBuffOnly": true,
       "xOffSetStart_SN": 0,
       "yOffSetStart_SN": 30000
+    },
+    {
+      "id": 11200920,
+      "idCN": "敌方/23联动BS/地狱王子/card-04-泼洒硫酸",
+      "mod": "抛物线",
+      "isInformalData": false,
+      "bulletViewId": 11300008,
+      "speedX_SN": 7500,
+      "xSpeedOffSet_SN": 0,
+      "disappearEffectList": [],
+      "appearEffectList": [],
+      "effectID": -1,
+      "hitSoundId": -1,
+      "scaleTag": "",
+      "durationMin": 1,
+      "isCustomRadius": false,
+      "customRadiusTag": "",
+      "damageRadius_SN": 20000,
+      "isFixedPosition": false,
+      "xOffSetStart_SN": 0,
+      "xOffSet_SN": 0,
+      "yOffSetStart_SN": 0,
+      "yOffSet_SN": 0,
+      "zOffSetStart_SN": 0,
+      "zOffSet_SN": 0,
+      "groundEffectList": [],
+      "isGroundEffectUseHitTimes": false,
+      "groundSoundId": -1,
+      "isGroundSoundUseHitTimes": false,
+      "envBuffId": -1,
+      "hitTimes": 1,
+      "hitTimesCustomTag": "",
+      "intervalFrame": 0,
+      "isDoBuffOnly": false,
+      "isHitTargetOnly": false
     }
   ]
 }

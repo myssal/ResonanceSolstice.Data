@@ -106,7 +106,7 @@ function DataModel.RefreshLevel(eventId, levelId)
   if isBoss then
     View.Img_RightBG.Img_BossRank.Txt_Num:SetText(WitchData.GetHistoryBossDamageMax())
   end
-  View.Group_CommonTopLeft.Btn_Return:SetActive(not isBoss)
+  View.Group_CommonTopLeft.Btn_Return:SetActive(true)
   View.Img_RightBG.Img_FightRewards.ScrollGrid_Reward.grid.self:SetDataCount(#DataModel.dropList)
   View.Img_RightBG.Img_FightRewards.ScrollGrid_Reward.grid.self:RefreshAllElement()
   local showFive = eventCA.mod == "\233\173\148\229\165\179\232\191\158\230\136\152\228\186\148\229\133\179"

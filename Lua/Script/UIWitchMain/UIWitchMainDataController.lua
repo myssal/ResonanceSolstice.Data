@@ -372,10 +372,25 @@ function DataController:InitMap(mapData)
 end
 
 function DataController:ReqMap()
+  local activityId = WitchData.GetActivityId()
+  
+  local function returnToEntrance()
+    if activityId == WitchData.GetActivityId() then
+      require("UIMainFinish/UIMainFinishDataModel").ReturnHome()
+    end
+  end
+  
   local function cbSuccess(json)
-    if json then
+    if type(json) ~= "table" or json.ticket_id == nil or json.ticket_id ~= "" and (type(json.map) ~= "table" or not json.map[tostring(json.user_loc)]) then
+      returnToEntrance()
+      return
+    end
+    if activityId == WitchData.GetActivityId() then
       WitchData.InitData(json)
-      
+      if not WitchData.IsJoin() or not WitchData.IsSelectActionType() then
+        returnToEntrance()
+        return
+      end
       WitchData.SetGridId(json.user_loc)
       local server_map = json.map
       self:InitMap(server_map)
@@ -410,10 +425,7 @@ function DataController:ReqMap()
     end
   end
   
-  local function cbFail(json)
-  end
-  
-  Net:SendProto("activity.witches_info", cbSuccess, cbFail, WitchData.GetActivityId())
+  Net:SendProto("activity.witches_info", cbSuccess, returnToEntrance, activityId)
 end
 
 function DataController.DealEventAfterInMap(gridId)

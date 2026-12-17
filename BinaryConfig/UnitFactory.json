@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "98799B73D8780915C07F31FDE676B4F77672547F5E8C5238ACA622A190B20290",
+  "hash": "E70FA5AC085A0A49D9792FBC449C1977DEB67C665E4E7EE1CECFA78E8C5BDEAF",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416333913522926,
+    "date": 134419471173825542,
     "etc": "factory=UnitFactory"
   },
-  "count": 1605,
+  "count": 1607,
   "records": [
     {
       "id": 10000001,
@@ -117613,9 +117613,6 @@
         }
       ],
       "passiveSkillList": [
-        {
-          "skillId": 12301825
-        },
         {
           "skillId": 12303274
         }
@@ -298504,7 +298501,7 @@
     },
     {
       "id": 10001591,
-      "idCN": "深渊/60期/第四层第一波/深眠者·迷愚",
+      "idCN": "深渊/BS联动/1期/第四层第一波/深眠者·迷愚",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·迷愚",
@@ -298682,7 +298679,7 @@
     },
     {
       "id": 10001573,
-      "idCN": "深渊/60期/远祖的果报-1",
+      "idCN": "深渊/BS联动/1期/远祖的果报-1",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "远祖的果报",
@@ -298829,7 +298826,7 @@
     },
     {
       "id": 10001574,
-      "idCN": "深渊/60期/远祖的果报-2",
+      "idCN": "深渊/BS联动/1期/远祖的果报-2",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "远祖的果报",
@@ -298979,7 +298976,7 @@
     },
     {
       "id": 10001575,
-      "idCN": "深渊/60期/远祖的果报-3",
+      "idCN": "深渊/BS联动/1期/远祖的果报-3",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "远祖的果报",
@@ -299132,7 +299129,7 @@
     },
     {
       "id": 10001576,
-      "idCN": "深渊/60期/远祖的果报-4",
+      "idCN": "深渊/BS联动/1期/远祖的果报-4",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "远祖的果报",
@@ -299288,7 +299285,7 @@
     },
     {
       "id": 10001577,
-      "idCN": "深渊/60期/祸链囚徒-1",
+      "idCN": "深渊/BS联动/1期/祸链囚徒-1",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "祸链囚徒",
@@ -299453,7 +299450,7 @@
     },
     {
       "id": 10001578,
-      "idCN": "深渊/60期/祸链囚徒-2",
+      "idCN": "深渊/BS联动/1期/祸链囚徒-2",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "祸链囚徒",
@@ -299621,7 +299618,7 @@
     },
     {
       "id": 10001579,
-      "idCN": "深渊/60期/祸链囚徒-3",
+      "idCN": "深渊/BS联动/1期/祸链囚徒-3",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "祸链囚徒",
@@ -299792,7 +299789,7 @@
     },
     {
       "id": 10001580,
-      "idCN": "深渊/60期/祸链囚徒-4",
+      "idCN": "深渊/BS联动/1期/祸链囚徒-4",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "祸链囚徒",
@@ -299966,7 +299963,7 @@
     },
     {
       "id": 10001581,
-      "idCN": "深渊/60期/第四层召唤/上半/深眠者·沉溺",
+      "idCN": "深渊/BS联动/1期/第四层召唤/上半/深眠者·沉溺",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·沉溺",
@@ -300138,7 +300135,7 @@
     },
     {
       "id": 10001582,
-      "idCN": "深渊/60期/第四层召唤/上半/深眠者·迷惘",
+      "idCN": "深渊/BS联动/1期/第四层召唤/上半/深眠者·迷惘",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·迷惘",
@@ -300298,7 +300295,7 @@
     },
     {
       "id": 10001583,
-      "idCN": "深渊/60期/第四层召唤/下半/深眠者·迷途",
+      "idCN": "深渊/BS联动/1期/第四层召唤/下半/深眠者·迷途",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·迷途",
@@ -300457,7 +300454,7 @@
     },
     {
       "id": 10001584,
-      "idCN": "深渊/60期/第四层召唤/下半/深眠者·迷踪",
+      "idCN": "深渊/BS联动/1期/第四层召唤/下半/深眠者·迷踪",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·迷踪",
@@ -300622,7 +300619,7 @@
     },
     {
       "id": 10001585,
-      "idCN": "深渊/60期/第四层召唤/下半/深眠者·迷离",
+      "idCN": "深渊/BS联动/1期/第四层召唤/下半/深眠者·迷离",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·迷离",
@@ -300784,7 +300781,7 @@
     },
     {
       "id": 10001586,
-      "idCN": "深渊/60期/第四层召唤/下半/深眠者·迷惘",
+      "idCN": "深渊/BS联动/1期/第四层召唤/下半/深眠者·迷惘",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·迷惘",
@@ -300949,7 +300946,7 @@
     },
     {
       "id": 10001587,
-      "idCN": "深渊/60期/第四层召唤/下半/深眠者·迷痴",
+      "idCN": "深渊/BS联动/1期/第四层召唤/下半/深眠者·迷痴",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·迷痴",
@@ -301111,7 +301108,7 @@
     },
     {
       "id": 10001588,
-      "idCN": "深渊/60期/第四层召唤/下半/深眠者·迷愚",
+      "idCN": "深渊/BS联动/1期/第四层召唤/下半/深眠者·迷愚",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·迷愚",
@@ -301276,7 +301273,7 @@
     },
     {
       "id": 10001589,
-      "idCN": "深渊/60期/第四层召唤/下半/深眠者·轮锯异嵌体",
+      "idCN": "深渊/BS联动/1期/第四层召唤/下半/深眠者·轮锯异嵌体",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·轮锯异嵌体",
@@ -301447,7 +301444,7 @@
     },
     {
       "id": 10001590,
-      "idCN": "深渊/60期/第四层召唤/下半/深眠者·志逍遥",
+      "idCN": "深渊/BS联动/1期/第四层召唤/下半/深眠者·志逍遥",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "深眠者·志逍遥",
@@ -301911,9 +301908,16 @@
         },
         {
           "tagId": 12600001
+        },
+        {
+          "tagId": 12602276
         }
       ],
-      "passiveSkillList": [],
+      "passiveSkillList": [
+        {
+          "skillId": 12302013
+        }
+      ],
       "hp_SN": 10000,
       "def_SN": 0,
       "atk_SN": 0,
@@ -301977,9 +301981,16 @@
         },
         {
           "tagId": 12600001
+        },
+        {
+          "tagId": 12602275
         }
       ],
-      "passiveSkillList": [],
+      "passiveSkillList": [
+        {
+          "skillId": 12302013
+        }
+      ],
       "hp_SN": 10000,
       "def_SN": 0,
       "atk_SN": 0,
@@ -302043,9 +302054,16 @@
         },
         {
           "tagId": 12600001
+        },
+        {
+          "tagId": 12602274
         }
       ],
-      "passiveSkillList": [],
+      "passiveSkillList": [
+        {
+          "skillId": 12302013
+        }
+      ],
       "hp_SN": 10000,
       "def_SN": 0,
       "atk_SN": 0,
@@ -302561,7 +302579,7 @@
     },
     {
       "id": 10001599,
-      "idCN": "深渊/61期/多萝西？/爆炸物1",
+      "idCN": "深渊/BS联动/2期/多萝西？/爆炸物1",
       "mod": "召唤物",
       "isInformalData": false,
       "name": "爆炸物",
@@ -302633,7 +302651,7 @@
     },
     {
       "id": 10001600,
-      "idCN": "深渊/61期/多萝西？/爆炸物2",
+      "idCN": "深渊/BS联动/2期/多萝西？/爆炸物2",
       "mod": "召唤物",
       "isInformalData": false,
       "name": "爆炸物",
@@ -302705,7 +302723,7 @@
     },
     {
       "id": 10001601,
-      "idCN": "深渊/61期/多萝西？/爆炸物3",
+      "idCN": "深渊/BS联动/2期/多萝西？/爆炸物3",
       "mod": "召唤物",
       "isInformalData": false,
       "name": "爆炸物",
@@ -302777,7 +302795,7 @@
     },
     {
       "id": 10001602,
-      "idCN": "深渊/61期/多萝西？-1",
+      "idCN": "深渊/BS联动/2期/多萝西？-1",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "多萝西？",
@@ -302946,7 +302964,7 @@
     },
     {
       "id": 10001603,
-      "idCN": "深渊/61期/恐兔？-1",
+      "idCN": "深渊/BS联动/2期/恐兔？-1",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "恐兔？",
@@ -303093,7 +303111,7 @@
     },
     {
       "id": 10001604,
-      "idCN": "深渊/61期/多萝西？-2",
+      "idCN": "深渊/BS联动/2期/多萝西？-2",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "多萝西？",
@@ -303265,7 +303283,7 @@
     },
     {
       "id": 10001605,
-      "idCN": "深渊/61期/恐兔？-2",
+      "idCN": "深渊/BS联动/2期/恐兔？-2",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "恐兔？",
@@ -303415,7 +303433,7 @@
     },
     {
       "id": 10001606,
-      "idCN": "深渊/61期/多萝西？-3",
+      "idCN": "深渊/BS联动/2期/多萝西？-3",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "多萝西？",
@@ -303590,7 +303608,7 @@
     },
     {
       "id": 10001607,
-      "idCN": "深渊/61期/恐兔？-3",
+      "idCN": "深渊/BS联动/2期/恐兔？-3",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "恐兔？",
@@ -303743,7 +303761,7 @@
     },
     {
       "id": 10001608,
-      "idCN": "深渊/61期/多萝西？-4",
+      "idCN": "深渊/BS联动/2期/多萝西？-4",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "多萝西？",
@@ -303921,7 +303939,7 @@
     },
     {
       "id": 10001609,
-      "idCN": "深渊/61期/恐兔？-4",
+      "idCN": "深渊/BS联动/2期/恐兔？-4",
       "mod": "敌方角色",
       "isInformalData": false,
       "name": "恐兔？",
@@ -304074,6 +304092,474 @@
           "id": 80310016
         }
       ]
+    },
+    {
+      "id": 10001611,
+      "idCN": "00我方/05五星/联动BS/玛丽·安",
+      "mod": "玩家角色",
+      "isInformalData": false,
+      "name": "玛丽·安",
+      "EnglishName": "Mary Ann",
+      "viewId": 11000877,
+      "skinList": [
+        {
+          "unitViewId": 11000877
+        }
+      ],
+      "sideId": 12602257,
+      "controllerId": 10300739,
+      "bulletControllerList": [],
+      "isBoss": false,
+      "bossHpTemp": -1,
+      "isDeadNotDisappear": false,
+      "isFly": false,
+      "originFlyYSN": 0,
+      "randomOffsetFlyYSN": 0,
+      "flyOnStraight": false,
+      "classifyTagList": [],
+      "tagList": [
+        {
+          "tagId": 12601488
+        },
+        {
+          "tagId": 12600246
+        },
+        {
+          "tagId": 12600067
+        }
+      ],
+      "passiveSkillList": [],
+      "hp_SN": 89000000,
+      "def_SN": 910000,
+      "atk_SN": 830000,
+      "crit_SN": 0,
+      "critDMG_SN": 5000,
+      "atkSpeed_SN": 1000000,
+      "luck_SN": 0,
+      "line": 1,
+      "subLine": 460,
+      "isUseCustomCostRestore": false,
+      "costRestorePerFrame_SN": 22,
+      "costRestore_SN": 1340,
+      "spName": "",
+      "specialGiftDes": "",
+      "quality": "FiveStar",
+      "allSkillList": [],
+      "skillList": [
+        {
+          "num": 4,
+          "skillId": 12305364
+        },
+        {
+          "num": 1,
+          "skillId": 12305365
+        },
+        {
+          "num": 1,
+          "skillId": 12305366
+        }
+      ],
+      "noUpgradeSkillList": [],
+      "equipmentSlotList": [
+        {
+          "tagID": 12600155
+        },
+        {
+          "tagID": 12600161
+        },
+        {
+          "tagID": 12600162
+        }
+      ],
+      "growthId": 12000661,
+      "growthTagList": [],
+      "skillLvUpList": [],
+      "breakthroughList": [
+        {
+          "breakthroughId": 12100463
+        },
+        {
+          "breakthroughId": 12100467
+        },
+        {
+          "breakthroughId": 12100466
+        },
+        {
+          "breakthroughId": 12100468
+        },
+        {
+          "breakthroughId": 12100470
+        },
+        {
+          "breakthroughId": 12100461
+        }
+      ],
+      "awakeList": [
+        {
+          "awakeId": 12200197
+        },
+        {
+          "awakeId": 12200198
+        },
+        {
+          "awakeId": 12200199
+        },
+        {
+          "awakeId": 12200200
+        },
+        {
+          "awakeId": 12200201
+        },
+        {
+          "awakeId": 12200361
+        }
+      ],
+      "talentList": [
+        {
+          "talentId": 12800807
+        },
+        {
+          "talentId": 12800808
+        },
+        {
+          "talentId": 12800805
+        },
+        {
+          "talentId": 12800809
+        },
+        {
+          "talentId": 12800806
+        }
+      ],
+      "rewardList": [
+        {
+          "id": 11700328,
+          "num": 1
+        }
+      ],
+      "actionStandID": 10105563,
+      "actionMoveID": 10105560,
+      "actionAttackedID": 10105568,
+      "actionAttackedBackID": 10105561,
+      "actionKnockUpID": -1,
+      "actionStunID": 10105564,
+      "actionDeadID": 10105565,
+      "actionVictoryID": 10105566,
+      "hitPointX_SN": 0,
+      "hitPointY_SN": 15000,
+      "hitAreaX_SN": 0,
+      "hitAreaY_SN": 10000,
+      "hitAreaHalfWidth_SN": 5000,
+      "hitAreaHalfHeight_SN": 10000,
+      "canOverMaxSpeed": false,
+      "notRecordTakeDamage": false,
+      "finalSkill": 12303012,
+      "decomposeRewardList": [
+        {
+          "id": 11400017,
+          "num": 10
+        }
+      ],
+      "isSpine2": 1,
+      "homeSkillList": [],
+      "totalCost": 1,
+      "totalCardNum": 1,
+      "skillMin": 5,
+      "homeCharacter": 70000400,
+      "stationStoreCharacter": -1,
+      "gotoBed": true,
+      "isDoctor": false,
+      "medicalPoint": 0,
+      "WasteCoefficient": 1.0,
+      "FoodList": [],
+      "ProfilePhotoList": [
+        {
+          "id": 82601686,
+          "weight": 95
+        },
+        {
+          "id": 82601687,
+          "weight": 95
+        },
+        {
+          "id": 82601688,
+          "weight": 95
+        },
+        {
+          "id": 82601689,
+          "weight": 15
+        }
+      ],
+      "classifyList": [],
+      "careerList": [],
+      "fileList": [
+        {
+          "file": 80307948,
+          "skinId": -1
+        }
+      ],
+      "age": 0,
+      "gender": "女",
+      "birthday": "",
+      "birthdayMonth": "1",
+      "birthdayDay": "1",
+      "birthdayCake": -1,
+      "birthdayMessage": "",
+      "height": "",
+      "birthplace": "",
+      "ability": "",
+      "identity": "",
+      "basic": "",
+      "ResumeList": [],
+      "StoryList": [],
+      "CvName": "",
+      "getCharacter": "",
+      "teamUzlShow": false,
+      "teamUzl": "",
+      "safeInformation": "",
+      "unitInformation": ""
+    },
+    {
+      "id": 10001610,
+      "idCN": "00我方/05五星/联动BS/格林",
+      "mod": "玩家角色",
+      "isInformalData": false,
+      "name": "格林",
+      "EnglishName": "Grimm",
+      "viewId": 11000876,
+      "skinList": [
+        {
+          "unitViewId": 11000876
+        }
+      ],
+      "sideId": 12602257,
+      "controllerId": 10300738,
+      "bulletControllerList": [],
+      "isBoss": false,
+      "bossHpTemp": -1,
+      "isDeadNotDisappear": false,
+      "isFly": false,
+      "originFlyYSN": 0,
+      "randomOffsetFlyYSN": 0,
+      "flyOnStraight": false,
+      "classifyTagList": [],
+      "tagList": [
+        {
+          "tagId": 12601488
+        },
+        {
+          "tagId": 12600246
+        },
+        {
+          "tagId": 12602262
+        }
+      ],
+      "passiveSkillList": [],
+      "hp_SN": 91000000,
+      "def_SN": 850000,
+      "atk_SN": 870000,
+      "crit_SN": 0,
+      "critDMG_SN": 5000,
+      "atkSpeed_SN": 1000000,
+      "luck_SN": 0,
+      "line": 1,
+      "subLine": 460,
+      "isUseCustomCostRestore": false,
+      "costRestorePerFrame_SN": 22,
+      "costRestore_SN": 1340,
+      "spName": "",
+      "specialGiftDes": "",
+      "quality": "FiveStar",
+      "allSkillList": [],
+      "skillList": [
+        {
+          "num": 3,
+          "skillId": 12301825
+        },
+        {
+          "num": 1,
+          "skillId": 12305349
+        },
+        {
+          "num": 1,
+          "skillId": 12305352
+        }
+      ],
+      "noUpgradeSkillList": [],
+      "equipmentSlotList": [
+        {
+          "tagID": 12600155
+        },
+        {
+          "tagID": 12600161
+        },
+        {
+          "tagID": 12600162
+        }
+      ],
+      "growthId": 12000660,
+      "growthTagList": [],
+      "skillLvUpList": [],
+      "breakthroughList": [
+        {
+          "breakthroughId": 12100434
+        },
+        {
+          "breakthroughId": 12100443
+        },
+        {
+          "breakthroughId": 12100437
+        },
+        {
+          "breakthroughId": 12100449
+        },
+        {
+          "breakthroughId": 12100460
+        },
+        {
+          "breakthroughId": 12100433
+        }
+      ],
+      "awakeList": [
+        {
+          "awakeId": 12200197
+        },
+        {
+          "awakeId": 12200198
+        },
+        {
+          "awakeId": 12200199
+        },
+        {
+          "awakeId": 12200200
+        },
+        {
+          "awakeId": 12200201
+        },
+        {
+          "awakeId": 12200361
+        }
+      ],
+      "talentList": [
+        {
+          "talentId": 12800802
+        },
+        {
+          "talentId": 12800803
+        },
+        {
+          "talentId": 12800800
+        },
+        {
+          "talentId": 12800804
+        },
+        {
+          "talentId": 12800801
+        }
+      ],
+      "rewardList": [
+        {
+          "id": 11700327,
+          "num": 1
+        }
+      ],
+      "actionStandID": 10105548,
+      "actionMoveID": 10105545,
+      "actionAttackedID": 10105555,
+      "actionAttackedBackID": 10105546,
+      "actionKnockUpID": -1,
+      "actionStunID": 10105549,
+      "actionDeadID": 10105550,
+      "actionVictoryID": 10105551,
+      "hitPointX_SN": 0,
+      "hitPointY_SN": 15000,
+      "hitAreaX_SN": 0,
+      "hitAreaY_SN": 10000,
+      "hitAreaHalfWidth_SN": 5000,
+      "hitAreaHalfHeight_SN": 10000,
+      "canOverMaxSpeed": false,
+      "notRecordTakeDamage": false,
+      "finalSkill": 12303012,
+      "decomposeRewardList": [
+        {
+          "id": 11400017,
+          "num": 10
+        }
+      ],
+      "isSpine2": 1,
+      "homeSkillList": [
+        {
+          "id": 83900310,
+          "nextIndex": 3,
+          "resonanceLv": 1
+        },
+        {
+          "id": 83900311,
+          "nextIndex": 0,
+          "resonanceLv": 4
+        },
+        {
+          "id": 83900312,
+          "nextIndex": -1,
+          "resonanceLv": 5
+        }
+      ],
+      "totalCost": 11,
+      "totalCardNum": 5,
+      "skillMin": 5,
+      "homeCharacter": 70000399,
+      "stationStoreCharacter": -1,
+      "gotoBed": true,
+      "isDoctor": false,
+      "medicalPoint": 0,
+      "WasteCoefficient": 1.0,
+      "FoodList": [],
+      "ProfilePhotoList": [
+        {
+          "id": 82601681,
+          "weight": 95
+        },
+        {
+          "id": 82601682,
+          "weight": 95
+        },
+        {
+          "id": 82601683,
+          "weight": 95
+        },
+        {
+          "id": 82601684,
+          "weight": 15
+        }
+      ],
+      "classifyList": [],
+      "careerList": [],
+      "fileList": [
+        {
+          "file": 80307789,
+          "skinId": -1
+        }
+      ],
+      "age": 0,
+      "gender": "男",
+      "birthday": "",
+      "birthdayMonth": "1",
+      "birthdayDay": "1",
+      "birthdayCake": -1,
+      "birthdayMessage": "",
+      "height": "",
+      "birthplace": "",
+      "ability": "",
+      "identity": "",
+      "basic": "",
+      "ResumeList": [],
+      "StoryList": [],
+      "CvName": "",
+      "getCharacter": "",
+      "teamUzlShow": false,
+      "teamUzl": "",
+      "safeInformation": "",
+      "unitInformation": ""
     }
   ]
 }

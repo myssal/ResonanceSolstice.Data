@@ -17,6 +17,15 @@ local ViewFunction = {
     DataModel.GoToFight()
   end,
   WitchesEnemy_Group_CommonTopLeft_Btn_Return_Click = function(btn, str)
+    local eventCA = PlayerData:GetFactoryData(DataModel.eventId, "MonopolyEventFactory")
+    if eventCA.mod == "\233\173\148\229\165\179\230\136\152\230\150\151\229\175\185\232\175\157" and eventCA.battleType == "Boss" then
+      UIManager:Open(WitchData.GetUIPath("UI/Witches/Main/MainFinish"), Json.encode({
+        showTempLeft = 1,
+        showRevive = 0,
+        bossExit = true
+      }))
+      return
+    end
     CommonTips.OpenWitchPrompt(80610442, nil, nil, DataModel.GiveUpBattle)
   end,
   WitchesEnemy_Group_CommonTopLeft_Btn_Help_Click = function(btn, str)

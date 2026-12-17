@@ -300,7 +300,8 @@
         "书林漫谈": "책속세계",
         "红月夜中": "홍월의 밤",
         "箱庭内外": "모형정원의 안과 밖",
-        "开启箱庭签到": "모형정원 오픈 출석체크"
+        "开启箱庭签到": "모형정원 오픈 출석체크",
+        "冬之塔": "겨울의 탑"
       },
       "seriesName": {
         "当前交易红茶累计利润": "현재 홍차 거래 누적 이윤",
@@ -938,7 +939,8 @@
         "授业之旅": "수업 여정",
         "解惑之旅": "수학 여정",
         "自箱庭来": "모형정원의 손님",
-        "童真之旅": "동화 여정"
+        "童真之旅": "동화 여정",
+        "无尽童话": "끝없는 동화"
       }
     },
     "BookFactory": {
@@ -1587,6 +1589,7 @@
         "激电": "격전",
         "无线充电": "무선 충전",
         "双持": "쌍권총",
+        "夜空的神秘": "밤하늘의 신비",
         "运元": "운원",
         "振元": "진원",
         "黑盒": "블랙 박스",
@@ -4299,7 +4302,8 @@
         "异构假面·单": "이형 가면·단",
         "“森林之外”特别招募协议": "'숲의 바깥' 특별 모집 프로토콜",
         "漆黑之刃": "블랙 소드",
-        "异构假面·双": "이형 가면·쌍"
+        "异构假面·双": "이형 가면·쌍",
+        "夜空的神秘": "밤하늘의 신비"
       }
     },
     "CompanyBuildingFactory": {
@@ -5014,7 +5018,10 @@
         "一件设计用来召唤雷电的武器，本因关键部件磁性的原因无法使用。但强大的升构者能改变其磁性，使这件武器真的能召唤雷电。\\n【此装备同编队内不可复数装备】": "번개를 소환하도록 설계된 무기입니다. 기존에는 핵심 부품의 자성 때문에 사용할 수 없었지만 강력한 승격자가 자성을 변화시켜 무기가 실제로 번개를 소환할 수 있게 되었습니다.\\n[동일 편성 내 중복 장착 불가]",
         "一柄不知年代的古剑。剑身纤长，通体玄黑，唯剑格处有一线霜银色的暗纹，状如月照湖心、静影沉璧。\\n传说是白妃塔的主人入塔前所佩。剑出时无声无息，锋芒内敛，唯有剑身映出的光微微荡漾——不似寻常铁器的寒光，倒像月下湖面被风拂过的那一瞬。": "연대를 알 수 없는 오래된 검. 가늘고 긴 검신은 짙은 흑색을 띠며, 코등이 부분만 서릿빛 은색 무늬 한 줄이 새겨져 있습니다. 그 모습은 달빛이 호수 한가운데 비쳐 고요한 그림자를 드리운 듯합니다.\\n백비탑의 주인이 탑에 들어가기 전 착용했던 검이라고 전해집니다. 검을 뽑아도 소리가 없고 검신에 비친 빛만이 살짝 일렁이는데, 평범한 쇠붙이의 차가운 빛이라기보다 달빛 아래 호수 위를 바람이 스쳐 간 순간을 닮았습니다.",
         "一方非铁非玉的玄色长匣，展开后形如半卷画轴。通体乌沉，匣面錾刻着极细的云纹与鸟雀，沿中轴对开，匣内不见文字，唯有光透时方显。\\n此物乃白妃塔建成之年，由首任武林府尹与踏枝山庄初代庄主共立。持此契者，可于武林境内通行无禁、调阅府衙密档、调用西湖守备。": "철도 옥도 아닌 검은색 장함. 펼치면 반쯤 펼친 두루마리처럼 보입니다. 전체가 검고 묵직하며, 표면에는 가느다란 구름무늬와 새가 새겨져 있습니다. 중앙축을 따라 양쪽으로 열리며, 함 속의 글자는 빛이 비칠 때만 모습을 드러냅니다.\\n백비탑이 완공된 해, 초대 무림 부윤과 답지산장 초대 장주가 함께 세운 증표입니다. 이를 지닌 자는 무림원 경내를 자유롭게 통행하고, 관청의 기밀 문서를 열람하며, 서호 수비대를 동원할 수 있습니다.",
-        "雷比斯为历经二次升构后的菲妮娅所设计制造的新武器，与控制电磁相关的升构能力有着绝佳适应性。控扼绯色闪电的法则。": "레비스가 두 차례의 승격을 거친 페니아를 위해 설계하고 제작한 새로운 무기입니다. 전자기 제어와 관련된 승격 능력과 놀라울 정도로 뛰어난 궁합을 자랑합니다. 진홍빛 번개를 지배하는 법칙을 장악할 수 있습니다."
+        "雷比斯为历经二次升构后的菲妮娅所设计制造的新武器，与控制电磁相关的升构能力有着绝佳适应性。控扼绯色闪电的法则。": "레비스가 두 차례의 승격을 거친 페니아를 위해 설계하고 제작한 새로운 무기입니다. 전자기 제어와 관련된 승격 능력과 놀라울 정도로 뛰어난 궁합을 자랑합니다. 진홍빛 번개를 지배하는 법칙을 장악할 수 있습니다.",
+        "寄宿着深渊之力的暗之剑。在某个故事中，似乎和一个古代小国的兴衰有所联系。": "심연의 힘이 깃든 어둠의 검. 고대 소국의 흥망성쇠를 다룬 어느 이야기와 관련이 있은 듯합니다.",
+        "神秘的白兔所持有的怀表。滴答，滴答，转回上一次赴约的时间……": "신비로운 흰 토끼가 소지하고 있는 회중시계. 째깍, 째깍, 지난번 약속했던 시간으로 되돌아갑니다...",
+        "编织于夜空之上的无限神秘。……你知道这是什么，对吧？": "밤하늘에 수놓은 끝없는 신비... 당신은 이게 무엇인지 알고 있겠죠?"
       },
       "DisplayName": {
         "荒原站-雷比斯-兑换": "황원역-레비스-교환",
@@ -5081,7 +5088,8 @@
         "曼德矿场城市声望15级奖励": "맨더 광산 명성 15레벨 달성 보상",
         "阿妮塔能源研究所-妮蔻拉-兑换": "아니타 에너지 연구소-니콜라-교환",
         "武林源记-兑换商店": "무림원기-교환상점",
-        "“书林迷津”-妙妙扭蛋机": "'책속미궁'-클럽 가챠 머신"
+        "“书林迷津”-妙妙扭蛋机": "'책속미궁'-클럽 가챠 머신",
+        "“箱庭内外”-活动商店": "'모형정원의 안과 밖'-이벤트 상점"
       },
       "name": {
         "逻各斯之眼": "로고스의 눈",
@@ -5278,7 +5286,9 @@
         "静影沉璧": "고요한 달그림자",
         "玄铁朱契": "현철의 맹약",
         "绯霆之律": "진홍 번개의 법칙",
-        "漆黑之刃": "블랙 소드"
+        "漆黑之刃": "블랙 소드",
+        "兔子的怀表": "토끼의 회중시계",
+        "夜空的神秘": "밤하늘의 신비"
       },
       "UIName": {
         "UI/Store/Store": "UI/Store/Store"
@@ -5613,12 +5623,14 @@
         "<size=30><b>詳情說明：</b></size>\\n\r<color=#FFB800>【继承者的花园-婕丝&西蒙】&lt;/color>屬於<color=#FFB800>【特設招募】</color>。\\n\r本次<color=#FFB800>【继承者的花园-婕丝&西蒙】&lt;/color>結束後，乘員<color=#FFB800>【婕丝&西蒙】&lt;/color>不會加入<color=#FFB800>【常駐招募】</color>。\\n\r列車長可在<color=#FFB800>【继承者的花园-婕丝&西蒙】&lt;/color>中使用【拉普拉斯協議】招募以下乘員\\n\r<color=#FFE266>SSR</color> <color=#FFB800>2%</color>\\n\r婕丝&西蒙（UP）/夏洛蒂/那由他/卡洛琳/柯娜/卡塔斯/伊洛娜/星花/蘇恩/聞笙/馬吉拉/薇爾嵐/苔妮/亞莉奈/約書亞/妮蔻拉/達斯廷/索瑪/桃樂絲/隼/伊索斯/佩羅塔/安菲婭/夏爾/雅萊/帕拉笛/萊卡吉亞/麗桑德拉/羅潔爾·定格/羅潔爾/漣/奧莉薇恩/真咲/瑞瓦/小麥/克洛伊/伊利亞德/海倫娜/切茜婭/時蘿/陳書閑/沃斯托克/拉妲/露比/美琪\\n\r&lt;color=#E4B7FF>SR</color> <color=#FFB800>10%</color>\\n\r莉薇婭/黛絲莉/葉珏/魘/蒼葉/宵月/馮·里奈/菲妮婭/塞西爾/瓦倫汀/奈彌/霖/阿知波/甘雅/伊爾/卡萊雅/晃/海因里希\\n\r<color=#71CEFD>R</color> <color=#FFB800>88%</color>\\n\r阿爾喀娜/艾略特/弗蘭/伽羅爾/靜流/卡蓮/雷火/瑞秋/山嵐/獅鬃/塔拉/跳鼠/朱利安\\n\\n\r<size=30><b>保底說明：</b></size>\\n\r在任意<color=#FFB800>【特設招募】</color>中，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數會一直累計於當期<color=#FFB800>【特設招募】</color>中，與其他招募的招募次數保底相互獨立計算，互不影響。當期<color=#FFB800>【特設招募】</color>結束後，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數將不會繼承至下期<color=#FFB800>【特設招募】</color>中。\\n\r在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>乘員，則之後每次招募獲得<color=#FFE266>SSR</color>乘員的機率將提升<color=#FFB800>10%</color>，直至獲得<color=#FFE266>SSR</color>乘員，之後獲得<color=#FFE266>SSR</color>乘員的機率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能透過保底獲得<color=#FFE266>SSR</color>乘員。\\n\r在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>乘員，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>乘員或<color=#FFE266>SSR</color>乘員。當前招募連續獲得<color=#71CEFD>R</color>乘員的招募次數不會繼承至其他招募。\\n\\n\r<size=30><b>UP說明：</b></size>\\n\r當招募獲得<color=#FFE266>SSR</color>乘員時，有<color=#FFB800>50%</color>的機率為本期<color=#FFE266>SSR</color>機率提升乘員<color=#FFB800>【婕丝&西蒙】&lt;/color>。若本次招募獲得的<color=#FFE266>SSR</color>乘員非本期<color=#FFE266>SSR</color>機率提升乘員，則下次招募獲得的<color=#FFE266>SSR</color>乘員必定為本期<color=#FFE266>SSR</color>機率提升乘員。\\n\\n\r<size=30><b>特殊說明：</b></size>\\n\r列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n\r列車長在招募中獲得已有乘員時，每次將轉化為<color=#FFB800>1</color>個該乘員的【履歷補充】，乘員的【履歷補充】可用於乘員覺醒。列車長獲得任一乘員的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該乘員的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n\r<color=#FFB800>1</color>個<color=#71CEFD>R</color>乘員的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>乘員的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#FFE266>SSR</color>乘員的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n\r列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具。": "<size=30><b>詳情說明：</b></size>\\n<color=#FFB800>【继承者的花园-婕丝&西蒙】&lt;/color>屬於<color=#FFB800>【特設招募】</color>。\\n本次<color=#FFB800>【继承者的花园-婕丝&西蒙】&lt;/color>結束後，乘員<color=#FFB800>【婕丝&西蒙】&lt;/color>不會加入<color=#FFB800>【常駐招募】</color>。\\n列車長可在<color=#FFB800>【继承者的花园-婕丝&西蒙】&lt;/color>中使用【拉普拉斯協議】招募以下乘員\\n<color=#FFE266>SSR</color> <color=#FFB800>2%</color>\\n婕丝&西蒙（UP）/夏洛蒂/那由他/卡洛琳/柯娜/卡塔斯/伊洛娜/星花/蘇恩/聞笙/馬吉拉/薇爾嵐/苔妮/亞莉奈/約書亞/妮蔻拉/達斯廷/索瑪/桃樂絲/隼/伊索斯/佩羅塔/安菲婭/夏爾/雅萊/帕拉笛/萊卡吉亞/麗桑德拉/羅潔爾·定格/羅潔爾/漣/奧莉薇恩/真咲/瑞瓦/小麥/克洛伊/伊利亞德/海倫娜/切茜婭/時蘿/陳書閑/沃斯托克/拉妲/露比/美琪\\n&lt;color=#E4B7FF>SR</color> <color=#FFB800>10%</color>\\n莉薇婭/黛絲莉/葉珏/魘/蒼葉/宵月/馮·里奈/菲妮婭/塞西爾/瓦倫汀/奈彌/霖/阿知波/甘雅/伊爾/卡萊雅/晃/海因里希\\n<color=#71CEFD>R</color> <color=#FFB800>88%</color>\\n阿爾喀娜/艾略特/弗蘭/伽羅爾/靜流/卡蓮/雷火/瑞秋/山嵐/獅鬃/塔拉/跳鼠/朱利安\\n\\n<size=30><b>保底說明：</b></size>\\n在任意<color=#FFB800>【特設招募】</color>中，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數會一直累計於當期<color=#FFB800>【特設招募】</color>中，與其他招募的招募次數保底相互獨立計算，互不影響。當期<color=#FFB800>【特設招募】</color>結束後，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數將不會繼承至下期<color=#FFB800>【特設招募】</color>中。\\n在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>乘員，則之後每次招募獲得<color=#FFE266>SSR</color>乘員的機率將提升<color=#FFB800>10%</color>，直至獲得<color=#FFE266>SSR</color>乘員，之後獲得<color=#FFE266>SSR</color>乘員的機率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能透過保底獲得<color=#FFE266>SSR</color>乘員。\\n在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>乘員，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>乘員或<color=#FFE266>SSR</color>乘員。當前招募連續獲得<color=#71CEFD>R</color>乘員的招募次數不會繼承至其他招募。\\n\\n<size=30><b>UP說明：</b></size>\\n當招募獲得<color=#FFE266>SSR</color>乘員時，有<color=#FFB800>50%</color>的機率為本期<color=#FFE266>SSR</color>機率提升乘員<color=#FFB800>【婕丝&西蒙】&lt;/color>。若本次招募獲得的<color=#FFE266>SSR</color>乘員非本期<color=#FFE266>SSR</color>機率提升乘員，則下次招募獲得的<color=#FFE266>SSR</color>乘員必定為本期<color=#FFE266>SSR</color>機率提升乘員。\\n\\n<size=30><b>特殊說明：</b></size>\\n列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n列車長在招募中獲得已有乘員時，每次將轉化為<color=#FFB800>1</color>個該乘員的【履歷補充】，乘員的【履歷補充】可用於乘員覺醒。列車長獲得任一乘員的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該乘員的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n<color=#FFB800>1</color>個<color=#71CEFD>R</color>乘員的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>乘員的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#FFE266>SSR</color>乘員的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具。",
         "<size=30><b>詳細説明：</b></size>\\n\r<color=#FFB800>【光り輝く-フェニーア・夢耀】</color>は<color=#FFB800>【特別募集】</color>である。\\n\r今回の<color=#FFB800>【光り輝く-フェニーア・夢耀】</color>終了後、【フェニーア・夢耀】は<color=#FFB800>【通常募集】</color>に加わらない。\\n\r<size=30><b>天井システム：</b></size>\\n\r任意の<color=#FFB800>【特別募集】</color>で、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は当期の<color=#FFB800>【特別募集】</color>の中でカウントされ、他の種類の募集のガチャ回数と別々に計算し、互いに影響しない。当期の<color=#FFB800>【特別募集】</color>終了後、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は次期の<color=#FFB800>【特別募集】</color>には引き継がれない。\\n\r<color=#FFB800>【特別募集】</color>で、もし連続で<color=#FFB800>70</color>回のガチャに<color=#FFE266>SSR</color>キャラを未獲得の場合、71回目のガチャからガチャをするたび<color=#FFE266>SSR</color>キャラの獲得率が<color=#FFB800>10%</color>上がり、<color=#FFE266>SSR</color>キャラを獲得した後、<color=#FFE266>SSR</color>キャラの獲得確率が<color=#FFB800>2%</color>に戻る。確率変動で最大<color=#FFB800>80</color>回目のガチャで必ず<color=#FFE266>SSR</color>キャラを獲得できる。\\n\r<color=#FFB800>【特別募集】</color>で、もし連続で<color=#FFB800>9</color>回も<color=#71CEFD>R</color>キャラを獲得した場合、第<color=#FFB800>10</color>回は必ず<color=#E4B7FF>SR</color>キャラもしくは<color=#FFE266>SSR</color>キャラを獲得できる。<color=#71CEFD>R</color>キャラの連続獲得回数は所属する募集のみでカウントされ、他の募集に影響しない。\\n\\n\r<size=30><b>UP説明：</b></size>\\n\r募集で<color=#FFE266>SSR</color>キャラを獲得するとき、<color=#FFB800>50%</color>の確率で確率UPの<color=#FFE266>SSR</color>キャラ<color=#FFB800>【フェニーア・夢耀】</color>を獲得できる。もし募集で獲得した<color=#FFE266>SSR</color>キャラは確率UPの<color=#FFE266>SSR</color>キャラではない場合、今度獲得する<color=#FFE266>SSR</color>キャラは必ず確率UPの<color=#FFE266>SSR</color>キャラになる。\\n\\n\r<size=30><b>特殊説明：</b></size>\\n\r募集するたび、【履歴情報】を<color=#FFB800>1</color>つ獲得できる。\\n\r募集で獲得済キャラを獲得すると、該当するキャラの【追加履歴】を<color=#FFB800>1</color>つ獲得し、そのキャラの覚醒に使える。任意キャラの【追加履歴】を合計<color=#FFB800>5</color>つ獲得した後、該当するキャラの【追加履歴】は以下の割合で【履歴情報】に変換される：\\n\r<color=#71CEFD>R</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>1</color>つの【履歴情報】に変換される\\n\r<color=#71CEFD>SR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>3</color>つの【履歴情報】に変換される\\n\r<color=#71CEFD>SSR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>10</color>個の【履歴情報】に変換される\\n\r【履歴情報】は黒月ショップでアイテムと交換できる。": "<size=30><b>詳細説明：</b></size>\\n<color=#FFB800>【光り輝く-フェニーア・夢耀】</color>は<color=#FFB800>【特別募集】</color>である。\\n今回の<color=#FFB800>【光り輝く-フェニーア・夢耀】</color>終了後、【フェニーア・夢耀】は<color=#FFB800>【通常募集】</color>に加わらない。\\n<size=30><b>天井システム：</b></size>\\n任意の<color=#FFB800>【特別募集】</color>で、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は当期の<color=#FFB800>【特別募集】</color>の中でカウントされ、他の種類の募集のガチャ回数と別々に計算し、互いに影響しない。当期の<color=#FFB800>【特別募集】</color>終了後、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は次期の<color=#FFB800>【特別募集】</color>には引き継がれない。\\n<color=#FFB800>【特別募集】</color>で、もし連続で<color=#FFB800>70</color>回のガチャに<color=#FFE266>SSR</color>キャラを未獲得の場合、71回目のガチャからガチャをするたび<color=#FFE266>SSR</color>キャラの獲得率が<color=#FFB800>10%</color>上がり、<color=#FFE266>SSR</color>キャラを獲得した後、<color=#FFE266>SSR</color>キャラの獲得確率が<color=#FFB800>2%</color>に戻る。確率変動で最大<color=#FFB800>80</color>回目のガチャで必ず<color=#FFE266>SSR</color>キャラを獲得できる。\\n<color=#FFB800>【特別募集】</color>で、もし連続で<color=#FFB800>9</color>回も<color=#71CEFD>R</color>キャラを獲得した場合、第<color=#FFB800>10</color>回は必ず<color=#E4B7FF>SR</color>キャラもしくは<color=#FFE266>SSR</color>キャラを獲得できる。<color=#71CEFD>R</color>キャラの連続獲得回数は所属する募集のみでカウントされ、他の募集に影響しない。\\n\\n<size=30><b>UP説明：</b></size>\\n募集で<color=#FFE266>SSR</color>キャラを獲得するとき、<color=#FFB800>50%</color>の確率で確率UPの<color=#FFE266>SSR</color>キャラ<color=#FFB800>【フェニーア・夢耀】</color>を獲得できる。もし募集で獲得した<color=#FFE266>SSR</color>キャラは確率UPの<color=#FFE266>SSR</color>キャラではない場合、今度獲得する<color=#FFE266>SSR</color>キャラは必ず確率UPの<color=#FFE266>SSR</color>キャラになる。\\n\\n<size=30><b>特殊説明：</b></size>\\n募集するたび、【履歴情報】を<color=#FFB800>1</color>つ獲得できる。\\n募集で獲得済キャラを獲得すると、該当するキャラの【追加履歴】を<color=#FFB800>1</color>つ獲得し、そのキャラの覚醒に使える。任意キャラの【追加履歴】を合計<color=#FFB800>5</color>つ獲得した後、該当するキャラの【追加履歴】は以下の割合で【履歴情報】に変換される：\\n<color=#71CEFD>R</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>1</color>つの【履歴情報】に変換される\\n<color=#71CEFD>SR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>3</color>つの【履歴情報】に変換される\\n<color=#71CEFD>SSR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>10</color>個の【履歴情報】に変換される\\n【履歴情報】は黒月ショップでアイテムと交換できる。",
         "<size=30><b>詳情說明：</b></size>\\n\r<color=#FFB800>【熠熠生輝-菲妮婭·爍夢】</color>屬於<color=#FFB800>【特設招募】</color>。\\n\r本次<color=#FFB800>【熠熠生輝-菲妮婭·爍夢】</color>結束後，乘員<color=#FFB800>【菲妮婭·爍夢】</color>不會加入<color=#FFB800>【常駐招募】</color>。\\n\r列車長可在<color=#FFB800>【熠熠生輝-菲妮婭·爍夢】</color>中使用【拉普拉斯協議】招募以下乘員\\n\r<color=#FFE266>SSR</color> <color=#FFB800>2%</color>\\n\r菲妮婭·爍夢（UP）/夏洛蒂/那由他/卡洛琳/柯娜/卡塔斯/伊洛娜/星花/蘇恩/聞笙/馬吉拉/薇爾嵐/苔妮/亞莉奈/約書亞/妮蔻拉/達斯廷/索瑪/桃樂絲/隼/伊索斯/佩羅塔/安菲婭/夏爾/雅萊/帕拉笛/萊卡吉亞/麗桑德拉/羅潔爾·定格/羅潔爾/漣/奧莉薇恩/真咲/瑞瓦/小麥/克洛伊/伊利亞德/海倫娜/切茜婭/時蘿/陳書閑/沃斯托克/拉妲/露比/美琪\\n\r<color=#E4B7FF>SR</color> <color=#FFB800>10%</color>\\n\r莉薇婭/黛絲莉/葉珏/魘/蒼葉/宵月/馮·里奈/菲妮婭/塞西爾/瓦倫汀/奈彌/霖/阿知波/甘雅/伊爾/卡萊雅/晃/海因里希\\n\r<color=#71CEFD>R</color> <color=#FFB800>88%</color>\\n\r阿爾喀娜/艾略特/弗蘭/伽羅爾/靜流/卡蓮/雷火/瑞秋/山嵐/獅鬃/塔拉/跳鼠/朱利安\\n\\n\r<size=30><b>保底說明：</b></size>\\n\r在任意<color=#FFB800>【特設招募】</color>中，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數會一直累計於當期<color=#FFB800>【特設招募】</color>中，與其他招募的招募次數保底相互獨立計算，互不影響。當期<color=#FFB800>【特設招募】</color>結束後，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數將不會繼承至下期<color=#FFB800>【特設招募】</color>中。\\n\r在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>乘員，則之後每次招募獲得<color=#FFE266>SSR</color>乘員的機率將提升<color=#FFB800>10%</color>，直至獲得<color=#FFE266>SSR</color>乘員，之後獲得<color=#FFE266>SSR</color>乘員的機率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能透過保底獲得<color=#FFE266>SSR</color>乘員。\\n\r在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>乘員，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>乘員或<color=#FFE266>SSR</color>乘員。當前招募連續獲得<color=#71CEFD>R</color>乘員的招募次數不會繼承至其他招募。\\n\\n\r<size=30><b>UP說明：</b></size>\\n\r當招募獲得<color=#FFE266>SSR</color>乘員時，有<color=#FFB800>50%</color>的機率為本期<color=#FFE266>SSR</color>機率提升乘員<color=#FFB800>【菲妮婭·爍夢】</color>。若本次招募獲得的<color=#FFE266>SSR</color>乘員非本期<color=#FFE266>SSR</color>機率提升乘員，則下次招募獲得的<color=#FFE266>SSR</color>乘員必定為本期<color=#FFE266>SSR</color>機率提升乘員。\\n\\n\r<size=30><b>特殊說明：</b></size>\\n\r列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n\r列車長在招募中獲得已有乘員時，每次將轉化為<color=#FFB800>1</color>個該乘員的【履歷補充】，乘員的【履歷補充】可用於乘員覺醒。列車長獲得任一乘員的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該乘員的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n\r<color=#FFB800>1</color>個<color=#71CEFD>R</color>乘員的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>乘員的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#FFE266>SSR</color>乘員的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n\r列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具": "<size=30><b>詳情說明：</b></size>\\n<color=#FFB800>【熠熠生輝-菲妮婭·爍夢】</color>屬於<color=#FFB800>【特設招募】</color>。\\n本次<color=#FFB800>【熠熠生輝-菲妮婭·爍夢】</color>結束後，乘員<color=#FFB800>【菲妮婭·爍夢】</color>不會加入<color=#FFB800>【常駐招募】</color>。\\n列車長可在<color=#FFB800>【熠熠生輝-菲妮婭·爍夢】</color>中使用【拉普拉斯協議】招募以下乘員\\n<color=#FFE266>SSR</color> <color=#FFB800>2%</color>\\n菲妮婭·爍夢（UP）/夏洛蒂/那由他/卡洛琳/柯娜/卡塔斯/伊洛娜/星花/蘇恩/聞笙/馬吉拉/薇爾嵐/苔妮/亞莉奈/約書亞/妮蔻拉/達斯廷/索瑪/桃樂絲/隼/伊索斯/佩羅塔/安菲婭/夏爾/雅萊/帕拉笛/萊卡吉亞/麗桑德拉/羅潔爾·定格/羅潔爾/漣/奧莉薇恩/真咲/瑞瓦/小麥/克洛伊/伊利亞德/海倫娜/切茜婭/時蘿/陳書閑/沃斯托克/拉妲/露比/美琪\\n<color=#E4B7FF>SR</color> <color=#FFB800>10%</color>\\n莉薇婭/黛絲莉/葉珏/魘/蒼葉/宵月/馮·里奈/菲妮婭/塞西爾/瓦倫汀/奈彌/霖/阿知波/甘雅/伊爾/卡萊雅/晃/海因里希\\n<color=#71CEFD>R</color> <color=#FFB800>88%</color>\\n阿爾喀娜/艾略特/弗蘭/伽羅爾/靜流/卡蓮/雷火/瑞秋/山嵐/獅鬃/塔拉/跳鼠/朱利安\\n\\n<size=30><b>保底說明：</b></size>\\n在任意<color=#FFB800>【特設招募】</color>中，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數會一直累計於當期<color=#FFB800>【特設招募】</color>中，與其他招募的招募次數保底相互獨立計算，互不影響。當期<color=#FFB800>【特設招募】</color>結束後，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數將不會繼承至下期<color=#FFB800>【特設招募】</color>中。\\n在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>乘員，則之後每次招募獲得<color=#FFE266>SSR</color>乘員的機率將提升<color=#FFB800>10%</color>，直至獲得<color=#FFE266>SSR</color>乘員，之後獲得<color=#FFE266>SSR</color>乘員的機率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能透過保底獲得<color=#FFE266>SSR</color>乘員。\\n在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>乘員，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>乘員或<color=#FFE266>SSR</color>乘員。當前招募連續獲得<color=#71CEFD>R</color>乘員的招募次數不會繼承至其他招募。\\n\\n<size=30><b>UP說明：</b></size>\\n當招募獲得<color=#FFE266>SSR</color>乘員時，有<color=#FFB800>50%</color>的機率為本期<color=#FFE266>SSR</color>機率提升乘員<color=#FFB800>【菲妮婭·爍夢】</color>。若本次招募獲得的<color=#FFE266>SSR</color>乘員非本期<color=#FFE266>SSR</color>機率提升乘員，則下次招募獲得的<color=#FFE266>SSR</color>乘員必定為本期<color=#FFE266>SSR</color>機率提升乘員。\\n\\n<size=30><b>特殊說明：</b></size>\\n列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n列車長在招募中獲得已有乘員時，每次將轉化為<color=#FFB800>1</color>個該乘員的【履歷補充】，乘員的【履歷補充】可用於乘員覺醒。列車長獲得任一乘員的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該乘員的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n<color=#FFB800>1</color>個<color=#71CEFD>R</color>乘員的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>乘員的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#FFE266>SSR</color>乘員的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具",
+        "<size=30><b>상세내용: </b></size>\\n\r\r<color=#FFB800>[숲의 바깥-빨간 망토]</color>는 <color=#FFB800>[이세계 모집]</color>입니다.\\n\r\r이번 <color=#FFB800>[숲의 바깥-빨간 망토]</color> 종료 후 캐릭터 <color=#FFB800>[빨간 망토]</color>는 <color=#FFB800>[상시 모집]</color>에 추가되지 않습니다.\\n\r\r<size=30><b>확정 보상 도움말: </b></size>\\n\r\r임의 <color=#FFB800>[이세계 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 이번 회차의 <color=#FFB800>[이세계 모집]</color>에 누적되며, 동일 회차의 <color=#FFB800>[이세계 모집]</color> 및 다른 모집의 확정 모집 횟수와 공유되지 않습니다. 이번 <color=#FFB800>[이세계 모집]</color> 종료 후 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 누적 모집 횟수는 다음 회차의 <color=#FFB800>[이세계 모집]</color>에 기록되지 않습니다.\\n\r\r<color=#FFB800>[이세계 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n\r\r<color=#FFB800>[이세계 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 모집 횟수는 다른 모집과 공유되지 않습니다.\\n\\n\r\r<size=30><b>UP 도움말: </b></size>\\n\r\r모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[빨간 망토]</color>를 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n\r\r<size=30><b>특별 설명: </b></size>\\n\r\r1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n\r\r모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n\r\r열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.": "<size=30><b>상세내용: </b></size>\\n<color=#FFB800>[숲의 바깥-빨간 망토]</color>는 <color=#FFB800>[이세계 모집]</color>입니다.\\n이번 <color=#FFB800>[숲의 바깥-빨간 망토]</color> 종료 후 캐릭터 <color=#FFB800>[빨간 망토]</color>는 <color=#FFB800>[상시 모집]</color>에 추가되지 않습니다.\\n<size=30><b>확정 보상 도움말: </b></size>\\n임의 <color=#FFB800>[이세계 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 이번 회차의 <color=#FFB800>[이세계 모집]</color>에 누적되며, 동일 회차의 <color=#FFB800>[이세계 모집]</color> 및 다른 모집의 확정 모집 횟수와 공유되지 않습니다. 이번 <color=#FFB800>[이세계 모집]</color> 종료 후 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 누적 모집 횟수는 다음 회차의 <color=#FFB800>[이세계 모집]</color>에 기록되지 않습니다.\\n<color=#FFB800>[이세계 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n<color=#FFB800>[이세계 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 모집 횟수는 다른 모집과 공유되지 않습니다.\\n\\n<size=30><b>UP 도움말: </b></size>\\n모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[빨간 망토]</color>를 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n<size=30><b>특별 설명: </b></size>\\n1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.",
         "<size=30><b>상세내용: </b></size>\\n\r\r<color=#FFB800>[미완결된 이야기-에밀리]</color>는 <color=#FFB800>[연합 모집]</color>입니다.\\n\r\r이번 <color=#FFB800>[미완결된 이야기-에밀리]</color> 종료 후 캐릭터 <color=#FFB800>[에밀리]</color>는 <color=#FFB800>[상시 모집]</color>에 추가되지 않습니다.\\n\r\r<size=30><b>확정 보상 도움말: </b></size>\\n\r\r임의 <color=#FFB800>[연합 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 이번 회차의 <color=#FFB800>[연합 모집]</color>에 누적되며, 다른 모집의 확정 모집 횟수와 공유되지 않습니다. 이번 <color=#FFB800>[연합 모집]</color> 종료 후 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 누적 모집 횟수는 다음 회차의 <color=#FFB800>해당 캐릭터의 [연합 모집]</color>에 기록됩니다.\\n\r\r<color=#FFB800>[연합 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n\r\r<color=#FFB800>[연합 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 모집 횟수는 다음 회차의 해당 캐릭터의 [연합 모집]에 기록됩니다.\\n\\n\r\r<size=30><b>UP 도움말: </b></size>\\n\r\r모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[에밀리]</color>를 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n\r\r<size=30><b>특별 설명: </b></size>\\n\r\r1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n\r\r모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n\r\r열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.": "<size=30><b>상세내용: </b></size>\\n<color=#FFB800>[미완결된 이야기-에밀리]</color>는 <color=#FFB800>[연합 모집]</color>입니다.\\n이번 <color=#FFB800>[미완결된 이야기-에밀리]</color> 종료 후 캐릭터 <color=#FFB800>[에밀리]</color>는 <color=#FFB800>[상시 모집]</color>에 추가되지 않습니다.\\n<size=30><b>확정 보상 도움말: </b></size>\\n임의 <color=#FFB800>[연합 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 이번 회차의 <color=#FFB800>[연합 모집]</color>에 누적되며, 다른 모집의 확정 모집 횟수와 공유되지 않습니다. 이번 <color=#FFB800>[연합 모집]</color> 종료 후 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 누적 모집 횟수는 다음 회차의 <color=#FFB800>해당 캐릭터의 [연합 모집]</color>에 기록됩니다.\\n<color=#FFB800>[연합 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n<color=#FFB800>[연합 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 모집 횟수는 다음 회차의 해당 캐릭터의 [연합 모집]에 기록됩니다.\\n\\n<size=30><b>UP 도움말: </b></size>\\n모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[에밀리]</color>를 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n<size=30><b>특별 설명: </b></size>\\n1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.",
         "<size=30><b>詳細説明：</b></size>\\n\r<color=#FFB800>【危険信号-アリナ・愛執】</color>は<color=#FFB800>【特別募集】</color>である。\\n\r今回の<color=#FFB800>【危険信号-アリナ・愛執】</color>終了後、【アリナ・愛執】は<color=#FFB800>【通常募集】</color>に加わらない。\\n\r<size=30><b>天井システム：</b></size>\\n\r任意の<color=#FFB800>【特別募集】</color>で、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は当期の<color=#FFB800>【特別募集】</color>の中でカウントされ、他の種類の募集のガチャ回数と別々に計算し、互いに影響しない。当期の<color=#FFB800>【特別募集】</color>終了後、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は次期の<color=#FFB800>【特別募集】</color>には引き継がれない。\\n\r<color=#FFB800>【特別募集】</color>で、もし連続で<color=#FFB800>70</color>回のガチャに<color=#FFE266>SSR</color>キャラを未獲得の場合、71回目のガチャからガチャをするたび<color=#FFE266>SSR</color>キャラの獲得率が<color=#FFB800>10%</color>上がり、<color=#FFE266>SSR</color>キャラを獲得した後、<color=#FFE266>SSR</color>キャラの獲得確率が<color=#FFB800>2%</color>に戻る。確率変動で最大<color=#FFB800>80</color>回目のガチャで必ず<color=#FFE266>SSR</color>キャラを獲得できる。\\n\r<color=#FFB800>【特別募集】</color>で、もし連続で<color=#FFB800>9</color>回も<color=#71CEFD>R</color>キャラを獲得した場合、第<color=#FFB800>10</color>回は必ず<color=#E4B7FF>SR</color>キャラもしくは<color=#FFE266>SSR</color>キャラを獲得できる。<color=#71CEFD>R</color>キャラの連続獲得回数は所属する募集のみでカウントされ、他の募集に影響しない。\\n\\n\r<size=30><b>UP説明：</b></size>\\n\r募集で<color=#FFE266>SSR</color>キャラを獲得するとき、<color=#FFB800>50%</color>の確率で確率UPの<color=#FFE266>SSR</color>キャラ<color=#FFB800>【アリナ・愛執】</color>を獲得できる。もし募集で獲得した<color=#FFE266>SSR</color>キャラは確率UPの<color=#FFE266>SSR</color>キャラではない場合、今度獲得する<color=#FFE266>SSR</color>キャラは必ず確率UPの<color=#FFE266>SSR</color>キャラになる。\\n\\n\r<size=30><b>特殊説明：</b></size>\\n\r募集するたび、【履歴情報】を<color=#FFB800>1</color>つ獲得できる。\\n\r募集で獲得済キャラを獲得すると、該当するキャラの【追加履歴】を<color=#FFB800>1</color>つ獲得し、そのキャラの覚醒に使える。任意キャラの【追加履歴】を合計<color=#FFB800>5</color>つ獲得した後、該当するキャラの【追加履歴】は以下の割合で【履歴情報】に変換される：\\n\r<color=#71CEFD>R</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>1</color>つの【履歴情報】に変換される\\n\r<color=#71CEFD>SR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>3</color>つの【履歴情報】に変換される\\n\r<color=#71CEFD>SSR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>10</color>個の【履歴情報】に変換される\\n\r【履歴情報】は黒月ショップでアイテムと交換できる。": "<size=30><b>詳細説明：</b></size>\\n<color=#FFB800>【危険信号-アリナ・愛執】</color>は<color=#FFB800>【特別募集】</color>である。\\n今回の<color=#FFB800>【危険信号-アリナ・愛執】</color>終了後、【アリナ・愛執】は<color=#FFB800>【通常募集】</color>に加わらない。\\n<size=30><b>天井システム：</b></size>\\n任意の<color=#FFB800>【特別募集】</color>で、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は当期の<color=#FFB800>【特別募集】</color>の中でカウントされ、他の種類の募集のガチャ回数と別々に計算し、互いに影響しない。当期の<color=#FFB800>【特別募集】</color>終了後、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は次期の<color=#FFB800>【特別募集】</color>には引き継がれない。\\n<color=#FFB800>【特別募集】</color>で、もし連続で<color=#FFB800>70</color>回のガチャに<color=#FFE266>SSR</color>キャラを未獲得の場合、71回目のガチャからガチャをするたび<color=#FFE266>SSR</color>キャラの獲得率が<color=#FFB800>10%</color>上がり、<color=#FFE266>SSR</color>キャラを獲得した後、<color=#FFE266>SSR</color>キャラの獲得確率が<color=#FFB800>2%</color>に戻る。確率変動で最大<color=#FFB800>80</color>回目のガチャで必ず<color=#FFE266>SSR</color>キャラを獲得できる。\\n<color=#FFB800>【特別募集】</color>で、もし連続で<color=#FFB800>9</color>回も<color=#71CEFD>R</color>キャラを獲得した場合、第<color=#FFB800>10</color>回は必ず<color=#E4B7FF>SR</color>キャラもしくは<color=#FFE266>SSR</color>キャラを獲得できる。<color=#71CEFD>R</color>キャラの連続獲得回数は所属する募集のみでカウントされ、他の募集に影響しない。\\n\\n<size=30><b>UP説明：</b></size>\\n募集で<color=#FFE266>SSR</color>キャラを獲得するとき、<color=#FFB800>50%</color>の確率で確率UPの<color=#FFE266>SSR</color>キャラ<color=#FFB800>【アリナ・愛執】</color>を獲得できる。もし募集で獲得した<color=#FFE266>SSR</color>キャラは確率UPの<color=#FFE266>SSR</color>キャラではない場合、今度獲得する<color=#FFE266>SSR</color>キャラは必ず確率UPの<color=#FFE266>SSR</color>キャラになる。\\n\\n<size=30><b>特殊説明：</b></size>\\n募集するたび、【履歴情報】を<color=#FFB800>1</color>つ獲得できる。\\n募集で獲得済キャラを獲得すると、該当するキャラの【追加履歴】を<color=#FFB800>1</color>つ獲得し、そのキャラの覚醒に使える。任意キャラの【追加履歴】を合計<color=#FFB800>5</color>つ獲得した後、該当するキャラの【追加履歴】は以下の割合で【履歴情報】に変換される：\\n<color=#71CEFD>R</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>1</color>つの【履歴情報】に変換される\\n<color=#71CEFD>SR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>3</color>つの【履歴情報】に変換される\\n<color=#71CEFD>SSR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>10</color>個の【履歴情報】に変換される\\n【履歴情報】は黒月ショップでアイテムと交換できる。",
         "<size=30><b>확정 보상 도움말: </b></size>\\n\r\r임의 <color=#FFB800>[상시 모집]</color>, <color=#FFB800>[픽업 모집]</color>, <color=#FFB800>[메인 모집]</color>, <color=#FFB800>[이벤트 모집]</color>과 <color=#FFB800>[소원 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 <color=#FFB800>[상시 모집]</color>, <color=#FFB800>[픽업 모집]</color>, <color=#FFB800>[메인 모집]</color>, <color=#FFB800>[이벤트 모집]</color>과 <color=#FFB800>[소원 모집]</color>에 누적되며 확정 보상 횟수를 공유합니다.\\n\r\r<color=#FFB800>[상시 모집]</color>, <color=#FFB800>[픽업 모집]</color>, <color=#FFB800>[메인 모집]</color>, <color=#FFB800>[이벤트 모집]</color>과 <color=#FFB800>[소원 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n\r\r<color=#FFB800>[상시 모집]</color>, <color=#FFB800>[픽업 모집]</color>, <color=#FFB800>[메인 모집]</color>, <color=#FFB800>[이벤트 모집]</color>과 <color=#FFB800>[소원 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 횟수는 공유되지 않습니다.\\n\\n\r\r<size=30><b>UP 도움말: </b></size>\\n\r\r모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[메이치]</color>를 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n\r\r<size=30><b>특별 설명: </b></size>\\n\r\r1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n\r\r모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n\r\r열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.": "<size=30><b>확정 보상 도움말: </b></size>\\n임의 <color=#FFB800>[상시 모집]</color>, <color=#FFB800>[픽업 모집]</color>, <color=#FFB800>[메인 모집]</color>, <color=#FFB800>[이벤트 모집]</color>과 <color=#FFB800>[소원 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 <color=#FFB800>[상시 모집]</color>, <color=#FFB800>[픽업 모집]</color>, <color=#FFB800>[메인 모집]</color>, <color=#FFB800>[이벤트 모집]</color>과 <color=#FFB800>[소원 모집]</color>에 누적되며 확정 보상 횟수를 공유합니다.\\n<color=#FFB800>[상시 모집]</color>, <color=#FFB800>[픽업 모집]</color>, <color=#FFB800>[메인 모집]</color>, <color=#FFB800>[이벤트 모집]</color>과 <color=#FFB800>[소원 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n<color=#FFB800>[상시 모집]</color>, <color=#FFB800>[픽업 모집]</color>, <color=#FFB800>[메인 모집]</color>, <color=#FFB800>[이벤트 모집]</color>과 <color=#FFB800>[소원 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 횟수는 공유되지 않습니다.\\n\\n<size=30><b>UP 도움말: </b></size>\\n모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[메이치]</color>를 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n<size=30><b>특별 설명: </b></size>\\n1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.",
         "<size=30><b>詳細説明：</b></size>\\n\r<color=#FFB800>【罪穢斬祓-朱月】</color>は<color=#FFB800>【連携募集】</color>である。\\n\r今回の<color=#FFB800>【罪穢斬祓-朱月】</color>終了後、<color=#FFB800>【朱月】</color>は<color=#FFB800>【通常募集】</color>に加わらない。\\n\\n\r<size=30><b>天井システム：</b></size>\\n\r任意の<color=#FFB800>【連携募集】</color>で、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は当期の<color=#FFB800>【連携募集】</color>の中でカウントされ、他の募集の天井回数とは別々に計算し、互いに影響しない。当期の<color=#FFB800>【連携募集】</color>終了後、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は次期の<color=#FFB800>該当キャラの【連携募集】</color>に引き継がれる。\\n\r<color=#FFB800>【連携募集】</color>で、もし連続で<color=#FFB800>70</color>回のガチャに<color=#FFE266>SSR</color>キャラを未獲得の場合、71回目のガチャからガチャをするたび<color=#FFE266>SSR</color>キャラの獲得率が<color=#FFB800>10%</color>上がり、<color=#FFE266>SSR</color>キャラを獲得した後、<color=#FFE266>SSR</color>キャラの獲得確率が<color=#FFB800>2%</color>に戻る。確率変動で最大<color=#FFB800>80</color>回目のガチャで必ず<color=#FFE266>SSR</color>キャラを獲得できる。\\n\r<color=#FFB800>【連携募集】</color>で、もし連続で<color=#FFB800>9</color>回も<color=#71CEFD>R</color>キャラを獲得した場合、第<color=#FFB800>10</color>回は必ず<color=#E4B7FF>SR</color>キャラもしくは<color=#FFE266>SSR</color>キャラを獲得できる。現在の募集における<color=#71CEFD>R</color>キャラの連続獲得回数は、次期の該当キャラの【連携募集】に引き継がれる。\\n\\n\r<size=30><b>UP説明：</b></size>\\n\r募集で<color=#FFE266>SSR</color>キャラを獲得するとき、<color=#FFB800>50%</color>の確率で今期の確率UP対象<color=#FFE266>SSR</color>キャラ<color=#FFB800>【朱月】</color>を獲得できる。もし今回の募集で獲得した<color=#FFE266>SSR</color>キャラが今期の確率UP対象<color=#FFE266>SSR</color>キャラではない場合、次に獲得する<color=#FFE266>SSR</color>キャラは必ず今期の確率UP対象<color=#FFE266>SSR</color>キャラになる。\\n\\n\r<size=30><b>特殊説明：</b></size>\\n\r募集するたび、【履歴情報】を<color=#FFB800>1</color>つ獲得できる。\\n\r募集で獲得済みのキャラを獲得した場合、そのキャラは該当キャラの【追加履歴】<color=#FFB800>1</color>個に変換される。【追加履歴】はキャラの覚醒に使用できる。任意のキャラの【追加履歴】を累計<color=#FFB800>5</color>個獲得した後、それ以降に獲得した該当キャラの【追加履歴】は、以下の割合で自動的に【履歴情報】へ変換される：\\n\r<color=#71CEFD>R</color>キャラの【追加履歴】<color=#FFB800>1</color>個は、<color=#FFB800>1</color>個の【履歴情報】に変換される\\n\r<color=#E4B7FF>SR</color>キャラの【追加履歴】<color=#FFB800>1</color>個は、<color=#FFB800>3</color>個の【履歴情報】に変換される\\n\r<color=#FFE266>SSR</color>キャラの【追加履歴】<color=#FFB800>1</color>個は、<color=#FFB800>10</color>個の【履歴情報】に変換される\\n\r車掌は【履歴情報】を使用して、各都市の休憩エリアにある黒月ショップでアイテムと交換できる。": "<size=30><b>詳細説明：</b></size>\\n<color=#FFB800>【罪穢斬祓-朱月】</color>は<color=#FFB800>【連携募集】</color>である。\\n今回の<color=#FFB800>【罪穢斬祓-朱月】</color>終了後、<color=#FFB800>【朱月】</color>は<color=#FFB800>【通常募集】</color>に加わらない。\\n\\n<size=30><b>天井システム：</b></size>\\n任意の<color=#FFB800>【連携募集】</color>で、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は当期の<color=#FFB800>【連携募集】</color>の中でカウントされ、他の募集の天井回数とは別々に計算し、互いに影響しない。当期の<color=#FFB800>【連携募集】</color>終了後、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は次期の<color=#FFB800>該当キャラの【連携募集】</color>に引き継がれる。\\n<color=#FFB800>【連携募集】</color>で、もし連続で<color=#FFB800>70</color>回のガチャに<color=#FFE266>SSR</color>キャラを未獲得の場合、71回目のガチャからガチャをするたび<color=#FFE266>SSR</color>キャラの獲得率が<color=#FFB800>10%</color>上がり、<color=#FFE266>SSR</color>キャラを獲得した後、<color=#FFE266>SSR</color>キャラの獲得確率が<color=#FFB800>2%</color>に戻る。確率変動で最大<color=#FFB800>80</color>回目のガチャで必ず<color=#FFE266>SSR</color>キャラを獲得できる。\\n<color=#FFB800>【連携募集】</color>で、もし連続で<color=#FFB800>9</color>回も<color=#71CEFD>R</color>キャラを獲得した場合、第<color=#FFB800>10</color>回は必ず<color=#E4B7FF>SR</color>キャラもしくは<color=#FFE266>SSR</color>キャラを獲得できる。現在の募集における<color=#71CEFD>R</color>キャラの連続獲得回数は、次期の該当キャラの【連携募集】に引き継がれる。\\n\\n<size=30><b>UP説明：</b></size>\\n募集で<color=#FFE266>SSR</color>キャラを獲得するとき、<color=#FFB800>50%</color>の確率で今期の確率UP対象<color=#FFE266>SSR</color>キャラ<color=#FFB800>【朱月】</color>を獲得できる。もし今回の募集で獲得した<color=#FFE266>SSR</color>キャラが今期の確率UP対象<color=#FFE266>SSR</color>キャラではない場合、次に獲得する<color=#FFE266>SSR</color>キャラは必ず今期の確率UP対象<color=#FFE266>SSR</color>キャラになる。\\n\\n<size=30><b>特殊説明：</b></size>\\n募集するたび、【履歴情報】を<color=#FFB800>1</color>つ獲得できる。\\n募集で獲得済みのキャラを獲得した場合、そのキャラは該当キャラの【追加履歴】<color=#FFB800>1</color>個に変換される。【追加履歴】はキャラの覚醒に使用できる。任意のキャラの【追加履歴】を累計<color=#FFB800>5</color>個獲得した後、それ以降に獲得した該当キャラの【追加履歴】は、以下の割合で自動的に【履歴情報】へ変換される：\\n<color=#71CEFD>R</color>キャラの【追加履歴】<color=#FFB800>1</color>個は、<color=#FFB800>1</color>個の【履歴情報】に変換される\\n<color=#E4B7FF>SR</color>キャラの【追加履歴】<color=#FFB800>1</color>個は、<color=#FFB800>3</color>個の【履歴情報】に変換される\\n<color=#FFE266>SSR</color>キャラの【追加履歴】<color=#FFB800>1</color>個は、<color=#FFB800>10</color>個の【履歴情報】に変換される\\n車掌は【履歴情報】を使用して、各都市の休憩エリアにある黒月ショップでアイテムと交換できる。",
         "<size=30><b>詳情說明：</b></size>\\n\r<color=#FFB800>【危險信號-亞莉奈·危情】</color>屬於<color=#FFB800>【特設招募】</color>。\\n\r本次<color=#FFB800>【危險信號-亞莉奈·危情】</color>結束後，乘員<color=#FFB800>【亞莉奈·危情】</color>不會加入<color=#FFB800>【常駐招募】</color>。\\n\r列車長可在<color=#FFB800>【危險信號-亞莉奈·危情】</color>中使用【拉普拉斯協議】招募以下乘員\\n\r<color=#FFE266>SSR</color> <color=#FFB800>2%</color>\\n\r亞莉奈·危情（UP）/夏洛蒂/那由他/卡洛琳/柯娜/卡塔斯/伊洛娜/星花/蘇恩/聞笙/馬吉拉/薇爾嵐/苔妮/亞莉奈/約書亞/妮蔻拉/達斯廷/索瑪/桃樂絲/隼/伊索斯/佩羅塔/安菲婭/夏爾/雅萊/帕拉笛/萊卡吉亞/麗桑德拉/羅潔爾·定格/羅潔爾/漣/奧莉薇恩/真咲/瑞瓦/小麥/克洛伊/伊利亞德/海倫娜/切茜婭/時蘿/陳書閑/沃斯托克/拉妲/露比/美琪\\n\r<color=#E4B7FF>SR</color> <color=#FFB800>10%</color>\\n\r莉薇婭/黛絲莉/葉珏/魘/蒼葉/宵月/馮·里奈/菲妮婭/塞西爾/瓦倫汀/奈彌/霖/阿知波/甘雅/伊爾/卡萊雅/晃/海因里希\\n\r<color=#71CEFD>R</color> <color=#FFB800>88%</color>\\n\r阿爾喀娜/艾略特/弗蘭/伽羅爾/靜流/卡蓮/雷火/瑞秋/山嵐/獅鬃/塔拉/跳鼠/朱利安\\n\\n\r<size=30><b>保底說明：</b></size>\\n\r在任意<color=#FFB800>【特設招募】</color>中，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數會一直累計於當期<color=#FFB800>【特設招募】</color>中，與其他招募的招募次數保底相互獨立計算，互不影響。當期<color=#FFB800>【特設招募】</color>結束後，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數將不會繼承至下期<color=#FFB800>【特設招募】</color>中。\\n\r在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>乘員，則之後每次招募獲得<color=#FFE266>SSR</color>乘員的機率將提升<color=#FFB800>10%</color>，直至獲得<color=#FFE266>SSR</color>乘員，之後獲得<color=#FFE266>SSR</color>乘員的機率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能透過保底獲得<color=#FFE266>SSR</color>乘員。\\n\r在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>乘員，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>乘員或<color=#FFE266>SSR</color>乘員。當前招募連續獲得<color=#71CEFD>R</color>乘員的招募次數不會繼承至其他招募。\\n\\n\r<size=30><b>UP說明：</b></size>\\n\r當招募獲得<color=#FFE266>SSR</color>乘員時，有<color=#FFB800>50%</color>的機率為本期<color=#FFE266>SSR</color>機率提升乘員<color=#FFB800>【亞莉奈·危情】</color>。若本次招募獲得的<color=#FFE266>SSR</color>乘員非本期<color=#FFE266>SSR</color>機率提升乘員，則下次招募獲得的<color=#FFE266>SSR</color>乘員必定為本期<color=#FFE266>SSR</color>機率提升乘員。\\n\\n\r<size=30><b>特殊說明：</b></size>\\n\r列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n\r列車長在招募中獲得已有乘員時，每次將轉化為<color=#FFB800>1</color>個該乘員的【履歷補充】，乘員的【履歷補充】可用於乘員覺醒。列車長獲得任一乘員的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該乘員的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n\r<color=#FFB800>1</color>個<color=#71CEFD>R</color>乘員的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>乘員的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#FFE266>SSR</color>乘員的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n\r列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具": "<size=30><b>詳情說明：</b></size>\\n<color=#FFB800>【危險信號-亞莉奈·危情】</color>屬於<color=#FFB800>【特設招募】</color>。\\n本次<color=#FFB800>【危險信號-亞莉奈·危情】</color>結束後，乘員<color=#FFB800>【亞莉奈·危情】</color>不會加入<color=#FFB800>【常駐招募】</color>。\\n列車長可在<color=#FFB800>【危險信號-亞莉奈·危情】</color>中使用【拉普拉斯協議】招募以下乘員\\n<color=#FFE266>SSR</color> <color=#FFB800>2%</color>\\n亞莉奈·危情（UP）/夏洛蒂/那由他/卡洛琳/柯娜/卡塔斯/伊洛娜/星花/蘇恩/聞笙/馬吉拉/薇爾嵐/苔妮/亞莉奈/約書亞/妮蔻拉/達斯廷/索瑪/桃樂絲/隼/伊索斯/佩羅塔/安菲婭/夏爾/雅萊/帕拉笛/萊卡吉亞/麗桑德拉/羅潔爾·定格/羅潔爾/漣/奧莉薇恩/真咲/瑞瓦/小麥/克洛伊/伊利亞德/海倫娜/切茜婭/時蘿/陳書閑/沃斯托克/拉妲/露比/美琪\\n<color=#E4B7FF>SR</color> <color=#FFB800>10%</color>\\n莉薇婭/黛絲莉/葉珏/魘/蒼葉/宵月/馮·里奈/菲妮婭/塞西爾/瓦倫汀/奈彌/霖/阿知波/甘雅/伊爾/卡萊雅/晃/海因里希\\n<color=#71CEFD>R</color> <color=#FFB800>88%</color>\\n阿爾喀娜/艾略特/弗蘭/伽羅爾/靜流/卡蓮/雷火/瑞秋/山嵐/獅鬃/塔拉/跳鼠/朱利安\\n\\n<size=30><b>保底說明：</b></size>\\n在任意<color=#FFB800>【特設招募】</color>中，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數會一直累計於當期<color=#FFB800>【特設招募】</color>中，與其他招募的招募次數保底相互獨立計算，互不影響。當期<color=#FFB800>【特設招募】</color>結束後，未獲得<color=#FFE266>SSR</color>乘員的累計招募次數將不會繼承至下期<color=#FFB800>【特設招募】</color>中。\\n在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>乘員，則之後每次招募獲得<color=#FFE266>SSR</color>乘員的機率將提升<color=#FFB800>10%</color>，直至獲得<color=#FFE266>SSR</color>乘員，之後獲得<color=#FFE266>SSR</color>乘員的機率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能透過保底獲得<color=#FFE266>SSR</color>乘員。\\n在<color=#FFB800>【特設招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>乘員，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>乘員或<color=#FFE266>SSR</color>乘員。當前招募連續獲得<color=#71CEFD>R</color>乘員的招募次數不會繼承至其他招募。\\n\\n<size=30><b>UP說明：</b></size>\\n當招募獲得<color=#FFE266>SSR</color>乘員時，有<color=#FFB800>50%</color>的機率為本期<color=#FFE266>SSR</color>機率提升乘員<color=#FFB800>【亞莉奈·危情】</color>。若本次招募獲得的<color=#FFE266>SSR</color>乘員非本期<color=#FFE266>SSR</color>機率提升乘員，則下次招募獲得的<color=#FFE266>SSR</color>乘員必定為本期<color=#FFE266>SSR</color>機率提升乘員。\\n\\n<size=30><b>特殊說明：</b></size>\\n列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n列車長在招募中獲得已有乘員時，每次將轉化為<color=#FFB800>1</color>個該乘員的【履歷補充】，乘員的【履歷補充】可用於乘員覺醒。列車長獲得任一乘員的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該乘員的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n<color=#FFB800>1</color>個<color=#71CEFD>R</color>乘員的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>乘員的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#FFE266>SSR</color>乘員的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具",
         "<size=30><b>상세내용: </b></size>\\n\r\r<color=#FFB800>[후계자의 정원-제스＆시몬]</color>은 <color=#FFB800>[특별 모집]</color>입니다.\\n\r\r이번 <color=#FFB800>[후계자의 정원-제스＆시몬]</color> 종료 후 캐릭터 <color=#FFB800>[제스＆시몬]</color>은 <color=#FFB800>[상시 모집]</color>에 추가되지 않습니다.\\n\r\r<size=30><b>확정 보상 도움말: </b></size>\\n\r\r임의 <color=#FFB800>[특별 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 이번 회차의 <color=#FFB800>[특별 모집]</color>에 누적되며, 다른 모집의 확정 모집 횟수와 공유되지 않습니다. 이번 <color=#FFB800>[특별 모집]</color> 종료 후 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 누적 모집 횟수는 다음 회차의 <color=#FFB800>[특별 모집]</color>에 기록되지 않습니다.\\n\r\r<color=#FFB800>[특별 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n\r\r<color=#FFB800>[특별 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 모집 횟수는 다른 모집과 공유되지 않습니다.\\n\\n\r\r<size=30><b>UP 도움말: </b></size>\\n\r\r모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[제스＆시몬]</color>을 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n\r\r<size=30><b>특별 설명: </b></size>\\n\r\r1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n\r\r모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n\r\r<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n\r\r열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.": "<size=30><b>상세내용: </b></size>\\n<color=#FFB800>[후계자의 정원-제스＆시몬]</color>은 <color=#FFB800>[특별 모집]</color>입니다.\\n이번 <color=#FFB800>[후계자의 정원-제스＆시몬]</color> 종료 후 캐릭터 <color=#FFB800>[제스＆시몬]</color>은 <color=#FFB800>[상시 모집]</color>에 추가되지 않습니다.\\n<size=30><b>확정 보상 도움말: </b></size>\\n임의 <color=#FFB800>[특별 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 이번 회차의 <color=#FFB800>[특별 모집]</color>에 누적되며, 다른 모집의 확정 모집 횟수와 공유되지 않습니다. 이번 <color=#FFB800>[특별 모집]</color> 종료 후 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 누적 모집 횟수는 다음 회차의 <color=#FFB800>[특별 모집]</color>에 기록되지 않습니다.\\n<color=#FFB800>[특별 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n<color=#FFB800>[특별 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 모집 횟수는 다른 모집과 공유되지 않습니다.\\n\\n<size=30><b>UP 도움말: </b></size>\\n모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[제스＆시몬]</color>을 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n<size=30><b>특별 설명: </b></size>\\n1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.",
+        "<size=30><b>详情说明：</b></size>\\n\r<color=#FFB800>【森林之外-小红帽】</color>属于<color=#FFB800>【异界招募】</color>。\\n\r本次<color=#FFB800>【森林之外-小红帽】</color>结束后，角色<color=#FFB800>【小红帽】</color>不会加入<color=#FFB800>【常驻招募】</color>。\\n\r<size=30><b>保底说明：</b></size>\\n\r在任意<color=#FFB800>【异界招募】</color>中，未获得<color=#FFE266>SSR</color>角色的累计招募次数会一直累计于当期<color=#FFB800>【异界招募】</color>中，同期<color=#FFB800>【异界招募】</color>的招募次数累计不互通，且与任意其他的招募累计次数相互独立，互不影响。当期<color=#FFB800>【异界招募】</color>结束后，未获得<color=#FFE266>SSR</color>角色的累计招募次数将不会继承至下期<color=#FFB800>【异界招募】</color>中。\\n\r在<color=#FFB800>【异界招募】</color>中，如果连续<color=#FFB800>50</color>次没有获得<color=#FFE266>SSR</color>角色，则之后每次招募获得<color=#FFE266>SSR</color>角色的概率将提升<color=#FFB800>3%</color>，直至获得<color=#FFE266>SSR</color>角色，之后获得<color=#FFE266>SSR</color>角色的概率将恢复到<color=#FFB800>2%</color>。最多<color=#FFB800>83</color>次招募必定能通过保底获得<color=#FFE266>SSR</color>角色。\\n\r在<color=#FFB800>【异界招募】</color>中，如果连续<color=#FFB800>9</color>次获得<color=#71CEFD>R</color>角色，则第<color=#FFB800>10</color>次必定获得<color=#E4B7FF>SR</color>角色或<color=#FFE266>SSR</color>角色。当前招募连续获得<color=#71CEFD>R</color>角色的招募次数不会继承至其他招募。\\n\\n\r<size=30><b>UP说明：</b></size>\\n\r当招募获得<color=#FFE266>SSR</color>角色时，有<color=#FFB800>50%</color>的概率为本期<color=#FFE266>SSR</color>概率提升角色<color=#FFB800>【小红帽】</color>。若本次招募获得的<color=#FFE266>SSR</color>角色非本期<color=#FFE266>SSR</color>概率提升角色，则下次招募获得的<color=#FFE266>SSR</color>角色必定为本期<color=#FFE266>SSR</color>概率提升角色。\\n\\n\r<size=30><b>特殊说明：</b></size>\\n\r列车长每次招募时，将获得<color=#FFB800>1</color>个【履历情报】。\\n\r列车长在招募中获得已有角色时，每次将转化为<color=#FFB800>1</color>个该角色的【履历补充】，角色的【履历补充】可用于角色觉醒。列车长获得任一角色的【履历补充】累计达到<color=#FFB800>5</color>个后，之后获得的该角色的【履历补充】将按以下比例自动回收为【履历情报】：\\n\r<color=#FFB800>1</color>个<color=#71CEFD>R</color>角色的【履历补充】将被回收为<color=#FFB800>1</color>个【履历情报】\\n\r<color=#FFB800>1</color>个<color=#E4B7FF>SR</color>角色的【履历补充】将被回收为<color=#FFB800>3</color>个【履历情报】\\n\r<color=#FFB800>1</color>个<color=#FFE266>SSR</color>角色的【履历补充】将被回收为<color=#FFB800>10</color>个【履历情报】\\n\r列车长可使用【履历情报】在每个城市休息区中的黑月商店兑换道具。": "<size=30><b>상세내용: </b></size>\\n<color=#FFB800>[숲의 바깥-빨간 망토]</color>는 <color=#FFB800>[이세계 모집]</color>입니다.\\n이번 <color=#FFB800>[숲의 바깥-빨간 망토]</color> 종료 후 캐릭터 <color=#FFB800>[빨간 망토]</color>는 <color=#FFB800>[상시 모집]</color>에 추가되지 않습니다.\\n<size=30><b>확정 보상 도움말: </b></size>\\n임의 <color=#FFB800>[이세계 모집]</color>에서 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 모집 횟수는 이번 회차의 <color=#FFB800>[이세계 모집]</color>에 누적되며, 동일 회차의 <color=#FFB800>[이세계 모집]</color> 및 다른 모집의 확정 모집 횟수와 공유되지 않습니다. 이번 <color=#FFB800>[이세계 모집]</color> 종료 후 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못한 누적 모집 횟수는 다음 회차의 <color=#FFB800>[이세계 모집]</color>에 기록되지 않습니다.\\n<color=#FFB800>[이세계 모집]</color>에서 연속 <color=#FFB800>70</color>회 동안 <color=#FFE266>SSR</color> 캐릭터를 획득하지 못했을 경우 71회부터 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>10%</color>씩 증가하며 <color=#FFE266>SSR</color> 캐릭터를 획득할 때까지 증가합니다. 획득 후 <color=#FFE266>SSR</color> 캐릭터의 획득 확률이 <color=#FFB800>2%</color>로 회복됩니다. 최대 <color=#FFB800>80</color>회 모집 진행 시 확정으로 <color=#FFE266>SSR</color>캐릭터를 획득할 수 있습니다.\\n<color=#FFB800>[이세계 모집]</color>에서 <color=#FFB800>10</color>회 모집할 때마다 <color=#FFB800>10</color>회차에 확정으로 <color=#E4B7FF>SR</color> 캐릭터 또는 <color=#FFE266>SSR</color> 캐릭터를 획득할 수 있으며, 10회 확정 보상 모집 횟수는 다른 모집과 공유되지 않습니다.\\n\\n<size=30><b>UP 도움말: </b></size>\\n모집에서 <color=#FFE266>SSR</color> 캐릭터를 획득할 경우 <color=#FFB800>50%</color>의 확률로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터 <color=#FFB800>[빨간 망토]</color>를 획득할 수 있습니다. 단 획득한 <color=#FFE266>SSR</color> 캐릭터가 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 아닐 경우 다음회 모집에서 획득하는 <color=#FFE266>SSR</color> 캐릭터가 확정으로 이번 회차 확률 증가 <color=#FFE266>SSR</color> 캐릭터가 됩니다.\\n\\n<size=30><b>특별 설명: </b></size>\\n1회 모집할 때마다 <color=#FFB800>1</color>개의 [이력서]를 획득하게 됩니다.\\n모집에서 이미 보유한 캐릭터를 획득하게 될 경우 1개씩 획득할 때마다  <color=#FFB800>1</color>개의 해당 캐릭터 [보충 이력서]로 전환됩니다. 캐릭터의 [보충 이력서]는 캐릭터 각성에 사용됩니다. 획득한 임의 캐릭터의 [보충 이력서]가 <color=#FFB800>5</color>개 도달 시 해당 캐릭터의 [보충 이력서]는 아래의 비율에 따라 [이력서]로 자동 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#71CEFD>R</color> 캐릭터 [보충 이력서]는 <color=#FFB800>1</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#E4B7FF>SR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>3</color>개의 [이력서]로 전환됩니다.\\n<color=#FFB800>1</color>개의 <color=#FFE266>SSR</color> 캐릭터 [보충 이력서]는 <color=#FFB800>10</color>개의 [이력서]로 전환됩니다.\\n열차장은 [이력서]를 사용하여 각 도시 휴게소의 [흑월 상점]에서 아이템을 교환할 수 있습니다.",
         "<size=30><b>詳情說明：</b></size>\\n\r<color=#FFB800>【晦罪盡斬-朱月】</color>屬於<color=#FFB800>【聯運招募】</color>。\\n\r本次<color=#FFB800>【晦罪盡斬-朱月】</color>結束後，角色<color=#FFB800>【朱月】</color>不會加入<color=#FFB800>【常駐招募】</color>。\\n\r<size=30><b>保底說明：</b></size>\\n\r在任意<color=#FFB800>【聯運招募】</color>中，未獲得<color=#FFE266>SSR</color>角色的累計招募次數會一直累計於當期<color=#FFB800>【聯運招募】</color>中，與其他招募的招募次數保底相互獨立計算，互不影響。當期<color=#FFB800>【聯運招募】</color>結束後，未獲得<color=#FFE266>SSR</color>角色的累計招募次數將會繼承至下期<color=#FFB800>該角色的【聯運招募】</color>中。\\n\r在<color=#FFB800>【聯運招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>角色，則之後每次招募獲得<color=#FFE266>SSR</color>角色的概率將提升<color=#FFB800>10%</color>，直至獲得<color=#FFE266>SSR</color>角色，之後獲得<color=#FFE266>SSR</color>角色的概率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能通過保底獲得<color=#FFE266>SSR</color>角色。\\n\r在<color=#FFB800>【聯運招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>角色，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>角色或<color=#FFE266>SSR</color>角色。當前招募連續獲得<color=#71CEFD>R</color>角色的招募次數將會繼承至下期該角色的【聯運招募】。\\n\\n\r<size=30><b>UP說明：</b></size>\\n\r當招募獲得<color=#FFE266>SSR</color>角色時，有<color=#FFB800>50%</color>的概率為本期<color=#FFE266>SSR</color>概率提升角色<color=#FFB800>【朱月】</color>。若本次招募獲得的<color=#FFE266>SSR</color>角色非本期<color=#FFE266>SSR</color>概率提升角色，則下次招募獲得的<color=#FFE266>SSR</color>角色必定為本期<color=#FFE266>SSR</color>概率提升角色。\\n\\n\r<size=30><b>特殊說明：</b></size>\\n\r列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n\r列車長在招募中獲得已有角色時，每次將轉化為<color=#FFB800>1</color>個該角色的【履歷補充】，角色的【履歷補充】可用於角色覺醒。列車長獲得任一角色的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該角色的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n\r<color=#FFB800>1</color>個<color=#71CEFD>R</color>角色的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>角色的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#FFE266>SSR</color>角色的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n\r列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具。": "<size=30><b>詳情說明：</b></size>\\n<color=#FFB800>【晦罪盡斬-朱月】</color>屬於<color=#FFB800>【聯運招募】</color>。\\n本次<color=#FFB800>【晦罪盡斬-朱月】</color>結束後，角色<color=#FFB800>【朱月】</color>不會加入<color=#FFB800>【常駐招募】</color>。\\n<size=30><b>保底說明：</b></size>\\n在任意<color=#FFB800>【聯運招募】</color>中，未獲得<color=#FFE266>SSR</color>角色的累計招募次數會一直累計於當期<color=#FFB800>【聯運招募】</color>中，與其他招募的招募次數保底相互獨立計算，互不影響。當期<color=#FFB800>【聯運招募】</color>結束後，未獲得<color=#FFE266>SSR</color>角色的累計招募次數將會繼承至下期<color=#FFB800>該角色的【聯運招募】</color>中。\\n在<color=#FFB800>【聯運招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>角色，則之後每次招募獲得<color=#FFE266>SSR</color>角色的概率將提升<color=#FFB800>10%</color>，直至獲得<color=#FFE266>SSR</color>角色，之後獲得<color=#FFE266>SSR</color>角色的概率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能通過保底獲得<color=#FFE266>SSR</color>角色。\\n在<color=#FFB800>【聯運招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>角色，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>角色或<color=#FFE266>SSR</color>角色。當前招募連續獲得<color=#71CEFD>R</color>角色的招募次數將會繼承至下期該角色的【聯運招募】。\\n\\n<size=30><b>UP說明：</b></size>\\n當招募獲得<color=#FFE266>SSR</color>角色時，有<color=#FFB800>50%</color>的概率為本期<color=#FFE266>SSR</color>概率提升角色<color=#FFB800>【朱月】</color>。若本次招募獲得的<color=#FFE266>SSR</color>角色非本期<color=#FFE266>SSR</color>概率提升角色，則下次招募獲得的<color=#FFE266>SSR</color>角色必定為本期<color=#FFE266>SSR</color>概率提升角色。\\n\\n<size=30><b>特殊說明：</b></size>\\n列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n列車長在招募中獲得已有角色時，每次將轉化為<color=#FFB800>1</color>個該角色的【履歷補充】，角色的【履歷補充】可用於角色覺醒。列車長獲得任一角色的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該角色的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n<color=#FFB800>1</color>個<color=#71CEFD>R</color>角色的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>角色的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#FFE266>SSR</color>角色的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具。",
         "<size=30><b>詳細説明：</b></size>\\n\r<color=#FFB800>【森の外-紅ずきん】</color>は期間限定<color=#FFB800>【異世界募集】</color>である。\\n\r今回の<color=#FFB800>【森の外-紅ずきん】</color>終了後、<color=#FFB800>【紅ずきん】</color>は<color=#FFB800>【通常募集】</color>に加わない。\\n\\n\r<size=30><b>天井システム：</b></size>\\n\r任意の<color=#FFB800>【異世界募集】</color>で、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は当期の<color=#FFB800>【異世界募集】</color>の中でカウントされる。同期の<color=#FFB800>【異世界募集】</color>のガチャ回数は共通でカウント・計算されず、かつ任意の他の募集のガチャ回数とも別々に計算し、互いに影響しない。当期の<color=#FFB800>【異世界募集】</color>終了後、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は次期の<color=#FFB800>【異世界募集】</color>には引き継がれない。\\n\r<color=#FFB800>【異世界募集】</color>で、もし連続で<color=#FFB800>70</color>回のガチャに<color=#FFE266>SSR</color>キャラを未獲得の場合、71回目のガチャからガチャをするたび<color=#FFE266>SSR</color>キャラの獲得率が<color=#FFB800>10%</color>上がり，<color=#FFE266>SSR</color>キャラを獲得した後、<color=#FFE266>SSR</color>キャラの獲得確率が<color=#FFB800>2%</color>に戻る。確率変動で最大<color=#FFB800>80</color>回目のガチャで必ず<color=#FFE266>SSR</color>キャラを獲得できる。\\n\r<color=#FFB800>【異世界募集】</color>で、もし連続で<color=#FFB800>9</color>回も<color=#71CEFD>R</color>キャラを獲得した場合、第<color=#FFB800>10</color>回は必ず<color=#E4B7FF>SR</color>キャラもしくは<color=#FFE266>SSR</color>キャラを獲得できる。<color=#71CEFD>R</color>キャラの連続獲得回数は所属する募集のみでカウントされ、他の募集に影響しない。\\n\\n\r<size=30><b>UP説明：</b></size>\\n\r募集で<color=#FFE266>SSR</color>キャラを獲得するとき、<color=#FFB800>50%</color>の確率で確率UPの<color=#FFE266>SSR</color>キャラ<color=#FFB800>【紅ずきん】</color>を獲得できる。もし募集で獲得した<color=#FFE266>SSR</color>キャラは確率UPの<color=#FFE266>SSR</color>キャラではない場合、今度獲得する<color=#FFE266>SSR</color>キャラは必ず確率UPの<color=#FFE266>SSR</color>キャラになる。\\n\\n\r<size=30><b>特殊説明：</b></size>\\n\r募集するたび、【履歴情報】を<color=#FFB800>1</color>つ獲得できる。\\n\r募集で獲得済キャラを獲得すると、該当するキャラの【追加履歴】を<color=#FFB800>1</color>つ獲得し、そのキャラの覚醒に使える。任意キャラの【追加履歴】を合計<color=#FFB800>5</color>つ獲得した後、該当するキャラの【追加履歴】は以下の割合で【履歴情報】に変換される：\\n\r<color=#71CEFD>R</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>1</color>つの【履歴情報】に変換される\\n\r<color=#71CEFD>SR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>3</color>つの【履歴情報】に変換される\\n\r<color=#71CEFD>SSR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>10</color>個の【履歴情報】に変換される\\n\r【履歴情報】は黒月ショップでアイテムと交換できる。": "<size=30><b>詳細説明：</b></size>\\n<color=#FFB800>【森の外-紅ずきん】</color>は期間限定<color=#FFB800>【異世界募集】</color>である。\\n今回の<color=#FFB800>【森の外-紅ずきん】</color>終了後、<color=#FFB800>【紅ずきん】</color>は<color=#FFB800>【通常募集】</color>に加わない。\\n\\n<size=30><b>天井システム：</b></size>\\n任意の<color=#FFB800>【異世界募集】</color>で、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は当期の<color=#FFB800>【異世界募集】</color>の中でカウントされる。同期の<color=#FFB800>【異世界募集】</color>のガチャ回数は共通でカウント・計算されず、かつ任意の他の募集のガチャ回数とも別々に計算し、互いに影響しない。当期の<color=#FFB800>【異世界募集】</color>終了後、<color=#FFE266>SSR</color>キャラの未獲得ガチャ回数は次期の<color=#FFB800>【異世界募集】</color>には引き継がれない。\\n<color=#FFB800>【異世界募集】</color>で、もし連続で<color=#FFB800>70</color>回のガチャに<color=#FFE266>SSR</color>キャラを未獲得の場合、71回目のガチャからガチャをするたび<color=#FFE266>SSR</color>キャラの獲得率が<color=#FFB800>10%</color>上がり，<color=#FFE266>SSR</color>キャラを獲得した後、<color=#FFE266>SSR</color>キャラの獲得確率が<color=#FFB800>2%</color>に戻る。確率変動で最大<color=#FFB800>80</color>回目のガチャで必ず<color=#FFE266>SSR</color>キャラを獲得できる。\\n<color=#FFB800>【異世界募集】</color>で、もし連続で<color=#FFB800>9</color>回も<color=#71CEFD>R</color>キャラを獲得した場合、第<color=#FFB800>10</color>回は必ず<color=#E4B7FF>SR</color>キャラもしくは<color=#FFE266>SSR</color>キャラを獲得できる。<color=#71CEFD>R</color>キャラの連続獲得回数は所属する募集のみでカウントされ、他の募集に影響しない。\\n\\n<size=30><b>UP説明：</b></size>\\n募集で<color=#FFE266>SSR</color>キャラを獲得するとき、<color=#FFB800>50%</color>の確率で確率UPの<color=#FFE266>SSR</color>キャラ<color=#FFB800>【紅ずきん】</color>を獲得できる。もし募集で獲得した<color=#FFE266>SSR</color>キャラは確率UPの<color=#FFE266>SSR</color>キャラではない場合、今度獲得する<color=#FFE266>SSR</color>キャラは必ず確率UPの<color=#FFE266>SSR</color>キャラになる。\\n\\n<size=30><b>特殊説明：</b></size>\\n募集するたび、【履歴情報】を<color=#FFB800>1</color>つ獲得できる。\\n募集で獲得済キャラを獲得すると、該当するキャラの【追加履歴】を<color=#FFB800>1</color>つ獲得し、そのキャラの覚醒に使える。任意キャラの【追加履歴】を合計<color=#FFB800>5</color>つ獲得した後、該当するキャラの【追加履歴】は以下の割合で【履歴情報】に変換される：\\n<color=#71CEFD>R</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>1</color>つの【履歴情報】に変換される\\n<color=#71CEFD>SR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>3</color>つの【履歴情報】に変換される\\n<color=#71CEFD>SSR</color>キャラ<color=#FFB800>1</color>名の【追加履歴】は<color=#FFB800>10</color>個の【履歴情報】に変換される\\n【履歴情報】は黒月ショップでアイテムと交換できる。",
         "<size=30><b>詳情說明：</b></size>\\n\r<color=#FFB800>【森林之外-小紅帽】</color>屬於<color=#FFB800>【異界招募】</color>。\\n\r本次<color=#FFB800>【森林之外-小紅帽】</color>結束後，乘員<color=#FFB800>【小紅帽】</color>不會加入<color=#FFB800>【常駐招募】</color>。\\n\r<size=30><b>保底說明：</b></size>\\n\r在任意<color=#FFB800>【異界招募】</color>中，未取得<color=#FFE266>SSR</color>角色的累積招募次數會一直累積於當期<color=#FFB800>【異界招募】</color>中，同期<color=#FFB800>【異界招募】</color>的招募次數累積不互通，且與任意其他的招募累積次數相互獨立，互不影響。當期<color=#FFB800>【異界招募】</color>結束後，未取得<color=#FFE266>SSR</color>角色的累積招募次數將不會繼承至下期<color=#FFB800>【異界招募】</color>中。\\n\r在<color=#FFB800>【異界招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>角色，則之後每次招募獲得<color=#FFE266>SSR</color>角色的概率將提升<color=#FFB800>3%</color>，直至獲得<color=#FFE266>SSR</color>角色，之后獲得<color=#FFE266>SSR</color>角色的概率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能通過保底獲得<color=#FFE266>SSR</color>角色。\\n\r在<color=#FFB800>【異界招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>角色，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>角色或<color=#FFE266>SSR</color>角色。當期招募連續獲得<color=#71CEFD>R</color>角色的招募次數不會繼承至其他招募。\\n\\n\r<size=30><b>UP說明：</b></size>\\n\r當招募獲得<color=#FFE266>SSR</color>乘員時，有<color=#FFB800>50%</color>的機率為本期<color=#FFE266>SSR</color>機率提升乘員<color=#FFB800>【小紅帽】</color>。若本次招募獲得的<color=#FFE266>SSR</color>乘員非本期<color=#FFE266>SSR</color>機率提升乘員，則下次招募獲得的<color=#FFE266>SSR</color>乘員必定為本期<color=#FFE266>SSR</color>機率提升乘員。\\n\\n\r<size=30><b>特殊說明：</b></size>\\n\r列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n\r列車長在招募中獲得已有乘員時，每次將轉化為<color=#FFB800>1</color>個該乘員的【履歷補充】，乘員的【履歷補充】可用於乘員覺醒。列車長獲得任一乘員的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該乘員的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n\r<color=#FFB800>1</color>個<color=#71CEFD>R</color>乘員的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>乘員的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n\r<color=#FFB800>1</color>個<color=#FFE266>SSR</color>乘員的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n\r列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具。": "<size=30><b>詳情說明：</b></size>\\n<color=#FFB800>【森林之外-小紅帽】</color>屬於<color=#FFB800>【異界招募】</color>。\\n本次<color=#FFB800>【森林之外-小紅帽】</color>結束後，乘員<color=#FFB800>【小紅帽】</color>不會加入<color=#FFB800>【常駐招募】</color>。\\n<size=30><b>保底說明：</b></size>\\n在任意<color=#FFB800>【異界招募】</color>中，未取得<color=#FFE266>SSR</color>角色的累積招募次數會一直累積於當期<color=#FFB800>【異界招募】</color>中，同期<color=#FFB800>【異界招募】</color>的招募次數累積不互通，且與任意其他的招募累積次數相互獨立，互不影響。當期<color=#FFB800>【異界招募】</color>結束後，未取得<color=#FFE266>SSR</color>角色的累積招募次數將不會繼承至下期<color=#FFB800>【異界招募】</color>中。\\n在<color=#FFB800>【異界招募】</color>中，如果連續<color=#FFB800>70</color>次沒有獲得<color=#FFE266>SSR</color>角色，則之後每次招募獲得<color=#FFE266>SSR</color>角色的概率將提升<color=#FFB800>3%</color>，直至獲得<color=#FFE266>SSR</color>角色，之后獲得<color=#FFE266>SSR</color>角色的概率將恢復到<color=#FFB800>2%</color>。最多<color=#FFB800>80</color>次招募必定能通過保底獲得<color=#FFE266>SSR</color>角色。\\n在<color=#FFB800>【異界招募】</color>中，如果連續<color=#FFB800>9</color>次獲得<color=#71CEFD>R</color>角色，則第<color=#FFB800>10</color>次必定獲得<color=#E4B7FF>SR</color>角色或<color=#FFE266>SSR</color>角色。當期招募連續獲得<color=#71CEFD>R</color>角色的招募次數不會繼承至其他招募。\\n\\n<size=30><b>UP說明：</b></size>\\n當招募獲得<color=#FFE266>SSR</color>乘員時，有<color=#FFB800>50%</color>的機率為本期<color=#FFE266>SSR</color>機率提升乘員<color=#FFB800>【小紅帽】</color>。若本次招募獲得的<color=#FFE266>SSR</color>乘員非本期<color=#FFE266>SSR</color>機率提升乘員，則下次招募獲得的<color=#FFE266>SSR</color>乘員必定為本期<color=#FFE266>SSR</color>機率提升乘員。\\n\\n<size=30><b>特殊說明：</b></size>\\n列車長每次招募時，將獲得<color=#FFB800>1</color>個【履歷情報】。\\n列車長在招募中獲得已有乘員時，每次將轉化為<color=#FFB800>1</color>個該乘員的【履歷補充】，乘員的【履歷補充】可用於乘員覺醒。列車長獲得任一乘員的【履歷補充】累計達到<color=#FFB800>5</color>個後，之後獲得的該乘員的【履歷補充】將按以下比例自動回收為【履歷情報】：\\n<color=#FFB800>1</color>個<color=#71CEFD>R</color>乘員的【履歷補充】將被回收為<color=#FFB800>1</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#E4B7FF>SR</color>乘員的【履歷補充】將被回收為<color=#FFB800>3</color>個【履歷情報】\\n<color=#FFB800>1</color>個<color=#FFE266>SSR</color>乘員的【履歷補充】將被回收為<color=#FFB800>10</color>個【履歷情報】\\n列車長可使用【履歷情報】在每個城市休息區中的黑月商店兌換道具。",
@@ -5846,6 +5858,7 @@
         "熠熠生辉-菲妮娅·烁梦": "반짝이는 샛별-페니아·빛나는 꿈",
         "光り輝く-フェニーア・夢耀": "光り輝く-フェニーア・夢耀",
         "熠熠生輝-菲妮婭·爍夢": "熠熠生輝-菲妮婭·爍夢",
+        "森林之外-小红帽": "숲의 바깥",
         "危険信号-アリナ・愛執": "危険信号-アリナ・愛執",
         "罪穢斬祓-朱月": "罪穢斬祓-朱月",
         "危險信號-亞莉奈·危情": "危險信號-亞莉奈·危情",
@@ -5853,7 +5866,8 @@
         "森の外-紅ずきん": "森の外-紅ずきん",
         "森林之外-小紅帽": "森林之外-小紅帽",
         "アリスのために-アリス": "アリスのために-アリス",
-        "致愛麗絲-愛麗絲": "致愛麗絲-愛麗絲"
+        "致愛麗絲-愛麗絲": "致愛麗絲-愛麗絲",
+        "夜空的神秘-梅贝尔": "밤하늘의 신비-메이벨"
       },
       "pictureName": {
         "奇妙扭蛋机": "가챠 머신",
@@ -7170,7 +7184,8 @@
         "麻雀": "참새",
         "瑰晨蜜柑": "로지몬미캉",
         "勤劳糊糊": "부지런한샤샤",
-        "探案咪咕": "미꾸탐정"
+        "探案咪咕": "미꾸탐정",
+        "爱丽丝": "앨리스"
       },
       "nightTimeBegin": {
         "22:30:00": "22:30:00",
@@ -7585,10 +7600,11 @@
         "以“流星的痕迹”为灵感设计的运动鞋，虽说怎么看都只是洒了许多亮晶晶粉末的鞋子而已……": "유성이 지나간 흔적에서 영감을 얻은 운동화. 아무리 봐도 반짝이는 가루를 잔뜩 뿌려 놓은 신발일 뿐입니다...",
         "以“划过天际的流星”为灵感设计的耳饰，佩戴时让人担心会被星星的光芒戳到脸。": "하늘을 가로지르는 유성에서 영감을 얻은 귀걸이. 착용하면 별빛에 얼굴이 찔리지 않을까 걱정됩니다.",
         "以桦树空间中的诡谲景色为灵感设计的面部装饰。谁来诠释一个故事的真伪？": "베툴라 공간의 괴이한 풍경에서 영감을 얻어 디자인한 얼굴 장식. 누가 이야기의 진위를 가려낼 수 있을까?",
-        "按某个故事中的“主角”的装束制作的盔甲，由于采用了特殊的现代材料，比起原件应该要轻便上好几倍。": "어느 이야기 속 '주인공'의 복장을 본떠 만든 갑옷. 특수한 현재 소재를 사용해 원본보다 훨씬 가볍습니다.",
+        "按某个故事中的“主角”的装束制作的盔甲，由于采用了特殊的现代材料，比起原件应该要轻便上好几倍。": "어느 이야기 속 '주인공'의 복장을 본떠 만든 갑옷. 특수한 현대 소재를 사용해 원본보다 훨씬 가볍습니다.",
         "按某个故事中的“主角”的装束制作的腿甲。似乎无论什么样的困难场面都能跨越。": "어느 이야기 속 '주인공'의 복장을 본떠 만든 신발. 어떤 난관도 무사히 헤쳐 나갈 수 있을 듯합니다.",
         "按某个故事中的“主角”的装束制作的头盔，能够完全遮掩面容。": "어느 이야기 속 '주인공'의 복장을 본떠 만든 투구. 얼굴을 완벽하게 가릴 수 있습니다.",
         "武林源风格的发型，扎上帅气的青色束带，恰似话本中的远游侠客。茨菰叶烂别西湾，莲子花开犹未还。": "무림풍 헤어스타일에 멋스러운 청색 머리끈을 두르면, 마치 이야기책에 나오는 유랑 협객을 보는 듯합니다.\\n소귀나무 잎이 시들 무렵 호숫가에서 헤어졌건만, 연꽃이 필 때까지도 돌아오지 않는구나.",
+        "仿照某位少女的风格打理的发型，蓬乱而温暖。给人一种熟悉的感觉。": "어느 소녀의 머리 모양을 본떠 연출한 헤어스타일. 살짝 헝클어진 모습이 따스하고 친숙한 느낌을 줍니다.",
         "以桦树空间中的诡谲景色为灵感设计的面部装饰。谁来诠释一种幻象的含义？": "베툴라 공간의 괴이한 풍경에서 영감을 얻어 디자인한 얼굴 장식. 누가 환상의 의미를 해석할 수 있을까?",
         "传说中诞生自深紫色风暴的魔女所戴的帽子。三个随从，变来变去；一个染血，一个破碎，一个失去了心。": "전설 속 짙은 보라색 폭풍에서 태어난 마녀가 쓰던 모자. 세 명의 시종은 모습을 바꾸더니, 하나는 피투성이가 되었고, 하나는 산산히 부서졌으며, 하나는 마음을 잃었다."
       },
@@ -8251,7 +8267,7 @@
         "为亚莉奈量身打造的列车痛车涂装。终于、终于可以一直留在你的身边了，即使你不注视我也没有关系……只要能一直留在你的身边就好。": "아리나·위험한 사랑을 위해 맞춤 디자인한 열차 외관입니다. 드디어, 드디어 너와 영원히 함께할 수 있게 됐어. 네가 날 바라봐 주지 않아도 괜찮아. 그저 언제까지나 네 곁에 머물 수만 있다면 그걸로 충분해.",
         "为朱月量身打造的列车痛车涂装。无需将他人涂抹的罪恶强行背负，在崭新的光芒照耀之下，行在自己应行的道路上吧。": "아카츠키를 위해 맞춤 디자인한 열차 외관입니다. 타인이 덧씌운 죄를 억지로 짊어질 필요는 없습니다. 새롭게 비치는 새벽빛 속에서 당신이 가야 할 길로 나아가세요.",
         "为小红帽量身打造的列车痛车涂装。没关系……这里很温暖。": "빨간 망토를 위해 맞춤 디자인한 열차 외관입니다. 괜찮아... 여긴 따뜻해.",
-        "为爱丽丝量身打造的列车痛车涂装。来吧，一起踏上盼望已久的旅途吧，我们两人一起……": "앨리스를 위해 맞춤 디자인한 열차 외관입니다. 자, 오래도록 기다려 온 여정을 함께 떠나자. 우리 둘이서..."
+        "为爱丽丝量身打造的列车痛车涂装。来吧，一起踏上盼望已久的旅途吧，我们两人一起……": "앨리스를 위해 맞춤 디자인한 열차 외관입니다. 자, 오래도록 기다려 온 여정을 함께 떠나요. 우리 둘이서..."
       }
     },
     "HomeCreatureFactory": {
@@ -12327,6 +12343,7 @@
         "픽업 모집 [천린의 진리-이카라]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\r\\n\\n<color=#FF0000>만료일: 2025-11-12 23:59</color>": "픽업 모집 [천린의 진리-이카라]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2025-11-12 23:59</color>",
         "由静流制作的月饼，采用铁山城传统方法制作，和记忆中的味道一模一样。区别在于，今年你们聚少离多，这盒是她做好了以后托人带给你的。使用后可降低疲劳值。": "由静流制作的月饼，采用铁山城传统方法制作，和记忆中的味道一模一样。区别在于，今年你们聚少离多，这盒是她做好了以后托人带给你的。使用后可降低疲劳值。",
         "由莉薇娅制作的月饼，创新地将冰皮染成了粉色。相比去年的草莓味，今年好像还增加了别的多种水果口味，尝起来仍然非常不错！使用后可回复澄明度。": "由莉薇娅制作的月饼，创新地将冰皮染成了粉色。相比去年的草莓味，今年好像还增加了别的多种水果口味，尝起来仍然非常不错！使用后可回复澄明度。",
+        "\"僅限在專列招募【應許奇跡-斯洛卡伊】中使用的招募道具。由黑月與學會合力研發的新型通訊協定，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\r\\n\\n<color=#FF0000>過期時間：2027-01-14 04:59</color>\"": "\"僅限在專列招募【應許奇跡-斯洛卡伊】中使用的招募道具。由黑月與學會合力研發的新型通訊協定，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\\n\\n<color=#FF0000>過期時間：2027-01-14 04:59</color>\"",
         "记录了<color=#FFB800>树脂复合木板</color>工业制造流程的文件，使用后能够在【车载加工车床】上将<color=#FFB800>优质松木</color>和<color=#FFB800>树脂</color>层压加工制成<color=#FFB800>树脂复合木板</color>。": "<color=#FFB800>수지 목판</color> 제조 프로세스를 기록한 파일입니다. 사용 시 [차량용 가공선반]에서 <color=#FFB800>고급 소나무</color>와 <color=#FFB800>수지</color>를 가공하여 <color=#FFB800>수지 목판</color>을 제조할 수 있습니다.",
         "记录了<color=#FFB800>精钢伐木斧</color>制作流程的文件，使用后能够在【制造工作台】上将<color=#FFB800>白蜡木</color>以及<color=#FFB800>精钢</color>制作成<color=#FFB800>精钢伐木斧</color>。": "<color=#FFB800>강철 벌목도</color> 제조 프로세스를 기록한 파일입니다. 사용 시 [제조 작업대]에서 <color=#FFB800>물푸레나무</color>와 <color=#FFB800>강철</color>로 <color=#FFB800>강철 벌목도</color>를 제조할 수 있습니다.",
         "记录了<color=#FFB800>黑胡桃木座钟</color>制作流程的文件，使用后能够在【制造工作台】上将<color=#FFB800>胡桃木</color>、<color=#FFB800>精密木构件</color>以及<color=#FFB800>曼德工具箱</color>制作成<color=#FFB800>黑胡桃木座钟</color>。": "<color=#FFB800>호두나무 탁상시계</color> 제조 프로세스를 기록한 파일입니다. 사용 시 [제조 작업대]에서 <color=#FFB800>호두나무</color>, <color=#FFB800>정밀 목재</color>와 <color=#FFB800>맨더 공구함</color>으로 <color=#FFB800>호두나무 탁상시계</color>를 제조할 수 있습니다.",
@@ -12448,7 +12465,7 @@
         "専列募集【深宇宙観測-ウォストック】にて使用される募集アイテム。黒月と学会が共同開発した新型通信協定で、期間と適用範囲が限られているが、時には予想外の効果を発揮し、長らく待ち望んだ人物を見つけることができる。\r\\n\\n<color=#FF0000>締切：2026-05-27 12:00</color>": "専列募集【深宇宙観測-ウォストック】にて使用される募集アイテム。黒月と学会が共同開発した新型通信協定で、期間と適用範囲が限られているが、時には予想外の効果を発揮し、長らく待ち望んだ人物を見つけることができる。\\n\\n<color=#FF0000>締切：2026-05-27 12:00</color>",
         "ある異郷の来訪者に贈られたクーポンです。この券を使うと、精霊族たちが運営するリゾートで、美食や温泉、宿泊の割引を受けることができます。楽しい休暇をお過ごしください！": "ある異郷の来訪者に贈られたクーポンです。この券を使うと、精霊族たちが運営するリゾートで、美食や温泉、宿泊の割引を受けることができます。楽しい休暇をお過ごしください！",
         "僅限在專列招募【利刃出鞘-拉妲】中使用的招募道具。由黑月與學會合力研發的新型通訊協議，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\r\\n\\n<color=#FF0000>過期時間：2026-05-21 04:59</color>": "僅限在專列招募【利刃出鞘-拉妲】中使用的招募道具。由黑月與學會合力研發的新型通訊協議，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\\n\\n<color=#FF0000>過期時間：2026-05-21 04:59</color>",
-        "仅限在特设招募【踏枝来-踏枝来】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\r\\n\\n<color=#FF0000>过期时间：2026-09-02 12:00</color>": "특별 모집 [파랑새-청연]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2026-09-02 12:00</color>",
+        "仅限在特设招募【踏枝来-踏枝来】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\r\\n\\n<color=#FF0000>过期时间：2027-01-12 12:00</color>": "특별 모집 [파랑새-청연]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2027-01-12 12:00</color>",
         "可切换副官室内的装扮风格为【经典】。": "부관실 장식 스타일을 [클래식]으로 변경할 수 있습니다.",
         "可切换副官室内的装扮风格为【大喜之日】。": "부관실 장식 스타일을 [서약의 날]로 변경할 수 있습니다.",
         "获得后会增加武林源的阶段进度": "획득 시 무림원 건설 진행도가 증가합니다.",
@@ -12622,6 +12639,7 @@
         "仅限在特设招募【天鳞至理-伊卡菈】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\r\\n\\n<color=#FF0000>过期时间：2026-10-08 04:59</color>": "픽업 모집 [천린의 진리-이카라]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2026-10-08 04:59</color>",
         "香喷喷的土豆面包，是妮蔻拉在众多类似商品中精挑细选的。不仅是土豆味的，就连外形也做成了土豆的样子。\r使用后可恢复澄明度。": "고소한 감자빵. 수많은 비슷한 제품 중에서 니콜라가 까다롭게 골라낸 것입니다. 감자 맛은 물론, 모양까지 감자를 쏙 빼닮았습니다.\\n사용 시 청명도를 회복합니다.",
         "픽업 모집 [장인의 마음-루비]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\r\\n\\n<color=#FF0000>만료일: 2026-10-07 23:59</color>": "픽업 모집 [장인의 마음-루비]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2026-10-07 23:59</color>",
+        "仅限在专列招募【伊利亚德-独撰新章】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\r\\n\\n<color=#FF0000>过期时间：2027-01-07 04:59</color>": "仅限在专列招募【伊利亚德-独撰新章】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\\n\\n<color=#FF0000>过期时间：2027-01-07 04:59</color>",
         "仅限在特设招募【熠熠生辉-菲妮娅·烁梦】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\r\\n\\n<color=#FF0000>过期时间：2026-10-16 12:00</color>": "특별 모집 [반짝이는 샛별-페니아·빛나는 꿈]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2026-10-16 12:00</color>",
         "由撰文迷宫司书亲自烤制的饼干，一边徜徉在知识的海洋，一边吃着香脆的饼干……真是前所未有的体验。": "찬문 미궁의 사서가 직접 쿠운 쿠키입니다. 지식의 바다를 누비며 바삭한 쿠키를 맛보는 건... 참으로 색다른 경험입니다.",
         "以菲妮娅·烁梦的形象为原型，贴合魔眼号车身构思的痛车外观设计方案。在菲妮娅本人的同意下，设计师愉快地为这一版方案加入了很多闪闪发光的要素。\\n<size=25><color=#FFB800>持有后解锁列车外观“梦中闪烁”</color></size>": "페니아·빛나는 꿈의 모습을 원형으로 하여 마안호 차체에 맞춘 열차 외관 디자인 스킨입니다. 페니아 본인의 동의를 얻은 디자이너는 이 스킨에 반짝반짝 빛나는 장식들을 잔뜩 추가했습니다.\\n<size=25><color=#FFB800>보유 시 열차 외관 '꿈속의 빛'이 해제됩니다.</color></size>",
@@ -12638,6 +12656,7 @@
         "픽업 모집 [먼 길을 향해-메이치]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\r\\n\\n<color=#FF0000>만료일: 2026-12-02 23:59</color>": "픽업 모집 [먼 길을 향해-메이치]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2026-12-02 23:59</color>",
         "\"僅限在特設招募【危險信號-亞莉奈·危情】中使用的招募道具。由黑月與學會合力研發的新型通訊協定，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\r\\n\\n<color=#FF0000>过期时间：2026-12-03 04:59</color>": "\"僅限在特設招募【危險信號-亞莉奈·危情】中使用的招募道具。由黑月與學會合力研發的新型通訊協定，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\\n\\n<color=#FF0000>过期时间：2026-12-03 04:59</color>",
         "連携募集【罪穢斬祓-朱月】にて使用される募集アイテム。黒月と学会が共同開発した新型通信協定で、期間と適用範囲が限られているが、時には予想外の効果を発揮し、長らく待ち望んだ人物を見つけることができる。\r\\n\\n<color=#FF0000>締切：2026-11-25 12:00</color>": "「危険信号-アリナ・愛執」特別募集協定",
+        "이세계 모집 [숲의 바깥-빨간 망토]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\r\\n\\n<color=#FF0000>만료일: 2027-02-17 23:59</color>": "이세계 모집 [숲의 바깥-빨간 망토]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2027-02-17 23:59</color>",
         "仅限在专列招募【甜菜出动-时萝】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\r\\n\\n<color=#FF0000>过期时间：2026-12-03 04:59</color>": "仅限在专列招募【甜菜出动-时萝】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\\n\\n<color=#FF0000>过期时间：2026-12-03 04:59</color>",
         "특별 모집 [후계자의 정원-제스＆시몬]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\r\\n\\n<color=#FF0000>만료일: 2026-12-16 23:59</color>": "특별 모집 [후계자의 정원-제스＆시몬]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2026-12-16 23:59</color>",
         "僅限在聯運招募【晦罪盡斬-朱月】中使用的招募道具。由黑月與學會合力研發的新型通訊協定，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\r\\n\\n<color=#FF0000>過期時間：2026-12-03 04:59</color>": "僅限在聯運招募【晦罪盡斬-朱月】中使用的招募道具。由黑月與學會合力研發的新型通訊協定，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\\n\\n<color=#FF0000>過期時間：2026-12-03 04:59</color>",
@@ -12652,7 +12671,10 @@
         "특별 모집 [반짝이는 샛별-페니아·빛나는 꿈]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\r\\n\\n<color=#FF0000>만료일: 2026-12-30 23:59</color>": "특별 모집 [반짝이는 샛별-페니아·빛나는 꿈]에서만 사용할 수 있는 모집 아이템입니다. 흑월과 시타델에서 협력하여 개발한 신형 통신 프로토콜로, 유효 기간과 적용 범위가 한정적이지만 가끔 예상치 못한 효과를 발휘하여 기다리던 사람을 만날 수 있습니다.\\n\\n<color=#FF0000>만료일: 2026-12-30 23:59</color>",
         "可以在多种招募中使用的招募道具，但到期后便会消失。不知为何，在资料库中完全无法找到本协议研发者的详细信息……虽然效期有限，但有时能发挥意想不到的效果。": "여러 종류의 모집에서 사용할 수 있는 모집 아이템. 단, 유효 기간이 지나면 사라집니다. 어째서인지 자료실에서는 이 프로토콜의 개발자에 관한 상세 정보를 전혀 찾아볼 수 없습니다. 유효 기간은 짧지만, 가끔 예상치 못한 효과를 발휘하기도 합니다.",
         "一本你与她共同编写的故事书，从未有任何除你们之外的人读过。扉页上留着熟悉的字迹：“献给……”": "당신과 그녀가 함께 지은 이야기책입니다. 당신들 외에는 그 누구도 읽은 적이 없습니다. 첫 장에는 익숙한 필체로 이런 문구가 적혀 있습니다. '...에게 이 책을 바친다.'",
-        "造型随意的扭蛋币，由雷比斯亲手制作，可在妙妙扭蛋机处使用。": "모양이 제멋대인 가챠 코인입니다. 레비스가 직접 만들었으며, 클럽 가챠 머신에서 사용할 수 있습니다."
+        "造型随意的扭蛋币，由雷比斯亲手制作，可在妙妙扭蛋机处使用。": "모양이 제멋대인 가챠 코인입니다. 레비스가 직접 만들었으며, 클럽 가챠 머신에서 사용할 수 있습니다.",
+        "仅限在专列招募【求索万物之中-陈书闲】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\r\\n\\n<color=#FF0000>过期时间：2027-01-07 04:59</color>": "仅限在专列招募【求索万物之中-陈书闲】中使用的招募道具。由黑月与学会合力研发的新型通讯协议，效期和适用范围有限，但有时能发挥意想不到的效果，寻得期待已久之人。\\n\\n<color=#FF0000>过期时间：2027-01-07 04:59</color>",
+        "異世界募集【夜空の神秘-メイベル】にて使用される募集アイテム。黒月と学会が共同開発した新型通信協定で、期間と適用範囲が限られているが、時には予想外の効果を発揮し、長らく待ち望んだ人物を見つけることができる。\r\\n\\n<color=#FF0000>締切：2027-01-16 12:00</color>": "異世界募集【夜空の神秘-メイベル】にて使用される募集アイテム。黒月と学会が共同開発した新型通信協定で、期間と適用範囲が限られているが、時には予想外の効果を発揮し、長らく待ち望んだ人物を見つけることができる。\\n\\n<color=#FF0000>締切：2027-01-16 12:00</color>",
+        "僅限在異界招募【夜空的神秘】中使用的招募道具。由黑月與學會合力研發的新型通訊協定，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\r\\n\\n<color=#FF0000>過期時間：2027-01-16 12:00</color>": "僅限在異界招募【夜空的神秘】中使用的招募道具。由黑月與學會合力研發的新型通訊協定，效期和適用範圍有限，但有時能發揮意想不到的效果，尋得期待已久之人。\\n\\n<color=#FF0000>過期時間：2027-01-16 12:00</color>"
       },
       "DisplayName": {
         "主线及支线任务": "메인 및 서브 임무",
@@ -13708,6 +13730,8 @@
         "全家福饺子拼盘": "오색 만두",
         "“业火拾音”特别招募协议": "'업화의 잔향' 특별 모집 프로토콜",
         "“澄心之剑”特别招募协议": "'순수한 검' 특별 모집 프로토콜",
+        "战令11": "배틀패스11",
+        "战令12": "배틀패스12",
         "绩效凭证": "성과 증표",
         "万象福匙": "만상의 숟가락",
         "不死鸟尾羽": "불사조의 깃털",
@@ -13764,6 +13788,8 @@
         "惊喜卡带": "행운의 카트리지",
         "「業火の残響-カタス·業火」特別募集協定": "「業火の残響-カタス·業火」特別募集協定",
         "「澄心の剣-シャルロッテ・澄心」特別募集協定": "「澄心の剣-シャルロッテ・澄心」特別募集協定",
+        "战令21": "배틀패스21",
+        "战令22": "배틀패스22",
         "驚喜卡帶": "驚喜卡帶",
         "「業火拾音-卡塔斯·業火」特別招募協議": "「業火拾音-卡塔斯·業火」特別招募協議",
         "「澄心之劍-夏洛蒂·澄心」特別招募協議": "「澄心之劍-夏洛蒂·澄心」特別招募協議",
@@ -13836,9 +13862,11 @@
         "无定型胶卷-迸裂伤害提高": "무정형 필름-붕렬 피해 증가",
         "环游风尚乘员时装迷你订制券": "여행 수첩 승무원 스킨 미니 선택권",
         "特制草莓布丁": "특제 딸기 푸딩",
+        "战令31": "배틀패스31",
         "「花枝の舞」特別募集協定": "「花枝の舞」特別募集協定",
         "“不畏远路”特别招募协议": "'먼 길을 향해' 특별 모집 프로토콜",
         "业绩报告书": "실적 보고서",
+        "战令32": "배틀패스32",
         "奶油点心文鸟的外出背包": "크림케이크 문조의 외출 가방",
         "「銳鋒匠心」特別招募協議": "「銳鋒匠心」特別招募協議",
         "多萝西·瑰晨主题痛车方案": "도로시·로지몬 테마 열차 스킨",
@@ -13979,7 +14007,9 @@
         "「森林之外-小紅帽」特別招募協議": "「森林之外-小紅帽」特別招募協議",
         "箱庭协议": "모형정원 프로토콜",
         "箱庭的故事": "모형정원의 이야기",
-        "妙妙扭蛋币": "클럽 가챠 코인"
+        "妙妙扭蛋币": "클럽 가챠 코인",
+        "「夜空の神秘」特別募集協定": "「夜空の神秘」特別募集協定",
+        "「夜空的神秘」特別招募協議": "「夜空的神秘」特別招募協議"
       }
     },
     "KabaneriBuffFactory": {
@@ -14831,7 +14861,7 @@
         "箱庭和我们各自的命运都还未明了。如今唯一能做的，便是继续在各自的旅途中战斗下去。": "모형정원과 우리 각자의 운명은 아직 불분명하다. 지금 우리가 할 수 있는 일은 각자의 여정에서 계속 싸워 나가는 것뿐이다.",
         "“没错没错！所以呢所以呢，为了不辜负你们的期待，人家大驾光~临了哦！”": "'맞아, 맞아! 그래서, 그래서 말이야, 너희의 기대를 저버리지 않으려고 내가 친히 찾아와 주셨지~!'",
         "“之前在武林里面没机会展示，不过人家的身手其实也还不错啦。”": "'전에 무림에서는 보여줄 기회가 없었지만, 사실 내 실력도 꽤 괜찮거든.'",
-        "与莉薇娅失散后，出现的是神秘的红衣少女“小红帽”。与她在这座废墟都市中共同行动的途中，你们受到了羽毛的指引。": "리비아와 헤어진 뒤, 수수께끼의 소녀 '빨간 망토'가 나타났다. 그녀와 함께 폐허가 된 도시를 돌아다니던 중, 단신들은 깃털의 인도를 받게 된다.",
+        "与莉薇娅失散后，出现的是神秘的红衣少女“小红帽”。与她在这座废墟都市中共同行动的途中，你们受到了羽毛的指引。": "리비아와 헤어진 뒤, 수수께끼의 소녀 '빨간 망토'가 나타났다. 그녀와 함께 폐허가 된 도시를 돌아다니던 중, 당신들은 깃털의 인도를 받게 된다.",
         "“身为铁盟士兵，基本的电子知识还是要了解的！”": "'철도연맹의 병사라면 전자 장비에 대한 기본적인 지식은 알아둬야지!'",
         "“……奇怪，这个频段……不应该有这么大的杂音啊。”": "'...이상하네. 이 주파수 대역에서... 이렇게 큰 잡음이 발생할 리가 없는데.'",
         "“今天，来讲一个很久很久以前、别的世界发生的故事吧。”": "'오늘은 아주 오래전, 다른 세계에서 있었던 이야기를 들려드리겠습니다.'",
@@ -14941,12 +14971,12 @@
         "如果真如小红帽推测，那么潜藏在大图书馆中的童话，会是破解谜题的关键。": "빨간 망토의 추측이 사실이라면, 큰 도서관에 숨어 있는 동화가 수수께끼를 푸는 열쇠가 될 것이다.",
         "追随着羽毛的踪迹不断深入……": "깃털의 흔적을 따라 점점 더 깊숙이 들어간다...",
         "跨越她设下的试炼，亲自书写我们自己的故事吧。": "그녀가 준비한 시련을 극복하고, 우리만의 이야기를 직접 써 내려가자.",
-        "从奇怪的梦中醒来，“你”和莉薇娅身处前往异常区域调查的路上。然而，随之而来的是更大的变故……": "이상한 꿈에서 깨어난 '당신'과 리비아는 이상 구역을 조사하러 가는 길어었다. 하지만 그곳에서 더욱 큰 사건이 기다리고 있었는데...",
+        "从奇怪的梦中醒来，“你”和莉薇娅身处前往异常区域调查的路上。然而，随之而来的是更大的变故……": "이상한 꿈에서 깨어난 '당신'과 리비아는 이상 구역을 조사하러 가는 길이었다. 하지만 그곳에서 더욱 큰 사건이 기다리고 있었는데...",
         "调酒师与酒客的帮助，似乎正将故事推向无可回头的地步。": "바텐더와 손님의 도움으로 이야기는 돌이킬 수 없는 국면으로 치닫는 듯했다.",
         "“至于清剿作战，因为敌人是桦树生物，所以就不必怜悯了。您可以大展身手呢！”": "'소탕 작전에서는 베툴라 생명체가 적이니 굳이 자비를 베풀 필요는 없어요. 마음껏 실력을 발휘해 보세요!'",
         "“和桦树生物的战斗结束后，需要采集样本呢！请您不要用自己的武器来切。”": "'베툴라 생명체와의 전투가 끝나면 표본을 채취해야 해요! 다만 본인의 무기로 자르지는 말아 주세요.'",
         "“执行护卫任务的时候，只需要让敌人无力行动即可。所以，请您先把刀收起来吧？”": "'호위 임무를 수행할 때는 적을 움직일 수 없게만 만들면 돼요. 그러니 우선 칼을 넣어 두시겠어요?'",
-        "“没想到时间已经这么晚了……不过正好！你看，那边的晚霞，很美吧？”": "'벌써 시간이 이렇게 됐네요... 그래도 마침 잘 됐어요! 저기 보세요, 저녁노을이 참 아름답죠?'",
+        "“没想到时间已经这么晚了……不过正好！你看，那边的晚霞，很美吧？”": "'벌써 시간이 이렇게 됐네요. 그래도 마침 잘 됐어요! 저기 보세요, 저녁노을이 참 아름답죠?'",
         "“蕾克小姐，请你在这里签字……嗯？填代号也可以哦！”": "'레케 씨, 여기에 서명해 주세요... 음? 코드 네임을 적으셔도 괜찮아요!'",
         "“今天正好需要补充物资。蕾克小姐，要和我还有列车长一起去篝火城逛逛吗？”": "'오늘 마침 물자를 보충해야 하거든요. 레케 씨, 저와 열차장님과 함께 본파이어 시티를 둘러보러 가지 않으실래요?'",
         "“这边是乘员车厢，前方就是乘客车厢……不，只要是作为合作乘员登记过就可以随便走动了，没有限制的哦。”": "'이쪽은 승무원 차량이고, 앞쪽은 승객 차량이에요... 아, 협력 승무원으로 등록하신 거라면 어디든 자유롭게 다니셔도 돼요. 제한은 없답니다.'",
@@ -21318,7 +21348,7 @@
         "……我刚刚喂完魄罗。有什么事吗？": "...이제 방금 폴로에게 밥을 다 먹였어. 무슨 일이야?",
         "虽然有很多理念上的不同，但这个世界的居民基本上都很友善，也可以正常对话。比最极端的状况要好上很多了。": "생각은 많이 다를지 몰라도, 이 세계 사람들은 대체로 친절하고 말도 잘 통해. 내가 살던 세계보다는 훨씬 나아.",
         "你对我有所警惕是件好事。在这个世界上并不是每个人都可以信赖的，这个道理你一定也清楚吧。": "나를 경계하는 건 좋은 일이야. 세상 모든 사람을 다 믿을 수는 없으니까. 그 정도는 너도 알고 있겠지?",
-        "……在填写那张“乘员信息登记表”的时候，年龄有点不知道该怎么写。那个白发女孩……莉薇娅，允许我留空了。……不，我倒不是介意谁更年长的事。": "…'승무원 정보 등록표' 말인데, 나이란에 뭘 적어야 할지 몰라서, 그 흰 머리 여자애... 리비아가 비워 둬도 된다고 했어. …딱히 누가 연상인지 신경 쓰는 건 아니야.",
+        "……在填写那张“乘员信息登记表”的时候，年龄有点不知道该怎么写。那个白发女孩……莉薇娅，允许我留空了。……不，我倒不是介意谁更年长的事。": "...'승무원 정보 등록표' 말인데, 나이란에 뭘 적어야 할지 몰라서, 그 흰 머리 여자애... 리비아가 비워 둬도 된다고 했어. ...딱히 누가 연상인지 신경 쓰는 건 아니야.",
         "你有家人吗？……是吗，有点羡慕呢。我的“家人”既异常又疯狂……都是被“设计成为如此”的，与她们相关的尽是些我不想回忆的讨厌过往。……但是，现在我有魄罗和格林……那就足够了。": "너는 가족이 있어? ...그렇구나, 부럽네. 내 '가족'은 이상하고 광기에 사로잡힌 사람들이야... 그렇게 되도록 '설정'되어 있거든. 모두 내가 떠올리고 싶지 않은 끔찍한 과거야. ...그래도 지금은 폴로와 그림이 있어... 그것만으로 충분해.",
         "……我去过宠物店了。里面的东西都很可爱。……不是“东西”？我知道了，以后会改口的。我也没有让魄罗进去，放心吧，他一直在门口等着我。": "...애완동물 가게에 다녀왔어. 안에 있는 물건들 꽤 귀엽더라. '물건'이 아니라고? 알겠어. 다음부터는 주의할게. 폴로는 안에 들여보내지 않았으니까 걱정 마. 계속 입구에서 기다리고 있었어.",
         "兔子……是可信和好运的代表？在这里也有这样的说法吗？……唔，我稍微想到了一些事。那个兔子也给过我们很多的帮助呢。": "토끼는... 신뢰와 행운의 상징이라고? 여기에도 그런 전설이 있구나. ...문득 떠오른 일이 있어. 그 토끼가 우리에게도 많은 도움을 줬어.",
@@ -21523,7 +21553,10 @@
         "紅ずきん": "紅ずきん",
         "绿色的妖精": "초록 요정",
         "緑の妖精": "緑の妖精",
-        "綠色的妖精": "綠色的妖精"
+        "綠色的妖精": "綠色的妖精",
+        "빨간 망토": "빨간 망토",
+        "초록 요정": "초록 요정",
+        "《雷索納斯》運營團隊": "《雷索納斯》運營團隊"
       },
       "content": {
         "亲爱的列车长：\\n\\n感谢列车长对雷索纳斯的支持！本邮件包含了传动测试期间充值返利的道具，请列车长查收~\\n\\n若对于补偿有任何疑问，请通过官方QQ群或官方客服邮箱联系雷索纳斯运营团队。\\n\\n客服邮箱：resonance@gameduchy.com\\n《雷索纳斯》官方①群：738915435\\n《雷索纳斯》官方②群：810297570 \\n《雷索纳斯》官方③群：785548786": "亲爱的列车长：\\n\\n感谢列车长对雷索纳斯的支持！本邮件包含了传动测试期间充值返利的道具，请列车长查收~\\n\\n若对于补偿有任何疑问，请通过官方QQ群或官方客服邮箱联系雷索纳斯运营团队。\\n\\n客服邮箱：resonance@gameduchy.com\\n《雷索纳斯》官方①群：738915435\\n《雷索纳斯》官方②群：810297570 \\n《雷索纳斯》官方③群：785548786",
@@ -21981,7 +22014,14 @@
         "亲爱的列车长：\\n\\n由于检测到异常形态场波动，为保障列车长的行车安全，商会特补发物资，清单如下：\\n\\n绿色妖精的翅膀 一对\\n破碎的红色披风 一件\\n少女的蓝色丝带 一只\\n\\n请您在行车过程中注意安全，小心行驶。祝您在箱庭中玩得愉快！而且永远、永远永远永远永远不要忘记了人家的事哦~~~！": "친애하는 열차장님께,\\n\\n이상 형태장 파동이 감지되어 열차장님의 안전한 운행을 위해 상회에서 물자를 추가로 보내 드립니다. 보급품 목록은 다음과 같습니다.\\n\\n초록 요정의 날개 1쌍\\n부서진 빨간 두건 1개\\n소녀의 파란 리본 1개\\n\\n운행 중에는 안전에 유의하시고, 조심히 운전해 주세요. 모형정원에서 즐거운 시간 보내시길 바랍니다!\\n\\n그리고 날 절대로, 절대로 절대로 절대로 절대로 잊으면 안 돼~~~!",
         "親愛なる車掌様へ\\n\\nモーフィックフィールドに異常な変動が検知されたんだって！\\n車掌様が安全に旅を続けられるように、コロンバ商会から追加の物資をお届けしまーす♪\\n\\n緑の妖精の羽　一対\\n破れた紅のマント　一着\\n少女の青いリボン　一本\\n\\n列車の運転にはくれぐれもご注意を！\\nそれじゃあ、箱庭で楽しいひとときを♪\\n\\nそれと、ずっと、ずっとずっとずっとずーっと、ボクのことを忘れないでねぇ～～～っ！": "親愛なる車掌様へ\\n\\nモーフィックフィールドに異常な変動が検知されたんだって！\\n車掌様が安全に旅を続けられるように、コロンバ商会から追加の物資をお届けしまーす♪\\n\\n緑の妖精の羽　一対\\n破れた紅のマント　一着\\n少女の青いリボン　一本\\n\\n列車の運転にはくれぐれもご注意を！\\nそれじゃあ、箱庭で楽しいひとときを♪\\n\\nそれと、ずっと、ずっとずっとずっとずーっと、ボクのことを忘れないでねぇ～～～っ！",
         "親愛なる■■へ\\n\\n私からのお手紙は届きましたか？\\n貴方が創り、そしてその一員となった物語を読みました。\\n本当に美しい物語でしたね。\\nその記念に、物語に登場した人物たちの断片を切り取って、このお手紙に同封しました。\\n\\nまた私と一緒に、物語を紡いでくれませんか？\\n\\nいつ、逢いに来てくれるのでしょう……？": "親愛なる■■へ\\n\\n私からのお手紙は届きましたか？\\n貴方が創り、そしてその一員となった物語を読みました。\\n本当に美しい物語でしたね。\\nその記念に、物語に登場した人物たちの断片を切り取って、このお手紙に同封しました。\\n\\nまた私と一緒に、物語を紡いでくれませんか？\\n\\nいつ、逢いに来てくれるのでしょう……？",
-        "親愛的列車長：\\n\\n由於檢測到異常形態場波動，為保障列車長的行車安全，商會特補發物資，清單如下：\\n\\n綠色妖精的翅膀 一對\\n破碎的紅色披風 一件\\n少女的藍色絲帶 一隻\\n\\n請您在行車過程中注意安全，小心行駛。祝您在箱庭中玩得愉快！而且永遠、永遠永遠永遠永遠不要忘記了人家的事哦~~~！": "親愛的列車長：\\n\\n由於檢測到異常形態場波動，為保障列車長的行車安全，商會特補發物資，清單如下：\\n\\n綠色妖精的翅膀 一對\\n破碎的紅色披風 一件\\n少女的藍色絲帶 一隻\\n\\n請您在行車過程中注意安全，小心行駛。祝您在箱庭中玩得愉快！而且永遠、永遠永遠永遠永遠不要忘記了人家的事哦~~~！"
+        "親愛的列車長：\\n\\n由於檢測到異常形態場波動，為保障列車長的行車安全，商會特補發物資，清單如下：\\n\\n綠色妖精的翅膀 一對\\n破碎的紅色披風 一件\\n少女的藍色絲帶 一隻\\n\\n請您在行車過程中注意安全，小心行駛。祝您在箱庭中玩得愉快！而且永遠、永遠永遠永遠永遠不要忘記了人家的事哦~~~！": "親愛的列車長：\\n\\n由於檢測到異常形態場波動，為保障列車長的行車安全，商會特補發物資，清單如下：\\n\\n綠色妖精的翅膀 一對\\n破碎的紅色披風 一件\\n少女的藍色絲帶 一隻\\n\\n請您在行車過程中注意安全，小心行駛。祝您在箱庭中玩得愉快！而且永遠、永遠永遠永遠永遠不要忘記了人家的事哦~~~！",
+        "親愛的■■：\\n\\n你收到我的信了嗎？\\n我讀了你創作的、參與的故事。真的是個非常美麗的故事呢。為了作為紀念，我把故事中出現的角色的片段剪下來，在這封信中也一起寄給了你。\\n再來陪我講一個故事吧，好嗎？\\n你什麼時候來呢？": "親愛的■■：\\n\\n你收到我的信了嗎？\\n我讀了你創作的、參與的故事。真的是個非常美麗的故事呢。為了作為紀念，我把故事中出現的角色的片段剪下來，在這封信中也一起寄給了你。\\n再來陪我講一個故事吧，好嗎？\\n你什麼時候來呢？",
+        "사랑하는 열차장에게,\\n오늘 나랑 폴로가 철로 근처에서 누군가 두고 간 물건을 발견했어. 사탕 같은데, 주인이 누군지 몰라서 몇 번 불러 봤지만 아무도 대답하지 않더라고. 그래서 우리가 챙기기로 했지.\\n너한테도 하나 보내 줄 테니 감정 좀 해 줘. 걱정 마. 폴로가 먼저 먹어 봤는데, 아직도 팔팔하게 잘 뛰어다니고 있으니까.\\n좋은 물건이면 다음에는 좀 더 많이 모아 볼게.": "사랑하는 열차장에게,\\n오늘 나랑 폴로가 철로 근처에서 누군가 두고 간 물건을 발견했어. 사탕 같은데, 주인이 누군지 몰라서 몇 번 불러 봤지만 아무도 대답하지 않더라고. 그래서 우리가 챙기기로 했지.\\n너한테도 하나 보내 줄 테니 감정 좀 해 줘. 걱정 마. 폴로가 먼저 먹어 봤는데, 아직도 팔팔하게 잘 뛰어다니고 있으니까.\\n좋은 물건이면 다음에는 좀 더 많이 모아 볼게.",
+        "친애하는 열차장님께,\\n\\n이상 형태장 파동이 감지되어 열차장님의 안전한 운행을 위해 상회에서 물자를 추가로 보내 드립니다. 보급품 목록은 다음과 같습니다.\\n\\n초록 요정의 날개 1쌍\\n부서진 빨간 두건 1개\\n소녀의 파란 리본 1개\\n\\n운행 중에는 안전에 유의하시고, 조심히 운전해 주세요. 모형정원에서 즐거운 시간 보내시길 바랍니다!\\n\\n그리고 날 절대로, 절대로 절대로 절대로 절대로 잊으면 안 돼~~~!": "친애하는 열차장님께,\\n\\n이상 형태장 파동이 감지되어 열차장님의 안전한 운행을 위해 상회에서 물자를 추가로 보내 드립니다. 보급품 목록은 다음과 같습니다.\\n\\n초록 요정의 날개 1쌍\\n부서진 빨간 두건 1개\\n소녀의 파란 리본 1개\\n\\n운행 중에는 안전에 유의하시고, 조심히 운전해 주세요. 모형정원에서 즐거운 시간 보내시길 바랍니다!\\n\\n그리고 날 절대로, 절대로 절대로 절대로 절대로 잊으면 안 돼~~~!",
+        "[혈흔] 중첩 수 랭킹 보상을 발송해 드리니 잊지 말고 수령하시기 바랍니다.": "[혈흔] 중첩 수 랭킹 보상을 발송해 드리니 잊지 말고 수령하시기 바랍니다.",
+        "The ranking rewards for Erode have been sent, please check.": "The ranking rewards for Erode have been sent, please check.",
+        "The ranking rewards of released [Drone] have been sent, please check.": "The ranking rewards of released [Drone] have been sent, please check.",
+        "【心雷】引爆次數排行名次獎勵已發放，請注意查收。": "【心雷】引爆次數排行名次獎勵已發放，請注意查收。"
       },
       "nameBtn": {
         "授权": "권한 인증"
@@ -22791,7 +22831,21 @@
         "私の大切な……": "私の大切な……",
         "我最愛的主角": "我最愛的主角",
         "更新补偿11月30日": "更新补偿11月30日",
-        "メンテナンス協力のお礼11月30日": "メンテナンス協力のお礼11月30日"
+        "メンテナンス協力のお礼11月30日": "メンテナンス協力のお礼11月30日",
+        "更新补偿12月02日": "更新补偿12月02日",
+        "잃어버린 화물": "잃어버린 화물",
+        "내가 제일 좋아하는 주인공": "내가 제일 좋아하는 주인공",
+        "[혈흔] 중첩 수 랭킹 보상 지급": "[혈흔] 중첩 수 랭킹 보상 지급",
+        "【書林迷津】榜單延遲清理異常": "【書林迷津】榜單延遲清理異常",
+        "メンテナンス協力のお礼12月04日": "メンテナンス協力のお礼12月04日",
+        "更新补偿12月07日": "更新补偿12月07日",
+        "メンテナンス協力のお礼12月07日": "メンテナンス協力のお礼12月07日",
+        "更新补偿12月09日": "更新补偿12月09日",
+        "メンテナンス協力のお礼12月09日": "メンテナンス協力のお礼12月09日",
+        "Erode Ranking Rewards": "Erode Ranking Rewards",
+        "[Drone] Ranking Rewards": "[Drone] Ranking Rewards",
+        "【心雷】引爆次數排行榜": "【心雷】引爆次數排行榜",
+        "メンテナンス協力のお礼12月11日": "メンテナンス協力のお礼12月11日"
       }
     },
     "ManufacturingOrderFactory": {
@@ -24185,18 +24239,18 @@
         "离开撰文迷宫后，菲妮娅理解了大家的良苦用心。在你的鼓励劝导下，她对自己的现状和未来产生了思考。": "찬문 미궁에서 나온 뒤, 페니아는 모두가 자신을 위해 얼마나 마음을 쓰고 있는지 깨달았다. 당신의 격려와 조언을 들은 그녀는 자신의 현재 모습과 앞으로의 미래에 대해 곰곰이 생각해 보게 되었다.",
         "因突如其来的噩耗情绪失控，“你”打碎了酒柜玻璃。此刻翩然出现的神秘协助者梅贝尔，不知是敌是友……": "갑작스러운 비보에 감정을 주체하지 못한 '당신'은 술장의 유리를 깨뜨렸다. 그때 홀연히 나타난 수수께끼의 조력자 메이벨. 그녀는 적일까, 아군일까…",
         "是投身抗争还是发泄愤怒——格林作出了选择。": "저항할 것인가, 아니면 분노를 표출할 것인가... 그림은 선택을 내렸다.",
-        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安被囚禁于牢笼之中，不停地被殴打而死。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 분기 결말. 메리·앤은 우리에 갇혀 끊임없이 구타당하다 목숨을 잃었다.",
-        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安似乎替代了某个故事中的某段情节，在达到“设计寿命”后，含着微笑死去。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 분기 결말. 메리·앤은 어느 이야기의 한 장면을 대신해 '설정된 수명'이 다하자 미소를 머금은 채 숨을 거두었다.",
+        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安被囚禁于牢笼之中，不停地被殴打而死。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 엔딩 분기. 메리·앤은 우리에 갇혀 끊임없이 구타당하다 목숨을 잃었다.",
+        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安似乎替代了某个故事中的某段情节，在达到“设计寿命”后，含着微笑死去。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 엔딩 분기. 메리·앤은 어느 이야기의 한 장면을 대신해 '설정된 수명'이 다하자 미소를 머금은 채 숨을 거두었다.",
         "为了让你苏醒，海滩上的众人乱作一团。而恢复健康的徐佳心发挥她的实力，烹调出极致美味的铁盟工作餐，香气竟然将你成功唤醒。": "당신을 깨우기 위해 해변에 있던 사람들은 한바탕 소동을 벌였다. 건강을 회복한 서가영은 실력을 발휘해 최고의 맛을 자랑하는 철도연맹 구내식당 요리를 만들어 냈고, 그 향기로 당신을 깨우는 데 성공했다.",
         "莉薇娅察觉到自己的能力出现问题，疑似知晓内情的罗克珊再度不知所踪。不久后西蒙和婕丝前来拜访，转达罗勒伊家族的谢意和城内的现状。": "리비아는 자신의 능력에 문제가 생겼음을 감지하고, 내막을 알고 있는 듯한 록산은 다시 종적을 감췄다. 얼마 후 시몬과 제스가 찾아와 감사 인사와 도시의 현황을 전했다.",
         "萃境联盟的斯科布和露卡薇前来问候，告知你萃境学园的事。另一边，妮基塔迎来了属于她的结局。升构塔的出现为未来蒙上一层阴影，但是希望依然存续……": "에메랄드 유니온의 스코브와 루카비가 찾아와 안부를 전하고, 에메랄드 학원에 관한 소식을 알려 주었다. 한편, 니키타는 자신의 결말을 맞이했다. 승격탑의 등장은 미래에 짙은 그림자를 드리웠지만, 희망은 여전히 남아 있다...",
-        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安向我们展示了每一种失败、背叛的可能。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 분기 결말. 메리·앤은 실패와 배신으로 이어지는 온갖 가능성을 우리에게 보여주었다.",
+        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安向我们展示了每一种失败、背叛的可能。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 엔딩 분기. 메리·앤은 실패와 배신으로 이어지는 온갖 가능성을 우리에게 보여주었다.",
         "从奇怪的梦中醒来，“你”和莉薇娅身处前往异常区域调查的路上。": "이상한 꿈에서 깨어난 '당신'과 리비아는 이상 구역을 조사하러 가는 길이었다.",
         "在异常区域的调查中，与莉薇娅的通讯突然被切断，无论哪里都找不到莉薇娅的踪影。一种异样的慌乱席卷心头。": "이상 구역을 조사하던 중 리비아와의 통신이 갑자기 끊어졌다. 어디에서도 리비아의 흔적을 찾을 수 없었다. 묘한 불안감이 마음을 휩쓸었다.",
         "偶然决定与途中遇见的神秘女孩“小红帽”同行，开始追寻神秘声音所听见的“爱丽丝”的踪迹。": "우연히 길에서 만난 수수께끼의 소녀 '빨간 망토'와 동행하기로 하고, 신비로운 목소리를 통해 들은 '앨리스'의 흔적을 찾아 나선다.",
         "小红帽带着“你”去到废墟都市中的一家诊所，在那里，遇见了一位似曾相识的护士。": "빨간 망토는 '당신'을 데리고 폐허가 된 도시의 한 진료소로 향한다. 그곳에서 낯익은 간호사를 만난다.",
         "借由小红帽的伙伴魄罗的帮助以及发现的“羽毛”的味道，重新开始寻找爱丽丝的踪迹，看见了爱丽丝的幻象。": "빨간 망토의 동료 폴로의 도움과 발견한 '깃털'의 냄새를 단서 삼아 다시 앨리스의 흔적을 찾기 시작하고, 마침내 앨리스의 환영을 목격한다.",
-        "从关于爱丽丝的幻象之中醒来后和小红帽稍作交谈，却被危险的不明敌人紧随其后。": "앨리스의 환영에서 깨어나 빨간 망토와 잠기 이야기를 나누던 중, 정체불명의 위험한 적에게 쫓기게 된다.",
+        "从关于爱丽丝的幻象之中醒来后和小红帽稍作交谈，却被危险的不明敌人紧随其后。": "앨리스의 환영에서 깨어나 빨간 망토와 잠시 이야기를 나누던 중, 정체불명의 위험한 적에게 쫓기게 된다.",
         "从天而降的“正义的伙伴”打倒了不明敌人，也向“你”解释了这片区域的特殊状况——“无论是谁，都无法想起关于重要之人的事”。": "갑자기 나타난 '정의의 파트너'가 정체불명의 적을 쓰러뜨리고, 이 구역의 특수한 상황에 관해 '당신'에게 설명해 준다. '누구든 소중한 사람에 관한 일을 떠올릴 수 없다'는 것이었다.",
         "和“正义的伙伴”道别后，你们决定休息一夜再前往本行的目的地，大图书馆。在梦中，你似乎又听见了神秘声音的指引。": "'정의의 파트너'와 작별한 뒤, 하룻밤 쉬고 원래 목적지인 큰 도서관으로 향하기로 한다. 꿈속에서 당신은 다시금 신비로운 목소리의 안내를 들은 듯하다.",
         "在图书馆内，按小红帽的要求翻开了“适合的童话”，然而出现在面前的却是“爱丽丝”……爱丽丝就是“你”要找的人吗？": "도서관에서 빨간 망토의 부탁에 따라 '어울리는 동화'를 펼쳤다. 그런데 눈앞에 나타난 것은 다름 아닌 '앨리스'... 앨리스가 바로 '당신'이 찾던 사람일까?",
@@ -26141,12 +26195,12 @@
         "萃境联盟的斯科布和露卡薇前来问候，告知你萃境学园的事。另一边，妮基塔迎来了属于她的结局。升构塔的出现为未来蒙上一层阴影，但是希望依然存续……": "에메랄드 유니온의 스코브와 루카비가 찾아와 안부를 전하고, 에메랄드 학원에 관한 소식을 알려 주었다. 한편, 니키타는 자신의 결말을 맞이했다. 승격탑의 등장은 미래에 짙은 그림자를 드리웠지만, 희망은 여전히 남아 있다...",
         "菲妮娅匆匆来到无垠号，表示最近正因为大家有事瞒着她而烦恼不已，希望以学会近日开放撰文迷宫为契机，请你帮助她……": "페니아가 황급히 무한호에 찾아왔다. 최근 모두가 자신에게 뭔가를 숨기고 있는 것 같아 몹시 신경 쓰인다며, 최근 시타델에서 찬문 미궁을 개방했으니 이 기회에 자신을 도와달라고 부탁했다...",
         "离开撰文迷宫后，菲妮娅理解了大家的良苦用心。在你的鼓励劝导下，她对自己的现状和未来产生了思考。": "찬문 미궁에서 나온 뒤, 페니아는 모두가 자신을 위해 얼마나 마음을 쓰고 있는지 깨달았다. 당신의 격려와 조언을 들은 그녀는 자신의 현재 모습과 앞으로의 미래에 대해 곰곰이 생각해 보게 되었다.",
-        "从奇怪的梦中醒来，“你”和莉薇娅身处前往异常区域调查的路上。": "이상한 꿈에서 깨어난 '당신'과 리비아는 이상 구역을 조사하러 가는 길어었다.",
+        "从奇怪的梦中醒来，“你”和莉薇娅身处前往异常区域调查的路上。": "이상한 꿈에서 깨어난 '당신'과 리비아는 이상 구역을 조사하러 가는 길이었다.",
         "在异常区域的调查中，与莉薇娅的通讯突然被切断，无论哪里都找不到莉薇娅的踪影。一种异样的慌乱席卷心头。": "이상 구역을 조사하던 중 리비아와의 통신이 갑자기 끊어졌다. 어디에서도 리비아의 흔적을 찾을 수 없었다. 묘한 불안감이 마음을 휩쓸었다.",
         "偶然决定与途中遇见的神秘女孩“小红帽”同行，开始追寻神秘声音所听见的“爱丽丝”的踪迹。": "우연히 길에서 만난 수수께끼의 소녀 '빨간 망토'와 동행하기로 하고, 신비로운 목소리를 통해 들은 '앨리스'의 흔적을 찾아 나선다.",
         "小红帽带着“你”去到废墟都市中的一家诊所，在那里，遇见了一位似曾相识的护士。": "빨간 망토는 '당신'을 데리고 폐허가 된 도시의 한 진료소로 향한다. 그곳에서 낯익은 간호사를 만난다.",
         "借由小红帽的伙伴魄罗的帮助以及发现的“羽毛”的味道，重新开始寻找爱丽丝的踪迹，看见了爱丽丝的幻象。": "빨간 망토의 동료 폴로의 도움과 발견한 '깃털'의 냄새를 단서 삼아 다시 앨리스의 흔적을 찾기 시작하고, 마침내 앨리스의 환영을 목격한다.",
-        "从关于爱丽丝的幻象之中醒来后和小红帽稍作交谈，却被危险的不明敌人紧随其后。": "앨리스의 환영에서 깨어나 빨간 망토와 잠기 이야기를 나누던 중, 정체불명의 위험한 적에게 쫓기게 된다.",
+        "从关于爱丽丝的幻象之中醒来后和小红帽稍作交谈，却被危险的不明敌人紧随其后。": "앨리스의 환영에서 깨어나 빨간 망토와 잠시 이야기를 나누던 중, 정체불명의 위험한 적에게 쫓기게 된다.",
         "从天而降的“正义的伙伴”打倒了不明敌人，也向“你”解释了这片区域的特殊状况——“无论是谁，都无法想起关于重要之人的事”。": "갑자기 나타난 '정의의 파트너'가 정체불명의 적을 쓰러뜨리고, 이 구역의 특수한 상황에 관해 '당신'에게 설명해 준다. '누구든 소중한 사람에 관한 일을 떠올릴 수 없다'는 것이었다.",
         "和“正义的伙伴”道别后，你们决定休息一夜再前往本行的目的地，大图书馆。在梦中，你似乎又听见了神秘声音的指引。": "'정의의 파트너'와 작별한 뒤, 하룻밤 쉬고 원래 목적지인 큰 도서관으로 향하기로 한다. 꿈속에서 당신은 다시금 신비로운 목소리의 안내를 들은 듯하다.",
         "在图书馆内，按小红帽的要求翻开了“适合的童话”，然而出现在面前的却是“爱丽丝”……爱丽丝就是“你”要找的人吗？": "도서관에서 빨간 망토의 부탁에 따라 '어울리는 동화'를 펼쳤다. 그런데 눈앞에 나타난 것은 다름 아닌 '앨리스'... 앨리스가 바로 '당신'이 찾던 사람일까?",
@@ -26162,9 +26216,9 @@
         "你、莉薇娅，以及箱庭中的格林和小红帽，共同战斗，面对玛丽·安的阴谋。": "당신과 리비아, 그리고 모형정원에 있는 그림과 빨간 망토는 힘을 합쳐 메리·앤의 음모에 맞서 싸운다.",
         "经历无比漫长的战斗后，我们获得了胜利。然而，别离也随之到来……": "기나긴 전투 끝에 우리는 마침내 승리를 거두었다. 하지만 그와 함께 이별도 찾아왔다...",
         "箱庭和我们各自的命运都还未明了。如今唯一能做的，便是继续战斗下去……如果还能再见的话，就好了呢。": "모형정원과 우리 각자의 운명은 아직 불분명하다. 지금 우리가 할 수 있는 건 그저 계속 싸워 나가는 것뿐... 다시 만날 수 있다면 얼마나 좋을까.",
-        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安被囚禁于牢笼之中，不停地被殴打而死。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 분기 결말. 메리·앤은 우리에 갇혀 끊임없이 구타당하다 목숨을 잃었다.",
-        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安似乎替代了某个故事中的某段情节，在达到“设计寿命”后，含着微笑死去。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 분기 결말. 메리·앤은 어느 이야기의 한 장면을 대신해 '설정된 수명'이 다하자 미소를 머금은 채 숨을 거두었다.",
-        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安向我们展示了每一种失败、背叛的可能。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 분기 결말. 메리·앤은 실패와 배신으로 이어지는 온갖 가능성을 우리에게 보여주었다."
+        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安被囚禁于牢笼之中，不停地被殴打而死。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 엔딩 분기. 메리·앤은 우리에 갇혀 끊임없이 구타당하다 목숨을 잃었다.",
+        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安似乎替代了某个故事中的某段情节，在达到“设计寿命”后，含着微笑死去。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 엔딩 분기. 메리·앤은 어느 이야기의 한 장면을 대신해 '설정된 수명'이 다하자 미소를 머금은 채 숨을 거두었다.",
+        "削弱玛丽·安力量的途中所误入的分支结局。玛丽·安向我们展示了每一种失败、背叛的可能。": "메리·앤의 힘을 약화시키는 과정에서 잘못 들어선 엔딩 분기. 메리·앤은 실패와 배신으로 이어지는 온갖 가능성을 우리에게 보여주었다."
       },
       "speakerName": {
         "莉薇娅": "리비아",
@@ -26870,7 +26924,7 @@
         "莉薇娅": "리비아",
         "相信她": "그녀를 믿는다",
         "■■": "■■",
-        "你的过去发生了什么？": "네 과과에는 무슨 일이 있었던 거야?",
+        "你的过去发生了什么？": "네 과거에는 무슨 일이 있었던 거야?",
         "故事的主人公。": "이야기의 주인공.",
         "我正和最重要的人在一起。": "가장 소중한 사람과 함께 있었어.",
         "爱丽丝……？": "앨리스...?",
@@ -27819,7 +27873,7 @@
         "“找老师有什么事吗？——原来如此，我知道了！马上就来给你帮忙哦！”": "'무슨 일로 선생님을 찾아왔나요? —그렇군요, 알겠어요! 지금 바로 가서 도와줄게요!'",
         "正如她的梦想和灵魂一般，闪闪发光。": "그녀의 꿈과 영혼처럼 눈부시게 빛납니다.",
         "“不光是钱的事情——”": "'단순한 돈 문제가 아니라—'",
-        "“——这种事也怪不得别人吧？”": "'이런 일은 남 탓할 수도 없잖아요?'",
+        "“——这种事也怪不得别人吧？”": "'—이런 일은 남을 탓할 수도 없잖아요?'",
         "“谢谢你们……”": "'정말 고마워...'",
         "“也不是特意在帮你，不过是作为在任的列车长，外加罗勒伊家族的成员，这都是应尽的义务。”": "'딱히 너를 도와주려는 건 아니야. 현직 열차장이자 리로이 가문의 일원으로서, 이건 당연히 해야 할 의무일 뿐이야.'",
         "“有我们在，当然只有成功这一个结果。”": "우리가 있으니 결과는 당연히 성공뿐이야.",
@@ -27858,22 +27912,23 @@
         "通过限时一周年活动获得的特别款列车长头像（男列车长款）。是，乐意效劳！": "通过限时一周年活动获得的特别款列车长头像（男列车长款）。是，乐意效劳！",
         "菲妮娅·烁梦在《无垠乱斗》中的自制角色形象。闪亮亮~": "<무한난투>에서 페니아·빛나는 꿈이 직접 만든 캐릭터 이미지입니다. 반짝반짝~",
         "在亲身体验特定伙伴的战斗方式时所回忆起的模糊景象之一。": "어느 파트너의 전투 방식을 직접 체험하면서 떠올린 희미한 추억의 한 장면입니다.",
-        "“看着遭到这样对待的‘我’，还真是……不、不要了啦！啊——！！！”": "'이렇게 당하는 「나」를 보고 있다니, 정말… 시, 싫어어어! 꺄아—!!!'",
+        "“看着遭到这样对待的‘我’，还真是……不、不要了啦！啊——！！！”": "'이렇게 당하는 「나」를 보고 있다니, 정말... 싫어, 싫어어엇! 꺄아—!!!'",
         "在与黑之魂的持有者并肩作战的途中所搜集的记忆碎片之一。": "블랙소울의 소유자와 함께 싸우며 모은 기억의 한 조각입니다.",
-        "“对我的这副装束很满意吗？……真是大笨蛋。”": "'내 옷차림이 마음에 들어? …정말 바보라니까.'",
+        "“对我的这副装束很满意吗？……真是大笨蛋。”": "'내 옷차림이 마음에 들어? ...정말 바보라니까.'",
         "……你想要的，是这个吧？": "...네가 원하는 게, 이거지?",
         "娇俏可爱的女仆装束妖精的剪影之一。": "귀엽고 발랄한 메이드 차림을 한 요정의 실루엣 중 하나입니다.",
         "纯洁可爱的少女的剪影之一。": "순수하고 사랑스러운 소녀의 실루엣 중 하나입니다.",
-        "最可靠的毛绒伙伴的剪影。": "가장 든든한 봉제 인형 친구의 실루엣입니다.",
+        "最可靠的毛绒伙伴的剪影。": "가장 든든한 복슬복슬 파트너의 실루엣입니다.",
         "绝不失手。": "절대 놓치지 않아.",
         "对少女来说，这就是最珍贵的东西了……吗？": "소녀에게는 이게 가장 소중한 것...일까?",
         "红色斗篷的猎人的剪影之一。": "빵간 망토를 두른 사냥꾼의 실루엣 중 하나입니다.",
-        "人类不能轻易窥探的神秘，要见识一下吗？": "인간이 함부로 들여다봐서는 안 될 비밀, 한번 구경해 보시겠어요?",
-        "不要！不要啊■■！": "싫어! 싫다고■■!",
+        "人类不能轻易窥探的神秘，要见识一下吗？": "인간이 함부로 들여다봐서는 안 될 신비, 한번 구경해 볼래?",
+        "不要！不要啊■■！": "싫엇! 싫다구■■!",
         "某个故事中的主角。为了和主角的身份相配……": "어느 이야기의 주인공. 주인공이라는 신분에 어울리기 위해...",
         "轻飘飘的绿色妖精女仆。当然，当然，最坏的结局这就为您取来！": "하늘하늘 떠다니는 초록 요정 메이드. 물론, 물론이죠. 최악의 엔딩, 지금 바로 가져다드릴게요!",
-        "让人想起童话角色的女孩。红色的兜帽，尖尖的耳朵，居住在……": "동화 속 인물을 연상시키는 소녀. 빨간 두건, 뽀족한 귀, 그녀가 사는 곳은…",
+        "让人想起童话角色的女孩。红色的兜帽，尖尖的耳朵，居住在……": "동화 속 인물을 연상시키는 소녀. 빨간 두건, 뽀족한 귀, 그녀가 사는 곳은...",
         "来历不明的神秘帮助者。总是等待着你，即使你没有太多耐心。": "정체를 알 수 없는 수수께끼의 조력자. 당신이 인내심을 잃어도, 그녀는 언제나 당신을 기다립니다.",
+        "“说太多了，感觉手都要弄脏了呢……”": "'말이 너무 많아서, 제 손까지 더러워졌네요...'",
         "讲述了一个又一个童话故事之人。再讲下去，再讲下去！": "동화를 하나씩 들려주는 자. 계속, 계속해서 들려줘!",
         "“我是伊卡菈！我才是伊卡菈！”": "'나는 이카라야! 진짜 이카라는 나라고!'",
         "“要抽下去吗？”": "'계속 뽑을 거야?'",
@@ -28657,12 +28712,14 @@
         "缔造箱庭之人": "모형정원의 창조자",
         "探寻结局之人": "결말을 찾는 자",
         "守望旅途之人": "여정을 지켜보는 자",
+        "挥拳之后": "주먹을 날린 뒤",
         "爱丽丝·闪耀": "앨리스·오로라",
         "援手": "도움의 손길",
         "童话的讲述者": "동화를 들려주는 자",
         "滴嘟伊卡菈": "아기공룡 이카라",
         "幕布外的小红帽": "커튼 밖의 빨간 망토",
-        "幕布外的玛丽·安": "커튼 밖의 메리·앤"
+        "幕布外的玛丽·安": "커튼 밖의 메리·앤",
+        "梅贝尔": "메이벨"
       }
     },
     "QuestFactory": {
@@ -35096,8 +35153,8 @@
         "“没错没错！所以呢所以呢，为了不辜负你们的期待，人家大驾光~临了哦！”": "'맞아, 맞아! 그래서, 그래서 말이야, 너희의 기대를 저버리지 않으려고 내가 친히 찾아와 주셨지~!'",
         "调查报告4": "조사 보고서 4",
         "调查报告3": "조사 보고서 3",
-        "从奇怪的梦中醒来，“你”和莉薇娅身处前往异常区域调查的路上。然而，随之而来的是更大的变故……": "이상한 꿈에서 깨어난 '당신'과 리비아는 이상 구역을 조사하러 가는 길어었다. 하지만 그곳에서 더욱 큰 사건이 기다리고 있었는데…",
-        "与莉薇娅失散后，出现的是神秘的红衣少女“小红帽”。与她在这座废墟都市中共同行动的途中，你们受到了羽毛的指引。": "리비아와 헤어진 뒤, 수수께끼의 소녀 '빨간 망토'가 나타났다. 그녀와 함께 폐허가 된 도시를 돌아다니던 중, 단신들은 깃털의 인도를 받게 된다.",
+        "从奇怪的梦中醒来，“你”和莉薇娅身处前往异常区域调查的路上。然而，随之而来的是更大的变故……": "이상한 꿈에서 깨어난 '당신'과 리비아는 이상 구역을 조사하러 가는 길이었다. 하지만 그곳에서 더욱 큰 사건이 기다리고 있었는데…",
+        "与莉薇娅失散后，出现的是神秘的红衣少女“小红帽”。与她在这座废墟都市中共同行动的途中，你们受到了羽毛的指引。": "리비아와 헤어진 뒤, 수수께끼의 소녀 '빨간 망토'가 나타났다. 그녀와 함께 폐허가 된 도시를 돌아다니던 중, 당신들은 깃털의 인도를 받게 된다.",
         "如果真如小红帽推测，那么潜藏在大图书馆中的童话，会是破解谜题的关键。": "빨간 망토의 추측이 사실이라면, 큰 도서관에 숨어 있는 동화가 수수께끼를 푸는 열쇠가 될 것이다.",
         "经历无比漫长的战斗后，我们获得了胜利。然而，别离也随之到来……": "기나긴 전투 끝에 우리는 마침내 승리를 거두었다. 하지만 그와 함께 이별도 찾아왔다...",
         "跨越她设下的试炼，亲自书写我们自己的故事吧。": "그녀가 준비한 시련을 극복하고, 우리만의 이야기를 직접 써 내려가자.",
@@ -37234,7 +37291,7 @@
         "我方全体攻击力+%s": "모든 아군의 공격력이 %s 증가합니다.",
         "对随机友方造成1段电磁伤害，同时使塞雷娜获得10点精力值\\n使用后销毁": "무작위 아군에게 1단 전자기 피해를 입힙니다. 동시에 세레나가 10 스태미나를 얻습니다.\\n사용 후 소각됩니다.",
         "挥舞流星锤对敌方全体造成1段伤害并<color=#FF6666>【破盾】</color>/<color=#FF6666>【重伤】</color>，同时触发<color=#FF6666>【点燃】</color>\\n同时目标身上每存在1个<color=#FF6666>【崩坏】</color>/<color=#B383FF>【混乱】</color>/<color=#FF6666>【灼心】</color>/<color=#B383FF>【注视】</color>，额外造成1段伤害": "메테오 해머를 휘둘러 모든 적에게 1단 피해를 입히고 <color=#FF6666>[격파]</color>/<color=#FF6666>[중상]</color>을 부여하며 동시에 <color=#FF6666>[점화]</color>를 발동합니다.\\n동시에 대상에게 부여된 <color=#FF6666>[붕괴]</color>/<color=#B383FF>[혼란]</color>/<color=#FF6666>[화상]</color>/<color=#B383FF>[주시]</color> 1개당 추가로 1단 피해를 입힙니다.",
-        "向目标投掷1枚【松果钻地炸弹】，炸弹钻入地下，持续5秒后爆炸\\n持续期间，每秒对敌方目标触发<color=#FFB800>【落雷】</color>\\n持续期间结束后，对范围内敌方造成1段伤害并<color=#FF6666>【击晕】</color>，同时收集1枚【松果能量块】\\n【松果钻地炸弹】为【爆炸物】": "대상에게 [솔방울 폭탄] 1개를 투척합니다. 폭탄을 땅속으로 파고들어 5초 후 폭발합니다.\\n지속시간 동안, 매초 적에게 <color=#FFB800>[낙뢰]</color>를 부여합니다.\\n지속시간 종료 후 범위 내의 적에게 1단 피해를 입히고 <color=#FF6666>[기절]</color>을 부여하며 동시에 [솔방울 에너지바]를 1개 수집합니다.\\n[솔방울 폭탄]은 [폭발물]입니다.",
+        "向目标投掷1枚【松果钻地炸弹】，炸弹钻入地下，持续5秒后爆炸\\n持续期间，每秒对敌方目标触发<color=#FFB800>【落雷】</color>\\n爆炸后，对范围内敌方造成1段伤害并<color=#FF6666>【击晕】</color>，同时收集1枚【松果能量块】\\n【松果钻地炸弹】为【爆炸物】": "대상에게 [솔방울 폭탄] 1개를 투척합니다. 폭탄은 땅속으로 파고들어 5초 후 폭발합니다.\\n지속시간 동안, 매초 적에게 <color=#FFB800>[낙뢰]</color>를 부여합니다.\\n폭발 후, 범위 내의 적에게 1단 피해를 입히고 <color=#FF6666>[기절]</color>을 부여하며 동시에 [솔방울 에너지바]를 1개 수집합니다.\\n[솔방울 폭탄]은 [폭발물]입니다.",
         "治疗我方目标，回复其#r生命值并<color=#7AB2FF>【净化】</color>": "아군을 치유하여 대상의 체력을 #r 회복하고 <color=#7AB2FF>[정화]</color>를 부여합니다.",
         "驾驶【大福号】登场进行火箭炮支援，持续10秒后回收\\n消耗所有的【松果能量块】，每块使【大福号】持续时间延长2秒，同时使【大福号】伤害提高5%，上限100%\\n持续期间：\\n自身攻击力和防御力+50\\n每次使用2费及以上卡牌，【大福号】发射1枚【鰹节火箭弹】，对范围内敌方造成1段伤害\\n【大福号】为【机械单位】\\n【鰹节火箭弹】为【爆炸物】": "[모찌호]를 운전하여 등장하며 로켓포로 지원합니다. 10초간 지속 후 회수합니다.\\n모든 [솔방울 에너지바]를 소모하며 1개당 [모찌호]의 지속시간을 2초 연장시킵니다. 동시에 [모찌호]의 피해가 5% 증가합니다.(최대 100%)\\n지속시간 동안:\\n자신의 공격력과 방어력이 50 증가합니다.\\n비용이 2 이상인 카드를 사용할 때마다 [모찌호]가 [건어로켓탄]을 1개 발사하여 범위 내의 적에게 1단 피해를 입힙니다.\\n[모찌호]는 [기계 유닛]입니다.\\n[건어로켓탄]은 [폭발물]입니다.",
         "从【暗艺】/【新星】/【火焰新星】/【霜冻新星】/【闪电新星】/【元素核·冰】/【元素核·电】/【元素核·火】中随机生成1张加入手牌\\n自身每有1层【凭依】，有20%概率转而生成1张高级卡牌，可叠加": "[다크 아트]/[신성]/[화염 신성]/[서리 신성]/[번개 신성]/[원소핵·얼음]/[원소핵·전기]/[원소핵·불] 중에서 무작위로 1장 생성하여 손으로 가져옵니다.\\n자신이 가진 [빙의] 1중첩당 20% 확률로 고급 카드로 바뀝니다.(중첩 가능)",
@@ -37728,7 +37785,7 @@
         "开局获得3点费用，我方全体造成的电磁伤害提高30%": "전투 시작 시 비용을 3 얻고, 모든 아군이 입히는 전자기 피해가 30% 증가합니다.",
         "<color=#FF6666>【心雷】</color>伤害提高%s": "<color=#FF6666>[심뢰]</color> 피해가 %s 증가합니다.",
         "灭杀的一击，对敌方全体造成2段伤害，同时叠加1层<color=#FF6668>【赤痕】</color>": "파멸의 일격을 날려 모든 적에게 2단 피해를 입히고, 동시에 <color=#FF6668>[혈흔]</color>을 1중첩 부여합니다.",
-        "召唤人狼【魄罗】登场作战，若场上已经存在【魄罗】时，则回复【魄罗】全部生命值\\n【魄罗】为【使魔】，协同晦暗属性【普通攻击】\\n【魄罗】的生命值为小红帽的3倍，并为小红帽承担伤害\\n【魄罗】的攻击力等于小红帽的攻击力\\n【魄罗】阵亡时，小红帽随之自刎": "늑대 [폴로]를 소환하여 전장에 투입시킵니다. 전장에 [폴로]가 이미 있을 경우, [폴ㄹ]의 모든 체력을 회복합니다.\\n[폴로]는 [사역마]이며, 어둠 속성을 동반한 [일반 공격]을 시전합니다.\\n[폴로]의 체력은 빨간 망토의 3배이며, 빨간 망토를 대신하여 피해를 받습니다.\\n[폴로]의 공격력은 빨간 망토의 공격력과 같습니다.\\n[폴로]가 사망하면 빨간 망토도 따라서 자결합니다.",
+        "召唤人狼【魄罗】登场作战，若场上已经存在【魄罗】时，则回复【魄罗】全部生命值\\n【魄罗】为【使魔】，协同晦暗属性【普通攻击】\\n【魄罗】的生命值为小红帽的3倍，并为小红帽承担伤害\\n【魄罗】的攻击力等于小红帽的攻击力\\n【魄罗】阵亡时，小红帽随之自刎": "늑대 [폴로]를 소환하여 전장에 투입시킵니다. 전장에 [폴로]가 이미 있을 경우, [폴로]의 모든 체력을 회복합니다.\\n[폴로]는 [사역마]이며, 어둠 속성을 동반한 [일반 공격]을 시전합니다.\\n[폴로]의 체력은 빨간 망토의 3배이며, 빨간 망토를 대신하여 피해를 받습니다.\\n[폴로]의 공격력은 빨간 망토의 공격력과 같습니다.\\n[폴로]가 사망하면 빨간 망토도 따라서 자결합니다.",
         "以不可见的斩痕撕开战场，对敌方全体造成4段无视防御的晦暗伤害，同时触发<color=#FF6668>【红染】</color>": "보이지 않는 참격으로 전장을 베며, 모든 적에게 4단 방어 무시 어둠 피해를 입히고, 동시에 <color=#FF6668>[홍염]</color>을 발동합니다.",
         "【魄罗】造成的伤害额外提高%s": "[폴로]가 입히는 피해가 추가로 %s 증가합니다.",
         "自身造成/受到的最终伤害提高/降低%s": "자신이 입히는/받는 최종 피해가 %s 증가/감소합니다.",
@@ -37753,7 +37810,8 @@
         "敌方全体攻击力降低%s。": "모든 적의 공격력이 %s 감소합니다.",
         "使用精神属性卡牌后，对随机敌方目标额外造成%s精神伤害，冷却1秒": "정신 속성 카드 사용 후, 무작위 적에게 %s 정신 피해를 추가로 입힙니다.(쿨타임 1초)",
         "使用紫卡后，敌方全体防御力降低%s，可叠加": "퍼플카드 사용 후, 모든 적의 방어력이 %s 감소합니다.(중첩 가능)",
-        "使用绿卡后，我方全体造成的伤害提高%s，可叠加": "그린카드 사용 후, 모든 적이 입히는 피해가 %s 증가합니다.(중첩 가능)"
+        "使用绿卡后，我方全体造成的伤害提高%s，可叠加": "그린카드 사용 후, 모든 적이 입히는 피해가 %s 증가합니다.(중첩 가능)",
+        "每遇到1波敌人时，队长技冷却缩短50秒": "1웨이브의 적을 만날 때마다 리더 스킬 쿨타임이 50초 감소합니다."
       },
       "detailDescription": {
         "编队中所有成员攻击力+10%": "파티 내 모든 멤버의 공격력이 10% 증가합니다.",
@@ -38794,7 +38852,8 @@
         "暗闇的乱射": "암흑 난사",
         "伏行之影": "기어다니는 그림자",
         "面包屑": "빵 부스러기",
-        "E99DA2E58C85E5B191": "E99DA2E58C85E5B191"
+        "E99DA2E58C85E5B191": "E99DA2E58C85E5B191",
+        "夜空的神秘": "밤하늘의 신비"
       }
     },
     "SoundFactory": {
@@ -38971,15 +39030,16 @@
         "As it is the spring moment at the lake": "As it is the spring moment at the lake",
         "As it is the spring moment at the lake Ver Shu": "As it is the spring moment at the lake Ver Shu",
         "Hidden and Sought": "Hidden and Sought",
-        "BS_MaryAnn": "BS_MaryAnn",
+        "MaryAnn": "MaryAnn",
         "Alice": "Alice",
         "Carol of the Old Ones Horror Arrg": "Carol of the Old Ones Horror Arrg",
         "Despair to Hope": "Despair to Hope",
         "Dream Doll": "Dream Doll",
         "Midnight Neverland": "Midnight Neverland",
         "Green Fairy": "Green Fairy",
-        "BS_MaryAnn2": "BS_MaryAnn2",
-        "Hymn": "Hymn"
+        "MaryAnn2": "MaryAnn2",
+        "Hymn": "Hymn",
+        "Mabel": "Mabel"
       },
       "nameAlbum": {
         "-": "-"
@@ -41278,7 +41338,8 @@
         "箱庭内外": "모형정원의 안과 밖",
         "BS联动乘员": "BS 콜라보 승무원",
         "面包屑": "빵 부스러기",
-        "爱丽丝": "앨리스"
+        "爱丽丝": "앨리스",
+        "冬之塔": "겨울의 탑"
       },
       "tagNameRichText": {
         "<color=#7AB2FF>冰封</color>": "<color=#7AB2FF>동결</color>",
@@ -42150,7 +42211,7 @@
         "开局的前5张手牌中，必有1张【女祭司】\\n【星星】/【月亮】/【太阳】/【太初之光】持续期间，每秒回复我方全体3%生命值，可叠加": "전투 시작 시 맨 처음 손으로 가져오는 5장의 카드 중에 반드시 1장의 [여사제]가 포함됩니다.\\n[별]/[달]/[태양]/[태초의 빛] 지속시간 동안, 매초 모든 아군의 체력을 3% 회복합니다.(중첩 가능)",
         "使用【命运之轮】后，有50%概率生成1张【奇异火花】加入手牌，且能超出手牌上限\\n【元素尖塔】和【墨尔斯】同时存在期间，若手牌中有【超新星】和【奇异火花】将自动融合为【太初之光】，且能超出手牌上限": "[운명의 수레바퀴] 사용 후 50% 확률로 [기이한 불꽃]을 1장 생성하여 손으로 가져오며, 손패 상한을 초과할 수 있습니다.\\n[원소 첨탑]과 [모르스]가 필드에 동시에 존재하는 동안, 손에 [초신성]과 [기이한 불꽃]을 가지고 있으면 자동으로 [태초의 빛]으로 융합하며, 손패 상한을 초과할 수 있습니다.",
         "【鰹节火箭弹】造成伤害时，触发<color=#FF6666>【炽地】</color>，同时有20%概率触发<color=#FF6666>【燎原】</color>": "[건어로켓탄]이 피해를 입힐 때 <color=#FF6666>[작열]</color>을 발동하며, 동시에 20% 확률로 <color=#FF6666>[광염]</color>을 발동합니다.",
-        "使用【弃牌】指令丢弃【松果快递！】时，视为使用\\n【松果快递！】被正常使用时，额外收集1枚【松果能量块】": "[버리기] 명령을 사용하여 [솔방울 택배!]를 버릴 때 사용한 것으로 간주합니다.\\n[솔방울 택배!]가 정상으로 사용될 때 추가로 [솔방울 에너지바]를 1개 수집합니다.",
+        "【松果快递！】被丢弃入弃牌区时，视为使用\\n【松果快递！】被正常使用时，额外收集1枚【松果能量块】": "[솔방울 택배!]가 버려진 덱으로 버려질 때 사용한 것으로 간주합니다.\\n[솔방울 택배!]가 정상으로 사용될 때 추가로 [솔방울 에너지바]를 1개 수집합니다.",
         "每枚【松果钻地炸弹】钻地期间，每秒获得0.33点费用": "[솔방울 폭탄]이 땅속에 있는 동안 1개당 매초 비용을 0.33 얻습니다.",
         "【芥末棒骨！】增强为：\\n治疗范围内我方目标，回复其25%生命值并<color=#7AB2FF>【净化】</color>\\n此卡被丢弃入弃牌区时，自身攻击力+3%，上限60%": "[와사비 사골!] 강화:\\n범위 내의 아군을 치유하여 대상의 체력을 25% 회복하고 <color=#7AB2FF>[정화]</color>를 부여합니다.\\n이 카드가 버려질 때 자신의 공격력이 3% 증가합니다.(최대 60%)",
         "每次获得【女皇】/【皇帝】/【教皇】时，判断选中卡牌的正逆\\n若为正位，则生成1个【皇家卫兵】登场作战\\n若为逆位，则生成1个【影子枪兵】登场作战\\n【皇家卫兵】/【影子枪兵】为【使魔】，协同火焰属性/冰冻属性【普通攻击】，上限6只\\n【皇家卫兵】/【影子枪兵】的攻击力等于真咲的攻击力，生命值等于真咲生命值的33%": "[여제]/[황제]/[교황]을 획득할 때마다 선택된 카드의 방향을 판단합니다.\\n정방향이라면 [왕실 근위병]을 1장 생성하여 전투에 참여시킵니다.\\n역방향이라면 [그림자 창병]을 1장 생성하여 전투에 참여시킵니다.\\n[왕실 근위병]/[그림자 창병]은 [사역마]이며, 화염 속성/얼음 속성을 동반한 [일반 공격]을 시전합니다.(최대 6마리)\\n[왕실 근위병]/[그림자 창병]의 공격력은 마사키의 공격력과 같고, 체력은 마사키 체력의 33%입니다.",
@@ -51519,6 +51580,11 @@
         "巡礼完毕": "순례 완료",
         "开启箱庭签到": "모형정원 오픈 출석체크",
         "我的排名": "내 랭킹",
+        "是否花费%d铁盟币解锁栏位": "%d 철도연맹 코인을 소모하여 슬롯을 해제하시겠습니까?",
+        "是否花费%d桦石解锁栏位": "%d 크리스탈을 소모하여 슬롯을 해제하시겠습니까?",
+        "是否消耗一个副官候补证解锁栏位": "부관 후보 자격증 1개를 소모하여 슬롯을 해제하시겠습니까?",
+        "倒计时：%s 小时": "카운트다운: %s시간",
+        "关卡已完成": "스테이지 클리어",
         "交易": "거래",
         "动物": "동물",
         "工具": "도구",
@@ -51529,7 +51595,10 @@
         "叠加【赤痕】%d次": "[혈흔] %d회 중첩",
         "本场【赤痕】叠加次数：%d": "이번 전투 [혈흔] 중첩 횟수: %d",
         "本场【赤痕】叠加次数：": "이번 전투 [혈흔] 중첩 횟수",
-        "【赤痕】叠加次数记录": "[혈흔] 중첩 횟수 기록"
+        "【赤痕】叠加次数记录": "[혈흔] 중첩 횟수 기록",
+        "冬之塔": "겨울의 탑",
+        "瞳色": "눈동자 색",
+        "选择瞳色": "눈동자 색 선택"
       }
     },
     "TimelineWordFactory": {
@@ -52160,7 +52229,8 @@
         "未知": "미상",
         "非篝火城地区": "본파이어 시티 이외 지역",
         "武林": "무림",
-        "本地": "현지"
+        "本地": "현지",
+        "虚无": "허무"
       },
       "des": {
         "自深渊之帝国而来的神秘少女卡塔斯，背负（怎么看都是斧子的）魔剑暗耀斩钢，与行在地上的无穷无尽的破晓之力不断抗争。旅途的前方，是终有一日会来临的毁灭旧世界之战！——如果卡塔斯是冒险漫画的主角，以上内容大概就会是这部漫画的简介，虽然完全是出于她的个人强烈要求。她的每次亮相都像是跳进现实的漫画角色，只可惜现实中不能制造出一圈围绕着她的集中线来强调效果……不，以她的探索精神，可能很快就会找出比这更有冲击力的登场方式吧。": "심연의 제국에서 온 신비한 소녀 카타스는 (누가 봐도 도끼처럼 보이는) 마검 다크 엑스칼리버를 들고, 땅 위를 걷는 무궁무진한 여명의 힘에 맞서 싸운다. 그녀의 여정 앞에는 언젠가 구세계를 파괴할 전투가 기다리고 있다! —만약 카타스가 어드벤처 만화의 주인공이었다면, 위의 내용은 카타스의 요구로 만화의 시놉시스가 되었을 것이다. 그녀가 등장할 때마다 만화 속 캐릭터가 현실로 뛰어드는 듯한데, 탐구 정신이 있는 그녀는 아마도 훨씬 더 임팩트 있는 등장 방법을 계속해서 연구해낼 것이다.",
@@ -52269,7 +52339,7 @@
         "踏枝山庄少庄主，代其长姊■■主理■■事务。性格活泼可爱，亦属天资聪颖，自幼便广受师长喜爱；与虎跃堂镖局少主自幼交好，二人交游广泛，在武林亦为一段佳话。如今二人各自已至适婚年纪，虎跃堂少主已主动提起儿时戏言、重缔婚约，以大婚仪式，镇■■■■■。自■■■■后已■年，■■■■■■……（其后文字模糊无法辨认。）": "답지산장 소장주로서 그녀의 언니(■■)를 대신해 ■■의 업무를 주관하고 있다. 밝고 사랑스러운 성격에 남다른 재능까지 타고나 어려서부터 스승과 어른들의 많은 사랑을 받았다. 호약당 표국 소당주와 어릴 때부터 가까이 지냈으며, 두 사람의 친분은 무림에서도 미담으로 전해진다. 두 사람 모두 혼인할 나이에 이르자 호약당 소당주가 어린 시절의 농담을 먼저 꺼내 혼약을 맺고, 성대한 혼례로 ■■■■■ 진압하려 했다. ■■■■ 이후 ■년이 흘렀고, ■■■■■■...(이후 내용은 흐릿하여 판독할 수 없음)",
         "年轻的铁盟通讯兵，天资聪颖，但也以其特有的作风在铁盟内享有两种极端的名声。部分铁盟成员认为以她的年纪来说她过于独断、独行，而另一部分成员则认为她年纪轻轻便能有此风范是日后能成大才的证明。然而，当你真正面对这个铁盟乘员的时候，总是会被她明亮的眼睛和背后的巨大背包所吸引——对她而言，这样的生活，又意味着什么呢？": "젊은 철도연맹 통신병인 그녀는 남다른 재능을 타고났다. 하지만 특유의 행동 방식 때문에 철도연맹 내부에서 극과 극의 평가를 받고 있다. 일부 철도연맹 멤버들은 어린 나이에 비해 지나치게 독단적이고 제멋대로라고 생각하는 반면, 또 다른 멤버들은 젊은 나이에도 자신만의 확고한 기개를 갖춘 것은 훗날 큰 인물이 될 증거라고 여겼다. 하지만 정작 이 철도연맹 승무원을 직접 마주하게 된다면, 누구나 그녀의 초롱초롱한 눈동자와 등에 짊어진 거대한 배낭에 먼저 시선이 가기 마련이다. 그녀에게 이런 삶은 과연 어떤 의미일까?",
         "作为御敌枢纽近年崭露头角的年轻成员之一，菲妮娅正以她自己的方式获得越来越多的成绩和认可。在经历不少事件的磨炼后，菲妮娅锻炼出了更为强大的战斗能力，然而，随之而来的是一场众人始料未及的意外——“二次升构”。如今站在我们面前的这位少女，则是克服了这场意外后，更为闪耀、自信，勇于不断向远方闪耀着的理想伸出手的，如今的菲妮娅。": "디펜스 센터에서 최근 두각을 드러내고 있는 젊은이 중 한 명인 페니아는 자신만의 방식으로 점점 더 많은 성과와 인정을 얻고 있다. 여러 사건을 겪으며 단련된 페니아는 한층 강력한 전투 능력을 갖추게 되었지만, 그와 동시에 누구도 예상하지 못했던 뜻밖의 사건이 찾아왔다. 바로 '2차 승격'이었다. 지금 우리 앞에 서 있는 소녀는 그 뜻밖의 사건을 극복하고 더욱 눈부시고 자신감 넘치는 모습으로 거듭난 페니아다. 저 멀리 빛나는 꿈을 향해 그녀는 계속해서 나아갈 것이다.",
-        "无垠号的乘客之一，来历、过往与真实身份均成谜的女孩。因其表示目前无处可去，故暂时收留其在无垠号上生活，同时兼任护卫乘员的部分工作；同时由于本人要求，在无垠号驻留期间隐去真名，以代称“小红帽”作为日常称谓使用。另，鉴于本人态度良好、战斗实力优秀，特授予其使用无垠号乘员车厢以及休息区域的资格。": "무한호의 승객 중 한 명으로, 출신과 과거, 진짜 신분 모두 수수께끼에 쌓인 소녀. 현재 갈 곳이 없어 무한호에 임시로 머물 수 있도록 했으며, 호위 승무원의 일부 업무도 겸하고 있다. 또한 본인의 요청에 따라 무한호에 머무는 동안 본명을 밝히지 않고, '빨간 망토'라는 가명을 일상적인 호칭으로 사용한다. 아울러 본인의 협조적인 태도와 뛰어난 전투 능력을 고려하여, 무한호의 승무원 전용 차칸 및 휴게 공간을 이용할 수 있는 자격을 부여한다."
+        "无垠号的乘客之一，来历、过往与真实身份均成谜的女孩。因其表示目前无处可去，故暂时收留其在无垠号上生活，同时兼任护卫乘员的部分工作；同时由于本人要求，在无垠号驻留期间隐去真名，以代称“小红帽”作为日常称谓使用。另，鉴于本人态度良好、战斗实力优秀，特授予其使用无垠号乘员车厢以及休息区域的资格。": "무한호의 승객 중 한 명으로, 출신과 과거, 진짜 신분 모두 수수께끼에 싸인 소녀. 현재 갈 곳이 없어 무한호에 임시로 머물 수 있도록 했으며, 호위 승무원의 일부 업무도 겸하고 있다. 또한 본인의 요청에 따라 무한호에 머무는 동안 본명을 밝히지 않고, '빨간 망토'라는 가명을 일상적인 호칭으로 사용한다. 아울러 본인의 협조적인 태도와 뛰어난 전투 능력을 고려하여, 무한호의 승무원 전용 차칸 및 휴게 공간을 이용할 수 있는 자격을 부여한다."
       },
       "EnglishName": {
         "Katas": "Katas",
@@ -52395,7 +52465,8 @@
         "Fenia the Dream Glimmer": "Fenia the Dream Glimmer",
         "Chartranche": "Chartranche",
         "Red Hood": "Red Hood",
-        "Alice": "Alice"
+        "Alice": "Alice",
+        "Mabel": "Mabel"
       },
       "gender": {
         "女": "여성",
@@ -52643,7 +52714,8 @@
         "踏枝山庄少庄主": "답지산장 소장주",
         "铁盟·通讯兵": "철도연맹·통신병",
         "旅行者": "여행자",
-        "？？？": "???"
+        "？？？": "???",
+        "乘客": "승객"
       },
       "letter": {
         "于永劫烈火中诞生的深渊之飨宴，就赐予你吧，黑铁之主——": "아이언 마스터, 영원히 타오르는 불속에서 탄생한 향연을 당신에게 하사하지...",
@@ -53194,7 +53266,8 @@
         "bot01-魄罗": "bot01-폴로",
         "玛丽·苏": "메리·수",
         "玛丽·安": "메리·앤",
-        "莉耶芙": "리프"
+        "莉耶芙": "리프",
+        "梅贝尔": "메이벨"
       },
       "safeInformation": {
         "全副武装的劫掠者，火焰喷枪的特殊之处在于能够锁定被眩晕的敌人集中喷射火焰。": "완전 무장한 약탈자는 파이어 건으로 기절한 적을 집중적으로 공격하는 특성을 지니고 있습니다.",
