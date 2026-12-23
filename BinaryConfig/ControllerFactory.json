@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "4B91AC8D418D2DAF0E2891C73F2960D54B0A788A6E63647DC52402A069056BE9",
+  "hash": "0C04645DD85C48427CE9611790230118DCF522802C814844BBD4818B69066741",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471482354096,
+    "date": 134424274024979070,
     "etc": "factory=ControllerFactory"
   },
-  "count": 739,
+  "count": 743,
   "records": [
     {
       "id": 10300001,
@@ -31043,54 +31043,33 @@
       "maxDelay": 0
     },
     {
-      "id": 10300267,
-      "idCN": "敌方/23联动BS/地狱王子",
-      "mod": "基础AI",
+      "id": 10300738,
+      "idCN": "我方/05五星/联动BS/格林",
+      "mod": "卡牌AI",
       "isInformalData": false,
-      "targetInvisibleEffectId": 11102488,
+      "targetInvisibleEffectId": -1,
       "effectOffsetX": 0.0,
       "effectOffsetY": 0.0,
       "actionList": [
         {
-          "actionID": 10105504
+          "actionID": 10105547
         }
       ],
       "normalAttackCritID": -1,
-      "skillList": [
-        {
-          "actionId": 10105519,
-          "activeFrame": 361,
-          "activeTime": 6.0,
-          "rangeSN": -10000
-        },
-        {
-          "actionId": 10105520,
-          "activeFrame": 721,
-          "activeTime": 12.0,
-          "rangeSN": -10000
-        }
-      ],
-      "isInvisibleBeforeShowUp": true,
-      "showupSkillList": [
-        {
-          "actionId": 10105521
-        }
-      ],
-      "skillLoopDelayFrame": 120,
+      "skillList": [],
+      "isInvisibleBeforeShowUp": false,
+      "showupSkillList": [],
+      "skillLoopDelayFrame": 1,
       "shapeShiftList": [],
       "commandList": [],
       "enemySkillList": [],
-      "isUseEnergy": true,
-      "energySkillList": [
-        {
-          "actionId": 10105522
-        }
-      ],
-      "energyRestorePerFrameSN": 420,
+      "isUseEnergy": false,
+      "energySkillList": [],
+      "energyRestorePerFrameSN": 0,
       "energyBarColor": "#FFB200",
-      "isSkillDelay": true,
-      "minDelay": 0,
-      "maxDelay": 90
+      "isSkillDelay": false,
+      "minDelay": 120,
+      "maxDelay": 360
     },
     {
       "id": 10300737,
@@ -31146,8 +31125,244 @@
       "maxDelay": 360
     },
     {
-      "id": 10300738,
-      "idCN": "我方/05五星/联动BS/格林",
+      "id": 10300267,
+      "idCN": "敌方/23联动BS/地狱王子",
+      "mod": "基础AI",
+      "isInformalData": false,
+      "targetInvisibleEffectId": 11102488,
+      "effectOffsetX": 0.0,
+      "effectOffsetY": 0.0,
+      "actionList": [],
+      "normalAttackCritID": -1,
+      "skillList": [
+        {
+          "activeTime": 4.0,
+          "activeFrame": 241,
+          "actionId": 10105543,
+          "rangeSN": -10000
+        }
+      ],
+      "isInvisibleBeforeShowUp": true,
+      "showupSkillList": [
+        {
+          "actionId": 10105521
+        }
+      ],
+      "skillLoopDelayFrame": 120,
+      "shapeShiftList": [],
+      "commandList": [
+        {
+          "actionID": 10105523
+        },
+        {
+          "actionID": 10105524
+        },
+        {
+          "actionID": 10105525
+        },
+        {
+          "actionID": 10105526
+        },
+        {
+          "actionID": 10105527
+        },
+        {
+          "actionID": 10105528
+        },
+        {
+          "actionID": 10105529
+        }
+      ],
+      "enemySkillList": [],
+      "isUseEnergy": true,
+      "energySkillList": [
+        {
+          "actionId": 10105522
+        }
+      ],
+      "energyRestorePerFrameSN": 420,
+      "energyBarColor": "#FFB200",
+      "isSkillDelay": true,
+      "minDelay": 0,
+      "maxDelay": 90
+    },
+    {
+      "id": 10300740,
+      "idCN": "敌方/23联动BS/地狱王子/被动1-七幕剧/七幕剧专用",
+      "mod": "基础AI",
+      "isInformalData": false,
+      "targetInvisibleEffectId": 11102488,
+      "effectOffsetX": 0.0,
+      "effectOffsetY": 0.0,
+      "actionList": [
+        {
+          "actionID": 10105543
+        }
+      ],
+      "normalAttackCritID": -1,
+      "skillList": [],
+      "isInvisibleBeforeShowUp": false,
+      "showupSkillList": [
+        {
+          "actionId": 10105521
+        }
+      ],
+      "skillLoopDelayFrame": 120,
+      "shapeShiftList": [],
+      "commandList": [
+        {
+          "actionID": 10105523
+        },
+        {
+          "actionID": 10105524
+        },
+        {
+          "actionID": 10105525
+        },
+        {
+          "actionID": 10105526
+        },
+        {
+          "actionID": 10105527
+        },
+        {
+          "actionID": 10105528
+        },
+        {
+          "actionID": 10105529
+        }
+      ],
+      "enemySkillList": [],
+      "isUseEnergy": true,
+      "energySkillList": [],
+      "energyRestorePerFrameSN": 0,
+      "energyBarColor": "#FFB200",
+      "isSkillDelay": false,
+      "minDelay": 0,
+      "maxDelay": 0
+    },
+    {
+      "id": 10300741,
+      "idCN": "敌方/23联动BS/地狱王子/常规战斗/落幕后战斗",
+      "mod": "基础AI",
+      "isInformalData": false,
+      "targetInvisibleEffectId": 11102488,
+      "effectOffsetX": 0.0,
+      "effectOffsetY": 0.0,
+      "actionList": [
+        {
+          "actionID": 10105543
+        }
+      ],
+      "normalAttackCritID": -1,
+      "skillList": [
+        {
+          "activeTime": 6.0,
+          "activeFrame": 361,
+          "actionId": 10105519,
+          "rangeSN": -10000
+        },
+        {
+          "activeTime": 12.0,
+          "activeFrame": 721,
+          "actionId": 10105520,
+          "rangeSN": -10000
+        }
+      ],
+      "isInvisibleBeforeShowUp": false,
+      "showupSkillList": [],
+      "skillLoopDelayFrame": 120,
+      "shapeShiftList": [],
+      "commandList": [
+        {
+          "actionID": 10105523
+        },
+        {
+          "actionID": 10105524
+        },
+        {
+          "actionID": 10105525
+        },
+        {
+          "actionID": 10105526
+        },
+        {
+          "actionID": 10105527
+        },
+        {
+          "actionID": 10105528
+        },
+        {
+          "actionID": 10105529
+        }
+      ],
+      "enemySkillList": [],
+      "isUseEnergy": true,
+      "energySkillList": [
+        {
+          "actionId": 10105522
+        }
+      ],
+      "energyRestorePerFrameSN": 420,
+      "energyBarColor": "#FFB200",
+      "isSkillDelay": true,
+      "minDelay": 0,
+      "maxDelay": 90
+    },
+    {
+      "id": 10300742,
+      "idCN": "敌方/23联动BS/地狱王子/被动3-女神之血/女神之血自动七幕剧",
+      "mod": "基础AI",
+      "isInformalData": false,
+      "targetInvisibleEffectId": 11102488,
+      "effectOffsetX": 0.0,
+      "effectOffsetY": 0.0,
+      "actionList": [
+        {
+          "actionID": 10105543
+        }
+      ],
+      "normalAttackCritID": -1,
+      "skillList": [],
+      "isInvisibleBeforeShowUp": false,
+      "showupSkillList": [],
+      "skillLoopDelayFrame": 120,
+      "shapeShiftList": [],
+      "commandList": [
+        {
+          "actionID": 10105523
+        },
+        {
+          "actionID": 10105524
+        },
+        {
+          "actionID": 10105525
+        },
+        {
+          "actionID": 10105526
+        },
+        {
+          "actionID": 10105527
+        },
+        {
+          "actionID": 10105528
+        },
+        {
+          "actionID": 10105529
+        }
+      ],
+      "enemySkillList": [],
+      "isUseEnergy": true,
+      "energySkillList": [],
+      "energyRestorePerFrameSN": 0,
+      "energyBarColor": "#FFB200",
+      "isSkillDelay": false,
+      "minDelay": 0,
+      "maxDelay": 0
+    },
+    {
+      "id": 10300743,
+      "idCN": "我方/05五星/联动BS/格林_共振1",
       "mod": "卡牌AI",
       "isInformalData": false,
       "targetInvisibleEffectId": -1,
@@ -31166,7 +31381,7 @@
       "shapeShiftList": [],
       "commandList": [],
       "enemySkillList": [],
-      "isUseEnergy": false,
+      "isUseEnergy": true,
       "energySkillList": [],
       "energyRestorePerFrameSN": 0,
       "energyBarColor": "#FFB200",

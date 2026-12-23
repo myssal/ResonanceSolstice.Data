@@ -1046,29 +1046,19 @@ function Controller:SetupPosterGirlIdleState(index, state)
   local buttons = viewGroup.Viewport.Content.Group_PosterGirl.Btn_ChangeAnimation
   local activeBtnList = {}
   DataModel.activeBtnList[index] = activeBtnList
-  local nextButton = 1
-  for _, btnInfo in ipairs(btnList or {}) do
-    local clickName = btnInfo.clickAct
-    if clickName and clickName ~= "" and clickName ~= "self" then
-      local buttonName = clickName
-      if state.isSpine2 then
-        buttonName = posterGirlClickButtonNames[nextButton]
-        nextButton = nextButton + 1
-      end
-      if buttonName and buttons[buttonName] then
-        activeBtnList[buttonName] = btnInfo
-      end
-    end
-  end
-  for _, name in ipairs(posterGirlClickButtonNames) do
+  for buttonIndex, name in ipairs(posterGirlClickButtonNames) do
     local button = buttons[name]
     if button then
-      local btnInfo = activeBtnList[name]
+      local btnInfo = btnList and btnList[buttonIndex]
+      if btnInfo and string.nilorempty(btnInfo.clickAct) and string.nilorempty(btnInfo.idleAct) then
+        btnInfo = nil
+      end
+      activeBtnList[name] = btnInfo
       button:SetActive(btnInfo ~= nil)
       if btnInfo then
-        button:SetLocalPositionX(btnInfo.localPosX, 0)
-        button:SetLocalPositionY(btnInfo.localPosY, 0)
-        button:SetWidthHeight(btnInfo.width, btnInfo.height)
+        button:SetLocalPositionX(btnInfo.localPosX or 0, 0)
+        button:SetLocalPositionY(btnInfo.localPosY or 0, 0)
+        button:SetWidthHeight(btnInfo.width or 1, btnInfo.height or 1)
       end
     end
   end
@@ -1080,12 +1070,13 @@ local function PlayPosterGirlClick(index, clickName, idleName)
     return false
   end
   local spine = state.spine
-  if not (spine and clickName) or clickName == "" then
+  if not spine then
     return false
   end
+  local activeBtnList = DataModel.activeBtnList[index]
   
-  local function onClickComplete()
-    if DataModel.PosterGirlAnimState[index] ~= state then
+  local function switchToIdle()
+    if DataModel.PosterGirlAnimState[index] ~= state or DataModel.activeBtnList[index] ~= activeBtnList then
       return
     end
     state.idleName = idleName
@@ -1094,7 +1085,11 @@ local function PlayPosterGirlClick(index, clickName, idleName)
     Controller:SetupPosterGirlIdleState(index, state)
   end
   
-  return spine:SetClickAction(clickName, onClickComplete)
+  if string.nilorempty(clickName) then
+    switchToIdle()
+    return true
+  end
+  return spine:SetClickAction(clickName, switchToIdle)
 end
 
 function Controller:PosterGirlBtnClick(index, btn)

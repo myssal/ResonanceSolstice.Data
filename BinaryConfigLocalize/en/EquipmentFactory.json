@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "67F2DE35F2636BC71404DAC2FB92731EFE249A9E3E9369F4EEBE20D8904C60B9",
+  "hash": "6C807C590405864A6E7E58007145A306FE249A9E3E9369F4EEBE20D8904C60B9",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334446338346,
+    "date": 134424274248187605,
     "etc": "factory=EquipmentFactory"
   },
   "count": 205,
@@ -4312,7 +4312,7 @@
       "tipsPath": "Item\\weapon\\Diguo\\Big\\18",
       "Getway": [
         {
-          "DisplayName": "placeholder",
+          "DisplayName": "\"Whispers in the Woods\" Event Shop",
           "FromLevel": -1,
           "UIName": "",
           "Way3": "",

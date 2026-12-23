@@ -108,6 +108,7 @@ local Luabehaviour = {
     end
   end,
   ondestroy = function()
+    DataModel:StopPriorityTween()
   end
 }
 return {

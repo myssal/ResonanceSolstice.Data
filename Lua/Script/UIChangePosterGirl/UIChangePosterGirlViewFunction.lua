@@ -116,7 +116,6 @@ local ViewFunction = {
       UIManager:GoBack()
       return
     end
-    Controller.ShowTab(false)
     Controller:ChooseRole()
   end,
   ChangePosterGirl_Group_CommonTopLeft_Btn_Return_Click = function(btn, str)

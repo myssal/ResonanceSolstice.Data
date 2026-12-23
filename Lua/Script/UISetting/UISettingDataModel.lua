@@ -106,6 +106,7 @@ function DataModel:SelectRightTop(index)
     View.Group_Image.ScrollView_Image.Viewport.Content.Group_PictureQuality.StaticGrid_Quality.grid.self:SetDataCount(table.count(DataModel.CA.resolutionList))
     View.Group_Image.ScrollView_Image.Viewport.Content.Group_PictureQuality.StaticGrid_Quality.grid.self:RefreshAllElement()
     DataModel:SetNewImageQuality(GameSetting.currentVisualQuality, 1)
+    DataModel:InitBattleDisplay()
     DataModel:SetCityFPS(GameSetting.currentVisualFPS)
     DataModel:SetTrainMapFPS(GameSetting.currentVisualTrainFPS)
     View.Group_Image.ScrollView_Image.Viewport.Content.Group_DriveHorizon.Img_Box.StaticGrid_DriveHorizon.grid.self:SetDataCount(table.count(DataModel.CA.driveHorizonList))
@@ -158,6 +159,82 @@ function DataModel:SetImageQuality(quality)
     View.Group_ImageQuality.Btn_High:SetColor("#6F6F6F")
     View.Group_ImageQuality.Btn_VeryHigh:SetColor("#FFFFFF")
   end
+end
+
+local effectQualityKey = "battleEffectQuality"
+local rolePriorityKey = "battleRolePriority"
+
+local function effectLevel(value)
+  if value and 0 <= value and value <= 4 then
+    return value
+  end
+  return 2
+end
+
+local function showEffectLevel(group, level)
+  local grid = group.StaticGrid_Quality.grid
+  for i = 1, 5 do
+    grid[i].Img_Selection:SetActive(i == level + 1)
+  end
+end
+
+function DataModel:SetEffectQuality(level)
+  local group = View.Group_Image.ScrollView_Image.Viewport.Content.Group_EffectQuality
+  if not (group and group.self and level) or level < 0 or 4 < level or level % 1 ~= 0 then
+    return
+  end
+  showEffectLevel(group, level)
+  if PlayerPrefs.GetInt(effectQualityKey, -1) ~= level then
+    PlayerPrefs.SetInt(effectQualityKey, level)
+    PlayerPrefs.Save()
+  end
+end
+
+function DataModel:StopPriorityTween()
+  if self.priorityTween then
+    DOTweenTools.KillTween(self.priorityTween)
+    self.priorityTween = nil
+  end
+end
+
+function DataModel:SetRolePriority(enabled, animate)
+  local group = View.Group_Image.ScrollView_Image.Viewport.Content.Group_RolePriority
+  if not group or not group.self then
+    return
+  end
+  self:StopPriorityTween()
+  self.rolePriority = enabled
+  local value = enabled and 1 or 0
+  if PlayerPrefs.GetInt(rolePriorityKey, 0) ~= value then
+    PlayerPrefs.SetInt(rolePriorityKey, value)
+    PlayerPrefs.Save()
+  end
+  local switch = group.Img_Switch
+  switch:SetSprite(enabled and "UI/Setting/resource/slide_on" or "UI/Setting/resource/slide_off")
+  local x = enabled and 43 or -43
+  if animate then
+    self.priorityTween = DOTweenTools.DOLocalMoveXCallback(switch.Img_On.transform, x, 0.25, nil, function()
+      self.priorityTween = nil
+    end)
+  else
+    switch.Img_On:SetLocalPositionX(x)
+  end
+end
+
+function DataModel:InitBattleDisplay()
+  local content = View.Group_Image.ScrollView_Image.Viewport.Content
+  local group = content.Group_EffectQuality
+  if group and group.self then
+    local grid = group.StaticGrid_Quality.grid.self
+    grid:SetDataCount(5)
+    grid:RefreshAllElement()
+    local level = PlayerPrefs.GetInt(effectQualityKey, -1)
+    if level < 0 or 4 < level then
+      level = effectLevel(GameSetting.currentVisualQuality)
+    end
+    self:SetEffectQuality(level)
+  end
+  self:SetRolePriority(PlayerPrefs.GetInt(rolePriorityKey, 0) == 1, false)
 end
 
 function DataModel:SetNewImageQuality(index, isFirst)
@@ -477,6 +554,8 @@ function DataModel:ResetImgValue()
   local function callback()
     DataModel:SetNewImageQuality(GameSetting.defaultQuality + 1)
     
+    DataModel:SetEffectQuality(effectLevel(GameSetting.defaultQuality))
+    DataModel:SetRolePriority(false, false)
     DataModel:SetCityFPS(1)
     DataModel:SetTrainMapFPS(1)
     DataModel:SetNewFar(GameSetting.defaultDriveHorizon + 1)

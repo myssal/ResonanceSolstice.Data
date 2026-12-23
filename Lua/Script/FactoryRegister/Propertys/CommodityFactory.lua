@@ -50,6 +50,12 @@ RegProperty("CommodityFactory", {
     arg1 = "100|100"
   },
   {
+    name = "isLock",
+    type = "Bool",
+    des = "\230\152\175\229\144\166\233\148\129\229\174\154",
+    arg0 = "False"
+  },
+  {
     name = "isTime",
     type = "Bool",
     des = "\230\152\175\229\144\166\233\153\144\230\151\182",

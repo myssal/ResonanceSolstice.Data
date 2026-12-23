@@ -383,6 +383,9 @@ register(CS.Battle.TeamData, "AddCost", function(self, costSN, canMore, isSkill)
   end
   local BroadcastLong = xlua.get_generic_method(CS.EventManager, "Broadcast")(CS.System.Int64)
   BroadcastLong(self._eventManager, CS.Enum_Event.AdjustBattleCost, self._cost_SN)
+  if self:GetTeamNO() ~= 1 then
+    return
+  end
   local event = adding and CS.Enum_Event.AddBattleCost or CS.Enum_Event.ReduceBattleCost
   BroadcastLong(self._eventManager, event, total - remainder)
 end)

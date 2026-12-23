@@ -68,8 +68,7 @@ function DataModel.RefreshOnShow()
   local cleanFunOpen = DataModel.IsCleanFunOpen()
   View.Btn_Clean:SetActive(cleanFunOpen)
   View.Img_CantClear:SetActive(not cleanFunOpen)
-  local wasteNum = playgroundData.rubbish_area.waste_block
-  local canClean = cleanFunOpen and wasteNum > DataModel.protectNum
+  local canClean = cleanFunOpen and DataModel.HasCleanableRubbish(playgroundData, DataModel.protectNum)
   View.Group_Reward:SetActive(canClean)
   local giveLike = false
   local giveLikeList = PlayerData:GetUserInfo().fg_give_like_list or {}
@@ -81,15 +80,19 @@ function DataModel.RefreshOnShow()
   end
   View.Btn_Good:SetActive(not giveLike)
   View.Img_Gooded:SetActive(giveLike)
+  DataModel.RefreshVisitButtons()
+  DataModel.ReloadPlayground()
+end
+
+function DataModel.RefreshVisitButtons()
   local friendListDataModel = require("UIFriendList/UIFriendListDataModel")
-  local friendIndex = friendListDataModel.GetFriendIndex(DataModel.friendServerData.uid) or 1
-  local lastFriend = 1 < friendIndex
+  local friendIndex = friendListDataModel.GetFriendIndex(DataModel.friendServerData.uid)
+  local lastFriend = friendIndex ~= nil and 1 < friendIndex
   View.Btn_Last:SetActive(lastFriend)
   View.Img_CantLast:SetActive(not lastFriend)
-  local nextFriend = friendIndex < #friendListDataModel.friends
+  local nextFriend = friendIndex ~= nil and friendIndex < #friendListDataModel.friends
   View.Btn_Next:SetActive(nextFriend)
   View.Img_CantNext:SetActive(not nextFriend)
-  DataModel.ReloadPlayground()
 end
 
 function DataModel.IsCleanFunOpen()
@@ -112,12 +115,13 @@ function DataModel.GetHelpNumInfo()
   return playgroundCA.helpNum - curHelpNum, playgroundCA.helpNum
 end
 
-function DataModel.GetCleanNumInfo()
+function DataModel.GetCleanNumInfo(uid)
   local playgroundCA = PlayerData:GetFactoryData(DataModel.playgroundId, "PlaygroundFactory")
   local remainNum = playgroundCA.stealNum
   local data = PlayerData:GetUserInfo().fg_steal_info
   if data then
-    local stealInfo = data[tostring(DataModel.friendServerData.uid)]
+    uid = uid or DataModel.friendServerData.uid
+    local stealInfo = data[tostring(uid)]
     if stealInfo then
       remainNum = remainNum - stealInfo.count
     end
@@ -141,6 +145,24 @@ function DataModel.GetCleanCD(uid)
   return 0
 end
 
+function DataModel.HasCleanableRubbish(playgroundData, protectNum)
+  local rubbish = playgroundData.rubbish_area
+  return rubbish ~= nil and not rubbish.cleanProtected and protectNum < (rubbish.waste_block or 0)
+end
+
+function DataModel.UpdateVisitCleanData(uid, rubbishArea, guarantee)
+  local friend = DataModel.friendServerData
+  if friend.uid ~= uid then
+    return false
+  end
+  local playgroundData = friend.playground[tostring(DataModel.playgroundId)]
+  playgroundData.rubbish_area = rubbishArea
+  friend.guarantee = guarantee
+  DataModel.protectNum = guarantee
+  View.Group_Reward:SetActive(DataModel.IsCleanFunOpen() and DataModel.HasCleanableRubbish(playgroundData, guarantee))
+  return true
+end
+
 function DataModel.CheckCleanTips(playgroundData, protectNum)
   local remainNum = DataModel.GetCleanNumInfo()
   if remainNum == 0 then
@@ -150,9 +172,7 @@ function DataModel.CheckCleanTips(playgroundData, protectNum)
   if 0 < cd then
     return 80610169
   end
-  local rubbishInfo = playgroundData.rubbish_area
-  local rubbishNum = rubbishInfo and rubbishInfo.waste_block or 0
-  if protectNum >= rubbishNum then
+  if not DataModel.HasCleanableRubbish(playgroundData, protectNum) then
     return 80610170
   end
   local addCapacity = PlayerData:GetHomeSkillIncrease(EnumDefine.HomeSkillEnum.RiseTrashStagingLimited)
@@ -166,35 +186,38 @@ function DataModel.CheckCleanTips(playgroundData, protectNum)
 end
 
 function DataModel.CleanClick()
-  local playgroundData = DataModel.friendServerData.playground[tostring(DataModel.playgroundId)]
-  local cleanTips = DataModel.CheckCleanTips(playgroundData, DataModel.protectNum)
+  local uid = DataModel.friendServerData.uid
+  local playgroundId = tostring(DataModel.playgroundId)
+  local playgroundData = DataModel.friendServerData.playground[playgroundId]
+  local protectNum = DataModel.protectNum
+  local cleanTips = DataModel.CheckCleanTips(playgroundData, protectNum)
   if cleanTips ~= 0 then
     CommonTips.OpenTips(cleanTips)
     return
   end
   Net:SendProto("playground.fg_steal", function(json)
-    if json.other_info then
-      DataModel.otherInfo = json.other_info
+    local newPlayground = json.other_playground and json.other_playground[playgroundId]
+    local rubbishArea = newPlayground and newPlayground.rubbish_area or playgroundData.rubbish_area
+    local guarantee = json.other_guarantee or protectNum
+    if json.status == 0 then
+      rubbishArea = Clone(rubbishArea)
+      rubbishArea.cleanProtected = true
     end
-    if json.own_other_info then
-      DataModel.ownOtherInfo = json.own_other_info
-    end
-    if json.other_playground then
-      local newPlayGroundData = json.other_playground[tostring(DataModel.playgroundId)]
-      if newPlayGroundData then
-        playgroundData.levels = newPlayGroundData.levels
-        playgroundData.rubbish_area = newPlayGroundData.rubbish_area
+    local FriendListDataModel = require("UIFriendList/UIFriendListDataModel")
+    FriendListDataModel.UpdateFriendCleanData(uid, rubbishArea, guarantee)
+    local isCurrent = DataModel.UpdateVisitCleanData(uid, rubbishArea, guarantee)
+    if isCurrent then
+      if newPlayground then
+        DataModel.friendServerData.playground[playgroundId].levels = newPlayground.levels
       end
-    end
-    if json.pet_reduce_rate then
-      DataModel.petReduceRate = json.pet_reduce_rate
-    end
-    if json.other_guarantee then
-      DataModel.protectNum = json.other_guarantee
+      DataModel.otherInfo = json.other_info or DataModel.otherInfo
+      DataModel.ownOtherInfo = json.own_other_info or DataModel.ownOtherInfo
+      DataModel.petReduceRate = json.pet_reduce_rate or DataModel.petReduceRate
     end
     if json.status == 0 then
-      CommonTips.OpenTips(80610170)
-      View.Group_Reward:SetActive(false)
+      if isCurrent then
+        CommonTips.OpenTips(80610170)
+      end
       return
     end
     UIManager:Open("UI/Playground/FriendIslandUpdate/FightAward/StealResult", Json.encode({
@@ -206,9 +229,9 @@ function DataModel.CleanClick()
     if storeMax < rubbishData.waste_block then
       rubbishData.waste_block = storeMax
     end
-    local wasteNum = playgroundData.rubbish_area.waste_block
-    local canClean = wasteNum > DataModel.protectNum
-    View.Group_Reward:SetActive(canClean)
+    if not isCurrent then
+      return
+    end
     local remainCleanNum, maxCleanNum = DataModel.GetCleanNumInfo()
     View.Group_Info.Group_Clear.Txt_Num:SetText(remainCleanNum .. "/" .. maxCleanNum)
     View.Group_Info.Group_ClearCD:SetActive(true)
@@ -217,7 +240,7 @@ function DataModel.CleanClick()
     View.Group_Info.Group_ClearRate.Txt_Num:SetText(ClearFollowZero(rate * 100) .. "%")
     local cleanRate = DataModel.GetCleanRate()
     View.Group_RateTips.Img_Tips.Txt_Tips:SetText(string.format(GetText(80610072), ClearFollowZero(cleanRate * 100), ClearFollowZero(DataModel.petReduceRate * 100)))
-  end, DataModel.friendServerData.uid, DataModel.playgroundId)
+  end, uid, DataModel.playgroundId)
 end
 
 function DataModel.GiveLikeClick()

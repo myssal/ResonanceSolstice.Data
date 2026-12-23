@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "03E7B916AFF383CF61762B7C5B938BAEFDFC87B68C53A16BEC981509C33B4570",
+  "hash": "FC608977C24B46E02C528A042B58ECCD090F9C611E4A2ADD03AF71174CF5B9CB",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471786002218,
+    "date": 134424274312134384,
     "etc": "factory=TextFactory"
   },
-  "count": 13236,
+  "count": 13237,
   "records": [
     {
       "id": 80600001,
@@ -104520,7 +104520,7 @@
       "idCN": "帮助/活动帮助/教皇联动/活动说明",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Bofay, our Prophet— O horned shadow come from beyond the sky,\\nthey shall remake our implements, making the old new, and lead the multitude to build roads, to open channels, to set order anew.\\nWhat, who's bursting out of the ground?!\\n\\nContent Overview\\n1. Complete event storyline \"Exodus de la Terre\"\\nAccompanied by earth-shattering sounds, a mysterious outlander breaks the peace of a \"dwarf\" village. Hot springs, new friends, colorful magic; mysterious tribe, unexplored places, shadows lurking underground, and the so-called \"Bofay\"… Step by step, approach the truth and compose the \"Exodus de la Terre\"!\\n\\n2. New battle stages available\\nThe event offers 8 character trial stages, where Conductors can experience the charm and strength of the outlander \"Slokai\" in advance. Additionally, 8 recurring stages will be available for Conductors to repeatedly challenge and gain rich rewards.\\n\\n3. Overcome stages to gain rewards\\nConductors participating in the event can gain \"Grottling Coins\" by clearing battle stages. Conductors can exchange them at the Grottling Shop for limited Recruit Protocols, UR equipment, limited avatars, Laplace Protocol, Silver Branches, Purchase Appl., Self-Observe Film, and other various rewards.\\n\\n4. Complete event tasks to gain abundant rewards\\nThe event features event quests. Completing them to claim Grottling Coins, Self-Observe Film, Cactus Lollipop, and card packs as rewards.\\n※ The limited card packs can only be obtained during the \"Exodus de la Terre\" event. The card pack contains 7 newly designed cards, which can be collected after completing all stage rewards and achievements. The cards will have new uses in future versions, please look forward to it."
+      "text": "Bofay, our Prophet— O horned shadow come from beyond the sky,\\nthey shall remake our implements, making the old new, and lead the multitude to build roads, to open channels, to set order anew.\\nWhat, who's bursting out of the ground?!\\n\\nContent Overview\\n1. Complete event storyline \"Exodus de la Terre\"\\nAccompanied by earth-shattering sounds, a mysterious outsider breaks the peace of a \"dwarf\" village. Hot springs, new friends, colorful magic; mysterious tribe, unexplored places, shadows lurking underground, and the so-called \"Bofay\"… Step by step, approach the truth and compose the \"Exodus de la Terre\"!\\n\\n2. New battle stages available\\nThe event offers 8 character trial stages, where Conductors can experience the charm and strength of the outsider \"Slokai\" in advance. Additionally, 8 recurring stages will be available for Conductors to repeatedly challenge and gain rich rewards.\\n\\n3. Overcome stages to gain rewards\\nConductors participating in the event can gain \"Grottling Coins\" by clearing battle stages. Conductors can exchange them at the Grottling Shop for limited Recruit Protocols, UR equipment, limited avatars, Laplace Protocol, Silver Branches, Purchase Appl., Self-Observe Film, and other various rewards.\\n\\n4. Complete event tasks to gain abundant rewards\\nThe event features event quests. Completing them to claim Grottling Coins, Self-Observe Film, Cactus Lollipop, and card packs as rewards.\\n※ The limited card packs can only be obtained during the \"Exodus de la Terre\" event. The card pack contains 7 newly designed cards, which can be collected after completing all stage rewards and achievements. The cards will have new uses in future versions, please look forward to it."
     },
     {
       "id": 80611432,
@@ -106434,7 +106434,7 @@
       "idCN": "活动总览/页签名/林间呓语",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "placeholder"
+      "text": "Whispers in the Woods"
     },
     {
       "id": 80611653,
@@ -106539,21 +106539,21 @@
       "idCN": "活动/林间呓语/关卡/驱瘴",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "驱 瘴"
+      "text": "Purge Miasma"
     },
     {
       "id": 80611668,
       "idCN": "活动/林间呓语/关卡/驱瘴进度",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "驱瘴进度"
+      "text": "Purge Progress"
     },
     {
       "id": 80611669,
       "idCN": "活动/林间呓语/关卡/驱散迷雾",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "驱散迷雾"
+      "text": "Dispel Progress"
     },
     {
       "id": 80611670,
@@ -106588,14 +106588,14 @@
       "idCN": "帮助/活动帮助/林间呓语/帮助标题",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "placeholder"
+      "text": "Whispers in the Woods"
     },
     {
       "id": 80611675,
       "idCN": "帮助/活动帮助/林间呓语/活动说明",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "过往已被焚烧殆尽，所以迷雾蔽日遮天。\\n\r别让恐惧封闭耳朵，去听吧，祂的呓语，祂的……哀鸣……\r\\n\r\\n\r内容概况\r\\n\r一、完成活动剧情，聆听“林间呓语”\r\\n\r一封送给乘员的“家书”，来自向外界封闭已久的维蒂林场。怀抱着疑问和恐惧向雾中深入，寻觅微渺却温暖的一星光亮……群树在向你倾诉，也将诱惑你永留此地。\\n\r勿要投身火中。\r\\n\r\\n\r二、全新战斗关卡开放 享受全新挑战\r\\n\r活动期间，“林间呓语”中将开放8个“散雾”联动限定角色试用关卡，列车长们可以提前体验异乡来客“赫卡蒂”，见证她的魅力与实力。另外，还将开放8个“驱瘴”周回关卡，列车长们可重复挑战，获取丰厚奖励。\r\\n\r\\n\r三、攻克关卡，获取奖励\r\\n\r参与“林间呓语”活动的列车长可以通过攻略战斗关卡获得“树泪”，并凭借“树泪”在\"维蒂杂货铺\"中换取联动限定抽卡券、联动限定UR、联动限定头像、拉普拉斯协议、银枝、进货采买书、自观测胶卷等多种奖励。\r\\n\r\\n\r四、完成活动成就，获取丰富奖励\r\\n\r本次“林间呓语”活动中设置了活动任务系统“实习生手册”。只要在活动期间达成任务条件，即可领取树泪、自观测胶卷、仙人掌能量棒棒糖、纪念卡包·林间呓语等奖励。\r\r\r\r※“纪念卡包·林间呓语”目前仅能在“林间呓语”活动中获取。卡包内含7张全新设计的卡牌，完成全部阶段奖励以及成就后即可集齐。卡牌在未来版本中会有全新用途，请列车长多多期待。"
+      "text": "\\n\\nThe past has been reduced to ashes, and so the mist shrouds the sky.\\nDo not let fear seal your ears. Listen... to her whispers, to her... lament...\\n\\nEvent Overview\\nI. Complete the Event Story, Listen to “the Whispers in the Woods”\\nA letter addressed to the Crew, sent from Viti Plantation, a place long isolated from the outside. Explore deep into the mist, carrying questions and fear, in search of a faint yet comforting glimmer of light... The trees have stories to tell, but they may also tempt you to lurk there forever.\\nDo not cast yourself into the flames.\\n\\nII. New Combat Stages Unlocked! Take on New Challenges!\\nDuring the event, [Whispers in the Woods] will unlock 8 limited-time trial stages for the collaboration character Hecate to “Dispel Mist”. Conductors can get an early trial of this visitor from afar and witness her charm and power. Additionally, 8 repeatable stages of \"Purge Miasma\" will be available, where Conductors can challenge them repeatedly to earn generous rewards.\\n\\nIII. Clear Stages, Claim Rewards\\nDuring [Whispers in the Woods] event, Conductors can earn Tree's Tears by clearing combat stages. Tree's Tears can be exchanged at Viti Grocery for a variety of rewards, including limited-time Recruit Protocol, limited-time collaboration UR, an exclusive avatar, Laplace Protocol, Silver Branch, Purchase Appl., Self-Observe Films, and more.\\n\\nIV. Complete Event Achievements, Earn Abundant Rewards\\nThe event [Whispers in the Woods] features a special event mission system called the “Intern Manual”. Complete the specified quests during the event to claim rewards such as Tree's Tears, Self-Observe Films, Cactus Lollipops, and Commemorative Pack·Whispers in the Woods."
     },
     {
       "id": 80611676,
@@ -106609,7 +106609,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/放弃/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "不要了？",
+      "text": "Changed your mind?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106627,7 +106627,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开关卡/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "在林子里要随时注意安全。",
+      "text": "Be careful in the woods. Always stay alert.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106645,7 +106645,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开建筑/文本5",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "来了啊。等完成工作以后有东西要给你带走，别忘了拿。",
+      "text": "You're here. I have something for you, please carry them with you. Don't forget to pick them up.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106663,7 +106663,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开兑换/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "要什么就和我说，这儿没什么值钱的东西，但有的东西别处也拿不到。",
+      "text": "Just let me know what you need. There aren't many valuable things here, but they can hardly be found elsewhere.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106681,7 +106681,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开建筑/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "之前不是已经作过自我介绍了吗？我是贝尔法斯特。虽然拗口，但你记得住吧？",
+      "text": "Didn't I introduce myself before? I'm Belfast. It's a bit tongue-twisting, but you can remember it, right?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106699,7 +106699,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开建筑/文本3",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "就算不记得我也没关系。对于森林来说，我这个人无关紧要。",
+      "text": "Even if you can't, that's fine. I'm nothing to the woods.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106735,7 +106735,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开建筑/文本4",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "虽然你们都说不需要回报，但我不喜欢欠人情。我会想办法给你们帮忙的。",
+      "text": "I know you all say there's no need for anything in return, but I don't like owing people favors. I'll find a way to help you out.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106753,7 +106753,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开兑换/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "我去取来。",
+      "text": "I'll go get it.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106771,7 +106771,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开关卡/文本3",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "这个季节的林场很美。",
+      "text": "The plantation is beautiful this time of year.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106789,7 +106789,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开交货/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "年轻人的品味变成这样了吗……",
+      "text": "Young people's tastes these days really changed that much...?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106807,7 +106807,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开关卡/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "需要向导吗？",
+      "text": "Need a guide?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106825,7 +106825,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开交货/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "系统是其他人帮忙弄的，我看不太懂。",
+      "text": "Someone else set up the system. I don't really understand how it works.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106843,7 +106843,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开关卡/文本4",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "我看你们也不需要猎枪防身。",
+      "text": "I don't think you need hunting rifles for self-defense.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106861,7 +106861,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/成功交付/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "我去搬。",
+      "text": "I'll carry it.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106879,7 +106879,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开交货/文本4",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "你运来的东西还真多。",
+      "text": "You sure brought a lot of stuff.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106897,7 +106897,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/成功交付/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "细胳膊细腿的，力气估计不如我大……别想着帮忙了，在这休息吧。",
+      "text": "You all look frail and weak. I bet you're not even as strong as I am... Don't even think about helping. Just rest here.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106915,7 +106915,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/成功交付/文本3",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "嗯……呃……好了。然后呢，你是不是就下班了？",
+      "text": "Hmm... Done. So, are you off work now?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106933,7 +106933,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开关卡/文本5",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "等你们清理完林子里的东西以后，我会去巡逻。",
+      "text": "I'll go on patrol once you've cleared everything out of the woods.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106951,7 +106951,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/取消标记/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "反正是你说了算。",
+      "text": "Whatever, it's up to you.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106969,7 +106969,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/成功交付/文本4",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "这也算是善后工作的一部分。",
+      "text": "This is part of the cleanup, too.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -106987,7 +106987,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/交谈/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "萝赛说她暂时先不回去。林场确实还需要人手，她也帮上不少忙……但让已经在外面成了家的人不得不留在这里……真不像样啊，我们这里的人。",
+      "text": "Rosie says she won't be going back just yet. The plantation does need more hands, and she's been a great help... But making someone who's occupied with her own family stay here... is really bad, isn't it?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107005,7 +107005,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开交货/文本3",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "稀奇古怪的东西要是出现了你就删掉。夏尔说那是什么……植物广告？直入广告……？",
+      "text": "If anything weird pops up, just delete it. Shire said it was something like... plug-in ads? Direct-insertion ads...?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107023,7 +107023,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/交谈/文本4",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "跟你走的那两个孩子怎么样？……假如在城里过得不好，这里还是欢迎她们回来，好歹会给她们留口饭吃、留个地方住。不懂非要去城里干什么……但要过得好的话，也就罢了。",
+      "text": "How are your two kids doing? ...If things aren't working out for them in the city, they're always welcome back here. We'll prepare a meal on the table and offer them a place to stay. I never understand why they had to go to the city ... But if they're doing well, then I suppose that's fine.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107041,7 +107041,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/交谈/文本3",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "这段时间村子里没再死人了，我也不需要总去“处理”……真像做梦。",
+      "text": "No one's died in the village lately, so there's no need to go out and take card of things all the time... It feels like a dream.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107077,7 +107077,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/交谈/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "归雾节……哼，估计还会再有。但他们还敢像以前那样乱来的话，我第一个不准。",
+      "text": "The Samhain Festival... Hmph. I suppose it will be held again. But if they dare to bring any trouble, I'll be the first to stop it.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107113,7 +107113,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/打开建筑/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "你来了。",
+      "text": "You're here.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107131,7 +107131,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/取消标记/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "哦。……等等，哪个？我没看清。",
+      "text": "Oh...Wait, which one? I didn't see it clearly.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107149,7 +107149,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/标记/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "去得挺远啊。",
+      "text": "You went pretty far.",
       "soundList": [],
       "preAnimName": "serious",
       "animName": "serious_idle",
@@ -107167,7 +107167,7 @@
       "idCN": "00NPC对话/作战中心/贝尔法斯特/交谈/文本5",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "呼……我刚从林子里巡逻回来。真冷，但这才是现在该有的……这才是我想看到的林子……",
+      "text": "*Pant*... I just got back from patrolling the woods. It's freezing, but this is how it's supposed to be now... This is the forest I want to see...",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107185,7 +107185,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/放弃/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "当然，当然，这就为您看看有没有更好的。",
+      "text": "Sure! Let me see if I can find something better for you.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107203,7 +107203,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/打开关卡/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "这些任务都很危险，为了各位的安全还请千万不要贸然……能不能请您带来的那位鹅别啄、啊！！！",
+      "text": "These missions are all extremely dangerous. For everyone's safety, please don't be impulsive... Could you please stop that goose pecking me, I—Ouch!!!",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107221,7 +107221,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/打开兑换/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "有什么看中的东西尽管和我说啊，什么都行，千万别客气！",
+      "text": "Just let me know if there's anything you like! Anything! Please, don't be shy!",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107239,7 +107239,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/打开交货/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "业务视察团居然还能兼运输物资，哎呀……您的规划水平真是高超！",
+      "text": "The inspection team can also server as a supply transport unit? Oh my... Your knack for planning is truly remarkable!",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107257,7 +107257,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/成功交付/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "这批物资帮上大忙了。",
+      "text": "These supplies will be of big help.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107275,7 +107275,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/交谈/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "虽然外界对林场总有些奇怪的传闻，但我作为土生土长的本地人可以保证，这儿可是个人杰地灵的好地方，最适合休养生息了。您带领的团队如果有休假安排，不妨考虑常来？",
+      "text": "Though there are always strange rumors about the plantation out there, as a born-and-raised local, I can assure you this is a wonderful place blessed with natural beauty. It's a perfect place to take a good rest! If your team has any vacation plans, why not consider making this a regular getaway?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107293,7 +107293,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/标记/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "您眼光真不错。",
+      "text": "You certainly have a good taste.",
       "soundList": [],
       "preAnimName": "serious",
       "animName": "serious_idle",
@@ -107311,7 +107311,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/打开建筑/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "您好、您好，平时可没什么大商会的业务团队会来林场，您几位愿意来真是让这儿蓬荜生辉！",
+      "text": "Glad to see you! We don't often have business teams visiting the plantation. It's truly an honor to greet you here!",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107329,7 +107329,7 @@
       "idCN": "00NPC对话/作战中心/镇长助理/取消标记/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "哎呀，要我说这单子确实不做也罢……",
+      "text": "Well, if you ask me, it's not a big deal to cancel this order...",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107383,7 +107383,7 @@
       "idCN": "00NPC对话/兑换站/萝赛/交谈/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "夏尔那孩子如果她太闹腾了，还请你多多包涵……不过你们相处的时间已经那么久了，我一点儿也不担心你们之间会有问题。",
+      "text": "If Shire gets a little too rowdy, please let go of her... But you two have spent so much time together already, I'm not worried about any problems.",
       "soundList": [],
       "preAnimName": "shy",
       "animName": "shy_idle",
@@ -107401,7 +107401,7 @@
       "idCN": "00NPC对话/兑换站/萝赛/交谈/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "夏尔的妹妹、我的小女儿……她确实还在上学，不过她读的是篝火城里的寄宿制学校，当时她自己要去的。我家那口子还说不放心她一个人出去读书，我把他狠狠地训了一顿！他真是木头！",
+      "text": "Shire's little sister, my youngest daughter... She's still in school, yes, but she goes to a boarding school in Bonfire City. It was her own decision. My husband said he was worried about letting her study so far from home all by herself, so I nagged him about being such a blockhead!",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107419,7 +107419,7 @@
       "idCN": "00NPC对话/兑换站/萝赛/兑换成功/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "眼光不错！哈哈，不过我也不知道这东西在外面的价格多少……但列车长选的东西，肯定没错，这我有信心。",
+      "text": "You have a keen eye! Haha, though I have no idea how much this would go for elsewhere... But if the Conductor picked it, it must be a good choice. I'm sure of that!",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107437,7 +107437,7 @@
       "idCN": "00NPC对话/兑换站/萝赛/交谈/文本3",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "贝尔法斯特先生很固执？哈哈，人年纪大了就容易这样，我们花了好久才劝他接受了现在的状况……不过他找来的蘑菇、松果之类都很好吃的！他要是给你硬塞的话，你一定别推辞呀。",
+      "text": "Mr. Belfast is pretty stubborn? Haha, people tend to get that way as they get older. It took us ages to convince him to accept the present situation... But the mushrooms, pinecones, and other things he brings back are all delicious! If he tries to feed you, don't refuse, okay?",
       "soundList": [],
       "preAnimName": "heilian",
       "animName": "heilian_idle",
@@ -107455,7 +107455,7 @@
       "idCN": "00NPC对话/兑换站/萝赛/交谈/文本4",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "小时候我也在林场生活，最喜欢的事是爬到果树上帮忙摘果子，当时哪知道后来林子会变成这样……哎呀，真是过了好久呢，我也是个阿姨了。……啊，不说这些！我新熬了果酱，大家吃不吃？",
+      "text": "I grew up here at the plantation, too. My favorite thing as a child was climbing up trees to help pick fruits. Who could've imagined the woods would end up like this...? Goodness, it's been so long. I'm old now...Ah, enough nostalgia! I've just made a fresh batch of jam. Would anyone like some?",
       "soundList": [],
       "preAnimName": "shy",
       "animName": "shy_idle",
@@ -107473,7 +107473,7 @@
       "idCN": "00NPC对话/兑换站/萝赛/交谈/文本5",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "光是能时不时和你们这么见上一面，我就很开心了。这儿也是我的家呀，我一点都不觉得无聊！",
+      "text": "Just getting to see you all from time to time makes me happy. This place is also my home. I never get bored here!",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107491,7 +107491,7 @@
       "idCN": "00NPC对话/兑换站/萝赛/打开建筑/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "哎呀，你们来了！在外面还好吧……？要不要先坐下休息一下？",
+      "text": "Oh, there you are! How have things been out there...? Why don't you sit down and rest first?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107509,7 +107509,7 @@
       "idCN": "00NPC对话/兑换站/萝赛/进入兑换/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "等我找一下记着货物的单子……在这儿呢，我还以为被松鼠还有乌鸦偷走了！好了，列车长要些什么呀？",
+      "text": "Let me find the list of goods... Ah, here it is! I thought it was stolen by squirrels or crows! All right, what would you like, Conductor?",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107527,7 +107527,7 @@
       "idCN": "活动总览/页签名/再探雾镜签到",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "placeholder"
+      "text": "Revisit the Mist Sequence Sign-in"
     },
     {
       "id": 80611770,
@@ -107576,49 +107576,49 @@
       "idCN": "活动/林间呓语/任务限制",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "完成主线<size=26><color=#fff92c>“%s”</color></size>解锁"
+      "text": "Complete <size=26><color=#fff92c>“%s”</color></size> to unlock"
     },
     {
       "id": 80611774,
       "idCN": "活动/林间呓语/主页/散雾",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "散雾"
+      "text": "Dispel Mist"
     },
     {
       "id": 80611775,
       "idCN": "活动/林间呓语/主页/驱瘴",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "驱瘴"
+      "text": "Purge Miasma"
     },
     {
       "id": 80611776,
       "idCN": "活动/林间呓语/主页/前往剧情",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "聆听呓语"
+      "text": "Listen to the Whispers"
     },
     {
       "id": 80611777,
       "idCN": "活动/林间呓语/主页/剧情已完成",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "剧情已完成"
+      "text": "Complete"
     },
     {
       "id": 80611778,
       "idCN": "活动/林间呓语/主页/维蒂杂货铺",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "维蒂杂货铺"
+      "text": "Viti Grocery"
     },
     {
       "id": 80611779,
       "idCN": "活动/林间呓语/主页/实习生手册",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "实习生手册"
+      "text": "Intern Manual"
     },
     {
       "id": 80611781,
@@ -107639,35 +107639,35 @@
       "idCN": "签到挑战/等待驱散",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "等待驱散"
+      "text": "Wait"
     },
     {
       "id": 80611784,
       "idCN": "签到挑战/开始驱散",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "开始驱散"
+      "text": "Start"
     },
     {
       "id": 80611785,
       "idCN": "签到挑战/重新驱散",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "重新驱散"
+      "text": "Re-start"
     },
     {
       "id": 80611786,
       "idCN": "签到挑战/驱散完成",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "驱散完成"
+      "text": "Complete"
     },
     {
       "id": 80611787,
       "idCN": "发动机/陨石数量/MVP角色",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "召唤【灵击陨石】%d枚"
+      "text": "Summon [Spirit Meteor] x%d"
     },
     {
       "id": 80611788,
@@ -107681,21 +107681,21 @@
       "idCN": "发动机/陨石数量/挑战记录",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "当前最高单场召唤【灵击陨石】数量：%d"
+      "text": "Highest Record: %d"
     },
     {
       "id": 80611791,
       "idCN": "发动机/陨石数量/本次记录",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "本场召唤【灵击陨石】数量：%d"
+      "text": "Summoned [Spirit Meteor]: %d"
     },
     {
       "id": 80611789,
       "idCN": "发动机/陨石数量/名称-战斗内",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "召唤【灵击陨石】数量记录"
+      "text": "[Spirit Meteor] Summon Record"
     },
     {
       "id": 80611792,
@@ -107709,14 +107709,14 @@
       "idCN": "发动机/陨石数量/升级信息",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "- 在%s挑战中召唤【灵击陨石】：%d枚"
+      "text": "Challenge and summon [Spirit Meteor] x%d in %s"
     },
     {
       "id": 80611794,
       "idCN": "发动机/陨石数量/本次记录-战斗内",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "本场召唤【灵击陨石】数量："
+      "text": "Summoned [Spirit Meteor]:"
     },
     {
       "id": 80611795,
@@ -107730,14 +107730,14 @@
       "idCN": "签到挑战/驱散迷雾",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "驱散迷雾"
+      "text": "Dispel Progress"
     },
     {
       "id": 80611797,
       "idCN": "签到挑战/驱瘴进度",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "驱瘴进度"
+      "text": "Purge Progress"
     },
     {
       "id": 80611798,
@@ -107765,14 +107765,14 @@
       "idCN": "活动总览/页签名/雾影献礼",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "placeholder"
+      "text": "Gift from the Mist"
     },
     {
       "id": 80611714,
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/交谈/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "在这里我们不需要扮演圣女和访客的角色，如果你有什么问题，我可以解答。",
+      "text": "Here, we don't need to play the roles of maiden and disciple. If you have any questions, I can answer them.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107790,7 +107790,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/交谈/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "“异乡来客”……梅迪奇会长告诉我，你们如此称呼从其他世界而来之人。是个很优美的名字。",
+      "text": "\"outsider\"... President Medici told me that this is what you call those who come from the outside world. It's a very beautiful name.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107808,7 +107808,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/交谈/文本3",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "费雅，不是那孩子的真名……在我们的世界，这个词用来代指神圣且有羽翼的族群。至于这到底意味着什么，你未来有一日会明白。",
+      "text": "Featha is not that child's real name... In our world, this word refers to a sacred winged folk. As for what exactly that means, one day you will understand.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107826,7 +107826,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/货币不足/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "你似乎并未作好准备。说得简单些……带来的等值物不够。",
+      "text": "You don't seem to get prepared. Simply put... what you've brought isn't of equal value.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107844,7 +107844,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/交谈/文本5",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "这里并非长期开设的正规贸易设施，因此我不打算用阿格妮斯那样过度热情的态度接人待物。你说我其实无法做到？……嗯……",
+      "text": "This isn't a permanent, formal trading facility, so I don't intend to greet people with the same excessive enthusiasm as Agnes. You mean I can't do that? ...Hmm...",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107862,7 +107862,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/浏览商品/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "请随意选择。",
+      "text": "Please choose freely.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107880,7 +107880,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/购入/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "但愿这是为平息雾灾而作的努力。",
+      "text": "Hopefully this is an effort to avert the mist crisis.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107898,7 +107898,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/浏览商品/文本2",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "我信赖你的判断。",
+      "text": "I trust your judgment.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107916,7 +107916,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/售罄/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "已经……没有了呢。",
+      "text": "It's already... gone.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107934,7 +107934,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/交谈/文本4",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "看来这里没有松果剂可以使用，不过我听闻有一些类似的物品……我记得叫仙人掌棒棒糖，对吧？……也是一种不失活泼青春的选择。",
+      "text": "It seems there's no pinecone agent available here, but I've heard of some similar items... they're called cactus lollipops, right?...They're also a lively, youthful choice.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107952,7 +107952,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/进入界面/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "贵安。",
+      "text": "Greetings.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107970,7 +107970,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/购入/文本1",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "不用担忧，这些货物对我来说并不沉重。",
+      "text": "Don't worry, these goods aren't heavy for me.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -107988,7 +107988,7 @@
       "idCN": "00NPC对话/活动/雾境联动赫卡蒂/购入/文本3",
       "mod": "NPC对话",
       "isInformalData": false,
-      "text": "我没有异议。",
+      "text": "I have no objection.",
       "soundList": [],
       "preAnimName": "idle",
       "animName": "idle",
@@ -108230,7 +108230,7 @@
       "idCN": "活动总览/页签名/柔爱之佑",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "柔爱之佑"
+      "text": "Tender Blessing"
     },
     {
       "id": 80611754,
@@ -108272,42 +108272,42 @@
       "idCN": "签到挑战/祈祷之路",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "祈祷之路"
+      "text": "Path of Prayer"
     },
     {
       "id": 80611817,
       "idCN": "签到挑战/等待祈祷",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "等待祈祷"
+      "text": "Wait"
     },
     {
       "id": 80611818,
       "idCN": "签到挑战/开始祈祷",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "开始祈祷"
+      "text": "Start"
     },
     {
       "id": 80611819,
       "idCN": "签到挑战/重新祈祷",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "重新祈祷"
+      "text": "Re-start"
     },
     {
       "id": 80611820,
       "idCN": "签到挑战/祈祷完毕",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "祈祷完毕"
+      "text": "Complete"
     },
     {
       "id": 80611821,
       "idCN": "签到挑战/祈祷",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "祈祷"
+      "text": "Pray"
     },
     {
       "id": 80611823,
@@ -108377,7 +108377,7 @@
       "idCN": "委派/派遣提示",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Complete eviction quests to increase rewards."
+      "text": "Complete battle quests to increase rewards"
     },
     {
       "id": 80611832,
@@ -108728,7 +108728,7 @@
       "idCN": "活动总览/页签名/沃斯托克试用挑战",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "远望深空"
+      "text": "Gazing into the Space"
     },
     {
       "id": 80611877,
@@ -109382,7 +109382,7 @@
       "idCN": "活动/林间呓语/商店/维蒂杂货铺",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "维蒂杂货铺"
+      "text": "Viti Grocery"
     },
     {
       "id": 80611951,
@@ -115007,7 +115007,7 @@
       "idCN": "战斗/自动战斗/行为-序号",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "Cast on the designated ally in Team"
+      "text": "对配队界面指定序号友军释放"
     },
     {
       "id": 80612485,
@@ -118704,7 +118704,7 @@
       "idCN": "技能养成/一键升级",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "可一键将所有节点提升至“调弦”前的阶段"
+      "text": "Quick upgrade all nodes to the stage before \"tuning\""
     },
     {
       "id": 80612922,
@@ -119985,7 +119985,7 @@
       "idCN": "技能养成/一键升级素材缺失",
       "mod": "UI文本",
       "isInformalData": false,
-      "text": "所需素材不足"
+      "text": "Insufficient materials"
     },
     {
       "id": 80614489,
@@ -121116,6 +121116,13 @@
       "mod": "UI文本",
       "isInformalData": false,
       "text": "选择瞳色"
+    },
+    {
+      "id": 80613035,
+      "idCN": "活动总览/页签名/待启的星空",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "待启的星空"
     }
   ]
 }

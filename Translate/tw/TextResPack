@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-12-13 02:02:38
+#this file was auto generated in 2026-12-22 23:35:38
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -1507,6 +1507,15 @@ ui/activity/bs/mission/logo
 ui/activity/bs/mission/translatetwuiactivitybsmissionatlas
 ui/activity/bs/store/logo
 ui/activity/bs/store/translatetwuiactivitybsstoreatlas
+ui/activity/bsmota/activity/enter
+ui/activity/bsmota/activity/free
+ui/activity/bsmota/activity/locked
+ui/activity/bsmota/activity/logo
+ui/activity/bsmota/activity/mabel
+ui/activity/bsmota/activity/store
+ui/activity/bsmota/activity/translatetwuiactivitybsmotaactivityatlas
+ui/activity/bsmota/store/logo
+ui/activity/bsmota/store/translatetwuiactivitybsmotastoreatlas
 ui/activity/bullettrain/main/logo
 ui/activity/bullettrain/main/translatetwuiactivitybullettrainmainatlas
 ui/activity/bullettrain/mission/mission_logo

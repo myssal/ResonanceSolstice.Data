@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "AE282FC6377D2A80D3C71EC5C319D03C96E4C9137C4DD27ABF7BEB14FD25D4EB",
+  "hash": "62DDE67DF22999F804E37404EB24034D96E4C9137C4DD27ABF7BEB14FD25D4EB",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334637663892,
+    "date": 134424274438881475,
     "etc": "factory=TrainSoundFactory"
   },
   "count": 10,
@@ -364,7 +364,7 @@
       "mod": "默认",
       "isInformalData": false,
       "soundName": "Mumei",
-      "soundDes": "Train broadcast recorded by Outlander Mumei. The special bodyguard of the Eternal starts working today!",
+      "soundDes": "Train broadcast recorded by outsider Mumei. The special bodyguard of the Eternal starts working today!",
       "soundIcon": "",
       "soundIndex": 6,
       "unLockCost": [
@@ -433,7 +433,7 @@
       "mod": "默认",
       "isInformalData": false,
       "soundName": "Ikoma",
-      "soundDes": "Train broadcast recorded by Outlander Ikoma. Although he was somewhat forcibly commissioned to do the recording, he seemed very happy.",
+      "soundDes": "Train broadcast recorded by outsider Ikoma. Although he was somewhat forcibly commissioned to do the recording, he seemed very happy.",
       "soundIcon": "",
       "soundIndex": 7,
       "unLockCost": [

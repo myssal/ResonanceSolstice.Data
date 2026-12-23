@@ -6,6 +6,7 @@ local ServerConstructionDataModel = require("UIServerConstruction/UIServerConstr
 local EngineCoreRewardDataModel = require("UIEngineCoreReward/UIEngineCoreRewardDataModel")
 local FastBattleDataModel = require("UIFastBattle/UIFastBattleDataModel")
 local View = require("UIActivityMain/UIActivityMainView")
+local getTimeList = require("UIActivityMain/ActivityTimeList")
 local DataModel = {
   NotJoinReward = {},
   LeftList = {},
@@ -77,7 +78,7 @@ function DataModel.Init()
   DataModel.ChooseLeftIndex = nil
   DataModel.isCityMapIn = false
   DataModel.ActiveList = {}
-  local activityTimeList = PlayerData:GetFactoryData(99900059).activityTimeList
+  local activityTimeList = getTimeList()
   local activityMainList = PlayerData:GetFactoryData(99900059).activityMainList
   local activityPlotList = PlayerData:GetFactoryData(99900059).activityPlotList
   local activityOperateList = PlayerData:GetFactoryData(99900059).activityOperateList
@@ -353,8 +354,7 @@ end
 function DataModel.GetLeftListRedState(id)
   local index, data = DataModel.GetActivityListIndex(id)
   if data == nil then
-    local activityCAList = DataModel:GetActivityCAList()
-    local activeList = DataModel.ActiveList or activityCAList
+    local activeList = DataModel.ActiveList or DataModel:GetActivityCAList()
     data = activeList[index]
   end
   local activityCfg = PlayerData:GetFactoryData(data.id, "ActivityFactory")
@@ -764,8 +764,7 @@ function DataModel.GetActivityListIndex(activityId)
   if activityId == nil then
     return index
   end
-  local activityCAList = DataModel:GetActivityCAList()
-  local activeList = DataModel.ActiveList or activityCAList
+  local activeList = DataModel.ActiveList or DataModel:GetActivityCAList()
   for k, v in pairs(activeList) do
     if v.id == activityId then
       return k, v
@@ -786,8 +785,7 @@ function DataModel.GetActivityData(key, activityId)
     index, tagCA = DataModel.GetActivityListIndex(activityId)
   end
   if tagCA == nil then
-    local activityCAList = DataModel:GetActivityCAList()
-    local activeList = DataModel.ActiveList or activityCAList
+    local activeList = DataModel.ActiveList or DataModel:GetActivityCAList()
     tagCA = activeList[index]
   end
   local activeCA = PlayerData:GetFactoryData(tagCA.id)
@@ -945,7 +943,7 @@ end
 
 function DataModel.GetActivityCAList()
   local list = {}
-  local activityTimeList = PlayerData:GetFactoryData(99900059).activityTimeList
+  local activityTimeList = getTimeList()
   local activityMainList = PlayerData:GetFactoryData(99900059).activityMainList
   local activityPlotList = PlayerData:GetFactoryData(99900059).activityPlotList
   local activityOperateList = PlayerData:GetFactoryData(99900059).activityOperateList

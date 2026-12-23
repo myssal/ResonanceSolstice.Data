@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "03E7B916AFF383CF61762B7C5B938BAEFDFC87B68C53A16BEC981509C33B4570",
+  "hash": "FC608977C24B46E02C528A042B58ECCD090F9C611E4A2ADD03AF71174CF5B9CB",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471786002218,
+    "date": 134424274312134384,
     "etc": "factory=TextFactory"
   },
-  "count": 13236,
+  "count": 13237,
   "records": [
     {
       "id": 80600001,
@@ -121116,6 +121116,13 @@
       "mod": "UI文本",
       "isInformalData": false,
       "text": "选择瞳色"
+    },
+    {
+      "id": 80613035,
+      "idCN": "活动总览/页签名/待启的星空",
+      "mod": "UI文本",
+      "isInformalData": false,
+      "text": "待启的星空"
     }
   ]
 }

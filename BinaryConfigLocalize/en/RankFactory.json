@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "64FEE2E114193EC2AC4257C77907A852249545570E6F1159C39AE001524B60D2",
+  "hash": "86CF1916097CDC2EA6D385290716A9B7249545570E6F1159C39AE001524B60D2",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334591631269,
+    "date": 134424274390869316,
     "etc": "factory=RankFactory"
   },
   "count": 70,
@@ -1638,7 +1638,7 @@
       "idCN": "签到挑战/09期赫卡蒂/总榜",
       "mod": "默认",
       "isInformalData": false,
-      "name": "【灵击陨石】排行榜",
+      "name": "[Spirit Meteor] Leaderboard",
       "nameEN": "Meteor Leaderboard",
       "tabName": "",
       "rankName": "",
@@ -1686,7 +1686,7 @@
       "idCN": "签到挑战/12期沃斯托克/总榜",
       "mod": "默认",
       "isInformalData": false,
-      "name": "最高单次伤害排行榜",
+      "name": "Highest Single-Hit DMG Leaderboard",
       "nameEN": "Damage Leaderboard",
       "tabName": "",
       "rankName": "",

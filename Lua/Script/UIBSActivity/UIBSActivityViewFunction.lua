@@ -1,6 +1,22 @@
 local DataModel = require("UIBSActivity/UIBSActivityDataModel")
 local CommonItem = require("Common/BtnItem")
 local Controller = require("UIBSActivity/UIBSActivityController")
+local ActivityMainDataModel = require("UIActivityMain/UIActivityMainDataModel")
+local ActivityMainController = require("UIActivityMain/UIActivityMainController")
+local winterTowerId = 86000462
+
+local function isWinterTowerOpen()
+  for _, row in ipairs(ActivityMainDataModel.LeftList) do
+    if row.id == winterTowerId then
+      if row.isCountDownNow or row.isShowLvNow or row.isTaskNow or row.isShowTradeLvNow then
+        return false
+      end
+      return row.activeCA and not string.nilorempty(row.showUI) and ActivityMainDataModel.GetTagTimeIsActive(row.index) and TimeUtil:IsActive(row.activeCA.startTime, row.activeCA.endTime)
+    end
+  end
+  return false
+end
+
 local ViewFunction = {
   BSActivity_Group_NotJoin_Group_Preview_ScrollGrid_Reward_SetGrid = function(element, elementIndex)
     local data = DataModel.rewardPreviewList[elementIndex]
@@ -142,24 +158,17 @@ local ViewFunction = {
     UIManager:Open("UI/Activity/BS/BSLevelPlus")
   end,
   BSActivity_Group_Join_Group_Level_Group_SignBattle2_Btn_SignBattle_Click = function(btn, str)
+    if not isWinterTowerOpen() then
+      return
+    end
     if not DataModel.levelQuestIsComplete then
       local questName = PlayerData:GetFactoryData(DataModel.levelQuestId).name
       CommonTips.OpenTips(string.format(GetText(80607102), questName))
       return
     end
-    local signBattleId = PlayerData:GetFactoryData(DataModel.activityId)
-    if not signBattleId then
-      return
-    end
     if TimeUtil:IsActive(DataModel.startTime, DataModel.endTime) then
-      local caBat = PlayerData:GetFactoryData(signBattleId.signBattle2ActivityId)
-      if caBat and not string.nilorempty(caBat.signBattleUI) then
-        Debug.Log(signBattleId.signBattle2ActivityId)
-        UIManager:Open(caBat.signBattleUI, Json.encode({
-          activityId = signBattleId.signBattle2ActivityId,
-          mainActivityId = DataModel.activityId
-        }))
-      end
+      local index = ActivityMainDataModel.GetIndex(winterTowerId)
+      ActivityMainController:ClickTabBtn(nil, index)
     end
   end
 }

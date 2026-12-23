@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "C895E722A5F685D611047DC12E7831E954CD7263A13D8E678F6CA79EFFBC35E5",
+  "hash": "2D62E186BF8CB959C077CD31C212B14D54CD7263A13D8E678F6CA79EFFBC35E5",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334587063081,
+    "date": 134424274383255964,
     "etc": "factory=NPCFactory"
   },
   "count": 207,
@@ -25986,7 +25986,7 @@
       "idCN": "兑换站/林场-罗赛",
       "mod": "兑换站",
       "isInformalData": false,
-      "name": "Rosy",
+      "name": "Rosie",
       "spineUrl": "Spine/Dialogue/LH_ShireMom/LH_ShireMom_SkeletonData",
       "spineOffsetX": 122.0,
       "spineOffsetY": -1158.0,

@@ -19,6 +19,15 @@ local ViewFunction = {
     end
     local cfg = PlayerData:GetFactoryData(data.id)
     local Btn_Item = element.Btn_Item
+    local groupLock = Btn_Item.Group_Lock
+    if groupLock then
+      local showCountdown = data.hoursUntilStart ~= nil
+      groupLock.self:SetActive(data.isLock or showCountdown)
+      groupLock.Txt_LockTime:SetActive(showCountdown)
+      if showCountdown then
+        groupLock.Txt_LockTime:SetText(string.format(GetText(80613033), data.hoursUntilStart))
+      end
+    end
     Btn_Item.self:SetClickParam(elementIndex)
     Btn_Item.Txt_CommodityName:SetText(cfg.commodityName)
     Btn_Item.Txt_PurchaseNum:SetActive(cfg.purchase)
@@ -46,7 +55,11 @@ local ViewFunction = {
   BSStore_Group_Right_NewScrollGrid_CommodityList_Group_Item_Btn_Item_Click = function(btn, str)
     local idx = tonumber(str)
     local data = DataModel.shopList[idx]
-    if not data then
+    if not data or data.isLock then
+      return
+    end
+    local now = TimeUtil:GetServerTimeStamp()
+    if now < data.startAt or data.endAt > 0 and now >= data.endAt then
       return
     end
     local remainCnt = data.maxBuyCnt - (DataModel.purchaseDic[data.id] or 0)
@@ -57,7 +70,7 @@ local ViewFunction = {
       return
     end
     local parmas = {}
-    parmas.index = idx - 1
+    parmas.index = data.idx - 1
     parmas.shopid = DataModel.shopId
     parmas.id = data.id
     parmas.residue = remainCnt

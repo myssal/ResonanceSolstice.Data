@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "5AAB3940A30C963F788EEEB240DCE00DE9E285DDA9234643FD015D52C9788AD0",
+  "hash": "AA9143A92A10648FD24A83E585B27448E9E285DDA9234643FD015D52C9788AD0",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334648295118,
+    "date": 134424274449722168,
     "etc": "factory=LevelGroupFactory"
   },
   "count": 54,
@@ -2753,7 +2753,7 @@
           "ratio": 0.0
         }
       ],
-      "rankName": "赫卡蒂排行榜",
+      "rankName": "Hecate Leaderboard",
       "rankId": 84300043,
       "rankRewardList": [
         {

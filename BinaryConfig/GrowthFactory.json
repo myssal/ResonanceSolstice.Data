@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "5BC70A007812B31209551ECF8620E4A1A2DF1F1536C42A4C0A164E04C6AE659D",
+  "hash": "51A45B9AEB8630AAE3733594F6B81397A2DF1F1536C42A4C0A164E04C6AE659D",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471672095725,
+    "date": 134424274206278780,
     "etc": "factory=GrowthFactory"
   },
   "count": 661,
@@ -12931,9 +12931,9 @@
       "idCN": "03敌方/23联动BS/BOSS-地狱王子",
       "mod": "基础成长",
       "isInformalData": false,
-      "gHp_SN": 741000000,
-      "gDef_SN": 76000,
-      "gAtk_SN": 80000
+      "gHp_SN": 1200000000,
+      "gDef_SN": 95000,
+      "gAtk_SN": 99000
     },
     {
       "id": 12000657,

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "7FCA4C13B1F3E1AEBABF3DE16682FBCC0F0FA72503A763742EAC4AA877D15597",
+  "hash": "92EC6364F1864ECC5C043D1860B9DC2D4954F0173FD04970BE334729F579B973",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471911880284,
+    "date": 134424274437902166,
     "etc": "factory=AbyssPeriodFactory"
   },
-  "count": 61,
+  "count": 62,
   "records": [
     {
       "id": 87700001,
@@ -2488,6 +2488,47 @@
         },
         {
           "id": 87600265
+        }
+      ],
+      "starReward": [
+        {
+          "id": 80303604,
+          "star": 3
+        },
+        {
+          "id": 80303605,
+          "star": 6
+        },
+        {
+          "id": 80303606,
+          "star": 9
+        },
+        {
+          "id": 80302602,
+          "star": 12
+        }
+      ]
+    },
+    {
+      "id": 87700277,
+      "idCN": "BS联动/3期",
+      "mod": "默认",
+      "isInformalData": false,
+      "openLv": 35,
+      "startTime": "2026-12-21 12:00:00",
+      "endTime": "2027-01-04 12:00:00",
+      "abyssList": [
+        {
+          "id": 87600266
+        },
+        {
+          "id": 87600267
+        },
+        {
+          "id": 87600268
+        },
+        {
+          "id": 87600269
         }
       ],
       "starReward": [

@@ -76,4 +76,5 @@ WastelandEventManager = require("Wasteland/Managers/WastelandEventManager")
 WastelandGameManager = require("Wasteland/Managers/WastelandGameManager")
 WastelandGameController = require("Wasteland/WastelandGameController")
 Hotfix = require("Hotfix")
+XLuaHookMain = require("XLuaHook/XLuaHookMain")
 return 1

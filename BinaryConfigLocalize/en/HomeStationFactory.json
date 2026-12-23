@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "0279657D332A3020A62B3521957A7C95C27C290312EC2F5935A59529DCB943B3",
+  "hash": "CA1385736B4BCC04A2F0377A0FBAD582C27C290312EC2F5935A59529DCB943B3",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334581754704,
+    "date": 134424274377844885,
     "etc": "factory=HomeStationFactory"
   },
   "count": 39,
@@ -12384,7 +12384,7 @@
           "constructNum": 2000,
           "desc": "Even after the Samhain Festival ended, the preparations and decorations made are still kept. The COLUMBA tries to mitigate the negative effects caused by the mist and restore the area to the forest it once was... still much work to do.",
           "id": 80307825,
-          "name": "Viti Plantation Restoration Plan · Phase 1",
+          "name": "Plantation Restoration·Phase 1",
           "nameBtn": "Phase 1",
           "nameEN": "STATION CONSTRUCTION PLAN",
           "overNum": 0,
@@ -12399,7 +12399,7 @@
           "constructNum": 5000,
           "desc": "Even after the Samhain Festival ended, the preparations and decorations made are still kept. The COLUMBA tries to mitigate the negative effects caused by the mist and restore the area to the forest it once was... still much work to do.",
           "id": 80307824,
-          "name": "Viti Plantation Restoration Plan · Phase 2",
+          "name": "Plantation Restoration·Phase 2",
           "nameBtn": "Phase 2",
           "nameEN": "STATION CONSTRUCTION PLAN",
           "overNum": 0,

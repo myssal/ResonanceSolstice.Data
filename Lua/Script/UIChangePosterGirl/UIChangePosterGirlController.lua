@@ -265,10 +265,10 @@ function Controller.DeleteTab(index)
     if index < DataModel.realTabCount then
       for i = index + 1, DataModel.realTabCount do
         roleId = DataModel.RoleId[i]
+        local viewId = DataModel.GetViewId(roleId, i)
         local isSpine2 = DataModel.IsSpine2(roleId, i)
         DataModel.SetIsSpine2(isSpine2, roleId, i - 1)
         DataModel.SetIsSpine2(0, roleId, i)
-        local viewId = DataModel.GetViewId(roleId, i)
         DataModel.SetViewId(viewId, roleId, i - 1)
         DataModel.SetViewId(0, roleId, i)
         local isLive2D = DataModel.IsLive2D(viewId, isSpine2, i) and 1 or 0
@@ -325,6 +325,10 @@ end
 function Controller:RefreshRoleList()
   View.Img_Right.Group_Character.ScrollGrid_MemberList.grid.self:SetDataCount(table.count(DataModel.RoleList))
   View.Img_Right.Group_Character.ScrollGrid_MemberList.grid.self:RefreshAllElement()
+  if #DataModel.RoleList == 0 then
+    DataModel.RightChooseIndex = nil
+    return
+  end
   View.Img_Right.Group_Character.ScrollGrid_MemberList.grid.self:MoveToPos(DataModel.RightChooseIndex or 1)
   Controller:ChooseRightRole(DataModel.RightChooseIndex or 1)
 end
@@ -1059,11 +1063,18 @@ function Controller:GoBackRoleList()
 end
 
 function Controller:ChooseRole()
+  if not DataModel.RightChooseIndex then
+    return
+  end
+  DataModel:InitSkinView()
+  if #DataModel.SkinList == 0 then
+    return
+  end
+  Controller.ShowTab(false)
   View.Img_Right.Group_Skin.self:SetActive(true)
   View.Img_Right.Group_Character.self:SetActive(false)
   View.Group_Character.Group_Scene.Btn_SceneChange.self:SetActive(false)
   View.Group_Character.Btn_BGChange.self:SetActive(false)
-  DataModel:InitSkinView()
   if table.count(DataModel.SkinList) > 3 then
     View.Img_Right.Group_Skin.ScrollGrid_SkinList.grid.self:SetStartCorner("Left")
   else

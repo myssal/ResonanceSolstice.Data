@@ -651,7 +651,25 @@ function PlayerData:UpdateAchieveData(data)
   end
 end
 
+local function setMabelAccount(uid)
+  local ok, err = pcall(function()
+    local entry = "HotUpdate.Mabel.MabelPortrait"
+    if not xlua.import_type(entry) then
+      xlua.load_assembly("HotUpdate")
+      if not xlua.import_type(entry) then
+        return
+      end
+    end
+    CS.HotUpdate.Mabel.MabelPortrait.SetAccount(uid and tostring(uid) or "")
+  end)
+  if not ok then
+    logError("\230\162\133\232\180\157\229\176\148\231\171\139\231\187\152\228\186\164\228\186\146\229\136\157\229\167\139\229\140\150\229\164\177\232\180\165 " .. tostring(err))
+  end
+end
+
 function PlayerData:HandleMainIndex()
+  local user = PlayerData.ServerData.user_info
+  setMabelAccount(user and user.uid)
   print_r(PlayerData.ServerData.chapter_level)
   RedpointTree:_init()
   if PlayerData.ServerData.roles ~= nil then
@@ -3623,6 +3641,7 @@ function PlayerData:GetGameUploadInfo()
 end
 
 function PlayerData:Logout()
+  setMabelAccount(nil)
   if UseGSDK then
     local info = PlayerData:GetGameUploadInfo()
     GSDKManager:RoleExitUpload(info.RoleName, info.RoleLevel, info.Balance, info.Chapter)

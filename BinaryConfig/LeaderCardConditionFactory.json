@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "298BB27F67A47CC4762944CCCDE542B0965F5A4F31F5A0AEC0154703B928A066",
+  "hash": "7E6562A243C1F17031831ED3BE3CF19056B2D6B9031AF1B1C52BD10BA74AC37C",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471493846999,
+    "date": 134424274031504071,
     "etc": "factory=LeaderCardConditionFactory"
   },
   "count": 142,
@@ -2145,11 +2145,11 @@
     },
     {
       "id": 10800141,
-      "idCN": "05五星/联动BS/格林-复合-cd30获得卡减3",
+      "idCN": "05五星/联动BS/格林-复合-cd30获得卡减5",
       "mod": "累计入手卡牌数量",
       "isInformalData": false,
       "isTimeProg": true,
-      "progAddNum": 3,
+      "progAddNum": 5,
       "progressMax": 30,
       "isOnlyDeck": false,
       "tagList": [],

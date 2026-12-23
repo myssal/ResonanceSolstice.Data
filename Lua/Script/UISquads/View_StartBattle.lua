@@ -1,5 +1,6 @@
 local DataModel = require("UISquads/UISquadsDataModel")
 local DataController = require("UISquads/UISquadsDataController")
+local EngineCore = require("UIEngineCore/UIEngineCoreDataModel")
 
 local function _BattleStartCallback()
   local WitchMainController = require("UIWitchMain/UIWitchMainDataController")
@@ -185,8 +186,63 @@ local function InitBattle(levelId, roleDataList, randomSeed, isBattleTest, battl
     ReplayManager:RegBattleFinishCallback(battleFinishCallback)
   end
   _BattleStartCallback()
-  local level_difficulty = difficulty or 1
-  SdkReporter.TrackBattleStart(levelId, level_difficulty)
+  if not EngineCore.IsTrialLevel(levelId) then
+    SdkReporter.TrackBattleStart(levelId, difficulty or 1)
+  end
+end
+
+local function StartCoreTrial(info, roles, bgId)
+  local params = PlayerData.SquadsTempData
+  local trialId = info.battleStageId
+  if not params or EngineCore.GetTrialLevel(params.coreTrialCore, params.coreTrialSource) ~= trialId then
+    UIManager:GoBack()
+    return
+  end
+  local account = PlayerData.ServerData
+  local source = params.coreTrialSource
+  
+  local function currentTrial()
+    return PlayerData.ServerData == account and PlayerData.BattleInfo == info and info.battleStageId == trialId
+  end
+  
+  info.levelUid = nil
+  info.coreId = nil
+  info.BattleResult = nil
+  
+  local function returnToCore()
+    if not currentTrial() then
+      return
+    end
+    info.coreTrialResult = nil
+    info.BattleResult = nil
+    info.battleStageId = source
+    PlayerData.SquadsTempData = nil
+    CommonTips.OpenArbitrarilyUI(PlayerData.BattleCallBackPage, PlayerData.Last_Chapter_Parms)
+  end
+  
+  local function finish()
+    if not currentTrial() or info.coreTrialResult then
+      return
+    end
+    PlayerData.SetIsTest(false)
+    local control = CBus:GetManager(CS.ManagerName.BattleControlManager)
+    info.BattleResult = control.currentPlayerTeamData.battleData.BattleResult
+    info.coreTrialResult = true
+    local detail = require("UITestLevel/UITestLevelDataModel").RecordDetail
+    UIManager:Open("UI/Battle/TestLevelDetail", Json.encode(detail), returnToCore)
+  end
+  
+  CommonTips.OpenLoading(nil, "", "", function()
+    if not currentTrial() then
+      return
+    end
+    if GameSetting.buildModeStr ~= "Debug" then
+      returnToCore()
+      return
+    end
+    PlayerData.SetIsTest(true)
+    InitBattle(trialId, roles, CBus.currentFrame, false, finish, 1, 1, bgId)
+  end)
 end
 
 local module = {
@@ -249,6 +305,11 @@ function module:StartBattle(levelId, levelType, roleDataList, squadIndex, levelI
   PlayerData.BattleInfo.csActivityId = csActivityId
   PlayerData.BattleInfo.csIndex = csIndex
   PlayerData.BattleInfo.serverIndex = DataModel.serverIdx
+  PlayerData.BattleInfo.coreTrialResult = nil
+  if EngineCore.IsTrialLevel(levelId) then
+    StartCoreTrial(PlayerData.BattleInfo, roleDataList, bgId)
+    return
+  end
   if failCb == nil then
     function failCb()
     end

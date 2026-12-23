@@ -195,7 +195,14 @@ function Controller:ChallengeClick(str)
     hasOpenThreeView = false,
     coreId = info.caId
   }
-  PlayerData.BattleInfo.battleStageId = info.battleId
+  local trialId = DataModel.GetTrialLevel(info.caId, info.battleId)
+  if trialId then
+    status.coreTrialSource = info.battleId
+    status.coreTrialCore = info.caId
+    status.coreId = nil
+    status.levelId = trialId
+  end
+  PlayerData.BattleInfo.battleStageId = trialId or info.battleId
   PlayerData.BattleCallBackPage = "UI/Home/HomeElectric"
   if PlayerData.Last_Chapter_Parms == nil then
     PlayerData.Last_Chapter_Parms = {}

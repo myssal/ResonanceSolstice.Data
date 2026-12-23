@@ -151,6 +151,20 @@ local ViewFunction = {
   Setting_Group_Image_ScrollView_Image_Viewport_Content_Group_PictureQuality_StaticGrid_Quality_Group_Quality_Btn_Off_Click = function(btn, str)
     DataModel:SetNewImageQuality(tonumber(str))
   end,
+  Setting_Group_Image_ScrollView_Image_Viewport_Content_Group_EffectQuality_StaticGrid_Quality_SetGrid = function(element, index)
+    element.Btn_Off:SetClickParam(index)
+    element.Btn_Off:SetActive(true)
+    element.Img_Selection:SetActive(false)
+  end,
+  Setting_Group_Image_ScrollView_Image_Viewport_Content_Group_EffectQuality_StaticGrid_Quality_Group_Quality_Btn_Off_Click = function(btn, str)
+    local index = tonumber(str)
+    if index then
+      DataModel:SetEffectQuality(index - 1)
+    end
+  end,
+  Setting_Group_Image_ScrollView_Image_Viewport_Content_Group_RolePriority_Img_Switch_Btn_Click_Click = function()
+    DataModel:SetRolePriority(not DataModel.rolePriority, true)
+  end,
   Setting_Group_Image_ScrollView_Image_Viewport_Content_Group_CityFPS_Img_Box_Group_30Fps_Btn_Off_Click = function(btn, str)
     DataModel:SetCityFPS(0)
   end,

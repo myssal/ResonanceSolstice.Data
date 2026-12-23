@@ -4,13 +4,55 @@ local DataModel = require("UIShowCharacter/UIShowCharacterDataModel")
 local ViewFunction = require("UIShowCharacter/UIShowCharacterViewFunction")
 local Controller = require("UIShowCharacter/UIShowCharacterController")
 
-local function PlaySound()
-  if DataModel.unitView.gachaVoice > 0 then
-    DataModel.Sound = SoundManager:CreateSound(DataModel.unitView.gachaVoice)
-    if DataModel.Sound ~= nil then
-      DataModel.Sound:Play()
+local function GetMusicGroup()
+  local mixer = SoundManager:GetAudioMixer("AudioMixer/MixOut")
+  if mixer == nil then
+    return
+  end
+  local groups = mixer:FindMatchingGroups("Music")
+  for i = 0, groups.Length - 1 do
+    if groups[i].name == "Music" then
+      return groups[i]
     end
   end
+end
+
+local function BindGachaVideoAudio(video)
+  local player = video.gameObject:GetComponentInChildren(typeof(CS.UnityEngine.Video.VideoPlayer))
+  local group = GetMusicGroup()
+  if player == nil or player:IsNull() or group == nil then
+    return
+  end
+  local source = player:GetComponent(typeof(CS.UnityEngine.AudioSource))
+  if source == nil or source:IsNull() then
+    source = player.gameObject:AddComponent(typeof(CS.UnityEngine.AudioSource))
+    source.playOnAwake = false
+  end
+  source.outputAudioMixerGroup = group
+  player.audioOutputMode = CS.UnityEngine.Video.VideoAudioOutputMode.AudioSource
+  player:SetTargetAudioSource(0, source)
+  return group
+end
+
+local function PlaySound()
+  local voiceId = DataModel.unitView.gachaVoice
+  if not voiceId or voiceId <= 0 then
+    return
+  end
+  DataModel.Sound = SoundManager:CreateSound(voiceId)
+  if DataModel.Sound == nil then
+    return
+  end
+  local group = DataModel.gachaVideoMusicGroup
+  local source = DataModel.Sound.audioSource
+  if group ~= nil and source ~= nil then
+    local ok, voiceDb = group.audioMixer:GetFloat("Voice_Volume")
+    if ok then
+      source.volume = voiceDb <= -80 and 0 or source.volume * 10 ^ (voiceDb / 20)
+    end
+    source.outputAudioMixerGroup = group
+  end
+  DataModel.Sound:Play()
 end
 
 local function ShowExtraReward()
@@ -78,8 +120,10 @@ end
 local function PlayGroupSpine2Video(unitView, callback)
   EnsureVideoSkipButton()
   View.Group_Spine2.SpineSecondMode_Character:SetActive(false)
-  View.Group_Spine2.Video_Gacha.self:SetActive(true)
-  View.Group_Spine2.Video_Gacha.self:Play(unitView.gachaVideoUzl, false, false, true, function()
+  local video = View.Group_Spine2.Video_Gacha.self
+  video:SetActive(true)
+  DataModel.gachaVideoMusicGroup = BindGachaVideoAudio(video)
+  video:Play(unitView.gachaVideoUzl, false, false, true, function()
     if callback ~= nil then
       callback()
     end
@@ -90,6 +134,7 @@ local Luabehaviour = {
   serialize = function()
   end,
   deserialize = function(initParams)
+    DataModel.gachaVideoMusicGroup = nil
     View.Group_Spine.SpineAnimation_Character:ReleaseRes()
     View.Group_Spine.SpineAnimation_Character:SetActive(false)
     View.Group_Spine2.Video_Gacha.self:SetActive(false)

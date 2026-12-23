@@ -14,6 +14,10 @@ local ViewFunction = {
   end,
   TestLevelDetail_Btn_GoBack_Click = function(btn, str)
     Controller.Destroy()
+    if PlayerData.BattleInfo.coreTrialResult then
+      View.self:Confirm()
+      return
+    end
     UIManager:GoBack(false)
   end,
   TestLevelDetail_Group_Character_StaticGrid_Character_TestLevelRoleInfo_Btn_Character_Click = function(btn, str)

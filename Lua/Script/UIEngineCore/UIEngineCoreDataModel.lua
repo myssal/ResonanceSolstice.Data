@@ -52,6 +52,48 @@ local DataModel = {
   coreRotateSoundId = 0,
   coreRotateSoundInstance = nil
 }
+local coreTrials = {
+  [20100879] = {
+    coreId = 85300001,
+    levelId = 20103255,
+    waveId = 21104922,
+    unitId = 10000944
+  },
+  [20100614] = {
+    coreId = 85300005,
+    levelId = 20103862,
+    waveId = 21105634,
+    unitId = 10000893,
+    hpRateSN = 647.7087
+  }
+}
+
+function DataModel.IsTrialLevel(levelId)
+  local id = tonumber(levelId)
+  for _, trial in pairs(coreTrials) do
+    if id == trial.levelId then
+      return true
+    end
+  end
+  return false
+end
+
+function DataModel.GetTrialLevel(coreId, sourceId)
+  local trial = coreTrials[sourceId]
+  if not (GameSetting.buildModeStr == "Debug" and trial) or trial.coreId ~= coreId then
+    return
+  end
+  local ok, level = pcall(PlayerData.GetFactoryData, PlayerData, trial.levelId, "LevelFactory")
+  local waves = ok and level and level.enemyWaveList
+  if not waves or #waves ~= 1 or waves[1].enemyWaveId ~= trial.waveId or level.isEnemyLvEquilsPlayer or level.isCustomDifficulty then
+    return
+  end
+  local loaded, wave = pcall(PlayerData.GetFactoryData, PlayerData, trial.waveId, "EnemyWaveFactory")
+  local enemies = loaded and wave and wave.enemyList
+  if enemies and #enemies == 1 and enemies[1].id == trial.unitId and wave.lv == 80 and (not trial.hpRateSN or enemies[1].hpRateSN == trial.hpRateSN) then
+    return trial.levelId
+  end
+end
 
 function DataModel.Init()
   DataModel.EngineCoreInfo = {}

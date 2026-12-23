@@ -22,7 +22,10 @@ function DataModel.SetJsonData(json)
       local t = Clone(v)
       t.uid = uid
       local playgroundData = t.playground[tostring(DataModel.playgroundId)]
-      t.canClean = DataModel.IsFriendCanClean(playgroundData, uid, t.guarantee)
+      if uid == DataModel.curVisitFriendUid and UIManager:IsPanelOpened("UI/Playground/FriendIslandUpdate/FriendUI/FriendUI") then
+        local FriendUIDataModel = require("UIFriendUI/UIFriendUIDataModel")
+        FriendUIDataModel.UpdateVisitCleanData(uid, playgroundData.rubbish_area, t.guarantee)
+      end
       t.canHelp = playgroundData.levels and table.count(playgroundData.levels) > 0
       table.insert(friends, t)
     end
@@ -95,28 +98,37 @@ function DataModel.SortFriend(enumSort)
     end)
   end
   if enumSort ~= DataModel.sortType and DataModel.curVisitFriendUid then
-    local curFriendData
-    if DataModel.curVisitFriendUid then
-      for i, v in ipairs(DataModel.friends) do
-        if v.uid == DataModel.curVisitFriendUid then
-          curFriendData = v
-          table.remove(DataModel.friends, i)
-          break
-        end
-      end
+    local index = DataModel.GetFriendIndex(DataModel.curVisitFriendUid)
+    if index and 1 < index then
+      table.insert(DataModel.friends, 1, table.remove(DataModel.friends, index))
     end
-    table.insert(DataModel.friends, 1, curFriendData)
-    if UIManager:IsPanelOpened("UI/Playground/FriendIslandUpdate/FriendUI/FriendUI") then
-      local FriendUIView = require("UIFriendUI/UIFriendUIView")
-      FriendUIView.Img_CantNext:SetActive(false)
-      FriendUIView.Btn_Next:SetActive(true)
-      FriendUIView.Img_CantLast:SetActive(true)
-      FriendUIView.Btn_Last:SetActive(false)
-    end
+  end
+  if DataModel.curVisitFriendUid and UIManager:IsPanelOpened("UI/Playground/FriendIslandUpdate/FriendUI/FriendUI") then
+    local FriendUIDataModel = require("UIFriendUI/UIFriendUIDataModel")
+    FriendUIDataModel.RefreshVisitButtons()
   end
 end
 
+local function UpdateCanClean(friend)
+  local playgroundData = friend.playground[tostring(DataModel.playgroundId)]
+  friend.canClean = DataModel.IsFriendCanClean(playgroundData, friend.uid, friend.guarantee)
+end
+
+function DataModel.UpdateFriendCleanData(uid, rubbishArea, guarantee)
+  local index = DataModel.GetFriendIndex(uid)
+  if not index then
+    return
+  end
+  local friend = DataModel.friends[index]
+  friend.playground[tostring(DataModel.playgroundId)].rubbish_area = rubbishArea
+  friend.guarantee = guarantee
+  UpdateCanClean(friend)
+end
+
 function DataModel.RefreshFriends(enumSort)
+  for _, friend in ipairs(DataModel.friends) do
+    UpdateCanClean(friend)
+  end
   DataModel.SortFriend(enumSort)
   View.Group_FriendList.ScrollGrid_List.grid.self:SetDataCount(#DataModel.friends)
   View.Group_FriendList.ScrollGrid_List.grid.self:RefreshAllElement()
@@ -129,7 +141,7 @@ function DataModel.RefreshFriends(enumSort)
 end
 
 function DataModel.SortFriendClick(enumSort)
-  if enumSort == DataModel.sortType then
+  if enumSort == DataModel.sortType and enumSort ~= DataModel.EnumSort.Clean then
     return
   end
   DataModel.RefreshFriends(enumSort)
@@ -168,7 +180,7 @@ function DataModel.VisitFriendClick(friendIndex)
         coroutine.yield(CS.UnityEngine.WaitForSeconds(0.5))
         local params = {
           reload = true,
-          friendServerData = DataModel.friends[friendIndex],
+          friendServerData = data,
           ownOtherInfo = json.own_other_info,
           otherInfo = json.other_info,
           petReduceRate = json.pet_reduce_rate or 0
@@ -192,7 +204,7 @@ end
 
 function DataModel.IsFriendCanClean(playgroundData, uid, protectNum)
   local FriendUIDataModel = require("UIFriendUI/UIFriendUIDataModel")
-  local remainNum = FriendUIDataModel.GetCleanNumInfo()
+  local remainNum = FriendUIDataModel.GetCleanNumInfo(uid)
   if remainNum == 0 then
     return false
   end
@@ -200,12 +212,7 @@ function DataModel.IsFriendCanClean(playgroundData, uid, protectNum)
   if 0 < cd then
     return false
   end
-  local rubbishInfo = playgroundData.rubbish_area
-  local rubbishNum = rubbishInfo and rubbishInfo.waste_block or 0
-  if protectNum >= rubbishNum then
-    return false
-  end
-  return true
+  return FriendUIDataModel.HasCleanableRubbish(playgroundData, protectNum)
 end
 
 return DataModel

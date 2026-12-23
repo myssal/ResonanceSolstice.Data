@@ -1505,8 +1505,9 @@ function Controller.ConfirmToCube()
     end
     DataModel.roleCtrl:MoveTo(cubeData, function()
       local function cb()
-        cubeData.item = nil
-        
+        if cubeData ~= DataModel.rubikCube.bossCube then
+          cubeData.item = nil
+        end
         if cubeData.netData then
           local eCfg = GetCA(tonumber(cubeData.netData), "ActivityListFactory")
           AttrManager:MoveRefresh(eCfg.typeId)
@@ -1629,7 +1630,20 @@ function Controller.TryBossRot()
 end
 
 function Controller.StartBossEvent(bossCube, cube)
-  local eventTypeId = cube.netData
+  local gotItem = cube.item ~= nil and table.count(cube.item) > 0
+  if cube.item then
+    bossCube.item = bossCube.item or {}
+    for k, v in pairs(cube.item) do
+      if bossCube.item[k] then
+        bossCube.item[k].num = bossCube.item[k].num + v.num
+      else
+        bossCube.item[k] = v
+      end
+    end
+  end
+  cube.item = bossCube.item
+  bossCube.item = nil
+  DataModel.rubikCube.bossCube = cube
   local needTips = false
   if cube.face == DataModel.roleCtrl.face and cube.row == DataModel.roleCtrl.x and cube.col == DataModel.roleCtrl.y then
     DataModel.needStartRound = nil
@@ -1640,13 +1654,12 @@ function Controller.StartBossEvent(bossCube, cube)
       cube.realId = bossCube.realId
       bossCube.netData = nil
       bossCube.realId = nil
-      bossCube.item = nil
       DataModel.curSelectCube = cube
       local event = PlayerData:GetFactoryData(cube.realId, "CubeEventFactory")
       Controller:OpenSquadPanel(event.levelId)
     end
     
-    if bossCube.realId == nil or bossCube.realId <= 0 then
+    if bossCube.realId == nil or 0 >= bossCube.realId then
       Net:SendProto("cube.event", function(json)
         bossCube.realId = tonumber(json.event_id)
         if json.event_id == "" or json.event_id == nil then
@@ -1680,25 +1693,13 @@ function Controller.StartBossEvent(bossCube, cube)
       View.Group_BossAction.Txt_Move:SetActive(false)
       View.Group_BossAction.Txt_Skill:SetText(GetText(80610882))
     end
-    View.Group_BossAction.Txt_Get:SetActive(cube.item ~= nil and table.count(cube.item) ~= 0)
+    View.Group_BossAction.Txt_Get:SetActive(gotItem)
     needTips = true
   end
   cube.netData = bossCube.netData
   cube.realId = bossCube.realId
   bossCube.netData = nil
   bossCube.realId = nil
-  if cube.item then
-    bossCube.item = bossCube.item or {}
-    for k, v in pairs(cube.item) do
-      if bossCube.item[k] then
-        bossCube.item[k].num = bossCube.item[k].num + v.num
-      else
-        bossCube.item[k] = v
-      end
-    end
-  end
-  cube.item = bossCube.item
-  bossCube.item = nil
   DataModel.rubikCube:ShowIcon(bossCube.face, bossCube.x, bossCube.y)
   DataModel.rubikCube:ShowIcon(cube.face, cube.x, cube.y)
   if needTips then
@@ -1826,8 +1827,8 @@ function Controller.DealDirectReward(reward)
         tips2 = AttrManager:TriggerByTimingType(Enum_TriggerTiming.GetSpecial, {
           getNum = v.num
         })
-        PlayerData.TempCache.CubeRogueData.face_item_cnt = PlayerData.TempCache.CubeRogueData.face_item_cnt or 0
-        PlayerData.TempCache.CubeRogueData.face_item_cnt = PlayerData.TempCache.CubeRogueData.face_item_cnt + 1
+        local cubeData = PlayerData.TempCache.CubeRogueData
+        cubeData.face_item_cnt = (cubeData.face_item_cnt or 0) + v.num
       else
         if not v.dontAdd then
           ItemAttrManager.GetItem(k)
@@ -2501,7 +2502,9 @@ function Controller.RoleFlashPos(json)
     DataModel.curSelectCube = DataModel.playerCube
   end, function()
     Controller.PlaySpecialItemAnim(DataModel.curSelectCube, function()
-      DataModel.curSelectCube.item = nil
+      if cube ~= DataModel.rubikCube.bossCube then
+        cube.item = nil
+      end
       if not Controller.DealRewardLose(json) then
         Controller.OnPanelBack()
       end

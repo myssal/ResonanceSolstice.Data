@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "FBEA41C0F42680BAA7D2953294B9897FFC135C867CA2061BB18956952A9DE4F4",
+  "hash": "11B652CF3EC80D6993082CF0C0D0DCD471E27082E3DCCC0404DE6A5069DDADF8",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471798178498,
+    "date": 134424274323965654,
     "etc": "factory=MailFactory"
   },
-  "count": 616,
+  "count": 620,
   "records": [
     {
       "id": 80800002,
@@ -8512,8 +8512,8 @@
       "idCN": "活动/签到挑战/09期赫卡蒂排行榜奖励",
       "mod": "基础邮件",
       "isInformalData": true,
-      "title": "【灵击陨石】排行奖励发放",
-      "content": "【灵击陨石】排行名次奖励已发放，请注意查收。",
+      "title": "Spirit Meteor Ranking Rewards",
+      "content": "The ranking rewards for [Spirit Meteor] have been sent. Please check.",
       "addresser": "Box",
       "rewards": [],
       "containEquipment": false,
@@ -9273,8 +9273,8 @@
       "idCN": "活动/签到挑战/12期沃斯托克排行榜奖励",
       "mod": "基础邮件",
       "isInformalData": true,
-      "title": "最高单次伤害排行奖励发放",
-      "content": "最高单次伤害排行名次奖励已发放，请注意查收。",
+      "title": "Highest Single-Hit DMG Ranking Reward Distribution",
+      "content": "Rewards for the highest single-hit DMG ranking have been sent. Please check your mail.",
       "addresser": "Box",
       "rewards": [],
       "containEquipment": false,
@@ -14017,6 +14017,94 @@
       "questId": -1,
       "startTime": "2023-01-01 00:00:00",
       "endTime": "2026-12-17 00:00:00"
+    },
+    {
+      "id": 80801275,
+      "idCN": "固定模板/0-2026BS小红帽蛋糕",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "蛋糕。生日。",
+      "content": "莉薇娅教我用了一下邮件系统。我试着写信。\\n\\n今天是我的生日。虽然在这里我的身体好像不再变化了，应该没有过生日的必要才对，但是大家还是坚持要给我庆祝……我想，也应该借此机会感谢一下你。\\n一直以来给了我和格林很多帮助，谢谢。\\n希望晚上的生日会你也能来。\\n谢谢。",
+      "addresser": "小红帽",
+      "rewards": [
+        {
+          "id": 11401353,
+          "num": 1
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2026-12-20 00:00:00",
+      "endTime": "2026-12-20 23:59:59"
+    },
+    {
+      "id": 80801277,
+      "idCN": "更新补偿/2026/更新补偿12-18",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "更新补偿12月18日",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 3
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2023-01-01 00:00:00",
+      "endTime": "2026-12-19 00:00:00"
+    },
+    {
+      "id": 80801282,
+      "idCN": "更新补偿/2026/更新补偿12-21",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "更新补偿12月21日",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 3
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2023-01-01 00:00:00",
+      "endTime": "2026-12-22 00:00:00"
+    },
+    {
+      "id": 80801283,
+      "idCN": "更新补偿/2026/更新补偿12-22",
+      "mod": "补偿邮件",
+      "isInformalData": false,
+      "title": "更新补偿12月22日",
+      "content": "Dear Conductor,\\nWe sincerely apologize for the recent issues that may have affected your gaming experiences. To compensate for the inconvenience, we have released an update patch along with compensations. Our aim is to optimize your gaming experience and ensure smoother and more enjoyable in-game explorations in the future! We sincerely thank you for your understanding and patience!",
+      "addresser": "COLUMBA Dispatch Center",
+      "rewards": [
+        {
+          "id": 11400067,
+          "num": 3
+        }
+      ],
+      "containEquipment": false,
+      "keepDays": 365,
+      "start_Lv": 1,
+      "end_Lv": 100,
+      "questId": -1,
+      "startTime": "2023-01-01 00:00:00",
+      "endTime": "2026-12-24 00:00:00"
     }
   ]
 }

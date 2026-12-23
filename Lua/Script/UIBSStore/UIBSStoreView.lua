@@ -70,6 +70,12 @@ local BSStore = {
             self = nil,
             Img_Mask = nil,
             Txt_SoldOut = nil
+          },
+          Group_Lock = {
+            self = nil,
+            Img_Mask = nil,
+            Txt_Lock = nil,
+            Txt_LockTime = nil
           }
         }
       }

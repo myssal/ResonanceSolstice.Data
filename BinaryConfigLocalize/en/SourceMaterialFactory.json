@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "C2FB9855D133D0AD342647F55893F7B1A4F8257B4EE33E517B613B6A470010C5",
+  "hash": "02AF47AE15DABCA6469694E8A8BC65D0A4F8257B4EE33E517B613B6A470010C5",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471715115689,
+    "date": 134424274246927069,
     "etc": "factory=SourceMaterialFactory"
   },
   "count": 324,
@@ -12371,7 +12371,7 @@
       "idCN": "00觉醒材料/05五星/联动雾境/赫卡蒂",
       "mod": "突破材料",
       "isInformalData": false,
-      "name": "赫卡蒂的履历补充",
+      "name": "Hecate Career Detail",
       "viewId": -1,
       "quality": "Golden",
       "des": "Further details on the target's background provided by Night Chains. Mastering this information can better exploit their potential.",
@@ -12479,7 +12479,7 @@
       "idCN": "00觉醒材料/05五星/阿妮塔/沃斯托克",
       "mod": "突破材料",
       "isInformalData": false,
-      "name": "沃斯托克的履历补充",
+      "name": "Vostok's Career Detail",
       "viewId": -1,
       "quality": "Golden",
       "des": "Further details on the target's background provided by Night Chains. Mastering this information can better exploit their potential.",

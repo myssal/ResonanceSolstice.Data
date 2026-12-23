@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "E5D1194F24684F2506FC9373D6C81A27F29D1559999A2D95B0682290DA5BDB51",
+  "hash": "F3E233961A6AC350685B55DDD77807C9F29D1559999A2D95B0682290DA5BDB51",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334456883483,
+    "date": 134424274253920472,
     "etc": "factory=PlotFactory"
   },
   "count": 4504,
@@ -75048,7 +75048,7 @@
         {
           "IncludeParagraph": 80307667,
           "Picture": "RolePlus/Anfiya/Face",
-          "SecTitle": "Outlander Once More",
+          "SecTitle": "outsider Once More",
           "SecTitleDesc": "At the recycling ship, Breese learns from Anfiya that an outsider from another world has appeared near his home, Atricrypta Village. Tarei bursts in wrapped in a bath towel, and the two set out at once.",
           "UnlockOption": 20700692
         },
@@ -80007,7 +80007,7 @@
       "idCN": "剧情回顾/活动剧情/林间呓语",
       "mod": "剧情回顾",
       "isInformalData": false,
-      "MainTitle": "placeholder",
+      "MainTitle": "Whispers in the Woods",
       "TitleEN": "Whispers in the Woods",
       "TitlePlot": "",
       "MaleVideo": 82400033,
@@ -80017,176 +80017,176 @@
         {
           "IncludeParagraph": 80307972,
           "Picture": "RolePlus/Shire/Face",
-          "SecTitle": "启程！维蒂林场",
-          "SecTitleDesc": "在无垠号车厢内，我们为潜入维蒂林场进行身份伪装的准备。",
+          "SecTitle": "Go! Viti Plantation",
+          "SecTitleDesc": "Inside the Eternal's carriage, we prepared our disguises for infiltrating the Viti Plantation.",
           "UnlockOption": 20700769
         },
         {
           "IncludeParagraph": 80307973,
           "Picture": "RolePlus/Shire/Face",
-          "SecTitle": "双重委托",
-          "SecTitleDesc": "回忆起来自会长和的双重委托——我们既要调查两名失联的异乡来客，又要探查夏尔母亲的求救信背后的隐情，众人决定以“科伦巴商会考察团”的身份潜入这座被雾与秘密笼罩的小镇。",
+          "SecTitle": "Important Commission",
+          "SecTitleDesc": "Recalling the president's commission, we had to investigate both the two missing outsiders and uncover the hidden truth behind distress letter from Shire's mother.Therefore, we decided to infiltrate this misty small town under the guise of \"COLUMBA Inspection Team.\"",
           "UnlockOption": 20700770
         },
         {
           "IncludeParagraph": 80307974,
           "Picture": "RolePlus/Shire/Face",
-          "SecTitle": "林场守则",
-          "SecTitleDesc": "我们抵达雾气弥漫、戒备森严的维蒂林场，在森林中遭遇林间修会的修士并被带往镇长奥布登处；在出示推荐信后成功取得信任，夏尔以家乡女儿的身份化解疑心，但奥布登提出的林场“五条规矩”暗示着这座小镇隐藏着不为人知的危险。",
+          "SecTitle": "Plantation Rules",
+          "SecTitleDesc": "We arrived at the mist-shrouded, heavily guarded Viti Plantation, where we encountered monks of the Woods Order in the forest and were taken to Mayor Obden. A fter presenting our letter of recommendation, we successfully earned his trust. Shire dispelled his doubts as a daughter of the hometown, but the \"five rules\" Obden laid down for the plantation implied hidden dangers in this town.",
           "UnlockOption": 20700771
         },
         {
           "IncludeParagraph": 80307975,
           "Picture": "NPC/WDLC/ShireMom",
-          "SecTitle": "家庭",
-          "SecTitleDesc": "我们和夏尔的母亲萝赛汇合，又见到了神秘的妹妹费雅；家庭的重逢虽温馨，却隐约透出微妙的违和与暗流。",
+          "SecTitle": "Family",
+          "SecTitleDesc": "We met Shire's mother Rosie, and the mysterious younger sister Featha again. Though the family reunion was warm, it faintly hinted at subtle unease and undercurrents.",
           "UnlockOption": 20700772
         },
         {
           "IncludeParagraph": 80307976,
           "Picture": "RolePlus/Carr/Face",
-          "SecTitle": "老工坊",
-          "SecTitleDesc": "在费雅的带领下，我们探访维蒂林场的老工坊，目睹了工匠尼尔森和独臂汉斯的精湛手艺，也了解到林场二十年前的灾难与即将到来的“归雾节”。",
+          "SecTitle": "Old Workshop",
+          "SecTitleDesc": "Led by Featha, we visited the old workshop at Viti Plantation, witnessed the superb craftsmanship of the artisan Nelson and one-armed Hans. We also learned about the disaster that struck the plantation twenty years ago and the upcoming \"Samhain Festival.\"",
           "UnlockOption": 20700773
         },
         {
           "IncludeParagraph": 80307977,
           "Picture": "RolePlus/Carr/Face",
-          "SecTitle": "外来的医生",
-          "SecTitleDesc": "费雅带领我们前往赫伯特医生的诊所，希望获取汉斯的止痛药；在诊所中，赫伯特向我们揭示了灰斑症的来历——二十年前的林场灾难、慈木的诅咒以及归雾节的由来。",
+          "SecTitle": "Out-of-village Doctor",
+          "SecTitleDesc": "Featha led us to Dr.Herbert's clinic, hoping to get some painkillers for Hans. At the clinic, Herbert revealed to us the root cause of gray spot disease—the plantation disaster two decades ago, the curse of Aranya, and the origin of the Samhain Festival.",
           "UnlockOption": 20700774
         },
         {
           "IncludeParagraph": 80307978,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "圣女",
-          "SecTitleDesc": "正当危急之际，一名身着黑色长袍的女修士带着数名修士及时出现，她们以雕刻图腾的木钉制服了病人，使其失去行动能力。",
+          "SecTitle": "Maiden",
+          "SecTitleDesc": "At the critical moment, a nun in a black robe arrived in time with several helpers. They used carved totem wooden spikes, they subdued the patient and rendered him unable to move.",
           "UnlockOption": 20700775
         },
         {
           "IncludeParagraph": 80307979,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "修会的警告",
-          "SecTitleDesc": "圣女赫卡蒂亲自带队带走灰斑症病人，赫伯特被警告不再挑战林间修会的耐心。",
+          "SecTitle": "Warning from Order",
+          "SecTitleDesc": "Maiden Hecate led the team herself and transferred the gray spot patients. Herbert was warned not to test the Woods Order's patience again.",
           "UnlockOption": 20700776
         },
         {
           "IncludeParagraph": 80307980,
           "Picture": "RolePlus/Carr/Face",
-          "SecTitle": "跟踪失败",
-          "SecTitleDesc": "费雅带领我们悄悄跟随林间修会，试图追踪赫卡蒂处理灰斑症病人的去向，但最终未能接近。",
+          "SecTitle": "Tracking Failed",
+          "SecTitleDesc": "Featha led us to trace the Woods Order, trying to find out where Hecate placed those gray spot disease patients, but in the end we couldn't get close.",
           "UnlockOption": 20700777
         },
         {
           "IncludeParagraph": 80307981,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "树之梦",
-          "SecTitleDesc": "我们回到民宅，暂时放下紧张，享受家人的温暖与晚餐。夜晚，我在床上感受到一阵眩晕并陷入梦境，看见赫卡蒂在母神慈木身旁承受着二十年前大火遗留的痛苦。",
+          "SecTitle": "Tree's Dream",
+          "SecTitleDesc": "We returned to the house, set aside our tension for the moment, and enjoyed the warmth of family and dinner. That night, I felt a wave of dizziness in bed and fell into dream, where I saw Hecate beside the Mother Goddess Aranya, enduring the pain left behind by the great fire two decades ago.",
           "UnlockOption": 20700778
         },
         {
           "IncludeParagraph": 80307995,
           "Picture": "RolePlus/Livia/Face",
           "SecTitle": "Trap",
-          "SecTitleDesc": "在奥布登的带领下，我们参观了林场。考察途中，我再次听见来自森林深处的呼唤，被雾气迷惑陷入昏迷，昏暗中似乎看见一名戴防毒面具的神秘人注视着我。",
+          "SecTitleDesc": "Led by Obden, we visited the plantation. During the inspection, I heard a call from deep within forest again. Then I was lured by the mist and fell unconscious. In the darkness, I seemed to see a mysterious figure wearing a gas mask watching me.",
           "UnlockOption": 20700779
         },
         {
           "IncludeParagraph": 80307996,
           "Picture": "NPC/Story/Belfast",
-          "SecTitle": "Adventure",
-          "SecTitleDesc": "我和莉薇娅在雾中昏迷，被贝尔法斯特救起并带到他的隐秘小屋，他用木钉缓解了我因雾气引起的不适，随后紧急将我们送回林间，避免被他人发现。",
+          "SecTitle": "Encountering",
+          "SecTitleDesc": "Livia and I passed out in the mist. We were rescued by Belfast and taken to his hidden cabin, where he used wooden spikes to alleviate the discomfort. Then he immediately sent us back to the forest to avoid being discovered by others.",
           "UnlockOption": 20700780
         },
         {
           "IncludeParagraph": 80307997,
           "Picture": "RolePlus/Shire/Face",
           "SecTitle": "Doubts",
-          "SecTitleDesc": "夏尔对费雅的身份产生怀疑，但坚决表示保护家人和同伴。",
+          "SecTitleDesc": "Shire became suspicious of Featha's real identity, but insisted that she would protect her family and companions.",
           "UnlockOption": 20700781
         },
         {
           "IncludeParagraph": 80307998,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "最后的裁夺",
-          "SecTitleDesc": "夜晚回到家中，费雅汇报灰斑症骤然扩散与赫伯特的反常举动，而我在夜里病情恶化、陷入幻觉，于梦境中目睹赫卡蒂向慈木立誓要为森林降下“最终的裁夺”。",
+          "SecTitle": "Final Judgment",
+          "SecTitleDesc": "That night back at home, Featha reported the sudden spread of gray spot disease and Herbert's abnormal behavior, while my condition worsened during the night and I fell into hallucinations. In my dream, I witnessed Hecate swearing to Aranya that she would bring the forest to \"final judgment.\"",
           "UnlockOption": 20700782
         },
         {
           "IncludeParagraph": 80307999,
           "Picture": "RolePlus/Carr/Face",
-          "SecTitle": "柴薪",
-          "SecTitleDesc": "清晨，林场民宅被愤怒镇民与修会包围，赫伯特试图将我交给他研究，而费雅现身以真实之姿主动承担风险，平息众怒并被修士带走。",
+          "SecTitle": "Kindling",
+          "SecTitleDesc": "At dawn, our house was surrounded by furious townspeople and the Order. Herbert tried to take me in for his research. At that time, Featha showed up in her true form, willingly took the risk, soothed the crowd's rage, and was taken away by the monks.",
           "UnlockOption": 20700783
         },
         {
           "IncludeParagraph": 80308000,
           "Picture": "RolePlus/Carr/Face",
-          "SecTitle": "医者本心",
-          "SecTitleDesc": "萝赛向我们揭示真相，解释费雅的医者本心与计划，并决定前往林间修会，寻找赫卡蒂以揭开更深的谜团。",
+          "SecTitle": "Doctor's Heart",
+          "SecTitleDesc": "Rosie revealed the truth to us, explained Featha's true heart and plan as a doctor. She decided to head to the Woods Order to find Hecate and uncover deeper mysteries.",
           "UnlockOption": 20700784
         },
         {
           "IncludeParagraph": 80308001,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "往事",
-          "SecTitleDesc": "我们潜入被浓雾笼罩的林间修会，发现修士们如同行尸般失魂落魄；赫卡蒂宣布将公开审判嘉尔，并讲述二十年前被焚祭的女祭司往事，暗示这场审判是掩护更深行动的假象。",
+          "SecTitle": "Past Story",
+          "SecTitleDesc": "We infiltrated the Woods Order shrouded in mist. The monks there were distraught as walking corpses. Hecate announced a public judgment of Carr and recounted the story of the High Priestess who sacrificed as a burnt offering, implying that this judgment was a facade to cover a further operation.",
           "UnlockOption": 20700785
         },
         {
           "IncludeParagraph": 80308002,
           "Picture": "RolePlus/Carr/Face",
           "SecTitle": "Judgment",
-          "SecTitleDesc": "在归雾节的审判现场，嘉尔被绑在木桩上，面对赫卡蒂宣读的三条罪状，人群投票决定她的命运。关键时刻，二十年前幸存的贝尔法斯特现身，为真相投票，扭转局势，使嘉尔免于被焚。",
+          "SecTitleDesc": "At the scene of judgment, Carr was tied to a stake. As Hecate read out the three charges against her, the crowd voted to decide her fate. At the crucial moment, Belfast, a survivor two decades ago, appeared and cast a vote for the truth, turning the tide and saving Carr from being burned.",
           "UnlockOption": 20700786
         },
         {
           "IncludeParagraph": 80308003,
           "Picture": "RolePlus/Shire/Face",
           "SecTitle": "Truth",
-          "SecTitleDesc": "夏尔找到的文件揭示了降临会铺垫二十年的计划，浓雾渐起，我们急忙戴上面具奔向慈木，试图阻止降临会的仪式。",
+          "SecTitleDesc": "The documents Shire found revealed the plan of Advent, —deliberated for twenty years. As the mist thickened, we hurriedly put on masks and rushed to Aranya, trying to stop the ritual of Advent.",
           "UnlockOption": 20700787
         },
         {
           "IncludeParagraph": 80308004,
           "Picture": "RolePlus/Shire/Face",
-          "SecTitle": "愤怒",
-          "SecTitleDesc": "在浓雾中，我们遭遇了赫伯特——他承认把维蒂林场当作实验场、为学术牺牲镇民正名并狂热追求“发现”；夏尔愤怒扇了他一耳光后，众人无暇争辩，继续赶路。",
+          "SecTitle": "Rage",
+          "SecTitleDesc": "In the mist, we encountered Herbert—he admitted using Viti Plantation as a testing ground, justifying the sacrifice of the townspeople for academia and fanatically pursuing \"discovery\". Since we didn't have much time to argue, Shire angrily slapped him, and we continued on our way.",
           "UnlockOption": 20700788
         },
         {
           "IncludeParagraph": 80308005,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "二十年的火",
-          "SecTitleDesc": "在森林深处，嘉尔以耳羽驱散浓雾，阻止了灰斑症患者的攻击，引领小队冲向慈木所在之地。眼前的母神树慈木被极端力量腐化，赫卡蒂与慈木融为一体，愤怒的力量扭曲森林。",
+          "SecTitle": "Everlasting Fire",
+          "SecTitleDesc": "Deep in the forest, Carr used his ear feathers to dispel the mist, stopping the attacks from gray spot patients and leading the team toward where the Aranya stood. The Mother Goddess Tree, Aranya, was corrupted by some extreme power. Hecate had fused with Aranya, her furious power twisting the forest.",
           "UnlockOption": 20700789
         },
         {
           "IncludeParagraph": 80308006,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "狂信者",
-          "SecTitleDesc": "奥布登在母神树前揭露自己的狂信与执念，指责慈木以庇佑之名囚禁众人，宣称要借“降临仪式”夺取升构力量",
+          "SecTitle": "Fanatic Disciple",
+          "SecTitleDesc": "Before the Mother Goddess Tree, Obden confided his fanaticism and obsession, accusing Aranya of imprisoning everyone under the guise of protection, and declared that he would seize the power of ascension through the \"Advent Ritual\".",
           "UnlockOption": 20700790
         },
         {
           "IncludeParagraph": 80308007,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "从未后悔",
-          "SecTitleDesc": "赫卡蒂化身慈木，以自己的生命与形态场力量燃烧净化，将浓雾与污染彻底驱散。她承载着灰斑症患者的痛苦与希望，化作光粒散落天地，让光明重返林场。",
+          "SecTitle": "Unrepentant",
+          "SecTitleDesc": "Hecate turned into Aranya, she used her own life and the power of the Morphic Field to burn and purge, completely driving away the mist and pollution. Bearing the pain and hope of those gray spot patients, she became particles of light scattered across heaven and earth. All light returned to the plantation.",
           "UnlockOption": 20700791
         },
         {
           "IncludeParagraph": 80308008,
           "Picture": "NPC/Story/Belfast",
           "SecTitle": "Rebirth",
-          "SecTitleDesc": "维蒂林场恢复了平静，雾气散去，阳光照进小镇。贝尔法斯特坐镇管理中心，回顾过去的混乱与牺牲，感慨慈木的守护与付出。",
+          "SecTitleDesc": "Viti Plantation was restored to its original apperance. Mist was cleared, sunlight bathed every corner of the small town. Belfast is still working at the management center. When reflecting on the past chaos and sacrifices, he expressed the deepest gratitude towards Aranya's protection and devotion.",
           "UnlockOption": 20700792
         },
         {
           "IncludeParagraph": 80308009,
           "Picture": "RolePlus/Hecate/Face",
-          "SecTitle": "故事将会继续",
-          "SecTitleDesc": "赫卡蒂将继续守望世间的希冀与期盼，暂居于嘉尔身边，学习并生活于这个世界。即便失去神的指引，她仍决定践行正义。",
+          "SecTitle": "Story continues...",
+          "SecTitleDesc": "Hecate will continue to guard the hopes and expectations of the world, staying by Carr's side as she learns and lives in this world. Even without God's guidance, she still chooses to uphold justice.",
           "UnlockOption": 20700793
         }
       ]
@@ -81202,12 +81202,12 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "好吧……",
+      "text_1": "Alright.",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": 20700804,
       "parg_1": "选项1-1",
-      "text_2": "关于你说的“报答”是什么？",
+      "text_2": "What do you mean by the \"repayment\" you mentioned?",
       "girlText_2": "",
       "plotList_2": [],
       "paragraph_2": 20700804,
@@ -81363,12 +81363,12 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "喝！",
+      "text_1": "Ha!",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": 20700806,
       "parg_1": "选项1-1",
-      "text_2": "不喝……",
+      "text_2": "Not drinking...",
       "girlText_2": "",
       "plotList_2": [],
       "paragraph_2": 20700806,
@@ -81441,12 +81441,12 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "它和你们不同……",
+      "text_1": "It's different from you...",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": -1,
       "parg_1": "",
-      "text_2": "它的起点没变？",
+      "text_2": "Has its starting point not changed?",
       "girlText_2": "",
       "plotList_2": [],
       "paragraph_2": -1,
@@ -81550,7 +81550,7 @@
       "idCN": "剧情回顾/角色试用/沃斯托克-远望深空",
       "mod": "剧情回顾",
       "isInformalData": false,
-      "MainTitle": "远望深空",
+      "MainTitle": "Gazing into the Space",
       "TitleEN": "Gazing into Deep Space",
       "TitlePlot": "",
       "MaleVideo": 82400038,
@@ -81560,36 +81560,36 @@
         {
           "IncludeParagraph": 80307994,
           "Picture": "RolePlus/Vostok/Face",
-          "SecTitle": "未知性",
-          "SecTitleDesc": "和沃斯托克在城内碰面，勉强接受了她不清不楚的邀请。",
+          "SecTitle": "Unknownness",
+          "SecTitleDesc": "Met up with Vostok in the city and reluctantly accepted her vague invitation.",
           "UnlockOption": 20700804
         },
         {
           "IncludeParagraph": 80308259,
           "Picture": "RolePlus/Vostok/Face",
-          "SecTitle": "秘密基地",
-          "SecTitleDesc": "作为邀请我跑一趟的交换，沃斯托克带我来到了一个装满稀奇古怪应急食品的“秘密基地”。",
+          "SecTitle": "Secret Base",
+          "SecTitleDesc": "In exchange for inviting me along, Vostok brought me to a \"secret base\" packed with all kinds of strange emergency rations.",
           "UnlockOption": 20700805
         },
         {
           "IncludeParagraph": 80308260,
           "Picture": "RolePlus/Vostok/Face",
-          "SecTitle": "汽水味午后",
-          "SecTitleDesc": "从秘密基地离开，在街头分享一瓶汽水，沃斯托克坦言了这次打算和商会联手收购一架旧运输机的计划。",
+          "SecTitle": "Soda-Flavored Afternoon",
+          "SecTitleDesc": "Leaving the secret base and sharing a bottle of soda on the street, Vostok openly admitted his plan this time to join forces with the Chamber of Commerce to acquire an old transport plane.",
           "UnlockOption": 20700806
         },
         {
           "IncludeParagraph": 80308261,
           "Picture": "RolePlus/Vostok/Face",
-          "SecTitle": "直面机会",
-          "SecTitleDesc": "在和运输机的卖家交流时，沃斯托克几度犹豫，却还是选择说出自己没有放弃航天研究的真相。",
+          "SecTitle": "Seize the Opportunity",
+          "SecTitleDesc": "While talking with the seller of the transport aircraft, Vostok hesitated several times, but still chose to reveal the truth that he had not given up on space research.",
           "UnlockOption": 20700807
         },
         {
           "IncludeParagraph": 80308262,
           "Picture": "RolePlus/Vostok/Face",
-          "SecTitle": "远望深空",
-          "SecTitleDesc": "顺利结束了商业会谈，和沃斯托克一起在篝火城的街道上仰望星空。希望她能够梦想成真……",
+          "SecTitle": "Gazing into the Space",
+          "SecTitleDesc": "After successfully concluding the business talks, I looked up at the starry sky with Vostok on the streets of Bonfire City. I hope her dream comes true...",
           "UnlockOption": 20700808
         }
       ]
@@ -85922,7 +85922,7 @@
       "mod": "复选框",
       "isInformalData": false,
       "name": "",
-      "text_1": "好吧……",
+      "text_1": "Alright.",
       "girlText_1": "",
       "plotList_1": [],
       "paragraph_1": 20700884,
@@ -87749,7 +87749,7 @@
         {
           "IncludeParagraph": 80309414,
           "Picture": "RolePlus/Lanque/Face",
-          "SecTitle": "往事",
+          "SecTitle": "Past Story",
           "SecTitleDesc": "纳征前夜，你在踏枝山庄与鹊儿聊天。她提起姐姐说过的往事。你安慰她，她却忽然情绪失控，匆匆离开了房间。",
           "UnlockOption": 20700900
         },

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "50FBC88A235914F82ED404D48711399FACDE75FC8F4E20E76D60BEC07461A3AD",
+  "hash": "9822918169EA0AF8747C962F771DEE56D03FAF8C4957B7E66B2C2E3B371FCDA6",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471849844900,
+    "date": 134424274372604990,
     "etc": "factory=ProfilePhotoFactory"
   },
-  "count": 1672,
+  "count": 1692,
   "records": [
     {
       "id": 82600001,
@@ -504,7 +504,7 @@
           "num": 10
         }
       ],
-      "sort": 903,
+      "sort": 883,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -6110,7 +6110,7 @@
           "num": 10
         }
       ],
-      "sort": 923,
+      "sort": 903,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -7087,7 +7087,7 @@
           "num": 10
         }
       ],
-      "sort": 922,
+      "sort": 902,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -7553,7 +7553,7 @@
           "num": 10
         }
       ],
-      "sort": 902,
+      "sort": 882,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -15538,7 +15538,7 @@
           "num": 10
         }
       ],
-      "sort": 925,
+      "sort": 905,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -15772,7 +15772,7 @@
           "num": 10
         }
       ],
-      "sort": 924,
+      "sort": 904,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -16529,7 +16529,7 @@
       "idCN": "通行证头像/无名",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Outlander Mumei",
+      "name": "outsider Mumei",
       "quality": "White",
       "imagePath": "Item/RoleProfile/wumin",
       "tipsPath": "",
@@ -16569,7 +16569,7 @@
           "num": 10
         }
       ],
-      "sort": 942,
+      "sort": 922,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -17253,7 +17253,7 @@
           "num": 10
         }
       ],
-      "sort": 941,
+      "sort": 921,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -17440,7 +17440,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/GiftIkuma",
       "tipsPath": "",
-      "des": "An artwork created for Outlander Ikoma. He will strive to hone his skills for a better future.",
+      "des": "An artwork created for outsider Ikoma. He will strive to hone his skills for a better future.",
       "convertItem": [
         {
           "id": 11400100,
@@ -17469,7 +17469,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/GiftWumin",
       "tipsPath": "",
-      "des": "An artwork created for Outlander Mumei. One day, she will be liberated from her lingering curse.",
+      "des": "An artwork created for outsider Mumei. One day, she will be liberated from her lingering curse.",
       "convertItem": [
         {
           "id": 11400100,
@@ -24727,7 +24727,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/SlokaiK",
       "tipsPath": "Item/RoleProfile/SlokaiK",
-      "des": "至高无上的“枢纽”。\\n\r\n知晓一切，驾驭一切，包括午夜兔。",
+      "des": "The one who is seated on the throne. The one who rises above all, including Midnight.",
       "convertItem": [
         {
           "id": 11400100,
@@ -24756,7 +24756,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/niluK",
       "tipsPath": "Item/RoleProfile/niluK",
-      "des": "与异界来客关系匪浅的机体，\\n\r\n有着会吞噬其驾驶者的传说。",
+      "des": "A mechanical creature akin to the visitor from another world. Rumor has it that it devours the pilot with no mercy.",
       "convertItem": [
         {
           "id": 11400100,
@@ -25641,7 +25641,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamis0",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "RolePlus/DRamis/Face",
       "tipsPath": "",
@@ -25862,7 +25862,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamis1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/DRamis_Sticker1",
       "tipsPath": "",
@@ -25891,7 +25891,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamis2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/DRamis_Sticker2",
       "tipsPath": "",
@@ -25920,7 +25920,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamis3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/DRamis_Sticker3",
       "tipsPath": "",
@@ -25949,7 +25949,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamis4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/DRamis_Sticker4",
       "tipsPath": "",
@@ -26094,7 +26094,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamisPrototype1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/DRamisPrototype_Sticker1",
       "tipsPath": "",
@@ -26123,7 +26123,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamisPrototype2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/DRamisPrototype_Sticker2",
       "tipsPath": "",
@@ -26152,7 +26152,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamisPrototype3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/DRamisPrototype_Sticker3",
       "tipsPath": "",
@@ -26181,7 +26181,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamisPrototype4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/DRamisPrototype_Sticker4",
       "tipsPath": "",
@@ -27197,11 +27197,11 @@
       "idCN": "角色/05五星/联动雾境/赫卡蒂/荆棘与白键的王国",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "荆棘与白键的王国",
+      "name": "The Kingdom of Thorns and Keys",
       "quality": "White",
       "imagePath": "RolePlus/Hecate/ootd/Face",
       "tipsPath": "",
-      "des": "“无论何时何处，我都会为你揭示群星的意思。但是，现在……听我先弹奏一曲吧。”",
+      "des": "\"Whenever and wherever, I will proclaim the will of the stars to you. But for now... allow me to play a piece first.\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -27257,7 +27257,7 @@
       "idCN": "NPC/黑影成男A",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "黑影",
+      "name": "Black Shadow",
       "quality": "White",
       "imagePath": "NPC/Silhouette/Man_A",
       "tipsPath": "",
@@ -27275,7 +27275,7 @@
       "idCN": "NPC/黑影成男B",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "黑影",
+      "name": "Black Shadow",
       "quality": "White",
       "imagePath": "NPC/Silhouette/Man_B",
       "tipsPath": "",
@@ -27293,7 +27293,7 @@
       "idCN": "NPC/黑影成男C",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "黑影",
+      "name": "Black Shadow",
       "quality": "White",
       "imagePath": "NPC/Silhouette/Man_C",
       "tipsPath": "",
@@ -27311,7 +27311,7 @@
       "idCN": "NPC/黑影成女A",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "黑影",
+      "name": "Black Shadow",
       "quality": "White",
       "imagePath": "NPC/Silhouette/SimonMother",
       "tipsPath": "",
@@ -27329,7 +27329,7 @@
       "idCN": "NPC/黑影少年A",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "黑影",
+      "name": "Black Shadow",
       "quality": "White",
       "imagePath": "NPC/Silhouette/Conductor_A",
       "tipsPath": "",
@@ -27347,7 +27347,7 @@
       "idCN": "NPC/黑影少年B",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "黑影",
+      "name": "Black Shadow",
       "quality": "White",
       "imagePath": "NPC/Silhouette/Conductor_B",
       "tipsPath": "",
@@ -27383,7 +27383,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carr0",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "RolePlus/Carr/Face",
       "tipsPath": "",
@@ -27412,11 +27412,11 @@
       "idCN": "通行证头像/静谧的聆听者",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "静谧的聆听者",
+      "name": "Quiet Listener",
       "quality": "White",
       "imagePath": "Item/RoleProfile/GiftHecate",
       "tipsPath": "",
-      "des": "仅在必要时向众人传达群星声音的聆听者。此刻的沉默是为了审慎思考自己的决断。",
+      "des": "A listener who conveys the voice of the stars. Her silence is a moment of careful contemplation before making decisions.",
       "convertItem": [
         {
           "id": 11400005,
@@ -27702,7 +27702,7 @@
       "idCN": "NPC/兑换处-萝赛",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "林场·萝赛",
+      "name": "Viti Plantation · Rosie",
       "quality": "White",
       "imagePath": "NPC/Story/ShireMom",
       "tipsPath": "",
@@ -27720,7 +27720,7 @@
       "idCN": "NPC/神秘老人",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "神秘老人",
+      "name": "Mysterious Old Man",
       "quality": "White",
       "imagePath": "NPC/Story/Belfast",
       "tipsPath": "",
@@ -27738,11 +27738,11 @@
       "idCN": "活动/雾境联动/慈木之爱",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "慈木之爱",
+      "name": "Aranya's Love",
       "quality": "White",
       "imagePath": "Item/RoleProfile/cmza",
       "tipsPath": "Item/RoleProfile/cmza",
-      "des": "她眼中燃烧的火焰渐渐敛去，取而代之的是一种深沉的、如同古井般的平静。",
+      "des": "The flames burning in her eyes gradually fades, replaced by a deep tranquility, like an ancient well.",
       "convertItem": [
         {
           "id": 11400100,
@@ -27767,11 +27767,11 @@
       "idCN": "活动/雾境联动/雾境之外·赫卡蒂",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "雾境之外·赫卡蒂",
+      "name": "Off the Mist · Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/hkdisover",
       "tipsPath": "",
-      "des": "赫卡蒂安宁的睡颜。在大雾之外，亦有无数的可能性。",
+      "des": "Hecate's peaceful sleeping face. Off the thick mist, there are also countless possibilities.",
       "convertItem": [
         {
           "id": 11400100,
@@ -27798,11 +27798,11 @@
       "idCN": "活动/雾境联动/慈木之怒",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "慈木之怒",
+      "name": "Aranya's Wrath",
       "quality": "White",
       "imagePath": "Item/RoleProfile/cmzn",
       "tipsPath": "Item/RoleProfile/cmzn",
-      "des": "当她开口时，仿佛有千万个声音在同时说话。",
+      "des": "When she speaks, one word is ten thousand words.",
       "convertItem": [
         {
           "id": 11400100,
@@ -27827,11 +27827,11 @@
       "idCN": "活动/雾境联动/雾境之外·嘉尔",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "雾境之外·嘉尔",
+      "name": "Off the Mist · Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/jeisover",
       "tipsPath": "",
-      "des": "嘉尔恬静的睡颜。在大雾之外，亦有无数的可能性。",
+      "des": "Carr's peaceful sleeping face. Off the thick mist, there are also countless possibilities.",
       "convertItem": [
         {
           "id": 11400100,
@@ -27858,11 +27858,11 @@
       "idCN": "活动/雾境联动/承受",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "承受",
+      "name": "Bearing",
       "quality": "White",
       "imagePath": "Item/RoleProfile/jrcs",
       "tipsPath": "Item/RoleProfile/jrcs",
-      "des": "“我想要调查灰斑症的真相，我想让林场里的每一个人都不再受这病症的苦。”",
+      "des": "\"I want to disclose the truth about gray spot disease so that those in Viti Plantation no longer suffer from this illness.\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -27876,7 +27876,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "柔爱之佑",
+          "DisplayName": "Tender Blessing",
           "UIName": "",
           "Way3": ""
         }
@@ -27887,11 +27887,11 @@
       "idCN": "活动/雾境联动/自省",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "自省",
+      "name": "Self-reflection",
       "quality": "White",
       "imagePath": "Item/RoleProfile/jezx",
       "tipsPath": "Item/RoleProfile/jezx",
-      "des": "“但我从来没有为维蒂林场带来灾祸，我到维蒂林场来，是为了调查大雾的真相。”",
+      "des": "\"But I have never brought any trouble to Viti Plantation. I came to investigate the truth behind the thick mist.\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -27905,7 +27905,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "柔爱之佑",
+          "DisplayName": "Tender Blessing",
           "UIName": "",
           "Way3": ""
         }
@@ -27920,7 +27920,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/jetb",
       "tipsPath": "Item/RoleProfile/jetb",
-      "des": "“我的真名是嘉尔，费雅是我的种族……这些你们都不曾了解，或许也永远无法理解，这些都没问题……”",
+      "des": "\"My real name is Carr, Featha is my race... You never learnt about this, and perhaps you never will, but that's fine...\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -27934,7 +27934,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "柔爱之佑",
+          "DisplayName": "Tender Blessing",
           "UIName": "",
           "Way3": ""
         }
@@ -27945,11 +27945,11 @@
       "idCN": "活动/雾境联动/约束",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "约束",
+      "name": "Constraint",
       "quality": "White",
       "imagePath": "Item/RoleProfile/jeys",
       "tipsPath": "",
-      "des": "嘉尔被绑在木桩上，素白的衣裙在灰蒙蒙的晨光中像一盏即将熄灭的灯。",
+      "des": "Carr was tied to a wooden stake. Her white dress flickered like a wavering beacon in the mist, swaying in and out of sight.",
       "convertItem": [
         {
           "id": 11400100,
@@ -27976,11 +27976,11 @@
       "idCN": "活动/雾境联动/赫卡蒂·共振",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "赫卡蒂·共振",
+      "name": "Hecate · Far Gaze",
       "quality": "White",
       "imagePath": "RolePlus/Hecate/State2_Face",
       "tipsPath": "RolePlus/Hecate/State2_Face",
-      "des": "她与目前的世界相互连接。但她也并未切断原有的联系，或许终有一日——",
+      "des": "She gazes into the distance. She sees through everything, as long as they're beneath the stars.",
       "convertItem": [
         {
           "id": 11400100,
@@ -28005,11 +28005,11 @@
       "idCN": "活动/雾境联动/赫卡蒂·沉思",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "赫卡蒂·沉思",
+      "name": "Hecate · Contemplation",
       "quality": "White",
       "imagePath": "Item/RoleProfile/HecateThink",
       "tipsPath": "Item/RoleProfile/HecateThink",
-      "des": "她在沉思。没有人能够扰乱她的思绪。",
+      "des": "She is deep in thought. No one can disturb her.",
       "convertItem": [
         {
           "id": 11400100,
@@ -28023,7 +28023,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "placeholder",
+          "DisplayName": "Whispers in the Woods",
           "UIName": "",
           "Way3": ""
         }
@@ -28034,11 +28034,11 @@
       "idCN": "活动/雾境联动/赫卡蒂·远望",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "赫卡蒂·远望",
+      "name": "Hecate · Resonance",
       "quality": "White",
       "imagePath": "Item/RoleProfile/HecateSee",
       "tipsPath": "",
-      "des": "她在远望。她望见一切，也知晓一切，只要是在群星之下。",
+      "des": "Though connected to the current world, she has never cut off her original ties; perhaps one day—",
       "convertItem": [
         {
           "id": 11400100,
@@ -28065,11 +28065,11 @@
       "idCN": "活动/雾境联动/赫卡蒂·静聆",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "赫卡蒂·静聆",
+      "name": "Hecate · The Listener",
       "quality": "White",
       "imagePath": "Item/RoleProfile/HecateListen",
       "tipsPath": "Item/RoleProfile/HecateListen",
-      "des": "她在聆听。而你找不到任何驳斥这一行为的方法。",
+      "des": "She is listening, and you can't find a way to interrupt.",
       "convertItem": [
         {
           "id": 11400100,
@@ -28083,7 +28083,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "placeholder",
+          "DisplayName": "Whispers in the Woods",
           "UIName": "",
           "Way3": ""
         }
@@ -28094,11 +28094,11 @@
       "idCN": "活动/雾境联动/聆听之人",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "The Listener",
       "quality": "White",
       "imagePath": "Item/RoleProfile/ltzr",
       "tipsPath": "",
-      "des": "聆听群星之人。她不会远去，穿过大雾的声音亦然。",
+      "des": "The one who listens to the stars. She will not go far, nor will the voice through the thick fog.",
       "convertItem": [
         {
           "id": 11400100,
@@ -28112,7 +28112,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "placeholder",
+          "DisplayName": "Whispers in the Woods",
           "UIName": "",
           "Way3": ""
         }
@@ -28123,11 +28123,11 @@
       "idCN": "活动/雾境联动/展翼之人",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "placeholder",
+      "name": "The Winged Folk",
       "quality": "White",
       "imagePath": "Item/RoleProfile/zyzr",
       "tipsPath": "",
-      "des": "展开洁白双翼之人。她正不断努力，即使未臻至纯至美。",
+      "des": "The one who spreads pure white wings. She keeps striving, even if she has not yet acquired absolute purity and beauty.",
       "convertItem": [
         {
           "id": 11400100,
@@ -28141,7 +28141,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "placeholder",
+          "DisplayName": "Whispers in the Woods",
           "UIName": "",
           "Way3": ""
         }
@@ -28152,7 +28152,7 @@
       "idCN": "NPC/夏尔妈妈",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Rosy",
+      "name": "Rosie",
       "quality": "White",
       "imagePath": "NPC/WDLC/ShireMom",
       "tipsPath": "",
@@ -28257,11 +28257,11 @@
       "idCN": "活动/雾境联动/白键的旋律",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "白键的旋律",
+      "name": "Melody of the White Keys",
       "quality": "White",
       "imagePath": "Item/RoleProfile/yz1",
       "tipsPath": "Item/RoleProfile/yz1",
-      "des": "赫卡蒂在你和嘉尔的期待中奏响旋律……那是一段非常温柔的曲调。",
+      "des": "Under your and Carr's expectant gazes, Hecate began to play a gentle melody...",
       "convertItem": [
         {
           "id": 11400100,
@@ -28286,11 +28286,11 @@
       "idCN": "活动/雾境联动/黑键的间奏",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "黑键的间奏",
+      "name": "Interlude of the Black Keys",
       "quality": "White",
       "imagePath": "Item/RoleProfile/yz2",
       "tipsPath": "Item/RoleProfile/yz2",
-      "des": "赫卡蒂独自面对琴键时，总是有些别样的思绪。",
+      "des": "Whenever Hecate plays the piano alone, she always has some unusual thoughts.",
       "convertItem": [
         {
           "id": 11400100,
@@ -28315,11 +28315,11 @@
       "idCN": "乱斗竞技/赫卡蒂",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Stay Tuned",
+      "name": "8 bit · Hecate",
       "quality": "White",
       "imagePath": "Item/RoleProfile/FightGift_Hecate",
       "tipsPath": "",
-      "des": "Stay Tuned",
+      "des": "Hecate's custom character appearance in The Eternal Scuffle. This is the Judgement brought down by the stars.",
       "convertItem": [
         {
           "id": 11400100,
@@ -28373,7 +28373,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carr4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker4",
       "tipsPath": "",
@@ -28402,7 +28402,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carr3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker3",
       "tipsPath": "",
@@ -28431,7 +28431,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carr2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker2",
       "tipsPath": "",
@@ -28460,7 +28460,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carr1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker1",
       "tipsPath": "",
@@ -28489,11 +28489,11 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/放课后城堡",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "放课后城堡",
+      "name": "After-School Castle",
       "quality": "White",
       "imagePath": "RolePlus/Carr/JK/Face",
       "tipsPath": "",
-      "des": "“不管在什么地方，我们都能……作出忠于自己、也不欺瞒群星的选择……一定是这样的。”",
+      "des": "\"No matter where we are, we can... make choices true to ourselves, choices that never deceive the stars... I'm sure of it.\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -28518,7 +28518,7 @@
       "idCN": "NPC/黑影镇长",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Town Mayor",
+      "name": "Mayor",
       "quality": "White",
       "imagePath": "NPC/Silhouette/Man_B",
       "tipsPath": "",
@@ -28889,7 +28889,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carrjk1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carrjk_Sticker1",
       "tipsPath": "",
@@ -28918,7 +28918,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carrjk2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carrjk_Sticker2",
       "tipsPath": "",
@@ -28947,7 +28947,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carrjk3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carrjk_Sticker3",
       "tipsPath": "",
@@ -28976,7 +28976,7 @@
       "idCN": "角色/05五星/联动雾境/嘉尔/Carrjk4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carrjk_Sticker4",
       "tipsPath": "",
@@ -29502,7 +29502,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "远望深空",
+          "DisplayName": "Gazing into the Space",
           "UIName": "",
           "Way3": ""
         }
@@ -29531,7 +29531,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "远望深空",
+          "DisplayName": "Gazing into the Space",
           "UIName": "",
           "Way3": ""
         }
@@ -29542,11 +29542,11 @@
       "idCN": "活动/2025圣诞节/汽水味午后",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "汽水味午后",
+      "name": "Fizzy Afternoon",
       "quality": "White",
       "imagePath": "Item/RoleProfile/vostok3",
       "tipsPath": "",
-      "des": "“好幸福好爽……感觉比普通汽水还好喝……”",
+      "des": "\"So chill, so refreshing... It tastes better than regular soda...\"",
       "convertItem": [
         {
           "id": 11400100,
@@ -29591,7 +29591,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "远望深空",
+          "DisplayName": "Gazing into the Space",
           "UIName": "",
           "Way3": ""
         }
@@ -29602,11 +29602,11 @@
       "idCN": "活动/2025圣诞节/远望深空",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "远望深空",
+      "name": "Gazing into the Space",
       "quality": "White",
       "imagePath": "RolePlus/Vostok/State2_Face",
       "tipsPath": "",
-      "des": "镜片之下的那双眼睛，能否窥见一个更有希望的未来？",
+      "des": "Can those eyes behind the glasses glimpse a future filled with hope?",
       "convertItem": [
         {
           "id": 11400100,
@@ -29620,7 +29620,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "远望深空",
+          "DisplayName": "Gazing into the Space",
           "UIName": "",
           "Way3": ""
         }
@@ -29865,7 +29865,7 @@
       "idCN": "活动/2025圣诞节/午后的微笑",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Soothing Afternoon",
+      "name": "Midday Smile",
       "quality": "White",
       "imagePath": "Item/RoleProfile/whdwx",
       "tipsPath": "",
@@ -30453,11 +30453,11 @@
       "idCN": "乱斗竞技/沃斯托克",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "乱斗化身·沃斯托克",
+      "name": "Brawl Incarnation · Vostok",
       "quality": "White",
       "imagePath": "Item/RoleProfile/FightGift_Vostok",
       "tipsPath": "",
-      "des": "沃斯托克在《无垠乱斗》中的自制角色形象。科拓，我们上！",
+      "des": "Vostok's custom character design in The Eternal Scuffle. Kto, let's go!",
       "convertItem": [
         {
           "id": 11400100,
@@ -37507,7 +37507,7 @@
       "idCN": "角色/05五星/神秘联动/联动3号/联动3号英文名3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker3",
       "tipsPath": "",
@@ -37536,7 +37536,7 @@
       "idCN": "角色/05五星/神秘联动/联动3号/联动3号英文名4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker4",
       "tipsPath": "",
@@ -37565,7 +37565,7 @@
       "idCN": "角色/05五星/神秘联动/联动3号/联动3号英文名2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker2",
       "tipsPath": "",
@@ -37594,7 +37594,7 @@
       "idCN": "角色/05五星/神秘联动/联动3号/联动3号英文名0",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "RolePlus/NHiro/Face",
       "tipsPath": "",
@@ -37625,7 +37625,7 @@
       "idCN": "角色/05五星/神秘联动/联动3号/联动3号英文名1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker1",
       "tipsPath": "",
@@ -37654,7 +37654,7 @@
       "idCN": "角色/05五星/神秘联动/联动4号/SEma1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker1",
       "tipsPath": "",
@@ -37683,7 +37683,7 @@
       "idCN": "角色/05五星/神秘联动/联动4号/SEma2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker2",
       "tipsPath": "",
@@ -37712,7 +37712,7 @@
       "idCN": "角色/05五星/神秘联动/联动4号/SEma0",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "RolePlus/SEma/Face",
       "tipsPath": "",
@@ -37743,7 +37743,7 @@
       "idCN": "角色/05五星/神秘联动/联动4号/SEma3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker3",
       "tipsPath": "",
@@ -37772,7 +37772,7 @@
       "idCN": "角色/05五星/神秘联动/联动4号/SEma4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker4",
       "tipsPath": "",
@@ -37801,7 +37801,7 @@
       "idCN": "角色/05五星/神秘联动/联动2号/联动2号英文名0",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "RolePlus/THanna/Face",
       "tipsPath": "",
@@ -37832,7 +37832,7 @@
       "idCN": "角色/05五星/神秘联动/联动2号/联动2号英文名3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker3",
       "tipsPath": "",
@@ -37861,7 +37861,7 @@
       "idCN": "角色/05五星/神秘联动/联动2号/联动2号英文名1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker1",
       "tipsPath": "",
@@ -37890,7 +37890,7 @@
       "idCN": "角色/05五星/神秘联动/联动2号/联动2号英文名2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker2",
       "tipsPath": "",
@@ -37919,7 +37919,7 @@
       "idCN": "角色/05五星/神秘联动/联动2号/联动2号英文名4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker4",
       "tipsPath": "",
@@ -37948,7 +37948,7 @@
       "idCN": "角色/05五星/神秘联动/联动1号/联动1号英文名0",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "RolePlus/TSheri/Face",
       "tipsPath": "",
@@ -37979,7 +37979,7 @@
       "idCN": "角色/05五星/神秘联动/联动1号/联动1号英文名4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker4",
       "tipsPath": "",
@@ -38008,7 +38008,7 @@
       "idCN": "角色/05五星/神秘联动/联动1号/联动1号英文名3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker3",
       "tipsPath": "",
@@ -38037,7 +38037,7 @@
       "idCN": "角色/05五星/神秘联动/联动1号/联动1号英文名2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker2",
       "tipsPath": "",
@@ -38066,7 +38066,7 @@
       "idCN": "角色/05五星/神秘联动/联动1号/联动1号英文名1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "Item/RoleProfile/Carr_Sticker1",
       "tipsPath": "",
@@ -38343,7 +38343,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamisSummer1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/202602/DRamisSummer_Sticker1",
       "tipsPath": "",
@@ -38374,7 +38374,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamisSummer2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/202602/DRamisSummer_Sticker2",
       "tipsPath": "",
@@ -38405,7 +38405,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamisSummer3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/202602/DRamisSummer_Sticker3",
       "tipsPath": "",
@@ -38436,7 +38436,7 @@
       "idCN": "角色/05五星/阿妮塔/朵拉弥丝/DRamisSummer4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "Dolamite",
+      "name": "D-Ramis",
       "quality": "White",
       "imagePath": "Item/RoleProfile/202602/DRamisSummer_Sticker4",
       "tipsPath": "",
@@ -39621,7 +39621,7 @@
           "num": 10
         }
       ],
-      "sort": 963,
+      "sort": 943,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39745,7 +39745,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39776,7 +39776,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39807,7 +39807,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39838,7 +39838,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39869,7 +39869,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39900,7 +39900,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39931,7 +39931,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39962,7 +39962,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -40475,7 +40475,7 @@
       "idCN": "角色/05五星/神秘联动/联动4号/虹之国的公主",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "RolePlus/SEma/Skin/Face",
       "tipsPath": "",
@@ -40537,7 +40537,7 @@
       "idCN": "角色/05五星/神秘联动/联动1号/侦探风度",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "嘉尔",
+      "name": "Carr",
       "quality": "White",
       "imagePath": "RolePlus/TSheri/Face",
       "tipsPath": "",
@@ -42951,7 +42951,7 @@
       "tipsPath": "",
       "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
       "convertItem": [],
-      "sort": 983,
+      "sort": 963,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -42982,7 +42982,7 @@
           "num": 10
         }
       ],
-      "sort": 982,
+      "sort": 962,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -43013,7 +43013,7 @@
           "num": 10
         }
       ],
-      "sort": 982,
+      "sort": 962,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -43044,7 +43044,7 @@
           "num": 10
         }
       ],
-      "sort": 982,
+      "sort": 962,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -43075,7 +43075,7 @@
           "num": 10
         }
       ],
-      "sort": 982,
+      "sort": 962,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46075,7 +46075,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "Mail",
+          "DisplayName": "待启的星空",
           "UIName": "",
           "Way3": ""
         }
@@ -46336,7 +46336,7 @@
       "tipsPath": "",
       "des": "“■■。”“■■！”“■■、■■？”",
       "convertItem": [],
-      "sort": 985,
+      "sort": 965,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46367,7 +46367,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46398,7 +46398,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46429,7 +46429,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46460,7 +46460,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46491,7 +46491,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46522,7 +46522,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46553,7 +46553,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46584,7 +46584,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46615,7 +46615,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46646,7 +46646,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46677,7 +46677,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46708,7 +46708,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46755,13 +46755,91 @@
       "spAdd": "CommonEffect/Particle/Materials/M_shanka"
     },
     {
-      "id": 82601689,
-      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn4",
+      "id": 82601679,
+      "idCN": "角色/05五星/联动BS/梅贝尔/待启的星空",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "玛丽·安",
+      "name": "待启的星空",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/MaryAnn_Sticker4",
+      "imagePath": "RolePlus/Mabel/Xmas/Face",
+      "tipsPath": "",
+      "des": "“要和我一起来吗？到我的混沌迷宫之中来……？”",
+      "convertItem": [],
+      "sort": 3365,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601690,
+      "idCN": "角色/05五星/联动BS/小红帽/暖暖小红帽",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "暖暖小红帽",
+      "quality": "White",
+      "imagePath": "RolePlus/RedHood/Q/Face-3",
+      "tipsPath": "",
+      "des": "“在很寒冷的时候……听我说话啦。”",
+      "convertItem": [],
+      "sort": 3343,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601680,
+      "idCN": "角色/05五星/联动BS/格林/Grimm0",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "RolePlus\\Grimm\\Face",
+      "tipsPath": "",
+      "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
+      "convertItem": [],
+      "sort": 983,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601681,
+      "idCN": "角色/05五星/联动BS/格林/Grimm1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Grimm_Sticker1",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -46770,9 +46848,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 982,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46781,16 +46860,134 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601688,
-      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn3",
+      "id": 82601682,
+      "idCN": "角色/05五星/联动BS/格林/Grimm2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker2",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 982,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601683,
+      "idCN": "角色/05五星/联动BS/格林/Grimm3",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker3",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 982,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601684,
+      "idCN": "角色/05五星/联动BS/格林/Grimm4",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker4",
+      "tipsPath": "",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 982,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601685,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn0",
       "mod": "基础头像",
       "isInformalData": false,
       "name": "玛丽·安",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/MaryAnn_Sticker3",
+      "imagePath": "RolePlus\\MaryAnn\\Face",
+      "tipsPath": "",
+      "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
+      "convertItem": [],
+      "sort": 2963,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Default",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601686,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "玛丽·安",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker1",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -46842,13 +47039,13 @@
       ]
     },
     {
-      "id": 82601686,
-      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn1",
+      "id": 82601688,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn3",
       "mod": "基础头像",
       "isInformalData": false,
       "name": "玛丽·安",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/MaryAnn_Sticker1",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker3",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -46871,19 +47068,452 @@
       ]
     },
     {
-      "id": 82601685,
-      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn0",
+      "id": 82601689,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn4",
       "mod": "基础头像",
       "isInformalData": false,
       "name": "玛丽·安",
       "quality": "White",
-      "imagePath": "RolePlus\\MaryAnn\\Face",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker4",
       "tipsPath": "",
-      "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
+      "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Photo Booth",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601692,
+      "idCN": "活动/2026.12魔塔/梅贝尔1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "混沌迷宫之主B",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-13",
+      "tipsPath": "",
+      "des": "似乎不该身在此处的混沌迷宫主人的剪影之一。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601693,
+      "idCN": "活动/2026.12魔塔/梅贝尔2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "酒过三巡",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-12",
+      "tipsPath": "",
+      "des": "“嗯……是呢……该怎么做才好呢？”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "冬之塔",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601694,
+      "idCN": "活动/2026.12魔塔/梅贝尔3",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "开始冒险",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-11",
+      "tipsPath": "",
+      "des": "“啊啦，一醒来就无视淑女可是很失礼的哦？”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "冬之塔",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601695,
+      "idCN": "活动/2026.12魔塔/梅贝尔4",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "混沌迷宫之主A",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-10",
+      "tipsPath": "",
+      "des": "似乎不该身在此处的混沌迷宫主人的剪影之一。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601697,
+      "idCN": "活动/2026.12魔塔/梅贝尔6",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "酩酊一醉",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-8",
+      "tipsPath": "",
+      "des": "“呐，■■君……”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "冬之塔",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601698,
+      "idCN": "活动/2026.12魔塔/梅贝尔7",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "混沌迷宫之主C",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-7",
+      "tipsPath": "",
+      "des": "似乎不该身在此处的混沌迷宫主人的剪影之一。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601699,
+      "idCN": "活动/2026.12魔塔/格林1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "冬之塔中A",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-5",
+      "tipsPath": "",
+      "des": "冬之塔中，尚未被任何故事记录的一番景象。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601700,
+      "idCN": "活动/2026.12魔塔/小红帽1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "冬之塔中B",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-4",
+      "tipsPath": "",
+      "des": "冬之塔中，尚未被任何故事记录的一番景象。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601701,
+      "idCN": "活动/2026.12魔塔/小红帽2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "冬之塔中C",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-3",
+      "tipsPath": "",
+      "des": "冬之塔中，尚未被任何故事记录的一番景象。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601702,
+      "idCN": "活动/2026.12魔塔/绿虫子1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "冬之塔中D",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-1",
+      "tipsPath": "",
+      "des": "冬之塔中，尚未被任何故事记录的一番景象。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601703,
+      "idCN": "活动/2026.12魔塔/黑脸1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "Pages of Tomorrow·I",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-2",
+      "tipsPath": "",
+      "des": "\"This is the moment you learned to use chopsticks! What a valuable thing to remember!\"",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601704,
+      "idCN": "活动/2026.12魔塔/梅贝尔8",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "混沌迷宫之主D",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-6",
+      "tipsPath": "",
+      "des": "似乎不该身在此处的混沌迷宫主人的剪影之一。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Shop",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601691,
+      "idCN": "特殊/格林履历",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林·闪耀",
+      "quality": "White",
+      "imagePath": "RolePlus/Grimm/State2_Face",
+      "tipsPath": "",
+      "des": "Photo submitted to the Eternal's crew archives, printed using special technology.",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 200,
+      "isRole": false,
+      "isActivity": false,
+      "isSpecial": true,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "Career Pack",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": "CommonEffect/Particle/Materials/M_shanka"
+    },
+    {
+      "id": 82601696,
+      "idCN": "角色/05五星/联动BS/玛丽·安/星祷夜降临",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "星祷夜降临",
+      "quality": "White",
+      "imagePath": "RolePlus/MaryAnn/Arc/Face",
+      "tipsPath": "",
+      "des": "“在星祷节降临的仙子，带来幸福的双翼……等到钟声响起的时候，再说那句话吧？”",
       "convertItem": [],
       "sort": 2963,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46892,16 +47522,17 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601684,
-      "idCN": "角色/05五星/联动BS/格林/Grimm4",
+      "id": 82601705,
+      "idCN": "角色/05五星/联动BS/梅贝尔/MabelXmas1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "格林",
+      "name": "梅贝尔",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Grimm_Sticker4",
+      "imagePath": "Item/RoleProfile/202604/MabelXmas_Sticker1",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -46910,9 +47541,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3364,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46921,16 +47553,17 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601683,
-      "idCN": "角色/05五星/联动BS/格林/Grimm3",
+      "id": 82601706,
+      "idCN": "角色/05五星/联动BS/梅贝尔/MabelXmas2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "格林",
+      "name": "梅贝尔",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Grimm_Sticker3",
+      "imagePath": "Item/RoleProfile/202604/MabelXmas_Sticker2",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -46939,9 +47572,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3364,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46950,16 +47584,17 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601682,
-      "idCN": "角色/05五星/联动BS/格林/Grimm2",
+      "id": 82601707,
+      "idCN": "角色/05五星/联动BS/梅贝尔/MabelXmas3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "格林",
+      "name": "梅贝尔",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Grimm_Sticker2",
+      "imagePath": "Item/RoleProfile/202604/MabelXmas_Sticker3",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -46968,9 +47603,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3364,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46979,16 +47615,17 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601681,
-      "idCN": "角色/05五星/联动BS/格林/Grimm1",
+      "id": 82601708,
+      "idCN": "角色/05五星/联动BS/梅贝尔/MabelXmas4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "格林",
+      "name": "梅贝尔",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Grimm_Sticker1",
+      "imagePath": "Item/RoleProfile/202604/MabelXmas_Sticker4",
       "tipsPath": "",
       "des": "Photo taken in the KEEP Fried Chicken's photo booth, capturing the moment the crew looking at the camera.",
       "convertItem": [
@@ -46997,9 +47634,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3364,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -47008,31 +47646,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
-    },
-    {
-      "id": 82601680,
-      "idCN": "角色/05五星/联动BS/格林/Grimm0",
-      "mod": "基础头像",
-      "isInformalData": false,
-      "name": "格林",
-      "quality": "White",
-      "imagePath": "RolePlus\\Grimm\\Face",
-      "tipsPath": "",
-      "des": "Photo submitted to the Eternal's crew archives, cropped to standard size.",
-      "convertItem": [],
-      "sort": 2963,
-      "isRole": true,
-      "isActivity": false,
-      "isDriver": false,
-      "isDriverMale": false,
-      "Getway": [
-        {
-          "DisplayName": "Default",
-          "UIName": "",
-          "Way3": ""
-        }
-      ]
+      ],
+      "spAdd": ""
     }
   ]
 }

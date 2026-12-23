@@ -1,4 +1,4 @@
-#this file was auto generated in 2026-12-13 02:02:38
+#this file was auto generated in 2026-12-22 23:35:38
 commoneffect/kapai/kapai_tx/kapai_tx.atlas
 commoneffect/kapai/kapai_tx/kapai_tx
 commoneffect/kapai/kapai_tx/kapai_tx.skel
@@ -450,6 +450,20 @@ item/collectioncard/summer/big/shire_summermode
 item/collectioncard/summer/big/shizuru_summermode
 item/collectioncard/summer/big/translateenitemcollectioncardsummerbigatlas
 item/collectioncard/summer/big/wheresummerbooms
+item/collectioncard/whispers/big/belive
+item/collectioncard/whispers/big/headofvcs
+item/collectioncard/whispers/big/listened
+item/collectioncard/whispers/big/mistdispeller
+item/collectioncard/whispers/big/mists
+item/collectioncard/whispers/big/saw
+item/collectioncard/whispers/big/spreaded
+item/collectioncard/whispers/big/translateenitemcollectioncardwhispersbigbeliveatlas
+item/collectioncard/whispers/big/translateenitemcollectioncardwhispersbigheadofvcsatlas
+item/collectioncard/whispers/big/translateenitemcollectioncardwhispersbiglistenedatlas
+item/collectioncard/whispers/big/translateenitemcollectioncardwhispersbigmistdispelleratlas
+item/collectioncard/whispers/big/translateenitemcollectioncardwhispersbigmistsatlas
+item/collectioncard/whispers/big/translateenitemcollectioncardwhispersbigsawatlas
+item/collectioncard/whispers/big/translateenitemcollectioncardwhispersbigspreadedatlas
 item/collectioncard/witch/big/city_of_dreams
 item/collectioncard/witch/big/embrace_of_empathy
 item/collectioncard/witch/big/enchanter
@@ -999,6 +1013,31 @@ story/jiatiecheng/cev1-6
 story/jiatiecheng/cev1-7
 story/jiatiecheng/cev1-8
 story/jiatiecheng/cev1-9
+story/linjianyiyu/cev3-1
+story/linjianyiyu/cev3-10
+story/linjianyiyu/cev3-11
+story/linjianyiyu/cev3-12
+story/linjianyiyu/cev3-13
+story/linjianyiyu/cev3-14
+story/linjianyiyu/cev3-15
+story/linjianyiyu/cev3-16
+story/linjianyiyu/cev3-17
+story/linjianyiyu/cev3-18
+story/linjianyiyu/cev3-19
+story/linjianyiyu/cev3-2
+story/linjianyiyu/cev3-20
+story/linjianyiyu/cev3-21
+story/linjianyiyu/cev3-22
+story/linjianyiyu/cev3-23
+story/linjianyiyu/cev3-24
+story/linjianyiyu/cev3-25
+story/linjianyiyu/cev3-3
+story/linjianyiyu/cev3-4
+story/linjianyiyu/cev3-5
+story/linjianyiyu/cev3-6
+story/linjianyiyu/cev3-7
+story/linjianyiyu/cev3-8
+story/linjianyiyu/cev3-9
 story/lycagia/arc7-1
 story/lycagia/arc7-2
 story/lycagia/arc7-3
@@ -1089,6 +1128,11 @@ story/te5/te5-2
 story/te5/te5-3
 story/te5/te5-4
 story/te5/te5-5
+story/te6/te6-1
+story/te6/te6-2
+story/te6/te6-3
+story/te6/te6-4
+story/te6/te6-5
 story/tuoche/拖车-七号自由港
 story/tuoche/拖车-修格里城
 story/tuoche/拖车-发射中心
@@ -1154,6 +1198,8 @@ ui/activity/activityrecharge/02/txt_rcvd01
 ui/activity/activityrecharge/02/txt_rcvd02
 ui/activity/activityrecharge/02/txt_rcvd03
 ui/activity/activityrecharge/02/txt_title
+ui/activity/activityrecharge/mist/title
+ui/activity/activityrecharge/mist/translateenuiactivityactivityrechargemistatlas
 ui/activity/activitysignbattle/images_chelsea/activitysignbattlelevel_logo
 ui/activity/activitysignbattle/images_chelsea/translateenuiactivityactivitysignbattleimages_chelseaatlas
 ui/activity/activitysignbattle/images_chenshuxian/activitysignbattlelevel_logo
@@ -1186,6 +1232,8 @@ ui/activity/activitysignin/ironfortress/title
 ui/activity/activitysignin/ironfortress/translateenuiactivityactivitysigninironfortressatlas
 ui/activity/activitysignin/ironsaga/title
 ui/activity/activitysignin/ironsaga/translateenuiactivityactivitysigninironsagaatlas
+ui/activity/activitysignin/mist/title
+ui/activity/activitysignin/mist/translateenuiactivityactivitysigninmistatlas
 ui/activity/activitysignin/murdercase/title
 ui/activity/activitysignin/murdercase/translateenuiactivityactivitysigninmurdercaseatlas
 ui/activity/activitysignin/nationalday2025/title
@@ -1270,6 +1318,12 @@ ui/activity/kabaneri/mission/title
 ui/activity/kabaneri/mission/translateenuiactivitykabanerimissionatlas
 ui/activity/kabaneri/store/icon_store
 ui/activity/kabaneri/store/translateenuiactivitykabaneristoreatlas
+ui/activity/mistsequence/activity/logo
+ui/activity/mistsequence/activity/translateenuiactivitymistsequenceactivityatlas
+ui/activity/mistsequence/mission/mission_logo
+ui/activity/mistsequence/mission/translateenuiactivitymistsequencemissionatlas
+ui/activity/mistsequence/store/store_logo
+ui/activity/mistsequence/store/translateenuiactivitymistsequencestoreatlas
 ui/activity/monster/level/icon_in
 ui/activity/monster/level/icon_out
 ui/activity/monster/level/translateenuiactivitymonsterlevelatlas
@@ -1354,6 +1408,8 @@ ui/bp_quest/season2/tittle
 ui/bp_quest/season2/translateenuibp_questseason2atlas
 ui/bp_quest/season20/tittle
 ui/bp_quest/season20/translateenuibp_questseason20atlas
+ui/bp_quest/season21/tittle
+ui/bp_quest/season21/translateenuibp_questseason21atlas
 ui/bp_quest/season26/tittle
 ui/bp_quest/season26/translateenuibp_questseason26atlas
 ui/bp_quest/season30/store_big_battlepass
@@ -1405,6 +1461,9 @@ ui/collectioncard/images/prison/translateenuicollectioncardimagesprisonatlas
 ui/collectioncard/images/summer/cover
 ui/collectioncard/images/summer/decoration
 ui/collectioncard/images/summer/translateenuicollectioncardimagessummeratlas
+ui/collectioncard/images/whispers/cover
+ui/collectioncard/images/whispers/decoration
+ui/collectioncard/images/whispers/translateenuicollectioncardimageswhispersatlas
 ui/collectioncard/images/witch/decoration
 ui/collectioncard/images/witch/translateenuicollectioncardimageswitchatlas
 ui/common/buygifttips/gift_type_25
@@ -1539,6 +1598,7 @@ ui/gacha/bg/dustin_title
 ui/gacha/bg/eliade_title
 ui/gacha/bg/first_title
 ui/gacha/bg/hayabusa_title
+ui/gacha/bg/hecate_title
 ui/gacha/bg/helena_title
 ui/gacha/bg/ikara_title
 ui/gacha/bg/ikuma_title
@@ -1567,6 +1627,7 @@ ui/gacha/bg/summershizuru_title
 ui/gacha/bg/tennie_title
 ui/gacha/bg/translateenuigachabgatlas
 ui/gacha/bg/ushana_title
+ui/gacha/bg/vostok_title
 ui/gacha/bgorigin/permanent_title1
 ui/gacha/bgorigin/translateenuigachabgoriginatlas
 ui/guidance/img/exchange01
@@ -1763,6 +1824,7 @@ ui/store/store_big_battlepass17
 ui/store/store_big_battlepass18
 ui/store/store_big_battlepass19
 ui/store/store_big_battlepass20
+ui/store/store_big_battlepass21
 ui/store/store_big_moon
 ui/store/store_big_skin01
 ui/store/store_big_skin02

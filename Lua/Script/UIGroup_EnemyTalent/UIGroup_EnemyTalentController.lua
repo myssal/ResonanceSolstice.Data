@@ -27,11 +27,13 @@ function Controller:InitSingularityInfo()
       damage = damage + v * 10
     end
   end
-  local bossCube = MainDataModel.rubikCube:GetCube(MainDataModel.bossCtrl.face, MainDataModel.bossCtrl.x, MainDataModel.bossCtrl.y)
-  local bossItem = bossCube.item or {}
+  local bossCube = MainDataModel.rubikCube.bossCube
+  local bossItem = bossCube and bossCube.item or {}
   local spNum = 0
-  if bossItem[11400622] then
-    spNum = bossItem[11400622].num or 0
+  for _, item in ipairs(bossItem) do
+    if tonumber(item.id) == MainDataModel.allConfig.specialItemId then
+      spNum = spNum + item.num
+    end
   end
   DataModel.exLv = exLv
   DataModel.atk = atk

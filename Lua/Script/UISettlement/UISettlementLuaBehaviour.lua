@@ -569,10 +569,11 @@ local function RefreshCubeVictoryResultPage()
       coinNum = coinNum + PlayerData.BattleInfo.DropAwardList[i].num
       tips1 = AttrManager:TriggerByTimingType(Enum_TriggerTiming.GetCoin, {getNum = coinNum})
     elseif rCA.id == spItemId then
-      spItemNum = spItemNum + PlayerData.BattleInfo.DropAwardList[i].num + AttrManager:GetAttr(Enum_AttrType.GetSpecialBoss)
+      local received = PlayerData.BattleInfo.DropAwardList[i].num
+      spItemNum = spItemNum + received + AttrManager:GetAttr(Enum_AttrType.GetSpecialBoss)
       tips2 = AttrManager:TriggerByTimingType(Enum_TriggerTiming.GetSpecial, {getNum = spItemNum})
-      PlayerData.TempCache.CubeRogueData.face_item_cnt = PlayerData.TempCache.CubeRogueData.face_item_cnt or 0
-      PlayerData.TempCache.CubeRogueData.face_item_cnt = PlayerData.TempCache.CubeRogueData.face_item_cnt + 1
+      local cubeData = PlayerData.TempCache.CubeRogueData
+      cubeData.face_item_cnt = (cubeData.face_item_cnt or 0) + received
     end
   end
   local CubeRogueController = require("UICubeRogueMain/UICubeRoguewMainController")

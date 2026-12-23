@@ -186,6 +186,13 @@ function SkinPoseHelper.SetPosterGirlPrefab(host, path, owner, viewCA, group)
   if not animation or not animation.skeletonDataAsset then
     return nil, true
   end
+  if animation.skeletonDataAsset.name == "LH_Mabel_Xmas_SkeletonData" then
+    pcall(function()
+      if xlua.import_type("HotUpdate.Mabel.MabelPortrait") then
+        CS.HotUpdate.Mabel.MabelPortrait.Watch(animation)
+      end
+    end)
+  end
   local driver = animation:GetComponent(typeof(CS.Seven.UISpineAnimation))
   animation.autoUpdate = not driver or not driver.enabled
   return setmetatable({

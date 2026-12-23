@@ -69,6 +69,32 @@ local Setting = {
               }
             }
           },
+          Group_EffectQuality = {
+            self = nil,
+            Img_Bg = nil,
+            Img_EnglishBg = {self = nil, Txt_EnglishTitle = nil},
+            Img_Dot = nil,
+            Txt_Title = nil,
+            Txt_Desc = nil,
+            StaticGrid_Quality = {
+              self = nil,
+              grid = {
+                self = nil,
+                Btn_Off = {
+                  self = nil,
+                  Txt_Title = nil,
+                  Txt_Desc = nil,
+                  Img_Off = nil
+                },
+                Img_Selection = {
+                  self = nil,
+                  Txt_Title = nil,
+                  Txt_Desc = nil,
+                  Img_On = nil
+                }
+              }
+            }
+          },
           Group_TextureQuality = {
             self = nil,
             Img_Bg = nil,
@@ -275,6 +301,21 @@ local Setting = {
             }
           },
           Group_DamageFigure = {
+            self = nil,
+            Img_Bg = nil,
+            Img_EnglishBg = {self = nil, Txt_EnglishTitle = nil},
+            Img_Dot = nil,
+            Txt_Title = nil,
+            Txt_Desc = nil,
+            Img_Switch = {
+              self = nil,
+              Txt_Off = nil,
+              Txt_On = nil,
+              Img_On = nil,
+              Btn_Click = nil
+            }
+          },
+          Group_RolePriority = {
             self = nil,
             Img_Bg = nil,
             Img_EnglishBg = {self = nil, Txt_EnglishTitle = nil},

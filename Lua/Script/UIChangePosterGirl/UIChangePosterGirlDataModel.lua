@@ -132,9 +132,44 @@ function DataModel.SetIsSpine2(value, roleId, index, sceneName)
   PlayerData:SetPlayerPrefs("int", index .. DataModel.TypeList.UnitViewIdIsSpineState .. (sceneName or DataModel.Scene) .. roleId, value)
 end
 
+local function GetSkinConfig(viewId)
+  local ok, viewCA = pcall(PlayerData.GetFactoryData, PlayerData, viewId, "UnitViewFactory")
+  return ok and viewCA or nil
+end
+
+local function IsRoleSkin(roleId, unitCA, viewId)
+  if tonumber(unitCA.viewId) == viewId then
+    return true
+  end
+  local noHeroSkin = PlayerData.ServerData.skin_no_hero
+  local ownedSkins = noHeroSkin and noHeroSkin[tostring(roleId)]
+  if ownedSkins then
+    return table.contains(ownedSkins, viewId) or table.contains(ownedSkins, tostring(viewId))
+  end
+  for _, skin in ipairs(unitCA.skinList or {}) do
+    if tonumber(skin.unitViewId) == viewId then
+      return true
+    end
+  end
+  return false
+end
+
 function DataModel.GetViewId(roleId, index, sceneName)
   index = index or DataModel.curSelectTab or 1
-  return PlayerData:GetPlayerPrefs("int", index .. DataModel.TypeList.UnitViewIdState .. (sceneName or DataModel.Scene) .. roleId)
+  local viewId = PlayerData:GetPlayerPrefs("int", index .. DataModel.TypeList.UnitViewIdState .. (sceneName or DataModel.Scene) .. roleId)
+  if viewId == 0 then
+    return 0
+  end
+  local unitCA = PlayerData:GetFactoryData(roleId, "UnitFactory")
+  if not unitCA then
+    return 0
+  end
+  if IsRoleSkin(roleId, unitCA, viewId) and GetSkinConfig(viewId) then
+    return viewId
+  end
+  DataModel.SetViewId(0, roleId, index, sceneName)
+  DataModel.SetIsSpine2(0, roleId, index, sceneName)
+  return 0
 end
 
 function DataModel.SetViewId(value, roleId, index, sceneName)
@@ -278,16 +313,12 @@ function DataModel:InitRightRoleList()
       row.isSpine2 = 0
       local unitViewCA = PlayerData:GetFactoryData(row.unitViewId, "UnitViewFactory")
       local needShow = false
-      if 1 < DataModel.curSelectTab then
-        for m, n in pairs(v) do
-          local tempSkin = PlayerData:GetFactoryData(n)
-          if not tempSkin.videoSpine and not tempSkin.moveBoolen then
-            needShow = true
-            break
-          end
+      for _, skinId in pairs(v) do
+        local tempSkin = GetSkinConfig(skinId)
+        if tempSkin and (DataModel.curSelectTab == 1 or not tempSkin.videoSpine and not tempSkin.moveBoolen) then
+          needShow = true
+          break
         end
-      else
-        needShow = true
       end
       row.face = unitViewCA.face
       row.isSelect = tonumber(row.roleId) == tonumber(DataModel.RoleId[DataModel.curSelectTab])
@@ -311,19 +342,28 @@ function DataModel:BlockFromRes(viewCA)
   return viewCA[key]
 end
 
+local function GetAvailableSkin(viewId)
+  local skinCA = GetSkinConfig(viewId)
+  if not skinCA or DataModel:BlockFromRes(skinCA) then
+    return nil
+  end
+  if skinCA.skinBattlePass and skinCA.skinBattlePass > 0 then
+    local battlePassCA = PlayerData:GetFactoryData(skinCA.skinBattlePass, "BattlePassFactory")
+    if battlePassCA and TimeUtil:GetServerTimeStamp() < TimeUtil:TimeStamp(battlePassCA.PassStartTime) then
+      return nil
+    end
+  end
+  return skinCA
+end
+
 function DataModel:InitSkinView()
   DataModel.SkinList = {}
   DataModel.CurrentRoleData = PlayerData:GetRoleById(DataModel.CurrentUnitId)
   local ca_skin = {}
   if table.count(DataModel.CurrentRoleData) > 0 then
     for i, v in ipairs(DataModel.CurrentUnitCA.skinList) do
-      local skinCA = PlayerData:GetFactoryData(v.unitViewId, "UnitViewFactory")
-      local isBlock = DataModel:BlockFromRes(skinCA)
-      local battlePassCA
-      if skinCA.skinBattlePass and 0 < skinCA.skinBattlePass then
-        battlePassCA = PlayerData:GetFactoryData(skinCA.skinBattlePass, "BattlePassFactory")
-      end
-      if (not battlePassCA or TimeUtil:GetServerTimeStamp() >= TimeUtil:TimeStamp(battlePassCA.PassStartTime)) and not isBlock then
+      local skinCA = GetAvailableSkin(v.unitViewId)
+      if skinCA then
         if DataModel.curSelectTab == 1 or not skinCA.videoSpine and not skinCA.moveBoolen then
           table.insert(ca_skin, v)
         end
@@ -339,13 +379,8 @@ function DataModel:InitSkinView()
     local noHeroSkin = PlayerData.ServerData.skin_no_hero
     local skinList = noHeroSkin[tostring(DataModel.CurrentUnitId)]
     for i, unitViewId in pairs(skinList) do
-      local skinCA = PlayerData:GetFactoryData(unitViewId, "UnitViewFactory")
-      local isBlock = DataModel:BlockFromRes(skinCA)
-      local battlePassCA
-      if skinCA.skinBattlePass and 0 < skinCA.skinBattlePass then
-        battlePassCA = PlayerData:GetFactoryData(skinCA.skinBattlePass, "BattlePassFactory")
-      end
-      if (not battlePassCA or TimeUtil:GetServerTimeStamp() >= TimeUtil:TimeStamp(battlePassCA.PassStartTime)) and not isBlock and (DataModel.curSelectTab == 1 or not skinCA.videoSpine and not skinCA.moveBoolen) then
+      local skinCA = GetAvailableSkin(unitViewId)
+      if skinCA and (DataModel.curSelectTab == 1 or not skinCA.videoSpine and not skinCA.moveBoolen) then
         table.insert(ca_skin, {unitViewId = unitViewId, isSpine2 = 0})
       end
     end
@@ -458,13 +493,8 @@ function DataModel:GetCRRViewId(roleId, canSpine2)
   local ca_skin = {}
   if table.count(CurrentRoleData) > 0 then
     for i, v in ipairs(CurrentUnitCA.skinList) do
-      local skinCA = PlayerData:GetFactoryData(v.unitViewId, "UnitViewFactory")
-      local isBlock = DataModel:BlockFromRes(skinCA)
-      local battlePassCA
-      if skinCA.skinBattlePass and 0 < skinCA.skinBattlePass then
-        battlePassCA = PlayerData:GetFactoryData(skinCA.skinBattlePass, "BattlePassFactory")
-      end
-      if (not battlePassCA or TimeUtil:GetServerTimeStamp() >= TimeUtil:TimeStamp(battlePassCA.PassStartTime)) and not isBlock then
+      local skinCA = GetAvailableSkin(v.unitViewId)
+      if skinCA then
         if canSpine2 or not canSpine2 and not skinCA.videoSpine and not skinCA.moveBoolen then
           table.insert(ca_skin, v)
         end
@@ -480,13 +510,8 @@ function DataModel:GetCRRViewId(roleId, canSpine2)
     local noHeroSkin = PlayerData.ServerData.skin_no_hero
     local skinList = noHeroSkin[tostring(roleId)]
     for i, unitViewId in pairs(skinList) do
-      local skinCA = PlayerData:GetFactoryData(unitViewId, "UnitViewFactory")
-      local isBlock = DataModel:BlockFromRes(skinCA)
-      local battlePassCA
-      if skinCA.skinBattlePass and 0 < skinCA.skinBattlePass then
-        battlePassCA = PlayerData:GetFactoryData(skinCA.skinBattlePass, "BattlePassFactory")
-      end
-      if (not battlePassCA or TimeUtil:GetServerTimeStamp() >= TimeUtil:TimeStamp(battlePassCA.PassStartTime)) and not isBlock and (canSpine2 or not canSpine2 and not skinCA.videoSpine and not skinCA.moveBoolen) then
+      local skinCA = GetAvailableSkin(unitViewId)
+      if skinCA and (canSpine2 or not canSpine2 and not skinCA.videoSpine and not skinCA.moveBoolen) then
         table.insert(ca_skin, {unitViewId = unitViewId, isSpine2 = 0})
       end
     end
@@ -508,7 +533,10 @@ function DataModel:GetCRRViewId(roleId, canSpine2)
       count = count + 1
     end
   end
-  local index = math.random(1, table.count(SkinList))
+  if #SkinList == 0 then
+    return CurrentUnitCA.viewId, 0
+  end
+  local index = math.random(1, #SkinList)
   local temp_date = SkinList[index]
   viewId = temp_date.unitViewId
   isSpine2 = temp_date.isSpine2

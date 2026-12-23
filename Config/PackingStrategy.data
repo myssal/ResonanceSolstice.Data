@@ -39,3 +39,4 @@ environment/mapmodel/001_prefab/*.prefab RECURSIVE
 //例如策略是matrials FLATTEN，那么environment/model/train/materials.ab会被归并进environment/model/train.ab
 materials FLATTEN
 referenceassets FLATTEN
+bstower/ui/*.prefab RECURSIVE

@@ -1001,7 +1001,7 @@ function RubikCube:GetCurSpecialNum(playerCube)
   for face, data in pairs(self.cubeData) do
     for x, row in pairs(data) do
       for y, cube in pairs(row) do
-        if cube and cube ~= playerCube and cube.item and cube.item[1] and cube.item[1].num then
+        if cube and (cube ~= playerCube or cube == self.bossCube) and cube.item and cube.item[1] and cube.item[1].num then
           result = result + cube.item[1].num
         end
       end

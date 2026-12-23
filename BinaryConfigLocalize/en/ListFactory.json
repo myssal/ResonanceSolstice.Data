@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "C5CA0C076365BD2DB7C3878DF8A5B8E9165E60AFA6A330ADA53035159DD379EC",
+  "hash": "D49BDAAE4D87AFF8F6B0F43D82A7A8429430F81C3232A22B7B3309C122ACAFF8",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471195948236,
+    "date": 134424273750525453,
     "etc": "factory=ListFactory"
   },
-  "count": 9229,
+  "count": 9250,
   "records": [
     {
       "id": 80300016,
@@ -347825,6 +347825,22 @@
           "weight": 1
         },
         {
+          "id": 82103174,
+          "weight": 1
+        },
+        {
+          "id": 82103175,
+          "weight": 1
+        },
+        {
+          "id": 82103176,
+          "weight": 1
+        },
+        {
+          "id": 82103177,
+          "weight": 1
+        },
+        {
           "id": 82102529,
           "weight": 1
         },
@@ -348557,6 +348573,10 @@
           "weight": 1
         },
         {
+          "id": 82103173,
+          "weight": 1
+        },
+        {
           "id": 82103116,
           "weight": 1
         },
@@ -348826,6 +348846,18 @@
         },
         {
           "id": 82100422,
+          "weight": 1
+        },
+        {
+          "id": 82103178,
+          "weight": 1
+        },
+        {
+          "id": 82103179,
+          "weight": 1
+        },
+        {
+          "id": 82103180,
           "weight": 1
         },
         {
@@ -730435,26 +730467,26 @@
       "isInformalData": false,
       "actionSkillList": [
         {
-          "skillName": "神谕",
-          "skillText": "为自身叠加1层【神谕】，每层神谕使自身攻击力和防御力提高3%"
+          "skillName": "Divine Oracle",
+          "skillText": "Add 1 stack of [Divine Oracle] to self. Each stack of Divine Oracle increases self ATK and DEF by 3%."
         },
         {
-          "skillName": "裁决者",
-          "skillText": "展开【至高仲裁】，持续10秒\\n持续期间，每当敌方使用得意技能牌后，受到的伤害增加15%，可叠加"
+          "skillName": "Arbiter",
+          "skillText": "Release [Supreme Judgment] for 10 seconds\\nDuring this time, whenever an enemy uses an Ultimate Skill card, its taken DMG increases by 15%, can be stacked,"
         },
         {
-          "skillName": "雨之海",
-          "skillText": "随机选择敌方前排/中排/后排，召唤【灵击陨石】对该排所有敌方单位造成5段伤害，每存在1个敌方单位额外造成50%伤害"
+          "skillName": "Mare Pluviae",
+          "skillText": "Randomly select the enemy Front/Mid/Back row, summon [Spirit Meteor] and deal 5 instances of DMG to all enemy units in that row, deal 50% extra DMG per existing enemy unit."
         }
       ],
       "passivSkillList": [
         {
-          "skillName": "信仰之至",
-          "skillText": "每60秒，清除敌方全体攻击力、防御力和生命值增益效果"
+          "skillName": "Ultimate Faith",
+          "skillText": "Remove all ATK, DEF, and HP buffs from all enemies every 60 seconds."
         },
         {
-          "skillName": "月蚀",
-          "skillText": "赫卡蒂技能命中的敌方的同时，对敌方加1层【脆弱】，普通攻击消耗【脆弱】并造成1段额外物理伤害"
+          "skillName": "Lunar Eclipse",
+          "skillText": "When Hecate's skill hits an enemy, apply 1 stack of [Fragility] to them. Basic ATK consumes [Fragility] and deal 1 extra instance of Physical DMG."
         }
       ]
     },
@@ -730470,7 +730502,7 @@
           "Audio1": -1,
           "Audio2": 30007054,
           "AudioName": "Self Introduction",
-          "StoryText": "柯米提斯至高裁判官赫卡蒂，以群星与审判之名前来指引各位。",
+          "StoryText": "Hecate, Supreme Judge of Comitis, guides you in the name of stars and judgement.",
           "UnlockLevel": 1,
           "audioType": "Gacha",
           "weight": 0
@@ -730479,7 +730511,7 @@
           "Audio1": -1,
           "Audio2": 30007055,
           "AudioName": "Setting Driving Assistant",
-          "StoryText": "在雾灾的工作上如果需要任何帮助，请随时告知我。",
+          "StoryText": "If you need any help with the Mist Crisis, please let me know anytime.",
           "UnlockLevel": 1,
           "audioType": "PosterGirl",
           "weight": 0
@@ -730488,7 +730520,7 @@
           "Audio1": -1,
           "Audio2": 30007056,
           "AudioName": "Affection – Low",
-          "StoryText": "愿群星庇护你们。",
+          "StoryText": "May the stars bless you",
           "UnlockLevel": 1,
           "audioType": "Trust",
           "weight": 10
@@ -730497,7 +730529,7 @@
           "Audio1": -1,
           "Audio2": 30007071,
           "AudioName": "Affection – Low",
-          "StoryText": "至高仲裁官工作并没有您想的那么复杂。早在异端被送到我面前之前，米克兰特就已将审判的结果交给了我，而我不过是宣告了祂的旨意罢了。",
+          "StoryText": "The work of the Supreme Arbiter is not that complicated. Long before the heretic was brought before me, Miklant had already delivered the judgment to me. I merely annouced his verdict.",
           "UnlockLevel": 1,
           "audioType": "Trust",
           "weight": 10
@@ -730506,7 +730538,7 @@
           "Audio1": -1,
           "Audio2": 30007075,
           "AudioName": "Affection – Low",
-          "StoryText": "在剩余的工作不多时，选择去休息了吗？",
+          "StoryText": "When there isn't much work left, do you take a rest?",
           "UnlockLevel": 2,
           "audioType": "Trust",
           "weight": 10
@@ -730515,7 +730547,7 @@
           "Audio1": -1,
           "Audio2": 30007040,
           "AudioName": "Affection – Low",
-          "StoryText": "我的同僚大多低估了异端带来的威胁，异端所使用的工具除了会让人忽视信仰的力量，那些东西的存在还容易成为群星降下天罚的藉口。",
+          "StoryText": "Most of my colleagues underestimate the potential threat of heresy. Apart from making people ignore the power of faith, their very existence can also become a pretext to stir the wrath of stars.",
           "UnlockLevel": 3,
           "audioType": "Trust",
           "weight": 10
@@ -730524,7 +730556,7 @@
           "Audio1": -1,
           "Audio2": 30007041,
           "AudioName": "Affection – Medium",
-          "StoryText": "我不会责怪你的不敬，大多数人都听不见群星的声音……它们的声音与人的声音很不一样……它……会让你对人类的存在感到很疏远。",
+          "StoryText": "I won't blame you for your disrespect. Most of you can't hear the voices of the stars... Their voices are very different from human voices... They... make you feel very alienated from humans.",
           "UnlockLevel": 4,
           "audioType": "Trust",
           "weight": 10
@@ -730533,7 +730565,7 @@
           "Audio1": -1,
           "Audio2": 30007042,
           "AudioName": "Affection – Medium",
-          "StoryText": "或许……祷告和启示并不是对所有人而言都是不可或缺的？这并不是对那些异端的同情或理解，只是在……探讨一种新的可能性。",
+          "StoryText": "Perhaps... prayer and revelation are not indispensable for everyone? This is not sympathy for those heretics, only... an exploration of a new possibility.",
           "UnlockLevel": 5,
           "audioType": "Trust",
           "weight": 10
@@ -730542,7 +730574,7 @@
           "Audio1": -1,
           "Audio2": 30007043,
           "AudioName": "Affection – Medium",
-          "StoryText": "柯米提斯方面十分重视与调查团的合作，正因如此，还请您严加约束奥桑人员的言行举止，否则督导骑士将不得不介入这里。",
+          "StoryText": "Comitis attaches great importance to the cooperation with the Agency for the Unidentified Great Emergency. For that reason, please strictly restrain the Osaner's words and conduct. Otherwise, the Inspector Knight will have no choice but to intervene.",
           "UnlockLevel": 6,
           "audioType": "Trust",
           "weight": 10
@@ -730551,7 +730583,7 @@
           "Audio1": -1,
           "Audio2": 30007044,
           "AudioName": "Affection – Medium",
-          "StoryText": "您问的这些问题，是真的对群星之理感兴趣……还是说是那些异端又对您灌输了错误的观念？",
+          "StoryText": "Regarding the questions you asked, are you truly interested in the laws of the stars... or brainwashed by the heretic ideas?",
           "UnlockLevel": 7,
           "audioType": "Trust",
           "weight": 10
@@ -730560,7 +730592,7 @@
           "Audio1": -1,
           "Audio2": 30007045,
           "AudioName": "Affection – High",
-          "StoryText": "谢谢您的礼物，但审判的标准是不会因此倾斜的。",
+          "StoryText": "Thank you for your gift, but the standards of judgement shall never be swayed by anything.",
           "UnlockLevel": 8,
           "audioType": "Trust",
           "weight": 10
@@ -730569,7 +730601,7 @@
           "Audio1": -1,
           "Audio2": 30007086,
           "AudioName": "Affection – High",
-          "StoryText": "……您为什么会想要送我这个呢，您究竟结识了多么危险的异端？",
+          "StoryText": "...Why would you want to give me this? Just what kind of dangerous heretic are you involved with?",
           "UnlockLevel": 9,
           "audioType": "Trust",
           "weight": 10
@@ -730578,7 +730610,7 @@
           "Audio1": -1,
           "Audio2": 30007051,
           "AudioName": "Affection – High",
-          "StoryText": "受到表扬的场合在很久以前就习惯了，但是在有奥桑人的地方获得荣誉评级还是第一次。",
+          "StoryText": "I've got used to being praised a long time ago, but this is the first time I've gained an honor rating at Osaner's place.",
           "UnlockLevel": 10,
           "audioType": "Trust",
           "weight": 10
@@ -730587,7 +730619,7 @@
           "Audio1": -1,
           "Audio2": 30007080,
           "AudioName": "Affection – High",
-          "StoryText": "如此的殊荣……我们都证明了彼此在这场灾难中有着难以替代的地位，无论是雾灾，还是贯彻群星的意志……",
+          "StoryText": "Such honor... the place we hold in each other's hearts has been witnessed by every crucial moment we've spent together, whether in dealing the mist crisis or in carrying out the will of the stars...",
           "UnlockLevel": 10,
           "audioType": "Trust",
           "weight": 10
@@ -730599,56 +730631,56 @@
         {
           "AudioName": "Deploy",
           "AudioType": "Attack",
-          "StoryText": "群星指引的道路就在前方。",
+          "StoryText": "The path guided by the stars lies ahead.",
           "id1": -1,
           "id2": 30007053
         },
         {
           "AudioName": "Forward",
           "AudioType": "Advance",
-          "StoryText": "听候指示。",
+          "StoryText": "Awaiting orders.",
           "id1": -1,
           "id2": 30007049
         },
         {
           "AudioName": "Forward",
           "AudioType": "Advance",
-          "StoryText": "告诉我你的想法。",
+          "StoryText": "Tell me what you think.",
           "id1": -1,
           "id2": 30007052
         },
         {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
-          "StoryText": "无须逃避，无须畏惧。",
+          "StoryText": "No need to flee, no need to fear.",
           "id1": -1,
           "id2": 30007058
         },
         {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
-          "StoryText": "宣告判决！",
+          "StoryText": "Annouce the verdict!",
           "id1": -1,
           "id2": 30007046
         },
         {
           "AudioName": "Defeat",
           "AudioType": "Defeat",
-          "StoryText": "这点挫折，尚不足以撼动柯米提斯。",
+          "StoryText": "Such setback is not enough to shake Comitis.",
           "id1": -1,
           "id2": 30007047
         },
         {
           "AudioName": "Defeat",
           "AudioType": "Defeat",
-          "StoryText": "现在不行……",
+          "StoryText": "Not now...",
           "id1": -1,
           "id2": 30007048
         },
         {
           "AudioName": "MVP",
           "AudioType": "Mvp",
-          "StoryText": "出色的判断，调查官，世上有很多东西并不值得怜悯。",
+          "StoryText": "Excellent judgment, Inspector. Many things in this world do not deserve sympathy.",
           "id1": -1,
           "id2": 30007057
         }
@@ -730658,12 +730690,12 @@
         {
           "Title": "Basic Profile",
           "UnlockLevel": 3,
-          "des": "在维蒂林场发生的归雾节事件中，赫卡蒂小姐扮演了被众人信仰的“圣女”角色……后来在无垠号上向我们谈起这段经历时，赫卡蒂小姐对这件事并未表现出排斥和反感，因此我们也进行了一些讨论。\\n作为亲历者的贝尔法斯特先生一遍又一遍地向我们强调，是赫卡蒂小姐庇护了那些被降临会修士们视为无药可救、污秽之物的灰斑病患者，让他们不至被处以私刑，甚至其中一部分在事件结束后得到了治疗和干预。赫卡蒂小姐所做的固然是一种正义善良的举动，但从她的日常言行来看，她的一举一动均是“群星的意思”……我向她提问，想要知道她为什么会选择保护那些病人，她的回答也没有改变。\\n在我的理解中，她似乎仅仅将自己扮作一个传达群星意思的人，一面美丽的、半透明的帷幕，人们经由她便可以直视本来不可见的光芒。但在这段时间的短暂相处之中，我还是希望知道，作为一个人类，赫卡蒂小姐的心中究竟在想些什么。\\n我们都想要听一听她自己的声音。\\n\\n——摘自和莉薇娅的谈话记录"
+          "des": "During the Samhain Festival incident at Viti Plantation, Miss Hecate played the role of \"Maiden\" worshipped by people... Later, when she spoke to us about this experience at The Eternal, she didn't seem to reject or dislike it. Therefore, we had a brief discussion on that as well.\\nAs witness, Mr. Belfast emphasized repeatedly that it was Miss Hecate who sheltered those gray spot patients — regarded as incurable and filthy beings by the monks of Advent. She spared those from lynching, some of whom even received treatment and intervention afterward.What Miss Hecate did was certainly an act of kindness, but judging from her usual words and actions, everything she does is just \"the will of the stars\"... I asked her why she chose to protect those patients, wanting to know her reason, her answer did not change.\\nFrom what I know of her, she merely sees herself as someone who conveys the will of stars, a beautiful and translucent veil through which people may gaze directly upon the light. But during the short time we spent together, I still wanted to know what Miss Hecate, as a human being, was truly thinking in her heart.\\nWe all wanted to hear her own voice.\\n\\n—Excerpt from a conversation record with Livia"
         },
         {
           "Title": "Advanced Profile",
           "UnlockLevel": 5,
-          "des": "目前，赫卡蒂和嘉尔一起生活在贡露城中。嘉尔的工作是在城里跑来跑去，为农场运输各种产品、送送牛奶；而这位仪表不凡的前柯米提斯至高仲裁官，则正在准备法学院的入学考试。\\n“如果被调查团的大家知道，应该……会觉得很不可思议……？但是，现在的赫卡蒂……看起来好像和原来不太一样了。”\\n以姐妹般的身份和她同吃同住的嘉尔如此评价。\\n……\\n过去，在泰穆兰、在柯米提斯，赫卡蒂发展出了自己的一套行事方式。她以传达群星的声音为自己的职责，作出判决、行使责任，哪怕她所使用的方式不被他人所理解。某种程度上，她也并不期待自己能够获得什么理解。\\n而在来到目前所处的世界，也就是西大陆铁道环线一带以后，赫卡蒂得以来到篝火城中，作为一个失去了身份和威严的人重新开始了一段生活。即使是在不受到至高仲裁官这一身份的制约以后，她仍旧保持了原来那种纯洁得让人感到疏离的样子；此外她还是一名试图在这个逐渐被联结的世界上主持公理的人，可以说她所做的事和原来完全不同，但也可以说，她并未有丝毫改变。\\n赫卡蒂承诺，她仍会为无垠号以及科伦巴商会的行动提供必要的援助，但更多时候她会专注于自己目前的事业，在这个不同的世界的新的目标。在施展奇迹之外，没有人能够断言她是否仍能听见群星的声音，也没有人知道她所说的究竟是她的神祇的、还是她自己的意思。\\n但赫卡蒂的心中有一点确信无疑。\\n她从未曾忘记聆听群星时的感受，也没有忘记在那艘空艇上所听闻的众多声音中最为特别的那部分。即使那些声音如今暂且无法抵达此处，她仍会为此祈祷、等待，并且献上祝福。"
+          "des": "Currently, Hecate lives with Carr in Gronru City. Carr's job is to run around the city, transporting all kinds of products for the farms and delivering milk; meanwhile, this former distinguished Supreme Judge of Comitis is preparing for the law school entrance exam.\\n”It’d be surprising for those in the agency to find out... right? But Hecate .. seems a little different from before.”\\nThat is how Carr, who lives with her like a sister, describes her.\\n...\\nIn the past, in Temurahn and Comitis, Hecate had her own rules of doing things. She took it as her duty to convey the voices of the stars, to render judgment and carry out her responsibilities, even if the methods she used were not understood by others. To some extent, she did not expect to gain any understanding from others.\\nAfter coming to the current world where she now resides, that is, the area around the West Continent railway loop, Hecate came to Bonfire City and started a new life as someone who had lost her status and authority. Even no longer bound by the identity as Supreme Judge, she still retained that same purity, which made others feel distant. Also, she still insists on upholding justice in this gradually connected world. It could be said that what she does now is completely different from before, but it could also be said that she has not changed in the slightest.\\nHecate has promised that she will still provide necessary assistance for the actions of The Eternal and COLUMBA, but more often she will focus on her current work, on a new goal in this different world. When she creates miracles, no one can confirm whether she can really still hear the voices of the stars, or she just performs her own deity.\\nBut there is one thing Hecate knows for certain in her heart.\\nShe has never forgotten what it feels like to listen to the stars, nor has she forgotten the most special part among the many voices she heard on that the Plumage. Even if those voices cannot reach this place for now, she will still pray for them, wait for them, and offer her blessings."
         }
       ],
       "Restype": [
@@ -730684,14 +730716,14 @@
       "isInformalData": false,
       "actionSkillList": [
         {
-          "skillName": "上挑",
-          "skillText": "对前方小范围敌方造成1段伤害并【打断】"
+          "skillName": "Rising Slash",
+          "skillText": "Deal 1 instance of DMG to enemies within a small radius ahead and [Interrupt]"
         }
       ],
       "passivSkillList": [
         {
-          "skillName": "骑士团",
-          "skillText": "长枪骑兵为赫卡蒂承担10%的伤害"
+          "skillName": "Knight Order",
+          "skillText": "Lancer takes 10% DMG for Hecate"
         }
       ]
     },
@@ -740408,22 +740440,22 @@
       "isInformalData": false,
       "actionSkillList": [
         {
-          "skillName": "神谕",
-          "skillText": "为自身叠加1层【神谕】，每层神谕使自身攻击力和防御力提高3%"
+          "skillName": "Divine Oracle",
+          "skillText": "Add 1 stack of [Divine Oracle] to self. Each stack of Divine Oracle increases self ATK and DEF by 3%."
         },
         {
-          "skillName": "裁决者",
-          "skillText": "展开【至高仲裁】，持续10秒\\n持续期间，每当敌方使用得意技能牌后，受到的伤害增加15%，可叠加"
+          "skillName": "Arbiter",
+          "skillText": "Release [Supreme Judgment] for 10 seconds\\nDuring this time, whenever an enemy uses an Ultimate Skill card, its taken DMG increases by 15%, can be stacked,"
         },
         {
-          "skillName": "雨之海",
-          "skillText": "随机选择敌方前排/中排/后排，召唤【灵击陨石】对该排所有敌方单位造成5段伤害，每存在1个敌方单位额外造成50%伤害"
+          "skillName": "Mare Pluviae",
+          "skillText": "Randomly select the enemy Front/Mid/Back row, summon [Spirit Meteor] and deal 5 instances of DMG to all enemy units in that row, deal 50% extra DMG per existing enemy unit."
         }
       ],
       "passivSkillList": [
         {
-          "skillName": "月蚀",
-          "skillText": "赫卡蒂技能命中的敌方的同时，对敌方加1层【脆弱】，普通攻击消耗【脆弱】并造成1段额外物理伤害"
+          "skillName": "Lunar Eclipse",
+          "skillText": "When Hecate's skill hits an enemy, apply 1 stack of [Fragility] to them. Basic ATK consumes [Fragility] and deal 1 extra instance of Physical DMG."
         },
         {
           "skillName": "Traits",
@@ -740438,26 +740470,26 @@
       "isInformalData": false,
       "actionSkillList": [
         {
-          "skillName": "神谕",
-          "skillText": "为自身叠加1层【神谕】，每层神谕使自身攻击力和防御力提高3%"
+          "skillName": "Divine Oracle",
+          "skillText": "Add 1 stack of [Divine Oracle] to self. Each stack of Divine Oracle increases self ATK and DEF by 3%."
         },
         {
-          "skillName": "裁决者",
-          "skillText": "展开【至高仲裁】，持续10秒\\n持续期间，每当敌方使用得意技能牌后，受到的伤害增加15%，可叠加"
+          "skillName": "Arbiter",
+          "skillText": "Release [Supreme Judgment] for 10 seconds\\nDuring this time, whenever an enemy uses an Ultimate Skill card, its taken DMG increases by 15%, can be stacked,"
         },
         {
-          "skillName": "雨之海",
-          "skillText": "随机选择敌方前排/中排/后排，召唤【灵击陨石】对该排所有敌方单位造成5段伤害，每存在1个敌方单位额外造成50%伤害"
+          "skillName": "Mare Pluviae",
+          "skillText": "Randomly select the enemy Front/Mid/Back row, summon [Spirit Meteor] and deal 5 instances of DMG to all enemy units in that row, deal 50% extra DMG per existing enemy unit."
         }
       ],
       "passivSkillList": [
         {
-          "skillName": "月蚀",
-          "skillText": "赫卡蒂技能命中的敌方的同时，对敌方加1层【脆弱】，普通攻击消耗【脆弱】并造成1段额外物理伤害"
+          "skillName": "Lunar Eclipse",
+          "skillText": "When Hecate's skill hits an enemy, apply 1 stack of [Fragility] to them. Basic ATK consumes [Fragility] and deal 1 extra instance of Physical DMG."
         },
         {
-          "skillName": "信仰之至",
-          "skillText": "每间隔一段时间，清除敌方全体攻击力、防御力和生命值增益效果"
+          "skillName": "Ultimate Faith",
+          "skillText": "At regular intervals, remove all ATK, DEF, and HP buffs from all enemies."
         },
         {
           "skillName": "Traits",
@@ -742838,57 +742870,57 @@
       "actionSkillList": [
         {
           "skillName": "Magnet Wheel",
-          "skillText": "对范围内敌方造成4段伤害\\n同时触发【引雷】"
+          "skillText": "Deal 4 instances of DMG to enemies within range\\nTrigger [Electrify]"
         },
         {
           "skillName": "Frost Magstar",
-          "skillText": "发射5枚急冻磁星，每枚对随机敌方造成3段伤害\\n同时触发【冻结】/【引雷】"
+          "skillText": "Throw 5 frost magstars, each dealing 3 instances of DMG to random enemy units.\\nTrigger [Chill]/[Electrify]"
         },
         {
           "skillName": "Shaved Avalanche",
-          "skillText": "使敌方全体【冰封】，对敌方全体造成12段伤害，同时触发【冻结】/【引雷】\\n并有25%概率触发【斩裂】"
+          "skillText": "[Freeze] all enemy units, deal 12 instances of DMG to all enemy units, trigger [Freeze]/[Electrify].\\nThere's 25% chance to trigger [Slash]."
         }
       ],
       "passivSkillList": [
         {
-          "skillName": "凝星",
-          "skillText": "释放【急冻磁星】后，回复自身10%生命值\\n同时自身获得【霸体】，持续5秒"
+          "skillName": "Starfreeze",
+          "skillText": "After releasing [Frost Magstar], restore self 10% HP.\\nSelf gains [Hyperarmor], lasting 5 seconds."
         },
         {
-          "skillName": "磁控",
-          "skillText": "使用【磁飞轮】后，本场战斗【磁飞轮】的攻击段数+1，限12次"
+          "skillName": "Magnet",
+          "skillText": "After using [Magnet Wheel], subsequent [Magnet Wheel] deals 1 more hit, stacking up to 12 times."
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
-          "skillName": "星幕",
-          "skillText": "释放【急冻磁星】后，使我方全体获得【护盾】，持续10秒，【护盾】的耐久为自身防御力的1000%"
+          "skillName": "Starlit",
+          "skillText": "After releasing [Frost Magstar], all allied units obtain [Shield], lasting 10 seconds. The resiliance of [Shield] equals self 1000% DEF."
         },
         {
-          "skillName": "霜星",
-          "skillText": "全场不论敌我，每次触发【冰封】时，获得3点精力"
+          "skillName": "Frostar",
+          "skillText": "Gain 3 Energy whenever [Freeze] is triggered by either an ally or an enemy."
         },
         {
           "skillName": "Magnetic Cooling",
-          "skillText": "我方造成【冰封】时，自身攻击力+1%，上限50%\\n自身造成【冰封】的概率+10%"
+          "skillText": "Whenever an ally inflicts [Freeze], self ATK +1%, up to 50%.\\nIncrease self [Freeze] chance by 10%."
         },
         {
           "skillName": "Constellation",
-          "skillText": "每次有2费及以上卡牌从弃牌区回收时，获得10点精力"
+          "skillText": "When retrieving a 2+ Cost card from the discard pile, gain 1 Cost."
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "Haunt",
-          "skillText": "每回收1张卡牌，苔妮攻击力和防御力+1%，上限50%"
+          "skillText": "For each card retrieved, Tennie's ATK and DEF increase by 1%, up to 50%."
         },
         {
           "skillName": "Ice Rupture",
-          "skillText": "每次造成【冰封】时，同时触发【重伤】\\n【冰封】持续期间，【重伤】的效果加倍"
+          "skillText": "When inflicting [Freeze], additionally inflict [Injure].\\nWhen the enemy is under [Freeze] effect, double the effect of [Injure]."
         }
       ]
     },
@@ -743218,7 +743250,7 @@
       "mod": "角色档案",
       "isInformalData": false,
       "CvName1": "Sone Wakana",
-      "CvName2": "大久保瑠美",
+      "CvName2": "Rumi Okubo",
       "TrustAudio": [
         {
           "Audio1": -1,
@@ -743287,7 +743319,7 @@
           "Audio1": -1,
           "Audio2": 30007151,
           "AudioName": "Affection – Medium",
-          "StoryText": "Ever since Eliade was crazy about working out, what the hell is the stuff she ate?! She has no idea how to enjoy life! So, cherish a companion like me, who takes time to cook Chaos Remain in delicious ways!",
+          "StoryText": "Ever since Eliade was crazy about working out, what the hell is the stuff he ate?! He has no idea how to enjoy life! So, cherish a companion like me, who takes time to cook Chaos Remain in delicious ways!",
           "UnlockLevel": 5,
           "audioType": "Trust",
           "weight": 10
@@ -746352,7 +746384,7 @@
         },
         {
           "skillName": "Reinforcement",
-          "skillText": "Triggered at the start of battle, apply [Restless] to all allies for 20 seconds and reduce self taken DMG by 30%."
+          "skillText": "开局触发，使我方全体【躁动】，持续20秒。同时使自身受到的伤害降低30%"
         }
       ]
     },
@@ -746402,11 +746434,11 @@
         },
         {
           "skillName": "Reinforcement",
-          "skillText": "Triggered at the start of battle, apply [Restless] to all allies for 20 seconds and reduce self taken DMG by 30%."
+          "skillText": "开局触发，使我方全体【躁动】，持续20秒。同时使自身受到的伤害降低30%"
         },
         {
           "skillName": "Reinforcement",
-          "skillText": "Triggered once every 50 seconds after the battle starts, apply [Restless] on all allies and dispel all ATK Buffs of all allies."
+          "skillText": "开局后每50秒触发1次，使我方全体【躁动】，同时驱散我方全体的攻击力提升效果，"
         }
       ]
     },
@@ -746451,7 +746483,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "战术潜影",
@@ -746471,7 +746503,7 @@
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "Wolf Guard",
@@ -748244,13 +748276,13 @@
       "mod": "角色档案",
       "isInformalData": false,
       "CvName1": "Sone Wakana",
-      "CvName2": "大久保瑠美",
+      "CvName2": "Rumi Okubo",
       "TrustAudio": [
         {
           "Audio1": -1,
           "Audio2": 30007168,
           "AudioName": "Self Introduction",
-          "StoryText": "沃斯托克大人驾到~！怎么样，吓到你了吧？这次我还给你带来了好多好东西——但是，拜托你先让我去车上，然后我们再继续聊吧！",
+          "StoryText": "Lord Vostok has arrived~! Well, did I scare you? This time I even brought you lots of good stuff—but please, let me get to the car first, and then we can keep talking!",
           "UnlockLevel": 1,
           "audioType": "Gacha",
           "weight": 0
@@ -748259,7 +748291,7 @@
           "Audio1": -1,
           "Audio2": 30007169,
           "AudioName": "Setting Driving Assistant",
-          "StoryText": "来啦来啦，需要我帮什么忙？不急的话先喝瓶汽水儿！",
+          "StoryText": "Here I am! What do you need help with? If it's not urgent, have a soda first!",
           "UnlockLevel": 1,
           "audioType": "PosterGirl",
           "weight": 0
@@ -748268,7 +748300,7 @@
           "Audio1": -1,
           "Audio2": 30007173,
           "AudioName": "Affection – Low",
-          "StoryText": "之前没和你介绍过吧，这个大家伙的正式名叫“科拓”！怎么样，听起来很帅很正式对不对？",
+          "StoryText": "I haven't introduced it to you before, have I? This big guy's official name is \"Kto\"! Sounds cool and formal, right?",
           "UnlockLevel": 1,
           "audioType": "Trust",
           "weight": 10
@@ -748277,7 +748309,7 @@
           "Audio1": -1,
           "Audio2": 30007184,
           "AudioName": "Affection – Low",
-          "StoryText": "之前把冻特殊材料的冷库腾了一小块来冰汽水，结果被老前辈们发现了……现在？现在那里面还多了前辈们爱吃的蛋糕和冰激凌。",
+          "StoryText": "I previously cleared out a small corner of the cold storage for frozen special materials to chill soda, and the veterans ended up finding out... Now? Now it's also stocked with the cakes and ice cream they love.",
           "UnlockLevel": 1,
           "audioType": "Trust",
           "weight": 10
@@ -748286,7 +748318,7 @@
           "Audio1": -1,
           "Audio2": 30007186,
           "AudioName": "Affection – Low",
-          "StoryText": "在管理中心什么都好，就是缺少聊得来的同龄人。在无垠号上就不一样啦，虽然，也不是和所有人都聊得来吧……",
+          "StoryText": "Everything's great at the management center, except there aren't any peers I really click with. It's different on The Eternal, though... although, it's not like I get along with everyone there either...",
           "UnlockLevel": 2,
           "audioType": "Trust",
           "weight": 10
@@ -748295,7 +748327,7 @@
           "Audio1": -1,
           "Audio2": 30007187,
           "AudioName": "Affection – Low",
-          "StoryText": "玩游戏的时候我经常会想，如果搞研究也能像游戏那样通过努力就一定能得到回报该多好。",
+          "StoryText": "When I play games, I often think how great it would be if doing research were like a game, where effort always leads to rewards.",
           "UnlockLevel": 3,
           "audioType": "Trust",
           "weight": 10
@@ -748304,7 +748336,7 @@
           "Audio1": -1,
           "Audio2": 30007189,
           "AudioName": "Affection – Medium",
-          "StoryText": "无垠号上的设施真全面啊，还有新款游戏机和这么多游戏卡带……太幸福了，可如果要把这些都搬回发射中心的话，我每天就顾不上研究就只顾着玩儿了……",
+          "StoryText": "The facilities on The Eternal are really comprehensive. There’s even a new Gaming Console and so many Game Cartridges... I’d be in heaven, but if I had to move all of this back to the launch center, I’d end up spending every day just playing and not doing any research...",
           "UnlockLevel": 4,
           "audioType": "Trust",
           "weight": 10
@@ -748313,7 +748345,7 @@
           "Audio1": -1,
           "Audio2": 30007190,
           "AudioName": "Affection – Medium",
-          "StoryText": "虽然我也知道休息很重要，但一工作起来、进入状态，就完全忘记时间了……而且夜晚才是最适合工作的时候啊！",
+          "StoryText": "Although I know rest is important, once I start working and get into the Status, I completely lose track of time... And besides, nighttime is the best time to work!",
           "UnlockLevel": 5,
           "audioType": "Trust",
           "weight": 10
@@ -748322,7 +748354,7 @@
           "Audio1": -1,
           "Audio2": 30007175,
           "AudioName": "Affection – Medium",
-          "StoryText": "听说妮蔻拉也是无垠号的护卫乘员，你可以帮我引见她吗？之前发邮件给她，她也不理我……啊？她只看研究成果？原来是这样啊！",
+          "StoryText": "I heard Nicola is also a Guard Crew member of The Eternal. Could you introduce me to her? I emailed her before, but she ignored me too... Huh? She only looks at research results? So that's how it is!",
           "UnlockLevel": 6,
           "audioType": "Trust",
           "weight": 10
@@ -748331,7 +748363,7 @@
           "Audio1": -1,
           "Audio2": 30007176,
           "AudioName": "Affection – Medium",
-          "StoryText": "我经常被说过度乐观了，也会被说在给大家画大饼……但毕竟我有重大责任在身嘛，不负起鼓舞士气的责任怎么行！",
+          "StoryText": "I'm often told I'm too optimistic, and that I'm just making empty promises to everyone... but after all, I carry a great responsibility. How could I not take on the duty of boosting morale!",
           "UnlockLevel": 7,
           "audioType": "Trust",
           "weight": 10
@@ -748340,7 +748372,7 @@
           "Audio1": -1,
           "Audio2": 30007177,
           "AudioName": "Affection – High",
-          "StoryText": "欸？我们昨晚说到哪来着？……我昨天在休息区睡得太香了，起来以后什么都忘了……啊，不过，我现在有了新的好点子！",
+          "StoryText": "Huh? Where were we last night again? ...I slept so soundly in the Rest Area yesterday that I forgot everything when I woke up... Ah, but I have a new great idea now!",
           "UnlockLevel": 8,
           "audioType": "Trust",
           "weight": 10
@@ -748349,7 +748381,7 @@
           "Audio1": -1,
           "Audio2": 30007180,
           "AudioName": "Affection – High",
-          "StoryText": "列车长，我知道你是最最最——厉害的科伦巴列车长了，而且还善良、慷慨、不图回报——对，我缺投资了。下个项目可以麻烦你考虑一下吗，这是标书！",
+          "StoryText": "Conductor, I know you're the very, very, very best Conductor in COLUMBA, and you're kind, generous, and ask for nothing in return - yes, I'm short on investment. Could you please consider me for the next project? Here's the proposal!",
           "UnlockLevel": 9,
           "audioType": "Trust",
           "weight": 10
@@ -748358,7 +748390,7 @@
           "Audio1": -1,
           "Audio2": 30007181,
           "AudioName": "Affection – High",
-          "StoryText": "嗯？我在写小行星命名的申请表格……是啊，我们真的观测到了一颗新的行星。至于用什么命名嘛，现在还不能……哎哎哎别偷看呀！",
+          "StoryText": "Hm? I'm filling out the application form for naming an asteroid... Yeah, we really did observe a new planet. As for what to name it, I can't say yet... Hey, hey, hey, don't peek!",
           "UnlockLevel": 10,
           "audioType": "Trust",
           "weight": 10
@@ -748367,7 +748399,7 @@
           "Audio1": -1,
           "Audio2": 30007182,
           "AudioName": "Affection – High",
-          "StoryText": "我的梦想离我总是很远，但和你成为同伴以后，我想，现在我与那个梦更接近一些了。",
+          "StoryText": "My dream has always felt far away, but after becoming your companion, I think I'm a little closer to that dream now.",
           "UnlockLevel": 10,
           "audioType": "Trust",
           "weight": 10
@@ -748379,56 +748411,56 @@
         {
           "AudioName": "Deploy",
           "AudioType": "Attack",
-          "StoryText": "开始进行实验！",
+          "StoryText": "Start the experiment!",
           "id1": -1,
           "id2": 30007142
         },
         {
           "AudioName": "Forward",
           "AudioType": "Advance",
-          "StoryText": "正在预测目标轨道。",
+          "StoryText": "Predicting target trajectory.",
           "id1": -1,
           "id2": 30007152
         },
         {
           "AudioName": "Forward",
           "AudioType": "Advance",
-          "StoryText": "正在计算目标速度。",
+          "StoryText": "Calculating target speed.",
           "id1": -1,
           "id2": 30007153
         },
         {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
-          "StoryText": "科拓，我们上！",
+          "StoryText": "Kto, let's go!",
           "id1": -1,
           "id2": 30007171
         },
         {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
-          "StoryText": "如我所料！",
+          "StoryText": "Just as I expected!",
           "id1": -1,
           "id2": 30007172
         },
         {
           "AudioName": "Defeat",
           "AudioType": "Defeat",
-          "StoryText": "好困……",
+          "StoryText": "So sleepy...",
           "id1": -1,
           "id2": 30007138
         },
         {
           "AudioName": "Defeat",
           "AudioType": "Defeat",
-          "StoryText": "还没……做完工作……",
+          "StoryText": "Still haven't... finished the work...",
           "id1": -1,
           "id2": 30007149
         },
         {
           "AudioName": "MVP",
           "AudioType": "Mvp",
-          "StoryText": "太好啦，离完成目前阶段的研究计划又进了一步！",
+          "StoryText": "Great, we're one step closer to Completing the current stage of the research plan!",
           "id1": -1,
           "id2": 30007137
         }
@@ -748438,22 +748470,22 @@
         {
           "Title": "Profile 1",
           "UnlockLevel": 3,
-          "des": "阿妮塔的航天研究室打算转变研究方向这件事，最初是在投资商和各大商会之间流传开的。甚至不必出具书面的研究计划，与其有关的各方人士就已经知道了这一转变的苗头、以及它背后所代表的一切。\\n在形态污染出现前，阿妮塔科技的确是一家以航天为中心的高新技术研究企业，并以此获得世人关注，同时在各个科技领域不断发展、站稳了脚跟。但在形态污染出现后，即使是北阵和地联这样超越城邦的个体倾力投入都未能在航空航天领域取得任何进展，阿妮塔能源在航天上的尝试也理所当然地没有成功。但多年来，阿妮塔仍未撤裁航天部门，外界将此举视为一种冒进的希望和坚持，暗中期待阿妮塔能够给世界一个惊喜。\\n然而，在惊喜来到之前，转变的前兆就出现了。甚至有人特地来到航天研究室所在的阿妮塔发射中心向沃斯托克打探，得到的答案也是——“没错，就是这样！”\\n沃斯托克的爽朗态度不变，仿佛这只是一次再普通不过的业务调整。"
+          "des": "Word of Anita's aerospace laboratory planning to shift its research direction first spread among investors and the major chambers of commerce. There was not even any need to produce a written research plan-before any such document existed, all the relevant parties already knew the signs of this change, and everything it represented behind the scenes.\\nBefore Morphic Field Pollution appeared, Anita Tech was indeed a high-tech research company centered on aerospace. It gained public attention through this, while steadily expanding into various technological fields and establishing a firm foothold. But after Morphic Field Pollution emerged, even entities beyond the city-states, such as Beizhen and the Geo-Union, failed to make any progress in aviation and aerospace despite pouring in their full efforts. Naturally, Anita Energy's attempts in aerospace also did not succeed. Yet over the years, Anita still never cut its aerospace division. The outside world saw this as a kind of rash hope and persistence, secretly expecting Anita to give the world a surprise.\\nHowever, before that surprise could arrive, signs of change had already appeared. Some people even came in person to the Anita Launch Center, where the aerospace laboratory was located, to sound out Vostok. The answer they got was also-\"That's right, this is it!\"\\nVostok's forthright attitude remained unchanged, as if this were nothing more than an ordinary business adjustment."
         },
         {
           "Title": "Profile 2",
           "UnlockLevel": 5,
-          "des": "沃斯托克和科拓在无垠号上闹出了不少有趣的故事，其中一小部分是由于科拓经常卡在门框、过道和座椅之间导致的，另外一大部分则是由于沃斯托克对生活和研究的热情导致。本来，无垠号上众多乘员不同的生活习惯就容易导致摩擦和小矛盾，而沃斯托克的种种关心和问题更是激化了此类风险。\\n好在，沃斯托克也是懂得分寸和收敛的。在最初的几天结束后，她很快收敛起了那种过度热情的态度。只能解释为发射中心的生活实在太过孤独寂寞，缺少同龄人可以交流的沃斯托克在好不容易回到人群中以后，只好代偿性地猛和其他可以交流的人说上一阵话。\\n而在把这些必须要说的话像倒豆子一样说完以后，沃斯托克在无垠号上则又开辟了一方自己的研究天地，不眠不休地一头扎进了如同往日的研究和计算之中；区别在于，在闲暇或是站起来休息的时候，她会带着科拓去做些日常劳动——无论是帮忙搬运货物还是拧个人类手指都难以捏住的螺丝，科拓都能够胜任。"
+          "des": "Vostok and Kto had quite a few amusing incidents aboard The Eternal. A small portion of them were caused by Kto often getting stuck in doorframes, passageways, and between seats, while a much larger portion stemmed from Vostok's enthusiasm for life and research. To begin with, the many crew members on The Eternal already had different living habits that easily led to friction and minor conflicts, and Vostok's various concerns and questions only further heightened that risk.\\nFortunately, Vostok also knew moderation and restraint. After the first few days passed, she quickly toned down that overly enthusiastic attitude. The only explanation was that life at the launch center had simply been too lonely and isolating; lacking peers her own age to talk to, once Vostok finally returned to a crowd, she could only compensatorily launch into long conversations with anyone else she could communicate with.\\nAnd after pouring out all the things she absolutely had to say like beans spilling from a jar, Vostok carved out her own space for research aboard The Eternal, throwing herself day and night into the same kind of research and calculations as before without rest; the difference was that during breaks or when she got up to rest, she would take Kto along to do some daily labor—whether helping move cargo or tightening screws too small for human fingers to grip, Kto was up to the task."
         },
         {
           "Title": "Profile 3",
           "UnlockLevel": 7,
-          "des": "沃斯托克出身超级大国北方阵线，而按照她自己的习惯，她更喜欢和父母一样自称弗里古人。在成为北阵的一部分之前，弗里古是北方诸多共和国中较为强盛的那个——拜此，在合并为北阵的一部分后，它也算是繁荣和发展迅速的一带。父母成为了北阵的公务员，沃斯托克则出生在北阵风雨飘摇的时期。\\n即使这样，弗里古一带也并未受到太大影响，基本维持着北阵内部特有的安宁、平静、由集体秩序构成的生活。幼小的沃斯托克在这样的环境中长大，白天在父母离家时就翻看家中的杂志和科学丛书，其中描绘的航天梦、科学梦深深地吸引了她。而且，这个梦和家门外小公园里那座银闪闪的宇航员雕像重叠了，这对一个孩子来说简直就是奇迹。\\n也是因此，沃斯托克豪情壮志地提出了想要去宇宙看看的梦想。她的父母笑着答应她，在其后的漫长生活里也一直给她鼓励和支持，直到今天。"
+          "des": "Vostok came from the Northern Front, a superpower, but by her own habit, she preferred to call herself a Friguan, like her parents did. Before becoming part of the Northern Front, Frigu was one of the stronger republics in the north. Thanks to that, after merging into the Northern Front, it remained one of the more prosperous and fast-developing regions. Her parents became civil servants of the Northern Front, and Vostok was born during a turbulent period for the Northern Front.\\nEven so, the Frigu region was not greatly affected, and basically maintained the distinctive peace, calm, and collective order of life found within the Northern Front. Young Vostok grew up in such an environment. During the day, when her parents were away, she would flip through the magazines and science books at home, and the dreams of spaceflight and science depicted in them deeply captivated her. Moreover, that dream overlapped with the shining silver astronaut statue in the small park outside her home. To a child, it was nothing short of a miracle.\\nBecause of this, Vostok boldly declared her dream of going to see the universe. Her parents smiled and agreed, and throughout the long years that followed, they continued to encourage and support her, right up to today."
         },
         {
           "Title": "Profile 4",
           "UnlockLevel": 10,
-          "des": "在完成对地联时期运输飞机的收购后，沃斯托克专程赶去存放那架飞机的仓库看了看那架飞机的实际状况。它的状况比沃斯托克设想中完好，看得出这些年来保存它的那位商人非常用心；但和沃斯托克对它的期待相比，它似乎又有些太过陈旧了，因为时间毕竟还是在这架巨大的钢铁鸟儿上留下了痕迹。\\n在数十年前，因为天空不再真实，人类便放弃了向天空探索的脚步，这是沃斯托克所见证的。而现在……\\n她不再想那些消极的事，只是催动自己的身体，重新迈开脚步、小跑着离开了仓库。\\n\\n当天晚上，沃斯托克接到一则家中打来的通讯。她的父母年事已高，出于方便和眷恋仍旧留在北方，过着像当年一样宁静而一成不变的生活。在失真的通讯声中，沃斯托克仿佛还能听见炖菜的咕嘟咕嘟声和壁炉里柴火燃烧的噼啪声响。两位老人你一句我一句地念叨着最近发生的事，沃斯托克也一一笑着答应，表示自己正在听着。\\n但是，终于，在短暂的犹豫和沉默后，他们表示了自己的担忧。他们说，即使是偏远的篝火城也听说了阿妮塔航天要转变研究和发展方向的新闻，而沃斯托克从没有告诉过他们这件事。他们不担心沃斯托克会找不着方向，他们只是关心她的心情如何。\\n听见父母的担忧，沃斯托克含着眼泪，却还是勉力像平时一样咧开嘴，露出了笑容。\\n她发现自己已经太久没有回过家了。现在她要向父母原原本本地说出自己为了重新见到星空而走了多少远路、说出自己在外头有多么想念炖菜和梨味汽水儿……\\n然后，等到下一次回家的时候，她想把科拓带回去，给他们看一看。"
+          "des": "After Completing the purchase of the transport aircraft from the United Earth period, Vostok made a special trip to the Warehouse where it was stored to inspect its actual condition. It was in better shape than Vostok had imagined, and it was clear that the merchant who had preserved it over the years had taken great care of it. But compared with Vostok's expectations, it still seemed a little too old, because time had, after all, left its marks on this huge steel bird.\\nSeveral decades ago, when the sky was no longer real, humanity gave up its steps toward exploring it. Vostok had witnessed that. And now...\\nShe stopped thinking about those negative things, simply urged her body onward, and started moving again, jogging away from the Warehouse.\\n\\nThat night, Vostok received a call from home. Her parents were advanced in years and, out of convenience and attachment, still remained in the north, living the same peaceful and unchanging life as in those old days. Through the distorted sound of the transmission, Vostok could almost still hear the bubbling of stew and the crackling of firewood burning in the fireplace. The two elders chatted on, one after the other, about what had happened recently, and Vostok responded to each with a smile, letting them know she was listening.\\nBut at last, after a brief hesitation and silence, they voiced their concern. They said that even remote Bonfire City had heard the news that Anita Aerospace was going to change its research and development direction, and Vostok had never told them about it. They were not worried that Vostok would lose her way; they only cared about how she was feeling.\\nHearing her parents' concern, Vostok held back tears, yet still forced herself to grin as usual and show a smile.\\nShe realized that it had already been far too long since she had gone home. Now she wanted to tell her parents exactly how far she had traveled to see the starry sky again, and how much she had missed stew and pear-flavored soda while away...\\nThen, the next time she went home, she wanted to bring Kto back with her and let them meet him."
         }
       ],
       "Restype": [
@@ -770393,7 +770425,7 @@
         },
         {
           "skillName": "Reinforcement",
-          "skillText": "每间隔一段时间，清除敌方全体攻击力、防御力和生命值增益效果"
+          "skillText": "At regular intervals, remove all ATK, DEF, and HP buffs from all enemies."
         }
       ]
     },
@@ -772260,7 +772292,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "“红汁”",
@@ -772280,7 +772312,7 @@
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "\"Black Whisper\"",
@@ -773139,7 +773171,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "“红汁”",
@@ -773159,7 +773191,7 @@
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "\"Black Whisper\"",
@@ -773205,7 +773237,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "“红汁”",
@@ -773225,7 +773257,7 @@
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "\"Black Whisper\"",
@@ -773283,7 +773315,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "“红汁”",
@@ -773303,7 +773335,7 @@
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "\"Black Whisper\"",
@@ -773357,7 +773389,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "“红汁”",
@@ -773377,7 +773409,7 @@
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "\"Black Whisper\"",
@@ -918164,7 +918196,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "感应守则",
@@ -918184,7 +918216,7 @@
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "Volt Overload",
@@ -930108,7 +930140,7 @@
         },
         {
           "skillName": "Reinforcement",
-          "skillText": "每间隔一段时间，清除敌方全体攻击力、防御力和生命值增益效果"
+          "skillText": "At regular intervals, remove all ATK, DEF, and HP buffs from all enemies."
         }
       ]
     },
@@ -932628,7 +932660,7 @@
       "mod": "角色档案",
       "isInformalData": false,
       "CvName1": "Sone Wakana",
-      "CvName2": "大久保瑠美",
+      "CvName2": "Rumi Okubo",
       "TrustAudio": [
         {
           "Audio1": -1,
@@ -932697,7 +932729,7 @@
           "Audio1": -1,
           "Audio2": 30007151,
           "AudioName": "Affection – Medium",
-          "StoryText": "Ever since Eliade was crazy about working out, what the hell is the stuff she ate?! She has no idea how to enjoy life! So, cherish a companion like me, who takes time to cook Chaos Remain in delicious ways!",
+          "StoryText": "Ever since Eliade was crazy about working out, what the hell is the stuff he ate?! He has no idea how to enjoy life! So, cherish a companion like me, who takes time to cook Chaos Remain in delicious ways!",
           "UnlockLevel": 5,
           "audioType": "Trust",
           "weight": 10
@@ -933011,6 +933043,34 @@
           "id2": 30008302
         },
         {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "斩断。",
+          "id1": -1,
+          "id2": 30008372
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "切碎。",
+          "id1": -1,
+          "id2": 30008373
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "不要碍事。",
+          "id1": -1,
+          "id2": 30008374
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "Next.",
+          "id1": -1,
+          "id2": 30008375
+        },
+        {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
           "StoryText": "红之惨剧——",
@@ -933231,6 +933291,34 @@
           "id2": 30008384
         },
         {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "捏碎吧。",
+          "id1": -1,
+          "id2": 30008407
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "我不喜欢这个。",
+          "id1": -1,
+          "id2": 30008408
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "我喜欢这个！",
+          "id1": -1,
+          "id2": 30008409
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "无法理解。",
+          "id1": -1,
+          "id2": 30008410
+        },
+        {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
           "StoryText": "你最终也只是个配角呢。",
@@ -933446,7 +933534,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "Scale of Everflame",
@@ -933466,7 +933554,7 @@
         },
         {
           "skillName": "Battle Will",
-          "skillText": "ATK+150\\nDEF+150\\nHP+15%"
+          "skillText": "ATK +150\\nDEF +150\\nHP +15%"
         },
         {
           "skillName": "Loop of Truth",
@@ -937126,6 +937214,34 @@
           "id2": 30008213
         },
         {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "请凝视我的眼睛吧。",
+          "id1": -1,
+          "id2": 30008218
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "没意思的剧目。",
+          "id1": -1,
+          "id2": 30008219
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "宝石盒~在哪里~",
+          "id1": -1,
+          "id2": 30008224
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "无能的存在……",
+          "id1": -1,
+          "id2": 30008226
+        },
+        {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
           "StoryText": "你能让我感到愉快吗？",
@@ -937193,30 +937309,34 @@
       "isInformalData": false,
       "actionSkillList": [
         {
-          "skillName": "跟得上我吗？",
-          "skillText": "在敌方目标身后投射一个幻影，移除其最大生命值20%的血量\\n给予其当前生命值20%的【护盾】，持续5秒"
+          "skillName": "替角",
+          "skillText": "对敌方队长造成1段物理伤害，禁用其队长技，并指定一名存活的非队长角色为【替角】。打出1张【替角】的卡牌后，解除禁用。"
         },
         {
-          "skillName": "别踩那片叶子",
-          "skillText": "对敌方全体各造成1段物理伤害，并使其普通攻击速度降低50%，持续6秒"
+          "skillName": "改稿",
+          "skillText": "对敌方全体造成1段晦暗伤害，使费用最低的手牌费用增加，增加值等于最高手牌费用，直至打出。手牌不足2张时改为造成2段晦暗伤害。"
         },
         {
-          "skillName": "林中最后一盏灯",
-          "skillText": "为每名敌方单位点亮3盏【引路灯】，随后进入蓄力阶段，持续3秒\\n蓄力结束时，对敌方全体造成1段晦暗伤害，敌方每有1盏点亮的【引路灯】，受到伤害提高50%\\n【引路灯】：每使用1张自身技能牌，熄灭1盏"
+          "skillName": "末场点名",
+          "skillText": "对敌方全体造成1段精神伤害，指定一张手牌【抢戏】，打出后消除。若被弃置，对敌方全体造成2段精神伤害。"
         }
       ],
       "passivSkillList": [
         {
-          "skillName": "走错路了",
-          "skillText": "莉耶芙命中护盾目标后，攻击力提高3%，最多提高30%"
+          "skillName": "七幕剧",
+          "skillText": "开局丢弃敌方所有手牌并生成7张特殊卡牌，敌方全体无法行动，直至打出所有特殊卡牌。"
         },
         {
-          "skillName": "轻盈步伐",
-          "skillText": "自身普攻后免疫下1次伤害"
+          "skillName": "毒蛇的拥抱",
+          "skillText": "敌方角色使用自身卡牌后获得【毒】，每秒受到2%最大生命值的酸蚀伤害，持续1秒。期间再次使用升级为【猛毒】，每秒3%，持续3秒。再次使用升级为【剧毒】，每秒受到10%最大生命值的真实伤害，持续5秒，继续使用刷新持续时间。"
         },
         {
-          "skillName": "天快黑了",
-          "skillText": "生命值首次降至50%或以下时，获得100点精力值"
+          "skillName": "女神之血",
+          "skillText": "自身生命值首次降至50%以下时，恢复全部生命值并清除自身所有异常状态。随后自动按第一幕至第七幕的顺序演出一次【七幕剧】。演出期间暂停常规技能和终结技，不发放特殊卡牌，玩家可自由行动。"
+        },
+        {
+          "skillName": "独留一息",
+          "skillText": "任一敌方角色死亡时，将敌方所有存活角色的当前生命值设为1。"
         }
       ]
     },
@@ -937483,7 +937603,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "宝宝爆爆",
@@ -937551,7 +937671,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "宝宝爆爆",
@@ -937631,7 +937751,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "宝宝爆爆",
@@ -937719,7 +937839,7 @@
         },
         {
           "skillName": "Vitality",
-          "skillText": "生命值+35%"
+          "skillText": "HP +35%"
         },
         {
           "skillName": "宝宝爆爆",
@@ -937790,131 +937910,131 @@
       "idCN": "角色档案/05五星/联动BS/玛丽·安/默认",
       "mod": "角色档案",
       "isInformalData": false,
-      "CvName1": "Sone Wakana",
-      "CvName2": "大久保瑠美",
+      "CvName1": "",
+      "CvName2": "平野有紗",
       "TrustAudio": [
         {
           "Audio1": -1,
-          "Audio2": 30007156,
+          "Audio2": 30008243,
           "AudioName": "Self Introduction",
-          "StoryText": "Hi,ya! Did you eat yet? Forget about checking in and all that! I brought you some food... My Clothes? That's no big deal! Have some soup first!",
+          "StoryText": "是你啊！是你啊，我肯定不会认错的！你是来救人家的吧？不愧是人家的列车长大人♪\r叫我什么都可以，绿妖精莉耶芙或者可爱的女仆玛丽·安，都是人家的名字哦！",
           "UnlockLevel": 1,
           "audioType": "Gacha",
           "weight": 0
         },
         {
           "Audio1": -1,
-          "Audio2": 30007157,
+          "Audio2": 30008244,
           "AudioName": "Setting Driving Assistant",
-          "StoryText": "A shift? I haven't even finished my report yet! I need someone to help me taste-test something. Would you be up for it?",
+          "StoryText": "要把人家加入队伍吗？当然当然，人家很乐意哦！",
           "UnlockLevel": 1,
           "audioType": "PosterGirl",
           "weight": 0
         },
         {
           "Audio1": -1,
-          "Audio2": 30007148,
+          "Audio2": 30008245,
           "AudioName": "Affection – Low",
-          "StoryText": "Family Relationship Registration. Name: Tennie... uh, nothing wrong there! One's the adoptive parent, and the other's the adoptee. You know we aren't actually related by blood, right?",
+          "StoryText": "一定是命运把我带回这里的！你肯定也很想念人家的事吧，想念着人家的一切……是吧？是吧？{playername}？",
           "UnlockLevel": 1,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007155,
+          "Audio2": 30008255,
           "AudioName": "Affection – Low",
-          "StoryText": "This is the latest and trendiest look in Gronru City! ...aha, just kidding! I had it ages ago. What? It's still in fashion? Seriously?!",
+          "StoryText": "我最讨厌权力的不对等了！当然是只有我比别人弱的时候了。尤其是讨厌被关着被锁住的感觉呢！",
           "UnlockLevel": 1,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007159,
+          "Audio2": 30008256,
           "AudioName": "Affection – Low",
-          "StoryText": "Here! My latest report on Chaos Remain. I heard you have strong interest in my reports, so I brought it ... Wait! You're only interested in the food section?!",
+          "StoryText": "把爱的证明拿出来，然后我们两个紧紧地握着手……哈？“爱的证明是什么”？你不会连我最重要的戒指也弄丢了吧~~！",
           "UnlockLevel": 2,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007160,
+          "Audio2": 30008258,
           "AudioName": "Affection – Low",
-          "StoryText": "My colleagues said you're intern at Anita now! That's great! I can feed you anything you want!",
+          "StoryText": "说起来你和你所谓的“助理”是不是就关系很好互相之间很友爱呢？是你最重要的人是吗？是吗？那人家就不得不想办法好好招待她——咦？变动不了？！怎么会怎么会啊？！",
           "UnlockLevel": 3,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007162,
+          "Audio2": 30008261,
           "AudioName": "Affection – Medium",
-          "StoryText": "I really did nag Tennie about dressing like that and catching rheumatism, but now she's using the exact same line on me! Honestly, did you see her manners...? Oh, well, my next report shall focus on preventing joint diseases!",
+          "StoryText": "你不想知道分别以后她们以及“你”的命运如何吗？只要很划算的代价我就能告诉你——哎？不要吗？没关系，反正人家会想办法让你觉得非常想要想要得不行的♪",
           "UnlockLevel": 4,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007151,
+          "Audio2": 30008262,
           "AudioName": "Affection – Medium",
-          "StoryText": "Ever since Eliade was crazy about working out, what the hell is the stuff she ate?! She has no idea how to enjoy life! So, cherish a companion like me, who takes time to cook Chaos Remain in delicious ways!",
+          "StoryText": "之前在列车上和一个黑色头发的女人擦肩而过了，总觉得那个人有点……熟悉感呢！难道是我的血亲吗？",
           "UnlockLevel": 5,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007139,
+          "Audio2": 30008246,
           "AudioName": "Affection – Medium",
-          "StoryText": "You can always talk to me when something's bothering you. I might not be able to solve them, though... what's that look! I'm pretty reliable, you know!",
+          "StoryText": "{playername}你，身上没有创造主的气息呢。没有支配世界的存在和被支配的存在的气息，呵呵……这样最好了！接下来要让我染上你的气息哦？嘻嘻嘻嘻！",
           "UnlockLevel": 6,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007154,
+          "Audio2": 30008247,
           "AudioName": "Affection – Medium",
-          "StoryText": "My brother Chu Yuheng? I told you about him before. Even now, some of the seniors still say if he lived, he'd become a real pioneer of the field and all that... I'm not jealous. I was just wondering... If he were still... Ah, never mind! I'm rambling too much!",
+          "StoryText": "哦~那个寿命有限的可怜家伙还在这里啊？真是不知天高地厚呢！马上她的旅途就会结束了吧！呼呼呼呼呼……",
           "UnlockLevel": 7,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007158,
+          "Audio2": 30008249,
           "AudioName": "Affection – High",
-          "StoryText": "When I was younger, I didn't want to go out collecting samples either. I thought I could just stick to research work. But later, I realized some things do need to be done with your own hands... Hm? These? Freshly prepared specimens! Try some?",
+          "StoryText": "呐呐，{playername},这是人家最重要的誓约的戒指请你收下！然后呢然后呢千万不要把它扔掉哦也不要不小心把它弄丢了，一定要随·身·携·带哦！",
           "UnlockLevel": 8,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007147,
+          "Audio2": 30008250,
           "AudioName": "Affection – High",
-          "StoryText": "Kids these days are sweet talkers! They keep saying things like, \"Mentor Chen, you're nothing like the mad weirdo everyone talks about!\" How ridiculous the rumor!",
+          "StoryText": "伟大的爱只能在悲哀的剧情里存在。通过欺骗和扭曲来达成的故事才是最为美好的！综上所述综上所述你也来加入这个故事吧，让这一切都变得非常美妙到溺死在里面为止！",
           "UnlockLevel": 9,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007161,
+          "Audio2": 30008252,
           "AudioName": "Affection – High",
-          "StoryText": "The first gift I received after joining Anita was the blueprint for this stabilizer on my head. Eliade handed it to me, it's said to be a gift from my brother... I wasn't sad, and I didn't cry. But I still miss him so much now.",
+          "StoryText": "在列车上似乎能见到很多有着愿望、有着渴求的人呢~人家都觉得有些心情激动了！就这样操纵他们的命运，创造新的故——不、不要露出那种表情啊！我错了！！我错了！",
           "UnlockLevel": 10,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007150,
+          "Audio2": 30008253,
           "AudioName": "Affection – High",
-          "StoryText": "I keep going because someone's behind my back. That also gives me the strength to support others. When you think about it, isn't that just how life works? So, whenever you need my help, don't hesitate to ask, I'm always there.",
+          "StoryText": "呜呜呜……呜呜呜……被扔在这里实在是太伤心了……只要有人愿意陪伴的话，我什么都愿意做哦……？偷瞄。真的什么都愿意哦？偷瞄。",
           "UnlockLevel": 10,
           "audioType": "Trust",
           "weight": 10
@@ -937926,60 +938046,89 @@
         {
           "AudioName": "Deploy",
           "AudioType": "Attack",
-          "StoryText": "Let's see what good ingredients we have today...",
+          "StoryText": "下一段时间就和我一起度过吧？",
           "id1": -1,
-          "id2": 30007144
+          "id2": 30008242
         },
         {
           "AudioName": "Forward",
           "AudioType": "Advance",
-          "StoryText": "Ooh! This one's good!",
+          "StoryText": "把棋盘翻转过来吧。",
           "id1": -1,
-          "id2": 30007141
+          "id2": 30008240
         },
         {
           "AudioName": "Forward",
           "AudioType": "Advance",
-          "StoryText": "Hmm! That one looks pretty good, too!",
+          "StoryText": "像是玩球一样呢。",
           "id1": -1,
-          "id2": 30007143
+          "id2": 30008241
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "请凝视我的眼睛吧。",
+          "id1": -1,
+          "id2": 30008471
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "没意思的剧目。",
+          "id1": -1,
+          "id2": 30008472
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "宝石盒~在哪里~",
+          "id1": -1,
+          "id2": 30008473
+        },
+        {
+          "AudioName": "战斗技能",
+          "AudioType": "SkillS",
+          "StoryText": "无能的存在……",
+          "id1": -1,
+          "id2": 30008474
         },
         {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
-          "StoryText": "Goodness, everyone's getting so thrilled...",
+          "StoryText": "你能让我感到愉快吗？",
           "id1": -1,
-          "id2": 30007145
+          "id2": 30008236
         },
         {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
-          "StoryText": "Should've brought some food!",
+          "StoryText": "来吧，开启这愉悦的梦之门扉。",
           "id1": -1,
-          "id2": 30007146
+          "id2": 30008237
         },
         {
           "AudioName": "Defeat",
           "AudioType": "Defeat",
-          "StoryText": "I'm kinda blanked out today. Time to leave!",
+          "StoryText": "哟咕！……真是可惜呢。",
           "id1": -1,
-          "id2": 30007136
+          "id2": 30008238
         },
         {
           "AudioName": "Defeat",
           "AudioType": "Defeat",
-          "StoryText": "It's not time to see my brother yet!",
+          "StoryText": "毕竟是柔弱的少女……",
           "id1": -1,
-          "id2": 30007140
+          "id2": 30008239
         },
         {
           "AudioName": "MVP",
           "AudioType": "Mvp",
-          "StoryText": "I've got everything written down for you, the good and the bad. Now, go back and take a sip. Have a nice cup of tea!",
+          "StoryText": "留下了不错的记录呢。总之还是感谢你陪我一起玩游戏了……我会给你奖励的。想要自己选吗？",
           "id1": -1,
-          "id2": 30007122
+          "id2": 30008235
         }
       ],
+      "roleTalkAudio": [],
       "ResumeList": [],
       "StoryList": [
         {
@@ -938019,131 +938168,131 @@
       "idCN": "角色档案/05五星/联动BS/格林/默认",
       "mod": "角色档案",
       "isInformalData": false,
-      "CvName1": "Sone Wakana",
-      "CvName2": "大久保瑠美",
+      "CvName1": "",
+      "CvName2": "",
       "TrustAudio": [
         {
           "Audio1": -1,
-          "Audio2": 30007156,
+          "Audio2": 30008465,
           "AudioName": "Self Introduction",
-          "StoryText": "Hi,ya! Did you eat yet? Forget about checking in and all that! I brought you some food... My Clothes? That's no big deal! Have some soup first!",
+          "StoryText": "（用剑柄敲了敲盔甲以引起你的注意。）",
           "UnlockLevel": 1,
           "audioType": "Gacha",
           "weight": 0
         },
         {
           "Audio1": -1,
-          "Audio2": 30007157,
+          "Audio2": 30008466,
           "AudioName": "Setting Driving Assistant",
-          "StoryText": "A shift? I haven't even finished my report yet! I need someone to help me taste-test something. Would you be up for it?",
+          "StoryText": "（一言不发地向你点了点头，站到了车厢角落的位置。）",
           "UnlockLevel": 1,
           "audioType": "PosterGirl",
           "weight": 0
         },
         {
           "Audio1": -1,
-          "Audio2": 30007148,
+          "Audio2": 30008467,
           "AudioName": "Affection – Low",
-          "StoryText": "Family Relationship Registration. Name: Tennie... uh, nothing wrong there! One's the adoptive parent, and the other's the adoptee. You know we aren't actually related by blood, right?",
+          "StoryText": "（看了一眼手中的怀表后，轻轻地敲击着桌面，若有所思。）",
           "UnlockLevel": 1,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007155,
+          "Audio2": 30008477,
           "AudioName": "Affection – Low",
-          "StoryText": "This is the latest and trendiest look in Gronru City! ...aha, just kidding! I had it ages ago. What? It's still in fashion? Seriously?!",
+          "StoryText": "（放下了端着的一杯茶。不取下头盔也能喝茶吗？）",
           "UnlockLevel": 1,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007159,
+          "Audio2": 30008478,
           "AudioName": "Affection – Low",
-          "StoryText": "Here! My latest report on Chaos Remain. I heard you have strong interest in my reports, so I brought it ... Wait! You're only interested in the food section?!",
+          "StoryText": "（随手拾起了放在标本箱中的一截树枝。随后树枝猛烈地燃烧了起来，很快化为了灰烬。这是什么现象？）",
           "UnlockLevel": 2,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007160,
+          "Audio2": 30008479,
           "AudioName": "Affection – Low",
-          "StoryText": "My colleagues said you're intern at Anita now! That's great! I can feed you anything you want!",
+          "StoryText": "（正在仔细整理手中一块残破的红色布片，似乎和小红帽的披风是同一材质。）",
           "UnlockLevel": 3,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007162,
+          "Audio2": 30008480,
           "AudioName": "Affection – Medium",
-          "StoryText": "I really did nag Tennie about dressing like that and catching rheumatism, but now she's using the exact same line on me! Honestly, did you see her manners...? Oh, well, my next report shall focus on preventing joint diseases!",
+          "StoryText": "（拿着一把给动物梳毛用的梳子，正在仔细清理掉上面的黑灰色毛发。）",
           "UnlockLevel": 4,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007151,
+          "Audio2": 30008481,
           "AudioName": "Affection – Medium",
-          "StoryText": "Ever since Eliade was crazy about working out, what the hell is the stuff she ate?! She has no idea how to enjoy life! So, cherish a companion like me, who takes time to cook Chaos Remain in delicious ways!",
+          "StoryText": "（指着桌上翻开的文件的某一页，摊了摊手。似乎因无法理解其中的内容而感到遗憾。）",
           "UnlockLevel": 5,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007139,
+          "Audio2": 30008482,
           "AudioName": "Affection – Medium",
-          "StoryText": "You can always talk to me when something's bothering you. I might not be able to solve them, though... what's that look! I'm pretty reliable, you know!",
+          "StoryText": "（对贴在看板上的一张广告传单非常好奇。传单上是一场国际象棋比赛的宣传，也许是黑白格子的棋盘吸引了他？）",
           "UnlockLevel": 6,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007154,
+          "Audio2": 30008483,
           "AudioName": "Affection – Medium",
-          "StoryText": "My brother Chu Yuheng? I told you about him before. Even now, some of the seniors still say if he lived, he'd become a real pioneer of the field and all that... I'm not jealous. I was just wondering... If he were still... Ah, never mind! I'm rambling too much!",
+          "StoryText": "（他的手中握着一截“枯枝”，似乎是桦树生物的肢体。这段“枯枝”没有丝毫开始燃烧的迹象。）",
           "UnlockLevel": 7,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007158,
+          "Audio2": 30008484,
           "AudioName": "Affection – High",
-          "StoryText": "When I was younger, I didn't want to go out collecting samples either. I thought I could just stick to research work. But later, I realized some things do need to be done with your own hands... Hm? These? Freshly prepared specimens! Try some?",
+          "StoryText": "（在厚厚的笔记本上涂写着难以理解的文字。无论怎么看，都只是一些不具意义的符号拼凑。）",
           "UnlockLevel": 8,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007147,
+          "Audio2": 30008468,
           "AudioName": "Affection – High",
-          "StoryText": "Kids these days are sweet talkers! They keep saying things like, \"Mentor Chen, you're nothing like the mad weirdo everyone talks about!\" How ridiculous the rumor!",
+          "StoryText": "（将不知从哪里获得的糖果、文件和物资放在了你的面前，似乎很期待你能够收下它们。）",
           "UnlockLevel": 9,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007161,
+          "Audio2": 30008469,
           "AudioName": "Affection – High",
-          "StoryText": "The first gift I received after joining Anita was the blueprint for this stabilizer on my head. Eliade handed it to me, it's said to be a gift from my brother... I wasn't sad, and I didn't cry. But I still miss him so much now.",
+          "StoryText": "（递给你一段带有令人怀念的气息的蓝色丝带。）",
           "UnlockLevel": 10,
           "audioType": "Trust",
           "weight": 10
         },
         {
           "Audio1": -1,
-          "Audio2": 30007150,
+          "Audio2": 30008470,
           "AudioName": "Affection – High",
-          "StoryText": "I keep going because someone's behind my back. That also gives me the strength to support others. When you think about it, isn't that just how life works? So, whenever you need my help, don't hesitate to ask, I'm always there.",
+          "StoryText": "（正在擦洗自己的剑。不论你说什么，他都只是缓慢地点点头，表示自己正在听着。）",
           "UnlockLevel": 10,
           "audioType": "Trust",
           "weight": 10
@@ -938155,81 +938304,72 @@
         {
           "AudioName": "Deploy",
           "AudioType": "Attack",
-          "StoryText": "Let's see what good ingredients we have today...",
+          "StoryText": "（拔剑出鞘的声音）",
           "id1": -1,
-          "id2": 30007144
+          "id2": 30008464
         },
         {
           "AudioName": "Forward",
           "AudioType": "Advance",
-          "StoryText": "Ooh! This one's good!",
+          "StoryText": "（沉重的铁靴踏地声）",
           "id1": -1,
-          "id2": 30007141
+          "id2": 30008462
         },
         {
           "AudioName": "Forward",
           "AudioType": "Advance",
-          "StoryText": "Hmm! That one looks pretty good, too!",
+          "StoryText": "（有节奏的脚步声）",
           "id1": -1,
-          "id2": 30007143
+          "id2": 30008463
         },
         {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
-          "StoryText": "Goodness, everyone's getting so thrilled...",
+          "StoryText": "...",
           "id1": -1,
-          "id2": 30007145
+          "id2": 30008458
         },
         {
           "AudioName": "Ultimate Skill",
           "AudioType": "SkillS",
-          "StoryText": "Should've brought some food!",
+          "StoryText": "……！",
           "id1": -1,
-          "id2": 30007146
+          "id2": 30008459
         },
         {
           "AudioName": "Defeat",
           "AudioType": "Defeat",
-          "StoryText": "I'm kinda blanked out today. Time to leave!",
+          "StoryText": "（轻微的叹息）",
           "id1": -1,
-          "id2": 30007136
+          "id2": 30008460
         },
         {
           "AudioName": "Defeat",
           "AudioType": "Defeat",
-          "StoryText": "It's not time to see my brother yet!",
+          "StoryText": "（灰尘散去的声音）",
           "id1": -1,
-          "id2": 30007140
+          "id2": 30008461
         },
         {
           "AudioName": "MVP",
           "AudioType": "Mvp",
-          "StoryText": "I've got everything written down for you, the good and the bad. Now, go back and take a sip. Have a nice cup of tea!",
+          "StoryText": "（他仍然一言不发。不过，你似乎能理解他身上这种如释重负的感觉。）",
           "id1": -1,
-          "id2": 30007122
+          "id2": 30008457
         }
       ],
+      "roleTalkAudio": [],
       "ResumeList": [],
       "StoryList": [
         {
-          "Title": "Profile 1",
+          "Title": "Basic Profile",
           "UnlockLevel": 3,
-          "des": "In publicly released Chaos Remain research reports, amidst the lengthy discussions of materials, classifications, properties, and functions, there's always a little corner reserved for \"Researcher Comments.\" These comments are usually unsigned and sometimes not particularly noteworthy, but a curious rumor has nevertheless spread among readers: \"There's someone who just won't stop eating Chaos Remain!\"\\nThe identity of that Chaos Remain eater is no secret within departments of Anita. Yet, looking back at those reports can still send a shiver down one's spine... Taking two or three days off due to headaches and fever seems no big deal compared to horrible descriptions such as \"It feels like I've grown two heads,\" \"harmful to dental health,\" or \"tastes like vomit from someone who's drunk.\" One can't help but wonder why she insists on tasting Chaos Remain despite all the suffering it puts her through. Could Chen Shuxian... Er, could this mysterious researcher have some sort of peculiar masochism?\\n\"Bullshit! As the saying goes: 'Know your enemy and know yourself'! If you want to understand Chaos Remain, you have to take a few more bites. Besides, if it's edible, there's nothing to be afraid of! I'm just trying to overcome my fear!\"\\n...Oh, so that's the truth?"
+          "des": "不知何时出现在列车长的存在。由于经常会进入没有实体的状态，曾经被众多乘员认为是部分喜欢恶作剧的同伴制作的全息影像——毕竟，走在车厢过道上突然穿过了一团复古奇幻风格的铠甲神秘人这种事，实在是太难在现实中遇到了。不过，在和这个“影像”多少产生一些互动以后，已经有相当一部分乘员理解了格林正存在于我们的世界上这个事实。\\n据莉薇娅和列车长介绍，格林的身份算是通过特殊手段来到这里的“异乡来客”，但由于一些这样那样的问题——这种含糊其辞在列车乘员内部会议上引起了很多友善的奚落——他目前处于不稳定的状态，所以他的存在也会在实体和虚影之间切换。不过，格林绝对对列车上的人们没有恶意，以及会成为乘组可靠的战力这点，应该是不会改变的。\\n要问到理由的话……不妨去战斗中亲自见识一下吧。"
         },
         {
-          "Title": "Profile 2",
+          "Title": "Advanced Profile",
           "UnlockLevel": 5,
-          "des": "As the previous phase of research finally was completed, Chen Shuxian relocated both her laboratory and residence to Gronru City. Moving house tends to become an increasingly daunting mission as one grows older and life becomes more complicated, which is especially true for someone like Chen Shuxian. Her belongings included not only bulky research equipment, countless delicate and valuable specimens, research documents, but also a growing collection of personal knick-knacks over the years, quite a challenge to sort through. Yet by the time the crew of The Eternal arrived at her housewarming party, Chen Shuxian had already finished most of the unpacking and dressed up in a fresh outfit, greeting everyone with her usual lively smile and cheerful demeanor.\\nWhen she was still a child, she had to face the fact that her parents got divorced. Later on,  she lost her beloved brother. When she grew up, her identity shifted from student to mentor. She kept moving houses to seek a better life for her adopted daughter, Tennie... In the early days, Chen Shuxian could only keep telling herself to stay strong and face each change. But somewhere along the way, she's gotten used to the changes of environment. What's more, she knew there're so many people by her side — people she could trust and rely on.\\nIf that person were still alive, would he be happy for the little girl's present life?"
-        },
-        {
-          "Title": "Profile 3",
-          "UnlockLevel": 7,
-          "des": "Chen Shuxian had suffered from a strange condition since childhood—or rather, what the medical community would currently classify as a \"symptom.\" She can't control remembering every little detail of her daily life, from the exact position of every object on a bookshelf to the precise time a major news event happened. For some patients, this symptom was simply an indication of exceptionally good memory. But little Chen Shuxian suffered greatly from this excessive recollection from an early age. Whenever her emotions or memories fluctuated  slightly, she would suffer intense headaches. All of this was witnessed by her older brother, Chu Yuheng, who decided to join Anita and pursue medical studies. Even after their parents divorced and Chen Shuxian left home with her mother, taking on a new surname, the siblings remained very close.\\nHowever, the disaster at Old Freeport VII changed everything. Though Chen Shuxian received substantial compensation as victim's family member, along with kindness and support from others, understanding and accepting such incident was hard for a child. Chen Shuxian, who only smiled before her brother and parents, was plunged into a long and lonely life thereafter."
-        },
-        {
-          "Title": "Profile 4",
-          "UnlockLevel": 10,
-          "des": "Shuxian:\\nAre you doing okay?\\nI found a few things while sorting my belongings. They might be useful to you. If you need them...\\n\\nShuxian:\\nI heard you passed the entrance exam for the prestigious high school. Congratulations.\\nIf you ever need help with your studies or anything in life, I hope you'll feel free talking to me.\\n\\nShuxian:\\nI saw your name on Anita Elite Program list. You haven't told me about it, but I'm sure you have your own reasons. I'll send you the gift as promised many years ago.\\n\\nThough Chen Shuxian didn't reply those messages one by one, she carefully saved every single one of them. Of course, Chu Yuheng couldn't possibly have foreseen the accident and left behind so many messages for her. Almost all of them came from Eliade, his friend. Through this exchange of messages, Chen Shuxian gradually grew up and eventually overcame the pain of the past.\\nOn her very first day as an intern at Anita, Chen Shuxian found a comprehensive design proposal on an empty desk. It described a device that could \"alleviate the strain on the brain caused by excessive memory retention.\" The signature of the designer ,though having not seen for many years, she still remembered perfectly.\\nEliade had kept it as a memento, and ultimately entrusted it to the person who needed it most and deserved it most.\\n...\\nNo one can live alone. Even when acting on impulse, facing failure, or enduring tremendous sorrow, as long as we have someone to support and trust along the way, won't we eventually find the strength to face them all?\\nThe young Anita mentor, Chen Shuxian, believed so when she signed her name in the \"Adoptive Parent\" field. And it was on that very day that she reached out her hand to a lost and bewildered kid."
+          "des": "“终于，故事汲干了幻想的源泉，疲惫的讲述人想把故事暂告一段。其余的就等到下次再讲吧，讲述人这么说……‘现在就是下一次！’少女们却这样叫喊。就这样形成了奇境的故事，就这样慢慢地，一段又一段……”\\n这段文字究竟取自什么童话、或是故事书的序诗之中，在这个世界上，恐怕没有人知道。而因“箱庭”事件来到这个世界的少女们，也没有任何人愿意告诉我们这段事实——就连将写着这段文字的纸片递给我们的格林，都不知道上面写的文字究竟是什么。出于某种原因，他并不能使用语言或是文字与我们交流，奇怪的是，我们却能读懂这张纸上的文字，简直就像是某人特意为我们写下了这段话一样。\\n不过，关于格林的经历却仍旧是谜题一团。以及，关于他未来的打算也是……虽然我们想要尽心尽力地为他提供一些支援和帮助，不过他好像并不想接受这些帮助。也许这就是蕾克小姐所说的“他的作风”，但是，在结合了箱庭里的经历后，我不禁去想……\\n列车长，是不是我们根本无法为他的冒险提供帮助？或者，如果我们想要干涉的话，难道就只能像进入箱庭的时候那样……\\n“成为格林的一部分”吗？\\n……列车长。我们只能……只能希望格林先生旅途平安了。在他还在这里的时候，至少……\\n对了！前几天我有看到格林先生一个人坐在窗边写着些什么呢。如果有人路过他身边，应该是可以和他聊聊天、说说话，应该也是很愉快的吧……小红帽小姐，好像也很开心呢？\\n\\n——已封存的车长室谈话录音"
         }
       ],
       "Restype": [
@@ -938240,6 +938380,835 @@
         {
           "Language": "日文",
           "isExistent": true
+        }
+      ]
+    },
+    {
+      "id": 80310017,
+      "idCN": "列表-敌方技能/深渊/BS联动/3期/■■■■的嚎虎箱？-1",
+      "mod": "敌方技能信息",
+      "isInformalData": false,
+      "actionSkillList": [
+        {
+          "skillName": "Contraption - Meteorite",
+          "skillText": "Wield an Anita wand with its tongue, pulling all your allies toward the center of the battlefield. Then deal Reverb DMG to 3 random targets once and increase the Cost of a random hand card of the targets by 2."
+        },
+        {
+          "skillName": "Contraption - Hot Hot Hot",
+          "skillText": "Fire a Fluffy Union rocket launcher with its tongue, dealing Fire DMG once and inflicting [Launch]."
+        },
+        {
+          "skillName": "Contraption - Whirlwind",
+          "skillText": "Brandish an NC Katana with its tongue, dealing Physical DMG once and inflicting [Rend]."
+        },
+        {
+          "skillName": "Mega Mach Impact",
+          "skillText": "Charge forward at a speed of 140,000 Mach, dealing True DMG to all your allies once and reducing your Cost by 6."
+        },
+        {
+          "skillName": "Giga Mach Impact",
+          "skillText": "Charge forward at a speed of 1,400,000 Mach, dealing True DMG to all your allies once and reducing your Cost by 12."
+        }
+      ],
+      "passivSkillList": [
+        {
+          "skillName": "Chaos",
+          "skillText": "The enemy cannot gain Energy over time."
+        },
+        {
+          "skillName": "My Precious - Trick",
+          "skillText": "Mark the card that enters your hand.\\nWhen the marked card is used, HowlingBox gains 2 Energy.\\nWhen the marked card enters your deck, HowlingBox gains 12 Energy."
+        },
+        {
+          "skillName": "My Precious - Full Throttle",
+          "skillText": "When you shuffle the deck, the enemy immediately casts [Mega Mach Impact]."
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身受到的冰冻/电磁/负能伤害降低50%\\n生命值越低，受到的最终伤害越低。\\n自身失去所有抗性和弱点。"
+        }
+      ]
+    },
+    {
+      "id": 80310018,
+      "idCN": "列表-敌方技能/深渊/BS联动/3期/■■的凛川骨龙？-1",
+      "mod": "敌方技能信息",
+      "isInformalData": false,
+      "actionSkillList": [
+        {
+          "skillName": "Dragon Imprisonment",
+          "skillText": "Deal Reverengy DMG to your random ally and nearby allies once. If the target is under [Fetter] effect, refresh its duration."
+        },
+        {
+          "skillName": "Soul Absorption",
+          "skillText": "Inflict [Berserk] and [Imprison] on all your allies in a selected area."
+        },
+        {
+          "skillName": "Ice Age",
+          "skillText": "Deal Frost DMG to your allies in range over 3 hits with a chance to inflict [Chill]."
+        },
+        {
+          "skillName": "Dragonroar Blast",
+          "skillText": "Shatter all your allies' [Shield], and deal Reverengy DMG to all your allies over 3 hits. Gain [Hyperarmor] while casting this skill."
+        }
+      ],
+      "passivSkillList": [
+        {
+          "skillName": "Dragon Might",
+          "skillText": "Inflict [Fetter] on all your allies once every 10 seconds.\\nWhenever [Dragon Might] is cast, increase the trigger interval of [Dragon Might] by 1 second."
+        },
+        {
+          "skillName": "Hardened Bones",
+          "skillText": "This unit takes 10% less Final DMG.\\nWhenever this unit takes 50 hits in total, all enemies take 20% less Final DMG, lasting 5 seconds."
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身受到的冰冻/电磁/负能伤害降低50%\\n生命值越低，受到的最终伤害越低。\\n自身失去所有抗性和弱点。"
+        }
+      ]
+    },
+    {
+      "id": 80310019,
+      "idCN": "列表-敌方技能/深渊/BS联动/3期/■■■■的嚎虎箱？-2",
+      "mod": "敌方技能信息",
+      "isInformalData": false,
+      "actionSkillList": [
+        {
+          "skillName": "Contraption - Meteorite",
+          "skillText": "Wield an Anita wand with its tongue, pulling all your allies toward the center of the battlefield. Then deal Reverb DMG to 3 random targets once and increase the Cost of a random hand card of the targets by 2."
+        },
+        {
+          "skillName": "Contraption - Hot Hot Hot",
+          "skillText": "Fire a Fluffy Union rocket launcher with its tongue, dealing Fire DMG once and inflicting [Launch]."
+        },
+        {
+          "skillName": "Contraption - Whirlwind",
+          "skillText": "Brandish an NC Katana with its tongue, dealing Physical DMG once and inflicting [Rend]."
+        },
+        {
+          "skillName": "Mega Mach Impact",
+          "skillText": "Charge forward at a speed of 140,000 Mach, dealing True DMG to all your allies once and reducing your Cost by 6."
+        },
+        {
+          "skillName": "Giga Mach Impact",
+          "skillText": "Charge forward at a speed of 1,400,000 Mach, dealing True DMG to all your allies once and reducing your Cost by 12."
+        }
+      ],
+      "passivSkillList": [
+        {
+          "skillName": "Chaos",
+          "skillText": "The enemy cannot gain Energy over time."
+        },
+        {
+          "skillName": "My Precious - Trick",
+          "skillText": "Mark the card that enters your hand.\\nWhen the marked card is used, HowlingBox gains 2 Energy.\\nWhen the marked card enters your deck, HowlingBox gains 12 Energy."
+        },
+        {
+          "skillName": "My Precious - Full Throttle",
+          "skillText": "When you shuffle the deck, the enemy immediately casts [Mega Mach Impact]."
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身受到的冰冻/电磁/负能伤害降低50%\\n生命值越低，受到的最终伤害越低。\\n自身失去所有抗性和弱点。"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身免疫【击飞】/【打断】/【击晕】/【冰封】/【昏睡】/【变萌】"
+        }
+      ]
+    },
+    {
+      "id": 80310020,
+      "idCN": "列表-敌方技能/深渊/BS联动/3期/■■的凛川骨龙？-2",
+      "mod": "敌方技能信息",
+      "isInformalData": false,
+      "actionSkillList": [
+        {
+          "skillName": "Dragon Imprisonment",
+          "skillText": "Deal Reverengy DMG to your random ally and nearby allies once. If the target is under [Fetter] effect, refresh its duration."
+        },
+        {
+          "skillName": "Soul Absorption",
+          "skillText": "Inflict [Berserk] and [Imprison] on all your allies in a selected area."
+        },
+        {
+          "skillName": "Ice Age",
+          "skillText": "Deal Frost DMG to your allies in range over 3 hits with a chance to inflict [Chill]."
+        },
+        {
+          "skillName": "Dragonroar Blast",
+          "skillText": "Shatter all your allies' [Shield], and deal Reverengy DMG to all your allies over 3 hits. Gain [Hyperarmor] while casting this skill."
+        }
+      ],
+      "passivSkillList": [
+        {
+          "skillName": "Dragon Might",
+          "skillText": "Inflict [Fetter] on all your allies once every 10 seconds.\\nWhenever [Dragon Might] is cast, increase the trigger interval of [Dragon Might] by 1 second."
+        },
+        {
+          "skillName": "Hardened Bones",
+          "skillText": "This unit takes 10% less Final DMG.\\nWhenever this unit takes 50 hits in total, all enemies take 20% less Final DMG, lasting 5 seconds."
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身受到的冰冻/电磁/负能伤害降低50%\\n生命值越低，受到的最终伤害越低。\\n自身失去所有抗性和弱点。"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身免疫【击飞】/【打断】/【击晕】/【冰封】/【昏睡】/【变萌】"
+        }
+      ]
+    },
+    {
+      "id": 80310021,
+      "idCN": "列表-敌方技能/深渊/BS联动/3期/■■■■的嚎虎箱？-3",
+      "mod": "敌方技能信息",
+      "isInformalData": false,
+      "actionSkillList": [
+        {
+          "skillName": "Contraption - Meteorite",
+          "skillText": "Wield an Anita wand with its tongue, pulling all your allies toward the center of the battlefield. Then deal Reverb DMG to 3 random targets once and increase the Cost of a random hand card of the targets by 2."
+        },
+        {
+          "skillName": "Contraption - Hot Hot Hot",
+          "skillText": "Fire a Fluffy Union rocket launcher with its tongue, dealing Fire DMG once and inflicting [Launch]."
+        },
+        {
+          "skillName": "Contraption - Whirlwind",
+          "skillText": "Brandish an NC Katana with its tongue, dealing Physical DMG once and inflicting [Rend]."
+        },
+        {
+          "skillName": "Mega Mach Impact",
+          "skillText": "Charge forward at a speed of 140,000 Mach, dealing True DMG to all your allies once and reducing your Cost by 6."
+        },
+        {
+          "skillName": "Giga Mach Impact",
+          "skillText": "Charge forward at a speed of 1,400,000 Mach, dealing True DMG to all your allies once and reducing your Cost by 12."
+        }
+      ],
+      "passivSkillList": [
+        {
+          "skillName": "Chaos",
+          "skillText": "The enemy cannot gain Energy over time."
+        },
+        {
+          "skillName": "My Precious - Trick",
+          "skillText": "Mark the card that enters your hand.\\nWhen the marked card is used, HowlingBox gains 2 Energy.\\nWhen the marked card enters your deck, HowlingBox gains 12 Energy."
+        },
+        {
+          "skillName": "My Precious - Full Throttle",
+          "skillText": "When you shuffle the deck, the enemy immediately casts [Mega Mach Impact]."
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身受到的冰冻/电磁/负能伤害降低50%\\n生命值越低，受到的最终伤害越低。\\n自身失去所有抗性和弱点。"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身免疫【击飞】/【打断】/【击晕】/【冰封】/【昏睡】/【变萌】"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "大幅提高自身基础生命值\\n开局触发【龟兔赛跑】，自身受到的最终伤害降低50%\\n我方每使用1次队长技，获得3层【兔】\\n我方每使用1张非队长技技能牌，获得1层【龟】\\n【兔】或【龟】达到18层时，触发【开箱】，持续8秒\\n【开箱】持续期间，上述减伤效果失效\\n【开箱】结束后，清空【兔】和【龟】层数"
+        }
+      ]
+    },
+    {
+      "id": 80310022,
+      "idCN": "列表-敌方技能/深渊/BS联动/3期/■■的凛川骨龙？-3",
+      "mod": "敌方技能信息",
+      "isInformalData": false,
+      "actionSkillList": [
+        {
+          "skillName": "Dragon Imprisonment",
+          "skillText": "Deal Reverengy DMG to your random ally and nearby allies once. If the target is under [Fetter] effect, refresh its duration."
+        },
+        {
+          "skillName": "Soul Absorption",
+          "skillText": "Inflict [Berserk] and [Imprison] on all your allies in a selected area."
+        },
+        {
+          "skillName": "Ice Age",
+          "skillText": "Deal Frost DMG to your allies in range over 3 hits with a chance to inflict [Chill]."
+        },
+        {
+          "skillName": "Dragonroar Blast",
+          "skillText": "Shatter all your allies' [Shield], and deal Reverengy DMG to all your allies over 3 hits. Gain [Hyperarmor] while casting this skill."
+        }
+      ],
+      "passivSkillList": [
+        {
+          "skillName": "Dragon Might",
+          "skillText": "Inflict [Fetter] on all your allies once every 10 seconds.\\nWhenever [Dragon Might] is cast, increase the trigger interval of [Dragon Might] by 1 second."
+        },
+        {
+          "skillName": "Hardened Bones",
+          "skillText": "This unit takes 10% less Final DMG.\\nWhenever this unit takes 50 hits in total, all enemies take 20% less Final DMG, lasting 5 seconds."
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身受到的冰冻/电磁/负能伤害降低50%\\n生命值越低，受到的最终伤害越低。\\n自身失去所有抗性和弱点。"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身免疫【击飞】/【打断】/【击晕】/【冰封】/【昏睡】/【变萌】"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "大幅提高自身基础生命值\\n我方无法获得【霸体】/【无敌】\\n我方每有1名乘员处于【枷锁】状态，自身防御力提高100%\\n我方乘员使用自身技能牌后，解除自身的【枷锁】"
+        }
+      ]
+    },
+    {
+      "id": 80310023,
+      "idCN": "列表-敌方技能/深渊/BS联动/3期/■■■■的嚎虎箱？-4",
+      "mod": "敌方技能信息",
+      "isInformalData": false,
+      "actionSkillList": [
+        {
+          "skillName": "Contraption - Meteorite",
+          "skillText": "Wield an Anita wand with its tongue, pulling all your allies toward the center of the battlefield. Then deal Reverb DMG to 3 random targets once and increase the Cost of a random hand card of the targets by 2."
+        },
+        {
+          "skillName": "Contraption - Hot Hot Hot",
+          "skillText": "Fire a Fluffy Union rocket launcher with its tongue, dealing Fire DMG once and inflicting [Launch]."
+        },
+        {
+          "skillName": "Contraption - Whirlwind",
+          "skillText": "Brandish an NC Katana with its tongue, dealing Physical DMG once and inflicting [Rend]."
+        },
+        {
+          "skillName": "Mega Mach Impact",
+          "skillText": "Charge forward at a speed of 140,000 Mach, dealing True DMG to all your allies once and reducing your Cost by 6."
+        },
+        {
+          "skillName": "Giga Mach Impact",
+          "skillText": "Charge forward at a speed of 1,400,000 Mach, dealing True DMG to all your allies once and reducing your Cost by 12."
+        }
+      ],
+      "passivSkillList": [
+        {
+          "skillName": "Chaos",
+          "skillText": "The enemy cannot gain Energy over time."
+        },
+        {
+          "skillName": "My Precious - Trick",
+          "skillText": "Mark the card that enters your hand.\\nWhen the marked card is used, HowlingBox gains 2 Energy.\\nWhen the marked card enters your deck, HowlingBox gains 12 Energy."
+        },
+        {
+          "skillName": "My Precious - Full Throttle",
+          "skillText": "When you shuffle the deck, the enemy immediately casts [Mega Mach Impact]."
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身受到的冰冻/电磁/负能伤害降低50%\\n生命值越低，受到的最终伤害越低。\\n自身失去所有抗性和弱点。"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身免疫【击飞】/【打断】/【击晕】/【冰封】/【昏睡】/【变萌】"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "大幅提高自身基础生命值\\n开局触发【龟兔赛跑】，自身受到的最终伤害降低50%\\n我方每使用1次队长技，获得3层【兔】\\n我方每使用1张非队长技技能牌，获得1层【龟】\\n【兔】或【龟】达到18层时，触发【开箱】，持续8秒\\n【开箱】持续期间，上述减伤效果失效\\n【开箱】结束后，清空【兔】和【龟】层数"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "触发【开箱】时，同时触发【宝箱怪】\\n【宝箱怪】驱散我方全体的【无敌】，同时根据【兔】和【龟】中层数较低的一方，每缺少1层，对我方全体造成各自最大生命值10%的真实伤害\\n【开箱】期间，若【兔】和【龟】均达到18层，则揭露【真相】，使自身受到的最终伤害提高500%，直至本次【开箱】结束"
+        }
+      ]
+    },
+    {
+      "id": 80310024,
+      "idCN": "列表-敌方技能/深渊/BS联动/3期/■■的凛川骨龙？-4",
+      "mod": "敌方技能信息",
+      "isInformalData": false,
+      "actionSkillList": [
+        {
+          "skillName": "Dragon Imprisonment",
+          "skillText": "Deal Reverengy DMG to your random ally and nearby allies once. If the target is under [Fetter] effect, refresh its duration."
+        },
+        {
+          "skillName": "Soul Absorption",
+          "skillText": "Inflict [Berserk] and [Imprison] on all your allies in a selected area."
+        },
+        {
+          "skillName": "Ice Age",
+          "skillText": "Deal Frost DMG to your allies in range over 3 hits with a chance to inflict [Chill]."
+        },
+        {
+          "skillName": "Dragonroar Blast",
+          "skillText": "Shatter all your allies' [Shield], and deal Reverengy DMG to all your allies over 3 hits. Gain [Hyperarmor] while casting this skill."
+        }
+      ],
+      "passivSkillList": [
+        {
+          "skillName": "Dragon Might",
+          "skillText": "Inflict [Fetter] on all your allies once every 10 seconds.\\nWhenever [Dragon Might] is cast, increase the trigger interval of [Dragon Might] by 1 second."
+        },
+        {
+          "skillName": "Hardened Bones",
+          "skillText": "This unit takes 10% less Final DMG.\\nWhenever this unit takes 50 hits in total, all enemies take 20% less Final DMG, lasting 5 seconds."
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身受到的冰冻/电磁/负能伤害降低50%\\n生命值越低，受到的最终伤害越低。\\n自身失去所有抗性和弱点。"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身免疫【击飞】/【打断】/【击晕】/【冰封】/【昏睡】/【变萌】"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "大幅提高自身基础生命值\\n我方无法获得【霸体】/【无敌】\\n我方每有1名乘员处于【枷锁】状态，自身防御力提高100%\\n我方乘员使用自身技能牌后，解除自身的【枷锁】"
+        },
+        {
+          "skillName": "Traits",
+          "skillText": "自身生命值首次低于50%时，立即释放1次【龙威】，清空自身精力值并开始快速恢复精力值，使下1次【断海龙哮炮】转化为【■■■■】\\n【■■■■】对我方全体造成1段基于目标最大生命值75%的虚光伤害，随后对仍处于【枷锁】状态的乘员额外造成1段基于目标最大生命值100%的虚光伤害\\n若没有乘员处于【枷锁】状态，则自身进入【破绽】状态，受到的最终伤害提高50%，持续到战斗结束"
+        }
+      ]
+    },
+    {
+      "id": 80308046,
+      "idCN": "看板娘动画/梅贝尔/待启的星空/待机",
+      "mod": "看板娘spine待机动画",
+      "isInformalData": false,
+      "posterGirlIdleList": [
+        {
+          "btnListId": 80308493,
+          "idleName": "idle3"
+        },
+        {
+          "btnListId": 80308326,
+          "idleName": "idle2"
+        },
+        {
+          "btnListId": 80308263,
+          "idleName": "idle"
+        }
+      ]
+    },
+    {
+      "id": 80308263,
+      "idCN": "看板娘动画/梅贝尔/待启的星空/点击1",
+      "mod": "看板娘spine点击动画",
+      "isInformalData": false,
+      "posterGirlBtnList": [
+        {
+          "clickAct": "click",
+          "height": 952.97,
+          "idleAct": "idle",
+          "localPosX": 0.0,
+          "localPosY": 0.0,
+          "width": 1200.0
+        },
+        {
+          "clickAct": "",
+          "height": 700.0,
+          "idleAct": "idle2",
+          "localPosX": 114.0,
+          "localPosY": -208.0,
+          "width": 350.0
+        }
+      ]
+    },
+    {
+      "id": 80308326,
+      "idCN": "看板娘动画/梅贝尔/待启的星空/点击2",
+      "mod": "看板娘spine点击动画",
+      "isInformalData": false,
+      "posterGirlBtnList": [
+        {
+          "clickAct": "click2",
+          "height": 952.97,
+          "idleAct": "idle2",
+          "localPosX": 0.0,
+          "localPosY": 0.0,
+          "width": 1200.0
+        },
+        {
+          "clickAct": "",
+          "height": 700.0,
+          "idleAct": "idle",
+          "localPosX": 114.0,
+          "localPosY": -208.0,
+          "width": 350.0
+        },
+        {
+          "clickAct": "",
+          "height": 400.0,
+          "idleAct": "idle3",
+          "localPosX": 165.0,
+          "localPosY": -381.0,
+          "width": 276.7
+        }
+      ]
+    },
+    {
+      "id": 80308493,
+      "idCN": "看板娘动画/梅贝尔/待启的星空/点击3",
+      "mod": "看板娘spine点击动画",
+      "isInformalData": false,
+      "posterGirlBtnList": [
+        {
+          "clickAct": "click3",
+          "height": 952.97,
+          "idleAct": "idle3",
+          "localPosX": 0.0,
+          "localPosY": 0.0,
+          "width": 1200.0
+        },
+        {
+          "clickAct": "",
+          "height": 400.0,
+          "idleAct": "idle2",
+          "localPosX": 165.0,
+          "localPosY": -381.0,
+          "width": 276.7
+        }
+      ]
+    },
+    {
+      "id": 80308511,
+      "idCN": "看板娘动画/小红帽/暖暖/待机2",
+      "mod": "看板娘spine待机动画",
+      "isInformalData": false,
+      "posterGirlIdleList": [
+        {
+          "btnListId": 80308934,
+          "idleName": "idle2"
+        }
+      ]
+    },
+    {
+      "id": 80308547,
+      "idCN": "看板娘动画/小红帽/暖暖/待机3",
+      "mod": "看板娘spine待机动画",
+      "isInformalData": false,
+      "posterGirlIdleList": [
+        {
+          "btnListId": 80308984,
+          "idleName": "idle3"
+        }
+      ]
+    },
+    {
+      "id": 80308911,
+      "idCN": "看板娘动画/小红帽/暖暖/待机5",
+      "mod": "看板娘spine待机动画",
+      "isInformalData": false,
+      "posterGirlIdleList": [
+        {
+          "btnListId": 80309035,
+          "idleName": "idle2"
+        }
+      ]
+    },
+    {
+      "id": 80308933,
+      "idCN": "看板娘动画/小红帽/暖暖/待机6",
+      "mod": "看板娘spine待机动画",
+      "isInformalData": false,
+      "posterGirlIdleList": [
+        {
+          "btnListId": 80309044,
+          "idleName": "idle3"
+        }
+      ]
+    },
+    {
+      "id": 80308934,
+      "idCN": "看板娘动画/小红帽/暖暖/点击2",
+      "mod": "看板娘spine点击动画",
+      "isInformalData": false,
+      "posterGirlBtnList": [
+        {
+          "clickAct": "click2",
+          "height": 952.97,
+          "idleAct": "idle2",
+          "localPosX": 0.0,
+          "localPosY": 0.0,
+          "width": 1200.0
+        }
+      ]
+    },
+    {
+      "id": 80308984,
+      "idCN": "看板娘动画/小红帽/暖暖/点击3",
+      "mod": "看板娘spine点击动画",
+      "isInformalData": false,
+      "posterGirlBtnList": [
+        {
+          "clickAct": "click3",
+          "height": 952.97,
+          "idleAct": "idle3",
+          "localPosX": 0.0,
+          "localPosY": 0.0,
+          "width": 1200.0
+        }
+      ]
+    },
+    {
+      "id": 80309035,
+      "idCN": "看板娘动画/小红帽/暖暖/点击5",
+      "mod": "看板娘spine点击动画",
+      "isInformalData": false,
+      "posterGirlBtnList": [
+        {
+          "clickAct": "click2",
+          "height": 952.97,
+          "idleAct": "idle2",
+          "localPosX": 0.0,
+          "localPosY": 0.0,
+          "width": 1200.0
+        }
+      ]
+    },
+    {
+      "id": 80309044,
+      "idCN": "看板娘动画/小红帽/暖暖/点击6",
+      "mod": "看板娘spine点击动画",
+      "isInformalData": false,
+      "posterGirlBtnList": [
+        {
+          "clickAct": "click3",
+          "height": 952.97,
+          "idleAct": "idle3",
+          "localPosX": 0.0,
+          "localPosY": 0.0,
+          "width": 1200.0
+        }
+      ]
+    },
+    {
+      "id": 80309081,
+      "idCN": "列表-抽卡/07异界招募卡池/09格林up",
+      "mod": "角色抽卡相关",
+      "isInformalData": false,
+      "rewardList": [
+        {
+          "id": 10000069,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000072,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000139,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000031,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000059,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000004,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000154,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000298,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000352,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000388,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000054,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000739,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000969,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000276,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000503,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000051,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000032,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000095,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000035,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000094,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000254,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000372,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000145,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000499,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000607,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000034,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000632,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000615,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000748,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000979,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000855,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000796,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000297,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000843,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000573,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000920,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10001003,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10001052,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10000941,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10001092,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10001203,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10001246,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10001314,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10001393,
+          "num": 1,
+          "weight": 1
+        },
+        {
+          "id": 10001610,
+          "num": 1,
+          "weight": 44
         }
       ]
     }

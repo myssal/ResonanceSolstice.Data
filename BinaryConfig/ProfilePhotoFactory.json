@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "hash": "50FBC88A235914F82ED404D48711399FACDE75FC8F4E20E76D60BEC07461A3AD",
+  "hash": "9822918169EA0AF8747C962F771DEE56D03FAF8C4957B7E66B2C2E3B371FCDA6",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134419471849844900,
+    "date": 134424274372604990,
     "etc": "factory=ProfilePhotoFactory"
   },
-  "count": 1672,
+  "count": 1692,
   "records": [
     {
       "id": 82600001,
@@ -504,7 +504,7 @@
           "num": 10
         }
       ],
-      "sort": 903,
+      "sort": 883,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -6110,7 +6110,7 @@
           "num": 10
         }
       ],
-      "sort": 923,
+      "sort": 903,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -7087,7 +7087,7 @@
           "num": 10
         }
       ],
-      "sort": 922,
+      "sort": 902,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -7553,7 +7553,7 @@
           "num": 10
         }
       ],
-      "sort": 902,
+      "sort": 882,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -15538,7 +15538,7 @@
           "num": 10
         }
       ],
-      "sort": 925,
+      "sort": 905,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -15772,7 +15772,7 @@
           "num": 10
         }
       ],
-      "sort": 924,
+      "sort": 904,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -16569,7 +16569,7 @@
           "num": 10
         }
       ],
-      "sort": 942,
+      "sort": 922,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -17253,7 +17253,7 @@
           "num": 10
         }
       ],
-      "sort": 941,
+      "sort": 921,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -24727,7 +24727,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/SlokaiK",
       "tipsPath": "Item/RoleProfile/SlokaiK",
-      "des": "至高无上的“枢纽”。\\n\r\n知晓一切，驾驭一切，包括午夜兔。",
+      "des": "至高无上的“枢纽”。\\n\r知晓一切，驾驭一切，包括午夜兔。",
       "convertItem": [
         {
           "id": 11400100,
@@ -24756,7 +24756,7 @@
       "quality": "White",
       "imagePath": "Item/RoleProfile/niluK",
       "tipsPath": "Item/RoleProfile/niluK",
-      "des": "与异界来客关系匪浅的机体，\\n\r\n有着会吞噬其驾驶者的传说。",
+      "des": "与异界来客关系匪浅的机体，\\n\r有着会吞噬其驾驶者的传说。",
       "convertItem": [
         {
           "id": 11400100,
@@ -39621,7 +39621,7 @@
           "num": 10
         }
       ],
-      "sort": 963,
+      "sort": 943,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39745,7 +39745,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39776,7 +39776,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39807,7 +39807,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39838,7 +39838,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39869,7 +39869,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39900,7 +39900,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39931,7 +39931,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -39962,7 +39962,7 @@
           "num": 10
         }
       ],
-      "sort": 962,
+      "sort": 942,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -42951,7 +42951,7 @@
       "tipsPath": "",
       "des": "登记在无垠号乘员档案中的照片，统一裁切为标准尺寸。",
       "convertItem": [],
-      "sort": 983,
+      "sort": 963,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -42982,7 +42982,7 @@
           "num": 10
         }
       ],
-      "sort": 982,
+      "sort": 962,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -43013,7 +43013,7 @@
           "num": 10
         }
       ],
-      "sort": 982,
+      "sort": 962,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -43044,7 +43044,7 @@
           "num": 10
         }
       ],
-      "sort": 982,
+      "sort": 962,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -43075,7 +43075,7 @@
           "num": 10
         }
       ],
-      "sort": 982,
+      "sort": 962,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46075,7 +46075,7 @@
       "isDriverMale": false,
       "Getway": [
         {
-          "DisplayName": "邮件",
+          "DisplayName": "待启的星空",
           "UIName": "",
           "Way3": ""
         }
@@ -46336,7 +46336,7 @@
       "tipsPath": "",
       "des": "“■■。”“■■！”“■■、■■？”",
       "convertItem": [],
-      "sort": 985,
+      "sort": 965,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46367,7 +46367,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46398,7 +46398,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46429,7 +46429,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46460,7 +46460,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46491,7 +46491,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46522,7 +46522,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46553,7 +46553,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46584,7 +46584,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46615,7 +46615,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46646,7 +46646,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46677,7 +46677,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46708,7 +46708,7 @@
           "num": 10
         }
       ],
-      "sort": 984,
+      "sort": 964,
       "isRole": true,
       "isActivity": false,
       "isSpecial": false,
@@ -46755,13 +46755,91 @@
       "spAdd": "CommonEffect/Particle/Materials/M_shanka"
     },
     {
-      "id": 82601689,
-      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn4",
+      "id": 82601679,
+      "idCN": "角色/05五星/联动BS/梅贝尔/待启的星空",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "玛丽·安",
+      "name": "待启的星空",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/MaryAnn_Sticker4",
+      "imagePath": "RolePlus/Mabel/Xmas/Face",
+      "tipsPath": "",
+      "des": "“要和我一起来吗？到我的混沌迷宫之中来……？”",
+      "convertItem": [],
+      "sort": 3365,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色默认",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601690,
+      "idCN": "角色/05五星/联动BS/小红帽/暖暖小红帽",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "暖暖小红帽",
+      "quality": "White",
+      "imagePath": "RolePlus/RedHood/Q/Face-3",
+      "tipsPath": "",
+      "des": "“在很寒冷的时候……听我说话啦。”",
+      "convertItem": [],
+      "sort": 3343,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色默认",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601680,
+      "idCN": "角色/05五星/联动BS/格林/Grimm0",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "RolePlus\\Grimm\\Face",
+      "tipsPath": "",
+      "des": "登记在无垠号乘员档案中的照片，统一裁切为标准尺寸。",
+      "convertItem": [],
+      "sort": 983,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色默认",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601681,
+      "idCN": "角色/05五星/联动BS/格林/Grimm1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202604/Grimm_Sticker1",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -46770,9 +46848,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 982,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46781,16 +46860,134 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601688,
-      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn3",
+      "id": 82601682,
+      "idCN": "角色/05五星/联动BS/格林/Grimm2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker2",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 982,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601683,
+      "idCN": "角色/05五星/联动BS/格林/Grimm3",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker3",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 982,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601684,
+      "idCN": "角色/05五星/联动BS/格林/Grimm4",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/Grimm_Sticker4",
+      "tipsPath": "",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 982,
+      "isRole": true,
+      "isActivity": false,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601685,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn0",
       "mod": "基础头像",
       "isInformalData": false,
       "name": "玛丽·安",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/MaryAnn_Sticker3",
+      "imagePath": "RolePlus\\MaryAnn\\Face",
+      "tipsPath": "",
+      "des": "登记在无垠号乘员档案中的照片，统一裁切为标准尺寸。",
+      "convertItem": [],
+      "sort": 2963,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色默认",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601686,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "玛丽·安",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker1",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -46842,13 +47039,13 @@
       ]
     },
     {
-      "id": 82601686,
-      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn1",
+      "id": 82601688,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn3",
       "mod": "基础头像",
       "isInformalData": false,
       "name": "玛丽·安",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/MaryAnn_Sticker1",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker3",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -46871,19 +47068,452 @@
       ]
     },
     {
-      "id": 82601685,
-      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn0",
+      "id": 82601689,
+      "idCN": "角色/05五星/联动BS/玛丽·安/MaryAnn4",
       "mod": "基础头像",
       "isInformalData": false,
       "name": "玛丽·安",
       "quality": "White",
-      "imagePath": "RolePlus\\MaryAnn\\Face",
+      "imagePath": "Item/RoleProfile/MaryAnn_Sticker4",
       "tipsPath": "",
-      "des": "登记在无垠号乘员档案中的照片，统一裁切为标准尺寸。",
+      "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 2962,
+      "isRole": true,
+      "isActivity": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "大头贴机",
+          "UIName": "",
+          "Way3": ""
+        }
+      ]
+    },
+    {
+      "id": 82601692,
+      "idCN": "活动/2026.12魔塔/梅贝尔1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "混沌迷宫之主B",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-13",
+      "tipsPath": "",
+      "des": "似乎不该身在此处的混沌迷宫主人的剪影之一。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601693,
+      "idCN": "活动/2026.12魔塔/梅贝尔2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "酒过三巡",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-12",
+      "tipsPath": "",
+      "des": "“嗯……是呢……该怎么做才好呢？”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "冬之塔",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601694,
+      "idCN": "活动/2026.12魔塔/梅贝尔3",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "开始冒险",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-11",
+      "tipsPath": "",
+      "des": "“啊啦，一醒来就无视淑女可是很失礼的哦？”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "冬之塔",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601695,
+      "idCN": "活动/2026.12魔塔/梅贝尔4",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "混沌迷宫之主A",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-10",
+      "tipsPath": "",
+      "des": "似乎不该身在此处的混沌迷宫主人的剪影之一。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601697,
+      "idCN": "活动/2026.12魔塔/梅贝尔6",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "酩酊一醉",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-8",
+      "tipsPath": "",
+      "des": "“呐，■■君……”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "冬之塔",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601698,
+      "idCN": "活动/2026.12魔塔/梅贝尔7",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "混沌迷宫之主C",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-7",
+      "tipsPath": "",
+      "des": "似乎不该身在此处的混沌迷宫主人的剪影之一。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601699,
+      "idCN": "活动/2026.12魔塔/格林1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "冬之塔中A",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-5",
+      "tipsPath": "",
+      "des": "冬之塔中，尚未被任何故事记录的一番景象。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601700,
+      "idCN": "活动/2026.12魔塔/小红帽1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "冬之塔中B",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-4",
+      "tipsPath": "",
+      "des": "冬之塔中，尚未被任何故事记录的一番景象。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601701,
+      "idCN": "活动/2026.12魔塔/小红帽2",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "冬之塔中C",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-3",
+      "tipsPath": "",
+      "des": "冬之塔中，尚未被任何故事记录的一番景象。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601702,
+      "idCN": "活动/2026.12魔塔/绿虫子1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "冬之塔中D",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-1",
+      "tipsPath": "",
+      "des": "冬之塔中，尚未被任何故事记录的一番景象。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601703,
+      "idCN": "活动/2026.12魔塔/黑脸1",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "续写明日·其一",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-2",
+      "tipsPath": "",
+      "des": "“这可是学会用筷子吃东西的历史性一幕，多有价值啊！”",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601704,
+      "idCN": "活动/2026.12魔塔/梅贝尔8",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "混沌迷宫之主D",
+      "quality": "White",
+      "imagePath": "Item/RoleProfile/202612/1218-6",
+      "tipsPath": "",
+      "des": "似乎不该身在此处的混沌迷宫主人的剪影之一。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 498,
+      "isRole": false,
+      "isActivity": true,
+      "isSpecial": false,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "记忆留影组合",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": ""
+    },
+    {
+      "id": 82601691,
+      "idCN": "特殊/格林履历",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "格林·闪耀",
+      "quality": "White",
+      "imagePath": "RolePlus/Grimm/State2_Face",
+      "tipsPath": "",
+      "des": "登记在无垠号乘员档案中的照片，采用特殊工艺印刷，作为已获得该乘员特殊履历的证明。",
+      "convertItem": [
+        {
+          "id": 11400100,
+          "num": 10
+        }
+      ],
+      "sort": 200,
+      "isRole": false,
+      "isActivity": false,
+      "isSpecial": true,
+      "isDriver": false,
+      "isDriverMale": false,
+      "Getway": [
+        {
+          "DisplayName": "角色履历礼包",
+          "UIName": "",
+          "Way3": ""
+        }
+      ],
+      "spAdd": "CommonEffect/Particle/Materials/M_shanka"
+    },
+    {
+      "id": 82601696,
+      "idCN": "角色/05五星/联动BS/玛丽·安/星祷夜降临",
+      "mod": "基础头像",
+      "isInformalData": false,
+      "name": "星祷夜降临",
+      "quality": "White",
+      "imagePath": "RolePlus/MaryAnn/Arc/Face",
+      "tipsPath": "",
+      "des": "“在星祷节降临的仙子，带来幸福的双翼……等到钟声响起的时候，再说那句话吧？”",
       "convertItem": [],
       "sort": 2963,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46892,16 +47522,17 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601684,
-      "idCN": "角色/05五星/联动BS/格林/Grimm4",
+      "id": 82601705,
+      "idCN": "角色/05五星/联动BS/梅贝尔/MabelXmas1",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "格林",
+      "name": "梅贝尔",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Grimm_Sticker4",
+      "imagePath": "Item/RoleProfile/202604/MabelXmas_Sticker1",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -46910,9 +47541,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3364,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46921,16 +47553,17 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601683,
-      "idCN": "角色/05五星/联动BS/格林/Grimm3",
+      "id": 82601706,
+      "idCN": "角色/05五星/联动BS/梅贝尔/MabelXmas2",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "格林",
+      "name": "梅贝尔",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Grimm_Sticker3",
+      "imagePath": "Item/RoleProfile/202604/MabelXmas_Sticker2",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -46939,9 +47572,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3364,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46950,16 +47584,17 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601682,
-      "idCN": "角色/05五星/联动BS/格林/Grimm2",
+      "id": 82601707,
+      "idCN": "角色/05五星/联动BS/梅贝尔/MabelXmas3",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "格林",
+      "name": "梅贝尔",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Grimm_Sticker2",
+      "imagePath": "Item/RoleProfile/202604/MabelXmas_Sticker3",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -46968,9 +47603,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3364,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -46979,16 +47615,17 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
+      ],
+      "spAdd": ""
     },
     {
-      "id": 82601681,
-      "idCN": "角色/05五星/联动BS/格林/Grimm1",
+      "id": 82601708,
+      "idCN": "角色/05五星/联动BS/梅贝尔/MabelXmas4",
       "mod": "基础头像",
       "isInformalData": false,
-      "name": "格林",
+      "name": "梅贝尔",
       "quality": "White",
-      "imagePath": "Item/RoleProfile/Grimm_Sticker1",
+      "imagePath": "Item/RoleProfile/202604/MabelXmas_Sticker4",
       "tipsPath": "",
       "des": "由KEEP炸鸡店内设置的大头贴相机拍下的照片，捕捉了乘员面对相机的瞬间。",
       "convertItem": [
@@ -46997,9 +47634,10 @@
           "num": 10
         }
       ],
-      "sort": 2962,
+      "sort": 3364,
       "isRole": true,
       "isActivity": false,
+      "isSpecial": false,
       "isDriver": false,
       "isDriverMale": false,
       "Getway": [
@@ -47008,31 +47646,8 @@
           "UIName": "",
           "Way3": ""
         }
-      ]
-    },
-    {
-      "id": 82601680,
-      "idCN": "角色/05五星/联动BS/格林/Grimm0",
-      "mod": "基础头像",
-      "isInformalData": false,
-      "name": "格林",
-      "quality": "White",
-      "imagePath": "RolePlus\\Grimm\\Face",
-      "tipsPath": "",
-      "des": "登记在无垠号乘员档案中的照片，统一裁切为标准尺寸。",
-      "convertItem": [],
-      "sort": 2963,
-      "isRole": true,
-      "isActivity": false,
-      "isDriver": false,
-      "isDriverMale": false,
-      "Getway": [
-        {
-          "DisplayName": "角色默认",
-          "UIName": "",
-          "Way3": ""
-        }
-      ]
+      ],
+      "spAdd": ""
     }
   ]
 }

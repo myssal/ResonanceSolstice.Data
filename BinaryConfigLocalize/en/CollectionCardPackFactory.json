@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "hash": "1F6979A58E9CC9375B5C68EBC68C8C2CCA6EDB02CDD1EAAC555D9729D7E06EF1",
+  "hash": "47F3C8F04ED9745E00271ECD2EBDA6CFCA6EDB02CDD1EAAC555D9729D7E06EF1",
   "meta": {
     "author": "此位置待支持，需要每名编辑者能提供自己用户名",
-    "date": 134416334630457883,
+    "date": 134424274431507546,
     "etc": "factory=CollectionCardPackFactory"
   },
   "count": 20,
@@ -618,7 +618,7 @@
       ],
       "clue": "Participate in [Exodus de la Terre] to gain",
       "name": "Commemorative Card Pack: Exodus de la Terre",
-      "itemDes": "A commemorative pack sold during the Exodus de la Terre event, supervised by a certain outlander. Upon acquisition, you can draw an unreceived commemorative card.",
+      "itemDes": "A commemorative pack sold during the Exodus de la Terre event, supervised by a certain outsider. Upon acquisition, you can draw an unreceived commemorative card.",
       "itemIconPath": "Item/CollectionCard/Exodus/Pack/Pack_Small",
       "itemTipsPath": "Item/CollectionCard/Exodus/Pack/Pack_Big",
       "backPic": "UI/Common/common_bottom_cardpack",
@@ -652,7 +652,7 @@
       "idCN": "活动/12林间呓语",
       "mod": "基础卡包",
       "isInformalData": false,
-      "seriesName": "placeholder",
+      "seriesName": "Whispers in the Woods Series",
       "topCard": 86200082,
       "otherCardList": [
         {
@@ -674,9 +674,9 @@
           "id": 86200083
         }
       ],
-      "clue": "placeholder",
-      "name": "placeholder",
-      "itemDes": "placeholder",
+      "clue": "Obtain from [Whispers in the Woods]",
+      "name": "Commemorative Pack·Whispers in the Woods",
+      "itemDes": "A commemorative pack available during the \"Whispers in the Woods\" event. Open it to draw a commemorative card that you have not owned yet.",
       "itemIconPath": "Item/CollectionCard/Whispers/Pack/Pack_Small",
       "itemTipsPath": "Item/CollectionCard/Whispers/Pack/Pack_Big",
       "backPic": "UI/Common/common_bottom_cardpack",
